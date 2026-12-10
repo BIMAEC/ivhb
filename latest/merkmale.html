@@ -3,291 +3,358 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ivhb Modul merkmale</title>
+<title>IVHB: Merkmale aus dem IFC (eigene Psets, Qto, Attribute)</title>
 <style>
-body{font:15px/1.5 system-ui,sans-serif;margin:0 auto;padding:16px;max-width:1200px;color:#111;background:#fff}
-a{color:#111}.t{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:8px 0 24px}th,td{border:1px solid #999;padding:4px 8px;text-align:left;vertical-align:top}
-section{border-top:1px solid #999;padding-top:4px;overflow-wrap:anywhere}section:target{border-top:4px solid #111}pre{overflow-x:auto;background:#f2f2f2;padding:8px}
+body{font:16px/1.5 sans-serif;margin:0;color:#000;background:#fff}
+main{max-width:860px;margin:0 auto;padding:24px 20px 80px;overflow-wrap:anywhere}
+a{color:#034575}a:visited{color:#4a3b74}
+h1{font-size:2.2rem;line-height:1.2;color:#005a9c;margin:0 0 4px}
+h2{font-size:1.4rem;font-weight:400;color:#005a9c;margin:40px 0 12px;padding-top:8px;border-top:1px solid #ccc}
+h3{font-size:1.05rem;color:#005a9c;margin:0 0 6px}h3::before{content:"§ ";color:#667}
+.unter{font-size:1.25rem;color:#005a9c;margin:0 0 16px}
+dl.kopf dt{font-weight:700;margin-top:10px}dl.kopf dd{margin:0 0 0 2em}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.95em}
+nav{background:#f7f8f9;padding:12px 20px;font-size:.9rem}
+nav p{font-weight:700;color:#707070;text-transform:uppercase;margin:4px 0 10px}
+nav ol{list-style:none;margin:0;padding:0}nav li{margin:5px 0}nav li li{padding-left:2.2em;margin:2px 0}nav a{text-decoration:none;color:#000}nav a:hover{text-decoration:underline}
+@media(min-width:1200px){nav{position:fixed;top:0;bottom:0;left:0;width:260px;overflow-y:auto;border-right:1px solid #ddd}main{margin-left:300px;padding-left:40px}}
+section{background:#d6ece8;padding:12px 16px;margin:16px 0}
+section:target{outline:3px solid #005a9c}
+section>h3~h3{margin-top:20px}
+section p{margin:6px 0}
+section p>code:only-child::before{content:"IRI: ";font:700 1rem sans-serif}
+p.typ{font-weight:700}
+.kurz{margin:8px 0 16px}.kurz a{white-space:nowrap}
+.t{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:8px 0}
+th,td{border:1px solid #bbb;padding:5px 10px;text-align:left;vertical-align:top}
+section th,section td{border-color:#fff}
+section th{width:11em;overflow-wrap:normal}
+pre{overflow-x:auto;white-space:pre-wrap;background:#fff;padding:8px;font-size:.85em}
+svg{max-width:100%;height:auto}
 </style>
 </head>
 <body>
-<h1>ivhb Modul merkmale</h1>
-<p><strong>Nicht amtlich.</strong> Erzeugt aus der Ontologie. Version 0.3, Stand 2026-12-10.</p>
-<p><a href="merkmale.ttl">Turtle</a> · <a href="merkmale.jsonld">JSON-LD</a> · <a href="../index.html">alle Module</a></p>
-<h2>Begriffe dieser Datei</h2>
+<nav aria-label="Inhalt">
+<p>Inhalt</p>
+<ol>
+<li><a href="#abschnitt-1">1. Status</a></li>
+<li><a href="#abschnitt-2">2. Übersicht</a></li>
+<li><a href="#abschnitt-3">3. Datentyp-Eigenschaften (15)</a></li>
+<li><a href="#abschnitt-4">4. Weitere Eigenschaften (2)</a></li>
+<li><a href="#abschnitt-5">5. Weitere Begriffe (4)</a></li>
+<li><a href="#abschnitt-6">6. Angaben zur Datei (1)</a></li>
+<li><a href="#abschnitt-7">7. Lizenz</a></li>
+</ol>
+</nav>
+<main>
+<h1>IVHB: Merkmale aus dem IFC (eigene Psets, Qto, Attribute)</h1>
+<p class="unter">Version 0.3, Stand 2026-12-10 · Nicht amtlich</p>
+<dl class="kopf">
+<dt>Autoren</dt><dd>Liane Keller (<a href="https://github.com/DPPIP3">@DPPIP3</a>) und David Müller (<a href="https://github.com/BIMAEC">@BIMAEC</a>), MSc VDC FHNW, HS 2026.</dd>
+<dt>Diese Version</dt><dd><a href="../0.3/merkmale.html">https://w3id.org/ivhb/0.3/merkmale</a></dd>
+<dt>Neueste Version</dt><dd><a href="../latest/merkmale.html">https://w3id.org/ivhb/merkmale</a></dd>
+<dt>Namensraum</dt><dd><code>https://w3id.org/ivhb/ifcp/</code></dd>
+<dt>Präfix</dt><dd><code>ifcp:</code></dd>
+<dt>Download</dt><dd><a href="merkmale.ttl">Turtle</a> · <a href="merkmale.jsonld">JSON-LD</a></dd>
+<dt>Weitere Seiten</dt><dd><a href="../index.html">alle Module</a></dd>
+<dt>Lizenz</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a></dd>
+</dl>
+<h2 id="abschnitt-zusammenfassung">Zusammenfassung</h2>
+<p>IVHB: Merkmale aus dem IFC (eigene Psets, Qto, Attribute) Teil der Ontologie in Schicht 2 Messen.</p>
+<h2 id="abschnitt-1">1. Status</h2>
+<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 0.3, Stand 2026-12-10.</p>
+<p>Die Version 0.3 ist ein Zwischenstand. Begriffe können sich noch ändern.</p>
+<p>Status in der Ontologie: Vorschlag</p>
+<h2 id="abschnitt-2">2. Übersicht</h2>
+<p>Diese Seite führt 22 Begriffe.</p>
+<div class="t"><table><thead><tr><th>Art</th><th>Abschnitte</th></tr></thead><tbody>
+<tr><td>Datentyp-Eigenschaften</td><td>15</td></tr>
+<tr><td>Weitere Eigenschaften</td><td>2</td></tr>
+<tr><td>Weitere Begriffe</td><td>4</td></tr>
+<tr><td>Angaben zur Datei</td><td>1</td></tr>
+</tbody></table></div>
+<h2 id="abschnitt-3">3. Datentyp-Eigenschaften (15)</h2>
+<p class="kurz"><strong>Datentyp-Eigenschaften:</strong> <a href="#IsExternal">bsddp:IsExternal</a>, <a href="#LoadBearing">bsddp:LoadBearing</a>, <a href="#OccupancyType">bsddp:OccupancyType</a>, <a href="#Klassifikation.SIA%20416">ifcp:Klassifikation.SIA%20416</a>, <a href="#OverallHeight">ifcp:OverallHeight</a>, <a href="#OverallWidth">ifcp:OverallWidth</a>, <a href="#PredefinedType">ifcp:PredefinedType</a>, <a href="#Qto_SpaceBaseQuantities.FinishCeilingHeight">ifcp:Qto_SpaceBaseQuantities.FinishCeilingHeight</a>, <a href="#Qto_SpaceBaseQuantities.GrossFloorArea">ifcp:Qto_SpaceBaseQuantities.GrossFloorArea</a>, <a href="#Qto_SpaceBaseQuantities.NetFloorArea">ifcp:Qto_SpaceBaseQuantities.NetFloorArea</a>, <a href="#Qto_WallBaseQuantities.GrossFootprintArea">ifcp:Qto_WallBaseQuantities.GrossFootprintArea</a>, <a href="#Qto_WallBaseQuantities.NetFootprintArea">ifcp:Qto_WallBaseQuantities.NetFootprintArea</a>, <a href="#ifcElevation">ifcp:ifcElevation</a>, <a href="#ifcKlasse">ifcp:ifcKlasse</a>, <a href="#ifcLongName">ifcp:ifcLongName</a></p>
 <section id="IsExternal">
-<h3>bsddp:IsExternal</h3>
+<h3>3.1 bsddp:IsExternal</h3>
 <p><code>https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/IsExternal</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></td></tr>
-<tr><td>rdfs:range</td><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
-<tr><td>rdfs:label</td><td>IsExternal <small>@de</small></td></tr>
-<tr><td>skos:definition</td><td>Angabe, ob ein Element aussen liegt und zur Gebäudehülle gehört. <small>@de</small></td></tr>
-<tr><td>dct:source</td><td>IFC 4.3 (ISO 16739-1:2024) <small>@de</small></td></tr>
-<tr><td>ifcp:pset</td><td>Pset_WallCommon</td></tr>
-<tr><td>ifcp:pset</td><td>Pset_SlabCommon</td></tr>
-<tr><td>ifcp:pset</td><td>Pset_SpaceCommon</td></tr>
-<tr><td>ifcp:pset</td><td>Pset_CurtainWallCommon</td></tr>
-<tr><td>rdfs:comment</td><td>Wahr, wenn das Element aussen liegt und zur Gebäudehülle gehört; daraus folgt, ob eine Wand Aussen- oder Innenwand ist. <small>@de</small></td></tr>
-<tr><td>rdfs:isDefinedBy</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3">https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3</a></td></tr>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>IsExternal</em> – Angabe, ob ein Element aussen liegt und zur Gebäudehülle gehört.</p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
+<tr><th>Fundstelle</th><td>IFC 4.3 (ISO 16739-1:2024)</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>Standard IFC (nur Verweis)</td></tr>
+<tr><th>ifcp:pset</th><td>Pset_WallCommon, Pset_SlabCommon, Pset_SpaceCommon, Pset_CurtainWallCommon</td></tr>
+<tr><th>rdfs:comment</th><td>Wahr, wenn das Element aussen liegt und zur Gebäudehülle gehört; daraus folgt, ob eine Wand Aussen- oder Innenwand ist.</td></tr>
+<tr><th>rdfs:isDefinedBy</th><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3">https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3</a></td></tr>
 </tbody></table></div>
 </section>
 <section id="LoadBearing">
-<h3>bsddp:LoadBearing</h3>
+<h3>3.2 bsddp:LoadBearing</h3>
 <p><code>https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LoadBearing</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></td></tr>
-<tr><td>rdfs:range</td><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
-<tr><td>rdfs:label</td><td>LoadBearing <small>@de</small></td></tr>
-<tr><td>skos:definition</td><td>Angabe, ob ein Element tragend ist. <small>@de</small></td></tr>
-<tr><td>dct:source</td><td>IFC 4.3 (ISO 16739-1:2024) <small>@de</small></td></tr>
-<tr><td>ifcp:pset</td><td>Pset_SlabCommon</td></tr>
-<tr><td>ifcp:pset</td><td>Pset_BeamCommon</td></tr>
-<tr><td>ifcp:pset</td><td>Pset_WallCommon</td></tr>
-<tr><td>rdfs:comment</td><td>Wahr, wenn das Element tragend ist. An Platten und Trägern des Dachs gilt nur die Angabe aus Pset_SlabCommon bzw. Pset_BeamCommon, nicht aus einem eigenen Property Set. <small>@de</small></td></tr>
-<tr><td>rdfs:isDefinedBy</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3">https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3</a></td></tr>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>LoadBearing</em> – Angabe, ob ein Element tragend ist.</p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
+<tr><th>Fundstelle</th><td>IFC 4.3 (ISO 16739-1:2024)</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>Standard IFC (nur Verweis)</td></tr>
+<tr><th>ifcp:pset</th><td>Pset_SlabCommon, Pset_BeamCommon, Pset_WallCommon</td></tr>
+<tr><th>rdfs:comment</th><td>Wahr, wenn das Element tragend ist. An Platten und Trägern des Dachs gilt nur die Angabe aus Pset_SlabCommon bzw. Pset_BeamCommon, nicht aus einem eigenen Property Set.</td></tr>
+<tr><th>rdfs:isDefinedBy</th><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3">https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3</a></td></tr>
 </tbody></table></div>
 </section>
 <section id="OccupancyType">
-<h3>bsddp:OccupancyType</h3>
+<h3>3.3 bsddp:OccupancyType</h3>
 <p><code>https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OccupancyType</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></td></tr>
-<tr><td>rdfs:range</td><td><a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a></td></tr>
-<tr><td>rdfs:label</td><td>OccupancyType <small>@de</small></td></tr>
-<tr><td>skos:definition</td><td>Nutzung eines Raums. <small>@de</small></td></tr>
-<tr><td>dct:source</td><td>IFC 4.3 (ISO 16739-1:2024) <small>@de</small></td></tr>
-<tr><td>ifcp:pset</td><td>Pset_SpaceOccupancyRequirements</td></tr>
-<tr><td>rdfs:comment</td><td>Nutzung des Raums mit Hauptnutzfläche (Wohnen oder Gewerbe) für Wohn- und Gewerbeanteil; Gross- und Kleinschreibung egal. <small>@de</small></td></tr>
-<tr><td>rdfs:isDefinedBy</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3">https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3</a></td></tr>
-</tbody></table></div>
-</section>
-<section id="Building">
-<h3>bot:Building</h3>
-<p><code>https://w3id.org/bot#Building</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>skos:exactMatch</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuilding">ifc43:IfcBuilding</a></td></tr>
-</tbody></table></div>
-</section>
-<section id="Site">
-<h3>bot:Site</h3>
-<p><code>https://w3id.org/bot#Site</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>skos:exactMatch</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSite">ifc43:IfcSite</a></td></tr>
-</tbody></table></div>
-</section>
-<section id="Space">
-<h3>bot:Space</h3>
-<p><code>https://w3id.org/bot#Space</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>skos:exactMatch</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSpace">ifc43:IfcSpace</a></td></tr>
-</tbody></table></div>
-</section>
-<section id="Storey">
-<h3>bot:Storey</h3>
-<p><code>https://w3id.org/bot#Storey</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>skos:exactMatch</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuildingStorey">ifc43:IfcBuildingStorey</a></td></tr>
-</tbody></table></div>
-</section>
-<section id="ontologie">
-<h3>ifcp:</h3>
-<p><code>https://w3id.org/ivhb/ifcp/</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#Ontology">owl:Ontology</a></td></tr>
-<tr><td>adms:status</td><td>Vorschlag <small>@de</small></td></tr>
-<tr><td>dct:license</td><td><a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a></td></tr>
-<tr><td>dct:creator</td><td>Liane Keller</td></tr>
-<tr><td>dct:creator</td><td>David Müller</td></tr>
-<tr><td>dct:bibliographicCitation</td><td>Masterarbeit MSc VDC, FHNW, HS 2026 <small>@de</small></td></tr>
-<tr><td>owl:versionIRI</td><td><a href="https://w3id.org/ivhb/0.3/ifcp">https://w3id.org/ivhb/0.3/ifcp</a></td></tr>
-<tr><td>owl:imports</td><td><a href="https://w3id.org/ivhb">https://w3id.org/ivhb</a></td></tr>
-<tr><td>rdfs:label</td><td>IVHB: Merkmale aus dem IFC (eigene Psets, Qto, Attribute) <small>@de</small></td></tr>
-<tr><td>owl:versionInfo</td><td>0.3</td></tr>
-<tr><td>dct:issued</td><td>2026-12-09</td></tr>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>OccupancyType</em> – Nutzung eines Raums.</p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a></td></tr>
+<tr><th>Fundstelle</th><td>IFC 4.3 (ISO 16739-1:2024)</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>Standard IFC (nur Verweis)</td></tr>
+<tr><th>ifcp:pset</th><td>Pset_SpaceOccupancyRequirements</td></tr>
+<tr><th>rdfs:comment</th><td>Nutzung des Raums mit Hauptnutzfläche (Wohnen oder Gewerbe) für Wohn- und Gewerbeanteil; Gross- und Kleinschreibung egal.</td></tr>
+<tr><th>rdfs:isDefinedBy</th><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3">https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3</a></td></tr>
 </tbody></table></div>
 </section>
 <section id="Klassifikation.SIA%20416">
-<h3>ifcp:Klassifikation.SIA%20416</h3>
+<h3>3.4 ifcp:Klassifikation.SIA%20416</h3>
 <p><code>https://w3id.org/ivhb/ifcp/Klassifikation.SIA%20416</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></td></tr>
-<tr><td>rdfs:range</td><td><a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a></td></tr>
-<tr><td>skos:definition</td><td>Flächenart eines Raums nach SIA 416, angegeben als Klassifikation im Modell. <small>@de</small></td></tr>
-<tr><td>dct:source</td><td>SIA 416 <small>@de</small></td></tr>
-<tr><td>rdfs:label</td><td>Flächenart nach SIA 416 (Klassifikation) <small>@de</small></td></tr>
-<tr><td>rdfs:comment</td><td>Flächenart des Raums nach SIA 416 (Norm des Schweizerischen Ingenieur- und Architektenvereins): Hauptnutzfläche (HNF), Nebennutzfläche (NNF), Verkehrsfläche (VF), Funktionsfläche (FF), Konstruktionsfläche (KF). <small>@de</small></td></tr>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>Flächenart nach SIA 416 (Klassifikation)</em> – Flächenart eines Raums nach SIA 416, angegeben als Klassifikation im Modell.</p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a></td></tr>
+<tr><th>Fundstelle</th><td>SIA 416</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>IFC-Attribut</td></tr>
+<tr><th>rdfs:comment</th><td>Flächenart des Raums nach SIA 416 (Norm des Schweizerischen Ingenieur- und Architektenvereins): Hauptnutzfläche (HNF), Nebennutzfläche (NNF), Verkehrsfläche (VF), Funktionsfläche (FF), Konstruktionsfläche (KF).</td></tr>
 </tbody></table></div>
 </section>
 <section id="OverallHeight">
-<h3>ifcp:OverallHeight</h3>
+<h3>3.5 ifcp:OverallHeight</h3>
 <p><code>https://w3id.org/ivhb/ifcp/OverallHeight</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></td></tr>
-<tr><td>rdfs:range</td><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
-<tr><td>skos:definition</td><td>Höhe der Öffnung eines Fensters oder einer Tür (Attribut OverallHeight), in m. <small>@de</small></td></tr>
-<tr><td>dct:source</td><td>IFC 4.3 (ISO 16739-1:2024) <small>@de</small></td></tr>
-<tr><td>rdfs:label</td><td>OverallHeight (IFC-Attribut) <small>@de</small></td></tr>
-<tr><td>ifcp:ifcName</td><td>OverallHeight</td></tr>
-<tr><td>rdfs:comment</td><td>An Fenster und Tür (IfcWindow, IfcDoor): Attribut OverallHeight, Höhe der Öffnung in m. <small>@de</small></td></tr>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>OverallHeight (IFC-Attribut)</em> – Höhe der Öffnung eines Fensters oder einer Tür (Attribut OverallHeight), in m.</p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
+<tr><th>Fundstelle</th><td>IFC 4.3 (ISO 16739-1:2024)</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>IFC-Attribut</td></tr>
+<tr><th>ifcp:ifcName</th><td>OverallHeight</td></tr>
+<tr><th>rdfs:comment</th><td>An Fenster und Tür (IfcWindow, IfcDoor): Attribut OverallHeight, Höhe der Öffnung in m.</td></tr>
 </tbody></table></div>
 </section>
 <section id="OverallWidth">
-<h3>ifcp:OverallWidth</h3>
+<h3>3.6 ifcp:OverallWidth</h3>
 <p><code>https://w3id.org/ivhb/ifcp/OverallWidth</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></td></tr>
-<tr><td>rdfs:range</td><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
-<tr><td>skos:definition</td><td>Breite der Öffnung eines Fensters oder einer Tür (Attribut OverallWidth), in m. <small>@de</small></td></tr>
-<tr><td>dct:source</td><td>IFC 4.3 (ISO 16739-1:2024) <small>@de</small></td></tr>
-<tr><td>rdfs:label</td><td>OverallWidth (IFC-Attribut) <small>@de</small></td></tr>
-<tr><td>ifcp:ifcName</td><td>OverallWidth</td></tr>
-<tr><td>rdfs:comment</td><td>An Fenster und Tür (IfcWindow, IfcDoor): Attribut OverallWidth, Breite der Öffnung in m. <small>@de</small></td></tr>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>OverallWidth (IFC-Attribut)</em> – Breite der Öffnung eines Fensters oder einer Tür (Attribut OverallWidth), in m.</p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
+<tr><th>Fundstelle</th><td>IFC 4.3 (ISO 16739-1:2024)</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>IFC-Attribut</td></tr>
+<tr><th>ifcp:ifcName</th><td>OverallWidth</td></tr>
+<tr><th>rdfs:comment</th><td>An Fenster und Tür (IfcWindow, IfcDoor): Attribut OverallWidth, Breite der Öffnung in m.</td></tr>
 </tbody></table></div>
 </section>
 <section id="PredefinedType">
-<h3>ifcp:PredefinedType</h3>
+<h3>3.7 ifcp:PredefinedType</h3>
 <p><code>https://w3id.org/ivhb/ifcp/PredefinedType</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></td></tr>
-<tr><td>rdfs:range</td><td><a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a></td></tr>
-<tr><td>skos:definition</td><td>Untertyp eines IFC-Elements (Attribut PredefinedType). <small>@de</small></td></tr>
-<tr><td>dct:source</td><td>IFC 4.3 (ISO 16739-1:2024) <small>@de</small></td></tr>
-<tr><td>rdfs:label</td><td>PredefinedType (IFC-Attribut) <small>@de</small></td></tr>
-<tr><td>ifcp:ifcName</td><td>PredefinedType</td></tr>
-<tr><td>rdfs:comment</td><td>Untertyp eines IFC-Elements. Bei Räumen kennzeichnet «GFA» den Geschossraum; Bauteile tragen den Typ in der IFC-4.3-Klasse (etwa ifc43:IfcSlabROOF). <small>@de</small></td></tr>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>PredefinedType (IFC-Attribut)</em> – Untertyp eines IFC-Elements (Attribut PredefinedType).</p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a></td></tr>
+<tr><th>Fundstelle</th><td>IFC 4.3 (ISO 16739-1:2024)</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>IFC-Attribut</td></tr>
+<tr><th>ifcp:ifcName</th><td>PredefinedType</td></tr>
+<tr><th>rdfs:comment</th><td>Untertyp eines IFC-Elements. Bei Räumen kennzeichnet «GFA» den Geschossraum; Bauteile tragen den Typ in der IFC-4.3-Klasse (etwa ifc43:IfcSlabROOF).</td></tr>
 </tbody></table></div>
 </section>
 <section id="Qto_SpaceBaseQuantities.FinishCeilingHeight">
-<h3>ifcp:Qto_SpaceBaseQuantities.FinishCeilingHeight</h3>
+<h3>3.8 ifcp:Qto_SpaceBaseQuantities.FinishCeilingHeight</h3>
 <p><code>https://w3id.org/ivhb/ifcp/Qto_SpaceBaseQuantities.FinishCeilingHeight</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></td></tr>
-<tr><td>rdfs:range</td><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
-<tr><td>skos:definition</td><td>Höhe vom fertigen Boden bis zur Unterkante der fertigen Decke eines Raums, wie sie das Modell als Mengenangabe führt. <small>@de</small></td></tr>
-<tr><td>dct:source</td><td>IFC 4.3 (ISO 16739-1:2024) <small>@de</small></td></tr>
-<tr><td>rdfs:label</td><td>Höhe bis Unterkante fertige Decke (Qto) <small>@de</small></td></tr>
-<tr><td>ifcp:pset</td><td>Qto_SpaceBaseQuantities</td></tr>
-<tr><td>ifcp:ifcName</td><td>FinishCeilingHeight</td></tr>
-<tr><td>rdfs:comment</td><td>Angabe des Planers; die lichte Höhe wird gegen die Geometrie geprüft. <small>@de</small></td></tr>
-<tr><td>skos:closeMatch</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/FinishCeilingHeight">bsddp:FinishCeilingHeight</a></td></tr>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>Höhe bis Unterkante fertige Decke (Qto)</em> – Höhe vom fertigen Boden bis zur Unterkante der fertigen Decke eines Raums, wie sie das Modell als Mengenangabe führt.</p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
+<tr><th>Fundstelle</th><td>IFC 4.3 (ISO 16739-1:2024)</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>Standard IFC (nur Verweis)</td></tr>
+<tr><th>ifcp:pset</th><td>Qto_SpaceBaseQuantities</td></tr>
+<tr><th>ifcp:ifcName</th><td>FinishCeilingHeight</td></tr>
+<tr><th>rdfs:comment</th><td>Angabe des Planers; die lichte Höhe wird gegen die Geometrie geprüft.</td></tr>
+<tr><th>skos:closeMatch</th><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/FinishCeilingHeight">bsddp:FinishCeilingHeight</a></td></tr>
 </tbody></table></div>
 </section>
 <section id="Qto_SpaceBaseQuantities.GrossFloorArea">
-<h3>ifcp:Qto_SpaceBaseQuantities.GrossFloorArea</h3>
+<h3>3.9 ifcp:Qto_SpaceBaseQuantities.GrossFloorArea</h3>
 <p><code>https://w3id.org/ivhb/ifcp/Qto_SpaceBaseQuantities.GrossFloorArea</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></td></tr>
-<tr><td>rdfs:range</td><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
-<tr><td>skos:definition</td><td>Bruttogrundfläche eines Raums, wie sie das Modell als Mengenangabe führt. <small>@de</small></td></tr>
-<tr><td>dct:source</td><td>IFC 4.3 (ISO 16739-1:2024) <small>@de</small></td></tr>
-<tr><td>rdfs:label</td><td>Bruttogrundfläche des Raums (Qto) <small>@de</small></td></tr>
-<tr><td>ifcp:pset</td><td>Qto_SpaceBaseQuantities</td></tr>
-<tr><td>ifcp:ifcName</td><td>GrossFloorArea</td></tr>
-<tr><td>skos:closeMatch</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GrossFloorArea">bsddp:GrossFloorArea</a></td></tr>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>Bruttogrundfläche des Raums (Qto)</em> – Bruttogrundfläche eines Raums, wie sie das Modell als Mengenangabe führt.</p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
+<tr><th>Fundstelle</th><td>IFC 4.3 (ISO 16739-1:2024)</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>Standard IFC (nur Verweis)</td></tr>
+<tr><th>ifcp:pset</th><td>Qto_SpaceBaseQuantities</td></tr>
+<tr><th>ifcp:ifcName</th><td>GrossFloorArea</td></tr>
+<tr><th>skos:closeMatch</th><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GrossFloorArea">bsddp:GrossFloorArea</a></td></tr>
 </tbody></table></div>
 </section>
 <section id="Qto_SpaceBaseQuantities.NetFloorArea">
-<h3>ifcp:Qto_SpaceBaseQuantities.NetFloorArea</h3>
+<h3>3.10 ifcp:Qto_SpaceBaseQuantities.NetFloorArea</h3>
 <p><code>https://w3id.org/ivhb/ifcp/Qto_SpaceBaseQuantities.NetFloorArea</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></td></tr>
-<tr><td>rdfs:range</td><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
-<tr><td>skos:definition</td><td>Nettogrundfläche eines Raums, wie sie das Modell als Mengenangabe führt. <small>@de</small></td></tr>
-<tr><td>dct:source</td><td>IFC 4.3 (ISO 16739-1:2024) <small>@de</small></td></tr>
-<tr><td>rdfs:label</td><td>Nettogrundfläche des Raums (Qto) <small>@de</small></td></tr>
-<tr><td>ifcp:pset</td><td>Qto_SpaceBaseQuantities</td></tr>
-<tr><td>ifcp:ifcName</td><td>NetFloorArea</td></tr>
-<tr><td>skos:closeMatch</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NetFloorArea">bsddp:NetFloorArea</a></td></tr>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>Nettogrundfläche des Raums (Qto)</em> – Nettogrundfläche eines Raums, wie sie das Modell als Mengenangabe führt.</p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
+<tr><th>Fundstelle</th><td>IFC 4.3 (ISO 16739-1:2024)</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>Standard IFC (nur Verweis)</td></tr>
+<tr><th>ifcp:pset</th><td>Qto_SpaceBaseQuantities</td></tr>
+<tr><th>ifcp:ifcName</th><td>NetFloorArea</td></tr>
+<tr><th>skos:closeMatch</th><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NetFloorArea">bsddp:NetFloorArea</a></td></tr>
 </tbody></table></div>
 </section>
 <section id="Qto_WallBaseQuantities.GrossFootprintArea">
-<h3>ifcp:Qto_WallBaseQuantities.GrossFootprintArea</h3>
+<h3>3.11 ifcp:Qto_WallBaseQuantities.GrossFootprintArea</h3>
 <p><code>https://w3id.org/ivhb/ifcp/Qto_WallBaseQuantities.GrossFootprintArea</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></td></tr>
-<tr><td>rdfs:range</td><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
-<tr><td>skos:definition</td><td>Grundfläche einer Wand im Grundriss, brutto, wie sie das Modell als Mengenangabe führt. <small>@de</small></td></tr>
-<tr><td>dct:source</td><td>IFC 4.3 (ISO 16739-1:2024) <small>@de</small></td></tr>
-<tr><td>rdfs:label</td><td>Brutto-Grundfläche der Wand (Qto) <small>@de</small></td></tr>
-<tr><td>ifcp:pset</td><td>Qto_WallBaseQuantities</td></tr>
-<tr><td>ifcp:ifcName</td><td>GrossFootprintArea</td></tr>
-<tr><td>skos:closeMatch</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GrossFootprintArea">bsddp:GrossFootprintArea</a></td></tr>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>Brutto-Grundfläche der Wand (Qto)</em> – Grundfläche einer Wand im Grundriss, brutto, wie sie das Modell als Mengenangabe führt.</p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
+<tr><th>Fundstelle</th><td>IFC 4.3 (ISO 16739-1:2024)</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>Standard IFC (nur Verweis)</td></tr>
+<tr><th>ifcp:pset</th><td>Qto_WallBaseQuantities</td></tr>
+<tr><th>ifcp:ifcName</th><td>GrossFootprintArea</td></tr>
+<tr><th>skos:closeMatch</th><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GrossFootprintArea">bsddp:GrossFootprintArea</a></td></tr>
 </tbody></table></div>
 </section>
 <section id="Qto_WallBaseQuantities.NetFootprintArea">
-<h3>ifcp:Qto_WallBaseQuantities.NetFootprintArea</h3>
+<h3>3.12 ifcp:Qto_WallBaseQuantities.NetFootprintArea</h3>
 <p><code>https://w3id.org/ivhb/ifcp/Qto_WallBaseQuantities.NetFootprintArea</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></td></tr>
-<tr><td>rdfs:range</td><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
-<tr><td>skos:definition</td><td>Grundfläche einer Wand im Grundriss, netto (ohne Öffnungen), wie sie das Modell als Mengenangabe führt. <small>@de</small></td></tr>
-<tr><td>dct:source</td><td>IFC 4.3 (ISO 16739-1:2024) <small>@de</small></td></tr>
-<tr><td>rdfs:label</td><td>Netto-Grundfläche der Wand (Qto) <small>@de</small></td></tr>
-<tr><td>ifcp:pset</td><td>Qto_WallBaseQuantities</td></tr>
-<tr><td>ifcp:ifcName</td><td>NetFootprintArea</td></tr>
-<tr><td>skos:closeMatch</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NetFootprintArea">bsddp:NetFootprintArea</a></td></tr>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>Netto-Grundfläche der Wand (Qto)</em> – Grundfläche einer Wand im Grundriss, netto (ohne Öffnungen), wie sie das Modell als Mengenangabe führt.</p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
+<tr><th>Fundstelle</th><td>IFC 4.3 (ISO 16739-1:2024)</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>Standard IFC (nur Verweis)</td></tr>
+<tr><th>ifcp:pset</th><td>Qto_WallBaseQuantities</td></tr>
+<tr><th>ifcp:ifcName</th><td>NetFootprintArea</td></tr>
+<tr><th>skos:closeMatch</th><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NetFootprintArea">bsddp:NetFootprintArea</a></td></tr>
 </tbody></table></div>
 </section>
 <section id="ifcElevation">
-<h3>ifcp:ifcElevation</h3>
+<h3>3.13 ifcp:ifcElevation</h3>
 <p><code>https://w3id.org/ivhb/ifcp/ifcElevation</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></td></tr>
-<tr><td>rdfs:range</td><td><a href="http://www.w3.org/2001/XMLSchema#double">xsd:double</a></td></tr>
-<tr><td>skos:definition</td><td>Höhenlage eines Geschosses (Attribut Elevation von IfcBuildingStorey), wie im Modell. <small>@de</small></td></tr>
-<tr><td>dct:source</td><td>IFC 4.3 (ISO 16739-1:2024) <small>@de</small></td></tr>
-<tr><td>rdfs:label</td><td>Elevation des Geschosses (IFC-Attribut) <small>@de</small></td></tr>
-<tr><td>ifcp:ifcName</td><td>Elevation</td></tr>
-<tr><td>rdfs:comment</td><td>Am Geschoss (IfcBuildingStorey): Attribut Elevation, roh wie im Modell. <small>@de</small></td></tr>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>Elevation des Geschosses (IFC-Attribut)</em> – Höhenlage eines Geschosses (Attribut Elevation von IfcBuildingStorey), wie im Modell.</p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#double">xsd:double</a></td></tr>
+<tr><th>Fundstelle</th><td>IFC 4.3 (ISO 16739-1:2024)</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>IFC-Attribut</td></tr>
+<tr><th>ifcp:ifcName</th><td>Elevation</td></tr>
+<tr><th>rdfs:comment</th><td>Am Geschoss (IfcBuildingStorey): Attribut Elevation, roh wie im Modell.</td></tr>
 </tbody></table></div>
 </section>
 <section id="ifcKlasse">
-<h3>ifcp:ifcKlasse</h3>
+<h3>3.14 ifcp:ifcKlasse</h3>
 <p><code>https://w3id.org/ivhb/ifcp/ifcKlasse</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></td></tr>
-<tr><td>rdfs:range</td><td><a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a></td></tr>
-<tr><td>skos:definition</td><td>Name der IFC-Klasse eines Elements, wie im Modell. <small>@de</small></td></tr>
-<tr><td>dct:source</td><td>IFC 4.3 (ISO 16739-1:2024) <small>@de</small></td></tr>
-<tr><td>rdfs:label</td><td>IFC-Klasse (wie im Modell) <small>@de</small></td></tr>
-<tr><td>rdfs:comment</td><td>Name der IFC-Klasse (Industry Foundation Classes) wie im Modell, etwa IfcWallStandardCase; an Gebäude, Geschoss, Raum und Bauteil. <small>@de</small></td></tr>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>IFC-Klasse (wie im Modell)</em> – Name der IFC-Klasse eines Elements, wie im Modell.</p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a></td></tr>
+<tr><th>Fundstelle</th><td>IFC 4.3 (ISO 16739-1:2024)</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>IFC-Attribut</td></tr>
+<tr><th>rdfs:comment</th><td>Name der IFC-Klasse (Industry Foundation Classes) wie im Modell, etwa IfcWallStandardCase; an Gebäude, Geschoss, Raum und Bauteil.</td></tr>
 </tbody></table></div>
 </section>
 <section id="ifcLongName">
-<h3>ifcp:ifcLongName</h3>
+<h3>3.15 ifcp:ifcLongName</h3>
 <p><code>https://w3id.org/ivhb/ifcp/ifcLongName</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></td></tr>
-<tr><td>rdfs:range</td><td><a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a></td></tr>
-<tr><td>skos:definition</td><td>Langname eines Raums (Attribut LongName von IfcSpace), wie im Modell. <small>@de</small></td></tr>
-<tr><td>dct:source</td><td>IFC 4.3 (ISO 16739-1:2024) <small>@de</small></td></tr>
-<tr><td>rdfs:label</td><td>LongName des Raums (IFC-Attribut) <small>@de</small></td></tr>
-<tr><td>ifcp:ifcName</td><td>LongName</td></tr>
-<tr><td>rdfs:comment</td><td>Am Raum (IfcSpace): Attribut LongName, roh wie im Modell. <small>@de</small></td></tr>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>LongName des Raums (IFC-Attribut)</em> – Langname eines Raums (Attribut LongName von IfcSpace), wie im Modell.</p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a></td></tr>
+<tr><th>Fundstelle</th><td>IFC 4.3 (ISO 16739-1:2024)</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>IFC-Attribut</td></tr>
+<tr><th>ifcp:ifcName</th><td>LongName</td></tr>
+<tr><th>rdfs:comment</th><td>Am Raum (IfcSpace): Attribut LongName, roh wie im Modell.</td></tr>
 </tbody></table></div>
 </section>
+<h2 id="abschnitt-4">4. Weitere Eigenschaften (2)</h2>
+<p class="kurz"><strong>Weitere Eigenschaften:</strong> <a href="#ifcName">ifcp:ifcName</a>, <a href="#pset">ifcp:pset</a></p>
 <section id="ifcName">
-<h3>ifcp:ifcName</h3>
+<h3>4.1 ifcp:ifcName</h3>
 <p><code>https://w3id.org/ivhb/ifcp/ifcName</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
-<tr><td>rdfs:label</td><td>Name im IFC <small>@de</small></td></tr>
-<tr><td>rdfs:comment</td><td>Name des Merkmals im IFC, ohne Prozentkodierung. <small>@de</small></td></tr>
-<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
-<tr><td>skos:editorialNote</td><td>Begründung: Angabe, wo ein Merkmal im IFC steht (Property Set, Name); die IFC-Norm schreibt das nicht als Begriff vor. <small>@de</small></td></tr>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
+<p><em>Name im IFC</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Name des Merkmals im IFC, ohne Prozentkodierung.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Angabe, wo ein Merkmal im IFC steht (Property Set, Name); die IFC-Norm schreibt das nicht als Begriff vor.</td></tr>
 </tbody></table></div>
 </section>
 <section id="pset">
-<h3>ifcp:pset</h3>
+<h3>4.2 ifcp:pset</h3>
 <p><code>https://w3id.org/ivhb/ifcp/pset</code></p>
-<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
-<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
-<tr><td>rdfs:label</td><td>aus Property Set <small>@de</small></td></tr>
-<tr><td>rdfs:comment</td><td>Name des Property Sets oder Quantity Sets im IFC, aus dem das Merkmal gelesen wird. <small>@de</small></td></tr>
-<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
-<tr><td>skos:editorialNote</td><td>Begründung: Angabe, wo ein Merkmal im IFC steht (Property Set, Name); die IFC-Norm schreibt das nicht als Begriff vor. <small>@de</small></td></tr>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
+<p><em>aus Property Set</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Name des Property Sets oder Quantity Sets im IFC, aus dem das Merkmal gelesen wird.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Angabe, wo ein Merkmal im IFC steht (Property Set, Name); die IFC-Norm schreibt das nicht als Begriff vor.</td></tr>
 </tbody></table></div>
 </section>
+<h2 id="abschnitt-5">5. Weitere Begriffe (4)</h2>
+<p class="kurz"><strong>Weitere Begriffe:</strong> <a href="#Building">bot:Building</a>, <a href="#Site">bot:Site</a>, <a href="#Space">bot:Space</a>, <a href="#Storey">bot:Storey</a></p>
+<section id="Building">
+<h3>5.1 bot:Building</h3>
+<p><code>https://w3id.org/bot#Building</code></p>
+<div class="t"><table><tbody>
+<tr><th>Unterklassen</th><td><a href="ivhb.html#Anbaute">ivhb:Anbaute</a><br><a href="ivhb.html#Kleinbaute">ivhb:Kleinbaute</a><br><a href="ivhb.html#UnterirdischeBaute">ivhb:UnterirdischeBaute</a><br><a href="ivhb.html#Unterniveaubaute">ivhb:Unterniveaubaute</a></td></tr>
+<tr><th>skos:exactMatch</th><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuilding">ifc43:IfcBuilding</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="Site">
+<h3>5.2 bot:Site</h3>
+<p><code>https://w3id.org/bot#Site</code></p>
+<div class="t"><table><tbody>
+<tr><th>skos:exactMatch</th><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSite">ifc43:IfcSite</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="Space">
+<h3>5.3 bot:Space</h3>
+<p><code>https://w3id.org/bot#Space</code></p>
+<div class="t"><table><tbody>
+<tr><th>Unterklassen</th><td><a href="ivhb.html#EnergiesparenderGebaeudeteil">ivhb:EnergiesparenderGebaeudeteil</a></td></tr>
+<tr><th>skos:exactMatch</th><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSpace">ifc43:IfcSpace</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="Storey">
+<h3>5.4 bot:Storey</h3>
+<p><code>https://w3id.org/bot#Storey</code></p>
+<div class="t"><table><tbody>
+<tr><th>Unterklassen</th><td><a href="ivhb.html#Attikageschoss">ivhb:Attikageschoss</a>, <a href="ivhb.html#Dachgeschoss">ivhb:Dachgeschoss</a>, <a href="ivhb.html#Untergeschoss">ivhb:Untergeschoss</a>, <a href="ivhb.html#Vollgeschoss">ivhb:Vollgeschoss</a></td></tr>
+<tr><th>skos:exactMatch</th><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuildingStorey">ifc43:IfcBuildingStorey</a></td></tr>
+</tbody></table></div>
+</section>
+<h2 id="abschnitt-6">6. Angaben zur Datei (1)</h2>
+<p class="kurz"><strong>Angaben zur Datei:</strong> <a href="#ontologie">ifcp:</a></p>
+<section id="ontologie">
+<h3>6.1 ifcp:</h3>
+<p><code>https://w3id.org/ivhb/ifcp/</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#Ontology">owl:Ontology</a></p>
+<p><em>IVHB: Merkmale aus dem IFC (eigene Psets, Qto, Attribute)</em></p>
+<div class="t"><table><tbody>
+<tr><th>adms:status</th><td>Vorschlag</td></tr>
+<tr><th>dct:license</th><td><a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a></td></tr>
+<tr><th>dct:creator</th><td>Liane Keller, David Müller</td></tr>
+<tr><th>dct:bibliographicCitation</th><td>Masterarbeit MSc VDC, FHNW, HS 2026</td></tr>
+<tr><th>owl:versionIRI</th><td><a href="https://w3id.org/ivhb/0.3/ifcp">https://w3id.org/ivhb/0.3/ifcp</a></td></tr>
+<tr><th>owl:imports</th><td><a href="https://w3id.org/ivhb">https://w3id.org/ivhb</a></td></tr>
+<tr><th>owl:versionInfo</th><td>0.3</td></tr>
+<tr><th>dct:issued</th><td>2026-12-09</td></tr>
+</tbody></table></div>
+</section>
+<h2 id="abschnitt-7">7. Lizenz</h2>
+<p>Die Ontologie steht unter <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a> (Namensnennung).</p>
+</main>
 </body>
 </html>

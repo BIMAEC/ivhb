@@ -5,32 +5,83 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ivhb Ontologie</title>
 <style>
-body{font:15px/1.5 system-ui,sans-serif;margin:0 auto;padding:16px;max-width:1200px;color:#111;background:#fff}
-a{color:#111}.t{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:8px 0 24px}th,td{border:1px solid #999;padding:4px 8px;text-align:left;vertical-align:top}
-section{border-top:1px solid #999;padding-top:4px;overflow-wrap:anywhere}section:target{border-top:4px solid #111}pre{overflow-x:auto;background:#f2f2f2;padding:8px}
+body{font:16px/1.5 sans-serif;margin:0;color:#000;background:#fff}
+main{max-width:860px;margin:0 auto;padding:24px 20px 80px;overflow-wrap:anywhere}
+a{color:#034575}a:visited{color:#4a3b74}
+h1{font-size:2.2rem;line-height:1.2;color:#005a9c;margin:0 0 4px}
+h2{font-size:1.4rem;font-weight:400;color:#005a9c;margin:40px 0 12px;padding-top:8px;border-top:1px solid #ccc}
+h3{font-size:1.05rem;color:#005a9c;margin:0 0 6px}h3::before{content:"§ ";color:#667}
+.unter{font-size:1.25rem;color:#005a9c;margin:0 0 16px}
+dl.kopf dt{font-weight:700;margin-top:10px}dl.kopf dd{margin:0 0 0 2em}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.95em}
+nav{background:#f7f8f9;padding:12px 20px;font-size:.9rem}
+nav p{font-weight:700;color:#707070;text-transform:uppercase;margin:4px 0 10px}
+nav ol{list-style:none;margin:0;padding:0}nav li{margin:5px 0}nav li li{padding-left:2.2em;margin:2px 0}nav a{text-decoration:none;color:#000}nav a:hover{text-decoration:underline}
+@media(min-width:1200px){nav{position:fixed;top:0;bottom:0;left:0;width:260px;overflow-y:auto;border-right:1px solid #ddd}main{margin-left:300px;padding-left:40px}}
+section{background:#d6ece8;padding:12px 16px;margin:16px 0}
+section:target{outline:3px solid #005a9c}
+section>h3~h3{margin-top:20px}
+section p{margin:6px 0}
+section p>code:only-child::before{content:"IRI: ";font:700 1rem sans-serif}
+p.typ{font-weight:700}
+.kurz{margin:8px 0 16px}.kurz a{white-space:nowrap}
+.t{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:8px 0}
+th,td{border:1px solid #bbb;padding:5px 10px;text-align:left;vertical-align:top}
+section th,section td{border-color:#fff}
+section th{width:11em;overflow-wrap:normal}
+pre{overflow-x:auto;white-space:pre-wrap;background:#fff;padding:8px;font-size:.85em}
+svg{max-width:100%;height:auto}
 </style>
 </head>
 <body>
+<nav aria-label="Inhalt">
+<p>Inhalt</p>
+<ol>
+<li><a href="#abschnitt-1">1. Status</a></li>
+<li><a href="#abschnitt-2">2. Module (17)</a></li>
+<li><a href="#abschnitt-3">3. Lizenz</a></li>
+</ol>
+</nav>
+<main>
 <h1>ivhb Ontologie</h1>
-<p><strong>Nicht amtlich.</strong> Erzeugt aus der Ontologie. Version 0.3, Stand 2026-12-10.</p>
-<div class="t"><table><thead><tr><th>Modul</th><th>HTML</th><th>Turtle</th><th>JSON-LD</th></tr></thead><tbody>
-<tr><td>ivhb</td><td><a href="latest/ivhb.html">ivhb.html</a></td><td><a href="latest/ivhb.ttl">ivhb.ttl</a></td><td><a href="latest/ivhb.jsonld">ivhb.jsonld</a></td></tr>
-<tr><td>ivhb-zh</td><td><a href="latest/ivhb-zh.html">ivhb-zh.html</a></td><td><a href="latest/ivhb-zh.ttl">ivhb-zh.ttl</a></td><td><a href="latest/ivhb-zh.jsonld">ivhb-zh.jsonld</a></td></tr>
-<tr><td>recht-zh</td><td><a href="latest/recht-zh.html">recht-zh.html</a></td><td><a href="latest/recht-zh.ttl">recht-zh.ttl</a></td><td><a href="latest/recht-zh.jsonld">recht-zh.jsonld</a></td></tr>
-<tr><td>sia416</td><td><a href="latest/sia416.html">sia416.html</a></td><td><a href="latest/sia416.ttl">sia416.ttl</a></td><td><a href="latest/sia416.jsonld">sia416.jsonld</a></td></tr>
-<tr><td>regeln</td><td><a href="latest/regeln.html">regeln.html</a></td><td><a href="latest/regeln.ttl">regeln.ttl</a></td><td><a href="latest/regeln.jsonld">regeln.jsonld</a></td></tr>
-<tr><td>geo3d</td><td><a href="latest/geo3d.html">geo3d.html</a></td><td><a href="latest/geo3d.ttl">geo3d.ttl</a></td><td><a href="latest/geo3d.jsonld">geo3d.jsonld</a></td></tr>
-<tr><td>messung</td><td><a href="latest/messung.html">messung.html</a></td><td><a href="latest/messung.ttl">messung.ttl</a></td><td><a href="latest/messung.jsonld">messung.jsonld</a></td></tr>
-<tr><td>merkmale</td><td><a href="latest/merkmale.html">merkmale.html</a></td><td><a href="latest/merkmale.ttl">merkmale.ttl</a></td><td><a href="latest/merkmale.jsonld">merkmale.jsonld</a></td></tr>
-<tr><td>erkennung</td><td><a href="latest/erkennung.html">erkennung.html</a></td><td><a href="latest/erkennung.ttl">erkennung.ttl</a></td><td><a href="latest/erkennung.jsonld">erkennung.jsonld</a></td></tr>
-<tr><td>kontext</td><td><a href="latest/kontext.html">kontext.html</a></td><td><a href="latest/kontext.ttl">kontext.ttl</a></td><td><a href="latest/kontext.jsonld">kontext.jsonld</a></td></tr>
-<tr><td>erlasse</td><td><a href="latest/erlasse.html">erlasse.html</a></td><td><a href="latest/erlasse.ttl">erlasse.ttl</a></td><td><a href="latest/erlasse.jsonld">erlasse.jsonld</a></td></tr>
-<tr><td>erlasse-kontrolle</td><td><a href="latest/erlasse-kontrolle.html">erlasse-kontrolle.html</a></td><td><a href="latest/erlasse-kontrolle.ttl">erlasse-kontrolle.ttl</a></td><td><a href="latest/erlasse-kontrolle.jsonld">erlasse-kontrolle.jsonld</a></td></tr>
-<tr><td>recht-gemeinden</td><td><a href="latest/recht-gemeinden.html">recht-gemeinden.html</a></td><td><a href="latest/recht-gemeinden.ttl">recht-gemeinden.ttl</a></td><td><a href="latest/recht-gemeinden.jsonld">recht-gemeinden.jsonld</a></td></tr>
-<tr><td>geo3d-funktionen</td><td><a href="latest/geo3d-funktionen.html">geo3d-funktionen.html</a></td><td><a href="latest/geo3d-funktionen.ttl">geo3d-funktionen.ttl</a></td><td><a href="latest/geo3d-funktionen.jsonld">geo3d-funktionen.jsonld</a></td></tr>
-<tr><td>quellen</td><td><a href="latest/quellen.html">quellen.html</a></td><td><a href="latest/quellen.ttl">quellen.ttl</a></td><td><a href="latest/quellen.jsonld">quellen.jsonld</a></td></tr>
-<tr><td>ableitung</td><td><a href="latest/ableitung.html">ableitung.html</a></td><td><a href="latest/ableitung.ttl">ableitung.ttl</a></td><td><a href="latest/ableitung.jsonld">ableitung.jsonld</a></td></tr>
-<tr><td>baukasten</td><td><a href="latest/baukasten.html">baukasten.html</a></td><td><a href="latest/baukasten.ttl">baukasten.ttl</a></td><td><a href="latest/baukasten.jsonld">baukasten.jsonld</a></td></tr>
+<p class="unter">Version 0.3, Stand 2026-12-10 · Nicht amtlich</p>
+<dl class="kopf">
+<dt>Autoren</dt><dd>Liane Keller (<a href="https://github.com/DPPIP3">@DPPIP3</a>) und David Müller (<a href="https://github.com/BIMAEC">@BIMAEC</a>), MSc VDC FHNW, HS 2026.</dd>
+<dt>Diese Version</dt><dd><a href="0.3/ivhb.html">https://w3id.org/ivhb/0.3</a></dd>
+<dt>Neueste Version</dt><dd><a href="latest/ivhb.html">https://w3id.org/ivhb</a></dd>
+<dt>Namensraum</dt><dd><code>https://w3id.org/ivhb#</code></dd>
+<dt>Präfix</dt><dd><code>ivhb:</code></dd>
+<dt>Download</dt><dd><a href="latest/ivhb.ttl">Turtle</a> · <a href="latest/ivhb.jsonld">JSON-LD</a></dd>
+<dt>Lizenz</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a></dd>
+</dl>
+<h2 id="abschnitt-zusammenfassung">Zusammenfassung</h2>
+<p>Maschinenlesbare Fassung der harmonisierten Baubegriffe der Schweiz (IVHB, Anhang 1). Dazu gehören die Messweisen, mit denen ein Mass aus einem IFC-Modell entsteht, die Regeln des Kantons Zürich (PBG, ABV) und die IFC-Merkmale, die eine automatische Prüfung eines Baugesuchs aus einem BIM-Modell braucht.</p>
+<h2 id="abschnitt-1">1. Status</h2>
+<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 0.3, Stand 2026-12-10.</p>
+<p>Die Version 0.3 ist ein Zwischenstand. Begriffe können sich noch ändern.</p>
+<h2 id="abschnitt-2">2. Module (17)</h2>
+<div class="t"><table><thead><tr><th>Modul</th><th>Bezeichnung</th><th>Schicht</th><th>HTML</th><th>Turtle</th><th>JSON-LD</th></tr></thead><tbody>
+<tr><td>ivhb</td><td>IVHB-Ontologie (Begriffe und Messweisen)</td><td>1 Kern</td><td><a href="latest/ivhb.html">ivhb.html</a></td><td><a href="latest/ivhb.ttl">ivhb.ttl</a></td><td><a href="latest/ivhb.jsonld">ivhb.jsonld</a></td></tr>
+<tr><td>ivhb-zh</td><td>IVHB-Ontologie, Erweiterung Kanton Zürich</td><td>3 Kanton</td><td><a href="latest/ivhb-zh.html">ivhb-zh.html</a></td><td><a href="latest/ivhb-zh.ttl">ivhb-zh.ttl</a></td><td><a href="latest/ivhb-zh.jsonld">ivhb-zh.jsonld</a></td></tr>
+<tr><td>recht-zh</td><td>Rechtsdaten Kanton Zürich (PBG, ABV)</td><td>3 Kanton</td><td><a href="latest/recht-zh.html">recht-zh.html</a></td><td><a href="latest/recht-zh.ttl">recht-zh.ttl</a></td><td><a href="latest/recht-zh.jsonld">recht-zh.jsonld</a></td></tr>
+<tr><td>sia416</td><td>SIA 416: Flächenarten</td><td>2 Messen</td><td><a href="latest/sia416.html">sia416.html</a></td><td><a href="latest/sia416.ttl">sia416.ttl</a></td><td><a href="latest/sia416.jsonld">sia416.jsonld</a></td></tr>
+<tr><td>regeln</td><td>Regeln und Formen</td><td>4 Regeln</td><td><a href="latest/regeln.html">regeln.html</a></td><td><a href="latest/regeln.ttl">regeln.ttl</a></td><td><a href="latest/regeln.jsonld">regeln.jsonld</a></td></tr>
+<tr><td>geo3d</td><td>IVHB: geo3d, Funktionen und Baukörper für 3D-Höhen</td><td>2 Messen</td><td><a href="latest/geo3d.html">geo3d.html</a></td><td><a href="latest/geo3d.ttl">geo3d.ttl</a></td><td><a href="latest/geo3d.jsonld">geo3d.jsonld</a></td></tr>
+<tr><td>messung</td><td>Messung: Messvorschriften und Messparameter der IVHB-Masse</td><td>2 Messen</td><td><a href="latest/messung.html">messung.html</a></td><td><a href="latest/messung.ttl">messung.ttl</a></td><td><a href="latest/messung.jsonld">messung.jsonld</a></td></tr>
+<tr><td>merkmale</td><td>IVHB: Merkmale aus dem IFC (eigene Psets, Qto, Attribute)</td><td>2 Messen</td><td><a href="latest/merkmale.html">merkmale.html</a></td><td><a href="latest/merkmale.ttl">merkmale.ttl</a></td><td><a href="latest/merkmale.jsonld">merkmale.jsonld</a></td></tr>
+<tr><td>erkennung</td><td>Erkennung der Begriffe im IFC (IDS)</td><td>4 Regeln</td><td><a href="latest/erkennung.html">erkennung.html</a></td><td><a href="latest/erkennung.ttl">erkennung.ttl</a></td><td><a href="latest/erkennung.jsonld">erkennung.jsonld</a></td></tr>
+<tr><td>kontext</td><td>Kontext: Zuordnung Ebene → Rohfakt, Höhenbezug</td><td>4 Regeln</td><td><a href="latest/kontext.html">kontext.html</a></td><td><a href="latest/kontext.ttl">kontext.ttl</a></td><td><a href="latest/kontext.jsonld">kontext.jsonld</a></td></tr>
+<tr><td>erlasse</td><td>Erlasse und Gesetzesstellen</td><td>2 Messen</td><td><a href="latest/erlasse.html">erlasse.html</a></td><td><a href="latest/erlasse.ttl">erlasse.ttl</a></td><td><a href="latest/erlasse.jsonld">erlasse.jsonld</a></td></tr>
+<tr><td>erlasse-kontrolle</td><td>Kontrolle der Gesetzesstellen</td><td>4 Regeln</td><td><a href="latest/erlasse-kontrolle.html">erlasse-kontrolle.html</a></td><td><a href="latest/erlasse-kontrolle.ttl">erlasse-kontrolle.ttl</a></td><td><a href="latest/erlasse-kontrolle.jsonld">erlasse-kontrolle.jsonld</a></td></tr>
+<tr><td>recht-gemeinden</td><td>Grenzwerte der Gemeinden ohne Zonendatei</td><td>3 Kanton</td><td><a href="latest/recht-gemeinden.html">recht-gemeinden.html</a></td><td><a href="latest/recht-gemeinden.ttl">recht-gemeinden.ttl</a></td><td><a href="latest/recht-gemeinden.jsonld">recht-gemeinden.jsonld</a></td></tr>
+<tr><td>geo3d-funktionen</td><td>IVHB: geo3d-funktionen, Beschreibung der 3D-Funktionen zum Nachbauen</td><td>2 Messen</td><td><a href="latest/geo3d-funktionen.html">geo3d-funktionen.html</a></td><td><a href="latest/geo3d-funktionen.ttl">geo3d-funktionen.ttl</a></td><td><a href="latest/geo3d-funktionen.jsonld">geo3d-funktionen.jsonld</a></td></tr>
+<tr><td>quellen</td><td>Quellen der Geodaten und Dienste</td><td>2 Messen</td><td><a href="latest/quellen.html">quellen.html</a></td><td><a href="latest/quellen.ttl">quellen.ttl</a></td><td><a href="latest/quellen.jsonld">quellen.jsonld</a></td></tr>
+<tr><td>ableitung</td><td>Namensraum ableitung</td><td>2 Messen</td><td><a href="latest/ableitung.html">ableitung.html</a></td><td><a href="latest/ableitung.ttl">ableitung.ttl</a></td><td><a href="latest/ableitung.jsonld">ableitung.jsonld</a></td></tr>
+<tr><td>baukasten</td><td>Namensraum baukasten</td><td>2 Messen</td><td><a href="latest/baukasten.html">baukasten.html</a></td><td><a href="latest/baukasten.ttl">baukasten.ttl</a></td><td><a href="latest/baukasten.jsonld">baukasten.jsonld</a></td></tr>
 </tbody></table></div>
+<h2 id="abschnitt-3">3. Lizenz</h2>
+<p>Die Ontologie steht unter <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a> (Namensnennung).</p>
+</main>
 </body>
 </html>
