@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ivhb Modul erlasse-kontrolle</title>
+<style>
+body{font:15px/1.5 system-ui,sans-serif;margin:0 auto;padding:16px;max-width:1200px;color:#111;background:#fff}
+a{color:#111}.t{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:8px 0 24px}th,td{border:1px solid #999;padding:4px 8px;text-align:left;vertical-align:top}
+section{border-top:1px solid #999;padding-top:4px;overflow-wrap:anywhere}section:target{border-top:4px solid #111}pre{overflow-x:auto;background:#f2f2f2;padding:8px}
+</style>
+</head>
+<body>
+<h1>ivhb Modul erlasse-kontrolle</h1>
+<p><strong>Nicht amtlich.</strong> Erzeugt aus der Ontologie. Version 0.3, Stand 2026-12-10.</p>
+<p><a href="erlasse-kontrolle.ttl">Turtle</a> · <a href="erlasse-kontrolle.jsonld">JSON-LD</a> · <a href="../index.html">alle Module</a></p>
+<h2>Begriffe dieser Datei</h2>
+<section id="ErlassForm">
+<h3>erl:ErlassForm</h3>
+<p><code>https://w3id.org/ivhb/erlasse#ErlassForm</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/ns/shacl#NodeShape">sh:NodeShape</a></td></tr>
+<tr><td>sh:property</td><td>[ sh:path <a href="http://www.w3.org/2000/01/rdf-schema#label">rdfs:label</a> ; sh:minCount 1 ; sh:maxCount 1 ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="GesetzesstelleForm">
+<h3>erl:GesetzesstelleForm</h3>
+<p><code>https://w3id.org/ivhb/erlasse#GesetzesstelleForm</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/ns/shacl#NodeShape">sh:NodeShape</a></td></tr>
+<tr><td>rdfs:comment</td><td>Jede Gesetzesstelle hat eine Bezeichnung und gehört zu genau einem Erlass mit Bezeichnung; ein Wortlaut steht nur mit seinem Stand. <small>@de</small></td></tr>
+<tr><td>sh:targetClass</td><td><a href="ivhb.html#Gesetzesstelle">ivhb:Gesetzesstelle</a></td></tr>
+<tr><td>sh:property</td><td>[ sh:path <a href="http://www.w3.org/2000/01/rdf-schema#label">rdfs:label</a> ; sh:minCount 1 ; sh:maxCount 1 ]</td></tr>
+<tr><td>sh:property</td><td>[ sh:path <a href="http://purl.org/dc/terms/isPartOf">dct:isPartOf</a> ; sh:minCount 1 ; sh:maxCount 1 ; sh:node <a href="erlasse.html#ErlassForm">erl:ErlassForm</a> ]</td></tr>
+<tr><td>sh:property</td><td>[ sh:path <a href="http://purl.org/dc/terms/date">dct:date</a> ; sh:maxCount 1 ; sh:datatype <a href="http://www.w3.org/2001/XMLSchema#date">xsd:date</a> ]</td></tr>
+<tr><td>sh:property</td><td>[ sh:path <a href="ivhb.html#wortlaut">ivhb:wortlaut</a> ; sh:maxCount 1 ; sh:datatype <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a> ]</td></tr>
+<tr><td>sh:property</td><td>[ sh:path <a href="ivhb.html#wortlautStand">ivhb:wortlautStand</a> ; sh:maxCount 1 ; sh:datatype <a href="http://www.w3.org/2001/XMLSchema#date">xsd:date</a> ]</td></tr>
+<tr><td>sh:or</td><td>[ rdf:first [ sh:path <a href="ivhb.html#wortlaut">ivhb:wortlaut</a> ; sh:maxCount 0 ] ; rdf:rest [ rdf:first [ sh:path <a href="ivhb.html#wortlautStand">ivhb:wortlautStand</a> ; sh:minCount 1 ] ; rdf:rest <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil">rdf:nil</a> ] ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="RechtsgrundlageForm">
+<h3>erl:RechtsgrundlageForm</h3>
+<p><code>https://w3id.org/ivhb/erlasse#RechtsgrundlageForm</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/ns/shacl#NodeShape">sh:NodeShape</a></td></tr>
+<tr><td>rdfs:comment</td><td>Jeder Grenzwert, Zuschlag und jede Vorlage zeigt auf mindestens eine Gesetzesstelle oder trägt eine Begründung (höchstens eine). <small>@de</small></td></tr>
+<tr><td>sh:targetClass</td><td><a href="ivhb.html#Grenzwert">ivhb:Grenzwert</a></td></tr>
+<tr><td>sh:targetClass</td><td><a href="ivhb.html#Zuschlag">ivhb:Zuschlag</a></td></tr>
+<tr><td>sh:targetClass</td><td><a href="ivhb.html#Vorlage">ivhb:Vorlage</a></td></tr>
+<tr><td>sh:or</td><td>[ rdf:first [ sh:path <a href="ivhb.html#rechtsgrundlage">ivhb:rechtsgrundlage</a> ; sh:minCount 1 ] ; rdf:rest [ rdf:first [ sh:path <a href="ivhb.html#begruendung">ivhb:begruendung</a> ; sh:minCount 1 ] ; rdf:rest <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil">rdf:nil</a> ] ]</td></tr>
+<tr><td>sh:property</td><td>[ sh:path <a href="ivhb.html#begruendung">ivhb:begruendung</a> ; sh:maxCount 1 ; sh:datatype <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a> ]</td></tr>
+<tr><td>sh:property</td><td>[ sh:path <a href="ivhb.html#rechtsgrundlage">ivhb:rechtsgrundlage</a> ; sh:class <a href="ivhb.html#Gesetzesstelle">ivhb:Gesetzesstelle</a> ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="erlasse-kontrolle">
+<h3>https://w3id.org/ivhb/erlasse-kontrolle</h3>
+<p><code>https://w3id.org/ivhb/erlasse-kontrolle</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#Ontology">owl:Ontology</a></td></tr>
+<tr><td>adms:status</td><td>Vorschlag <small>@de</small></td></tr>
+<tr><td>dct:license</td><td><a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a></td></tr>
+<tr><td>dct:creator</td><td>Liane Keller</td></tr>
+<tr><td>dct:creator</td><td>David Müller</td></tr>
+<tr><td>dct:bibliographicCitation</td><td>Masterarbeit MSc VDC, FHNW, HS 2026 <small>@de</small></td></tr>
+<tr><td>owl:versionIRI</td><td><a href="https://w3id.org/ivhb/0.3/erlasse-kontrolle">https://w3id.org/ivhb/0.3/erlasse-kontrolle</a></td></tr>
+<tr><td>owl:imports</td><td><a href="https://w3id.org/ivhb/zh">https://w3id.org/ivhb/zh</a></td></tr>
+<tr><td>owl:imports</td><td><a href="https://w3id.org/ivhb/recht-zh">https://w3id.org/ivhb/recht-zh</a></td></tr>
+<tr><td>owl:imports</td><td><a href="https://w3id.org/ivhb/recht-gemeinden">https://w3id.org/ivhb/recht-gemeinden</a></td></tr>
+<tr><td>rdfs:label</td><td>Kontrolle der Gesetzesstellen <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+</body>
+</html>

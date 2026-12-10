@@ -1,0 +1,5008 @@
+[
+ {
+  "@id": "https://w3id.org/ivhb/erlasse",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Ontology"
+  ],
+  "http://www.w3.org/ns/adms#status": [
+   {
+    "@value": "Vorschlag",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/license": [
+   {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "http://purl.org/dc/terms/creator": [
+   {
+    "@value": "Liane Keller"
+   },
+   {
+    "@value": "David Müller"
+   }
+  ],
+  "http://purl.org/dc/terms/bibliographicCitation": [
+   {
+    "@value": "Masterarbeit MSc VDC, FHNW, HS 2026",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#versionIRI": [
+   {
+    "@id": "https://w3id.org/ivhb/0.3/erlasse"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#imports": [
+   {
+    "@id": "https://w3id.org/ivhb"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Erlasse und Gesetzesstellen",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#NamedIndividual"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Planungs- und Baugesetz (PBG), LS 700.1",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wortlaut aus dem ZH-Lex-Druck Stand 1.10.2026 (Nachtrag 134).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "gesehen 09.12.2026; Druck in 01_Literatur/01_Baureglemente",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#ABV",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#NamedIndividual"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Allgemeine Bauverordnung (ABV), LS 700.2",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.2"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wortlaut aus dem ZH-Lex-Druck Stand 1.1.2025 (Nachtrag 127).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "gesehen 09.12.2026; Druck in 01_Literatur/01_Baureglemente",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#IVHB",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#NamedIndividual"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe (IVHB), Anhang 1",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://www.bpuk.ch/fileadmin/Dokumente/bpuk/public/de/konkordate/ivhb/Interkantonale_Vereinbarung_ueber_die_Harmonisierung_der_Baubegriffe.pdf"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2015-05-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Vereinbarung vom 22. September 2005, Stand am 1. Mai 2015 (BPUK). Kein Wortlaut hier: nicht über ZH-Lex.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#WsG",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#NamedIndividual"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Wassergesetz (WsG), LS 724.1",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=724.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-06-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "In Kraft seit 01.06.2026 (Nachtrag 133). Ersetzt das WWG; § 21 WWG ist aufgehoben.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "gesehen 03.12.2026",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#LSV",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#NamedIndividual"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Lärmschutz-Verordnung (LSV), SR 814.41",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://www.fedlex.admin.ch/eli/cc/1987/338_338_338/de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Bundesrecht. Kein Wortlaut: der Lärmschutznachweis ist nicht Teil der Prüfung.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#NamedIndividual"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bau- und Zonenordnung Bassersdorf",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14883,2283,2284,2285,2286,2287,2288,2293,5390"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Fassung vom 20. Juni 2022, genehmigt mit BDV Nr. 0145/2023 vom 8. Mai 2023 (teilweise Nichtgenehmigung). Der Link führt zur ÖREB-Dokumentensammlung der Zone (enthält die BZO), keine Einzeldatei. Stand des Wortlauts: Festsetzung 20. Juni 2022 (Titelblatt).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Herkunft: Link aus der Antwort des Baurechtsbots Atlas, Feld «normDokument» der Zone «BZO 2-geschossige Wohnzone, locker 1.5»; Wortlaut aus 01_Literatur/01_Baureglemente/52_NP_Bauordnung_Bassersdorf.pdf.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#NamedIndividual"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bau- und Zonenordnung Dürnten",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=12412,2283,2284,2285,2286,2287,2288,2293,6387"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Von der Gemeindeversammlung festgesetzt am 3. Juni 2021. Der Link führt zur ÖREB-Dokumentensammlung der Zone (enthält die BZO), keine Einzeldatei. Stand des Wortlauts: Festsetzung 3. Juni 2021 (Titelblatt).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Herkunft: Link aus der Antwort des Baurechtsbots Atlas, Feld «normDokument» der Zone «BZO Wohnzone 2.9»; Wortlaut aus 01_Literatur/01_Baureglemente/20220321_Duernten_BZO-zert.pdf.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Elgg",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#NamedIndividual"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bau- und Zonenordnung Elgg",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14980,2283,2284,2285,2286,2287,2288,2293,12419"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-05-19",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Festgesetzt am 19. Mai 2022, BDV 1302/22 vom 17. März 2023 (teilweise Nichtgenehmigung), Stand 23.6.2023. Der Link führt zur ÖREB-Dokumentensammlung der Zone (enthält die BZO), keine Einzeldatei. Stand des Wortlauts: «Stand: 23. Juni 2023» (Fusszeile).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Herkunft: Link aus der Antwort des Baurechtsbots Atlas, Feld «normDokument» der Zone «BZO Wohnzone 2A»; Wortlaut aus 01_Literatur/01_Baureglemente/Elgg_BZO_Revision_Bestimmungen_Rechtskraft_230623.pdf.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#NamedIndividual"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bau- und Zonenordnung Embrach",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14440,2283,2284,2285,2286,2287,2288,2293,15556,6884"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Fassung vom 13. Dezember 2021, Inkraftsetzung 14. Oktober 2022. Der Link führt zur ÖREB-Dokumentensammlung der Zone (enthält die BZO), keine Einzeldatei. Stand des Wortlauts: Festsetzung 13. Dezember 2021 (Titelblatt).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Herkunft: Link aus der Antwort des Baurechtsbots Atlas, Feld «normDokument» der Zone «BZO Wohnzone 3»; Wortlaut aus 01_Literatur/01_Baureglemente/56_NP_Bauordnung_Embrach.pdf.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#NamedIndividual"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bau- und Zonenordnung Neftenbach",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "BZO 2020, durch die Urnenabstimmung vom 28.6.2020 festgesetzt. Der Link führt zur ÖREB-Dokumentensammlung der Zone (enthält die BZO), keine Einzeldatei. Stand des Wortlauts: Festsetzung 28.6.2020 (Schluss des Dokuments).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Herkunft: Link aus der Antwort des Baurechtsbots Atlas, Feld «normDokument» der Zone «BZO Wohnzone G2/45»; Wortlaut aus 01_Literatur/01_Baureglemente/223_NP_Bauordnung_Neftenbach.pdf.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#NamedIndividual"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bau- und Zonenordnung Richterswil",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=15093,2283,2284,2285,2286,2287,2288,2293,5515"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Mit Änderungen bis zur Gemeindeversammlung vom 8.9.2022, genehmigt 31.5.2023. Der Link führt zur ÖREB-Dokumentensammlung der Zone (enthält die BZO), keine Einzeldatei. Stand des Wortlauts: letzte Änderung 8.9.2022 (Titelblatt).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Herkunft: Link aus der Antwort des Baurechtsbots Atlas, Feld «normDokument» der Zone «BZO Zweigeschossige Wohnzone»; Wortlaut aus 01_Literatur/01_Baureglemente/Richterswil_BZO_2023.pdf.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#ABV_2a_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "ABV § 2a Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.2"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Kleinbauten sind freistehende Gebäude mit einer Grundfläche von höchstens 50 m², deren Gesamthöhe 4,0 m, bei Schrägdächern 5,0 m, nicht überschreitet und die nur Nebennutzflächen enthalten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#ABV_2a_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "ABV § 2a Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.2"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Anbauten sind mit einem anderen Gebäude zusammengebaute Gebäude mit einer Grundfläche von höchstens 50 m², deren Gesamthöhe 4,0 m, bei Schrägdächern 5,0 m, nicht überschreitet und die nur Nebennutzflächen enthalten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#ABV_2b",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "ABV § 2b",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.2"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Unterirdische Bauten sind Gebäude, die, mit Ausnahme der Erschliessung sowie der Geländer und Brüstungen, vollständig unter dem massgebenden bzw. unter dem tiefer gelegten Terrain liegen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#ABV_2c",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "ABV § 2c",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.2"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Unterniveaubauten sind Gebäude, die das massgebende bzw. das tiefer gelegte Terrain in der Fassadenflucht an keiner Stelle um mehr als 0,5 m überragen. Im Bereich der Erschliessung wird ab dem massgebenden Terrain gemessen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#ABV_6d_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "ABV § 6d Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.2"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Unbedeutend rückspringende Gebäudeteile sind um höchstens 1,5 m gegenüber der Fassadenflucht zurückversetzt und überschreiten einen Fünftel des zugehörigen Fassadenabschnitts nicht.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#ABV_21_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "ABV § 21 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.2"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Treffen die Voraussetzungen für Mehrlängen- und Mehrhöhenzuschlag zusammen, so werden dem Grundabstand vorerst der Zuschlag für die Mehrlänge und hernach derjenige für die Mehrhöhe hinzugefügt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#ABV_21-25",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "ABV §§ 21–25",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.2"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "§ 21. 1 Der Grenzabstand setzt sich aus dem Grundabstand und dem Mehrhöhenzuschlag sowie dem Mehrlängenzuschlag gemäss Bau- und Zonenordnung zusammen. 2 Treffen die Voraussetzungen für Mehrlängen- und Mehrhöhenzuschlag zusammen, so werden dem Grundabstand vorerst der Zuschlag für die Mehrlänge und hernach derjenige für die Mehrhöhe hinzugefügt. § 22. 1 Der Grundabstand ist der kleinste erforderliche Grenzabstand ohne Mehrlängen- und Mehrhöhenzuschlag; er wird rechtwinklig zur projizierten Fassadenlinie und radial über die Gebäudeecken gemessen. 2 Bestehen gemäss Bau- und Zonenordnung zwei verschieden grosse Grundabstände, so ist der kleinere über die Gebäudeecken radial herumzuschlagen. § 23. 1 Der Mehrlängenzuschlag entspricht einem bestimmten Teil der als Mehrlänge qualifizierten Fassadenlänge; der Zuschlag kann auf ein Höchstmass begrenzt werden. 2 Der Mehrlängenzuschlag wird rechtwinklig zu den Fassaden gemessen; über die Gebäudeecken fällt er ausser Ansatz. § 24. 1 Bei seitlich gegliederten Fassaden wird die für den Mehrlängenzuschlag massgebende Länge für jeden Fassadenteil für sich bestimmt. 2 Zurückliegende Fassadenteile werden durch vorspringende Teile hindurch bis zur äussersten sichtbaren Gebäudekante in oder vor der Fassadenflucht gemessen; vorspringende Teile gelten nur dann als selbstständige Fassadenteile, wenn ihr gegenseitiger Abstand wenigstens der Summe zweier Grundabstände entspricht. 3 Bei abgewinkelten oder abgerundeten Fassaden wird die für den Mehrlängenzuschlag massgebende Länge gleich wie bei den seitlich gegliederten Fassaden bestimmt; dabei ist die Abwinklung oder Abrundung als seitlich gegliederte Fassade mit unendlich kleinen Abtreppungen zu betrachten. § 25. Kleinbauten und Anbauten fallen bei der Berechnung des Mehrlängenzuschlages ausser Betracht, sofern die Bau- und Zonenordnung nicht etwas anderes bestimmt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#ABV_22-24",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "ABV §§ 22–24",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.2"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "§ 22. 1 Der Grundabstand ist der kleinste erforderliche Grenzabstand ohne Mehrlängen- und Mehrhöhenzuschlag; er wird rechtwinklig zur projizierten Fassadenlinie und radial über die Gebäudeecken gemessen. 2 Bestehen gemäss Bau- und Zonenordnung zwei verschieden grosse Grundabstände, so ist der kleinere über die Gebäudeecken radial herumzuschlagen. § 23. 1 Der Mehrlängenzuschlag entspricht einem bestimmten Teil der als Mehrlänge qualifizierten Fassadenlänge; der Zuschlag kann auf ein Höchstmass begrenzt werden. 2 Der Mehrlängenzuschlag wird rechtwinklig zu den Fassaden gemessen; über die Gebäudeecken fällt er ausser Ansatz. § 24. 1 Bei seitlich gegliederten Fassaden wird die für den Mehrlängenzuschlag massgebende Länge für jeden Fassadenteil für sich bestimmt. 2 Zurückliegende Fassadenteile werden durch vorspringende Teile hindurch bis zur äussersten sichtbaren Gebäudekante in oder vor der Fassadenflucht gemessen; vorspringende Teile gelten nur dann als selbstständige Fassadenteile, wenn ihr gegenseitiger Abstand wenigstens der Summe zweier Grundabstände entspricht. 3 Bei abgewinkelten oder abgerundeten Fassaden wird die für den Mehrlängenzuschlag massgebende Länge gleich wie bei den seitlich gegliederten Fassaden bestimmt; dabei ist die Abwinklung oder Abrundung als seitlich gegliederte Fassade mit unendlich kleinen Abtreppungen zu betrachten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#ABV_25",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "ABV § 25",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.2"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Kleinbauten und Anbauten fallen bei der Berechnung des Mehrlängenzuschlages ausser Betracht, sofern die Bau- und Zonenordnung nicht etwas anderes bestimmt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#ABV_29",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "ABV § 29",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.2"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Das mittlere Mass, um welches Untergeschosse über die Fassadenlinie hinausragen dürfen, wird berechnet aus der Summe der Fassadenflächen über der Fassadenlinie, geteilt durch die Länge der projizierten Fassadenlinie.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2025-01-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art28",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Bassersdorf Art. 28",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14883,2283,2284,2285,2286,2287,2288,2293,5390"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Die geschlossene Überbauung ist bis zur Gesamtlänge der zonengemässen Gebäudelänge gestattet.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Gesamtlänge der geschlossenen Bauweise; Wortlaut maschinell aus dem PDF-Text gelesen, nicht am Original bestätigt",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Bassersdorf Art. 26",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14883,2283,2284,2285,2286,2287,2288,2293,5390"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Im Druck eine Tabelle (Art. 26 Grundmasse: Tabelle der Grundmasse je Zone); kein Wortlaut übernommen, Werte stehen an den Grenzwerten.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26_Fn2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Bassersdorf Art. 26 Fussnote **",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14883,2283,2284,2285,2286,2287,2288,2293,5390"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Wird bei Flachdachbauten mit Attikageschoss eine offene oder verglaste Absturzsicherung (Brüstung, Geländer) nicht gemäss § 278 Abs. 2 PBG zurückversetzt, sondern in der Fassadenflucht angeordnet, darf die Fassadenhöhe um 1 m erhöht werden.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art27_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Bassersdorf Art. 27 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14883,2283,2284,2285,2286,2287,2288,2293,5390"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Der grosse Grundabstand gilt in den Wohnzonen für die am meisten gegen Süden oder Westen gerichtete Hauptfassade. In Zweifelsfällen bestimmt die zuständige Gemeindebehörde die für den grossen Grundabstand massgeblichen Gebäudeseiten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art33_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Bassersdorf Art. 33 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14883,2283,2284,2285,2286,2287,2288,2293,5390"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "In der Zone WG5/5.0 ist ein Gewerbeanteil von mindestens 25% und ein Wohnanteil von mindestens 25% erforderlich.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art59_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Bassersdorf Art. 59 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14883,2283,2284,2285,2286,2287,2288,2293,5390"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Wo es die örtlichen Verhältnisse zulassen, ist bei neuen Bauten gemäss Art. 26, 30 und 39 mindestens 80% der maximal zulässigen Baumasse auf den von der Baueingabe erfassten Grundstücken zu realisieren.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art62",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Bassersdorf Art. 62",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14883,2283,2284,2285,2286,2287,2288,2293,5390"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Der Grundabstand darf in den Wohnzonen und Wohnzonen mit Gewerbeanteil je weggelassenes anrechenbares Vollgeschoss um 1.0 m bis auf 3.5 m herabgesetzt werden.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art63",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Bassersdorf Art. 63",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14883,2283,2284,2285,2286,2287,2288,2293,5390"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Es werden keine Mehrlängen- und keine Mehrhöhenzuschläge angewendet.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art64",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Bassersdorf Art. 64",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14883,2283,2284,2285,2286,2287,2288,2293,5390"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Bei fehlenden Baulinien gegenüber öffentlichen und privaten Strassen und Plätzen sowie gegenüber öffentlichen Wegen haben unterirdische Bauten und Unterniveaubauten einen Abstand von 2.0 m einzuhalten. Bei unbedeutenden Strassen, Plätzen und Wegen kann die zuständige Gemeindebehörde auch kleinere Abstände gewähren.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Wortlaut maschinell aus dem PDF-Text gelesen (PDF S. 43), nicht am Original bestätigt",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art65_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Bassersdorf Art. 65 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14883,2283,2284,2285,2286,2287,2288,2293,5390"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Klein- und Anbauten müssen einen Grundabstand von 3.5 m einhalten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art69_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Bassersdorf Art. 69 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14883,2283,2284,2285,2286,2287,2288,2293,5390"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "In den Zonen W1/1.1, W2L/1.5, W2D/1.9 und W3/2.5 ist an Hanglagen gemäss Abs. 2 zusätzlich ein natürlich anfallendes Untergeschoss gestattet.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art69_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Bassersdorf Art. 69 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14883,2283,2284,2285,2286,2287,2288,2293,5390"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Als Hanglagen gelten Grundstücke mit einem durchschnittlichen Gefälle in Falllinie gemessen von mehr als 15% innerhalb des bebaubaren Bereiches.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-06-20",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Dürnten Ziffer 3.1 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=12412,2283,2284,2285,2286,2287,2288,2293,6387"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Im Druck eine Tabelle (Ziffer 3.1 Abs. 1: Masstabelle); kein Wortlaut übernommen, Werte stehen an den Grenzwerten.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.5_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Dürnten Ziffer 3.5 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=12412,2283,2284,2285,2286,2287,2288,2293,6387"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "In den Wohnzonen W/2.3, W/2.9 und W/3.2 ist die geschlossene Überbauung bis zur jeweiligen zonengemässen Gebäudelänge gestattet, wenn an ein bestehendes Gebäude angebaut wird oder der Nachbar schriftlich zustimmt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Gesamtlänge der geschlossenen Bauweise; Wortlaut maschinell aus dem PDF-Text gelesen, nicht am Original bestätigt",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Dürnten Ziffer 3.1 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=12412,2283,2284,2285,2286,2287,2288,2293,6387"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Die Aufteilung der Nutzung auf Dach-, Voll- und Untergeschosse ist im Rahmen der zulässigen Fassadenhöhen frei.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs3",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Dürnten Ziffer 3.1 Abs. 3",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=12412,2283,2284,2285,2286,2287,2288,2293,6387"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Wird bei Flachdachbauten eine Brüstung oder ein Geländer erstellt und nicht gemäss § 278 Abs. 2 PBG zurückversetzt, erhöht sich die zulässige Fassadenhöhe an dieser Stelle um 1.00 m.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Dürnten Ziffer 3.2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=12412,2283,2284,2285,2286,2287,2288,2293,6387"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "1 Bei einer Fassadenlänge von mehr als 25 m Länge ist der Grundabstand um einen Drittel der Mehrlänge, jedoch höchstens um 3 m zu erhöhen. 2 Bei der Berechnung der für den Mehrlängenzuschlag massgeblichen Fassade werden die Fassadenlängen von Gebäuden (Hauptgebäuden), deren Abstand 7 m unterschreitet, zusammengerechnet.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.2_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Dürnten Ziffer 3.2 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=12412,2283,2284,2285,2286,2287,2288,2293,6387"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Bei einer Fassadenlänge von mehr als 25 m Länge ist der Grundabstand um einen Drittel der Mehrlänge, jedoch höchstens um 3 m zu erhöhen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z8.0_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Dürnten Ziffer 8.0",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=12412,2283,2284,2285,2286,2287,2288,2293,6387"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Wo es die örtlichen Verhältnisse zulassen, ist bei neuen Bauten mindestens 80 % der maximal zulässigen Baumasse auf den von der Baueingabe erfassten Grundstücken zu realisieren. Andernfalls ist mit der Baueingabe der Nachweis zu erbringen, dass diese 80 % der zulässigen Baumasse auch nach der Erstellung der bewilligten neuen Bauten jederzeit erreicht werden können.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Ziffer 8.0 hat keine Absatznummer; der Wortlaut ist die ganze Ziffer.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z8.1_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Dürnten Ziffer 8.1 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=12412,2283,2284,2285,2286,2287,2288,2293,6387"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Der grosse Grundabstand gilt für die am meisten gegen Süden oder Westen gerichtete Fassade, der kleine Grundabstand für die übrigen Fassaden.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z8.1_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Dürnten Ziffer 8.1 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=12412,2283,2284,2285,2286,2287,2288,2293,6387"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Für Klein- und Anbauten gemäss § 2a ABV gilt allseitig ein Grenzabstand von min. 3.5 m.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z8.1_Abs3",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Dürnten Ziffer 8.1 Abs. 3",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=12412,2283,2284,2285,2286,2287,2288,2293,6387"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-06-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Für unterirdische Bauten gemäss § 2b ABV und Unternieveau-bauten [sic] gemäss § 2c ABV gelten gegenüber öffentlichen und privaten Strassen, Wegen und Plätzen sowie öffentlichen Wegen ein Strassenabstand von min. 2.0 m.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-03-21",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Wortlaut aus dem PDF-Text gelesen (PDF S. 18); «Unternieveau-bauten» wie im Original, mit [sic]",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Elgg_Art47",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Elgg Art. 47",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Elgg"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14980,2283,2284,2285,2286,2287,2288,2293,12419"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-05-19",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Im Druck eine Tabelle (Art. 47 Grundmasse: Tabelle der Grundmasse je Zone); kein Wortlaut übernommen, Werte stehen an den Grenzwerten.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Elgg_Art64",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Elgg Art. 64",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Elgg"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14980,2283,2284,2285,2286,2287,2288,2293,12419"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-05-19",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "In allen Zonen ist der Grenzbau bzw. die geschlossene Bauweise erlaubt, sofern in den Zonenvorschriften nichts anderes festgelegt ist, wenn: an ein bestehendes Gebäude angebaut wird oder die an eine gemeinsame Grenze anstossenden Gebäude gleichzeitig erstellt werden und dabei die zulässige Gebäudelänge nicht überschritten wird.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-05-19",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Gesamtlänge der geschlossenen Bauweise; Wortlaut maschinell aus dem PDF-Text gelesen, nicht am Original bestätigt",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Elgg_Art48",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Elgg Art. 48",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Elgg"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14980,2283,2284,2285,2286,2287,2288,2293,12419"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-05-19",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Neben Wohnungen sind in gemischt genutzten Gebäuden Büros und andere Dienstleistungsbetriebe zulässig, sofern sie nicht störender Art sind und soweit die beanspruchte Gesamtfläche 1/3 der realisierten, anrechenbaren Geschossflächen nicht überschreitet.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2023-06-23",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Elgg_Art49",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Elgg Art. 49",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Elgg"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14980,2283,2284,2285,2286,2287,2288,2293,12419"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-05-19",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Neben Wohnungen sind in gemischt genutzten Gebäuden Büros und andere Dienstleistungsbetriebe zulässig, sofern sie nicht störender Art sind und soweit die beanspruchte Gesamtfläche 1/4 der realisierten, anrechenbaren Geschossflächen nicht überschreitet.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2023-06-23",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Elgg_Art62_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Elgg Art. 62 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Elgg"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14980,2283,2284,2285,2286,2287,2288,2293,12419"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-05-19",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Fehlen Baulinien für Gemeindestrassen und private Strassen, sowie für Wege der Gemeinde, so haben unter Vorbehalt der Verkehrssicherheit: oberirdische Gebäude einen Abstand von 6.0 m gegenüber Strassen und Plätzen und von 3.5 m gegenüber Wegen, unterirdische Bauten und Unterniveaubauten gemäss §269 PBG, einen Abstand von 3.5 m, Gartenhäuser und Schöpfe gemäss §18 BBV II einen Abstand von 2.0 m einzuhalten. In den Kernzonen gelten diese Vorschriften auch gegenüber Staatsstrassen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2023-06-23",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Elgg_Art63_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Elgg Art. 63 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Elgg"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14980,2283,2284,2285,2286,2287,2288,2293,12419"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-05-19",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Kleinbauten und Anbauten gemäss § 2a der ABV haben einen Grenzabstand von 3.5 m einzuhalten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2023-06-23",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Elgg_Art63_Abs4",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Elgg Art. 63 Abs. 4",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Elgg"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14980,2283,2284,2285,2286,2287,2288,2293,12419"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-05-19",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Der grosse Grundabstand gilt auf derjenigen Gebäudeseite, auf welcher die Fensterfläche der Hauptwohnräume mehrheitlich liegt, für die übrigen Gebäudeseiten gilt der kleine Grundabstand.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2023-06-23",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art30_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Embrach Art. 30 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14440,2283,2284,2285,2286,2287,2288,2293,15556,6884"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Der Wohnanteil darf maximal 2/3 der zu Wohn- und Arbeitszwecken anrechenbaren Gesamtnutzfläche des Gebäudes betragen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Embrach Art. 31 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14440,2283,2284,2285,2286,2287,2288,2293,15556,6884"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Im Druck eine Tabelle (Art. 31 Abs. 1: Tabelle der Grundmasse je Zone); kein Wortlaut übernommen, Werte stehen an den Grenzwerten.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Embrach Art. 31 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14440,2283,2284,2285,2286,2287,2288,2293,15556,6884"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Die Aufteilung der Nutzung auf Attika-, Dach-, Unter- und Vollgeschosse ist innerhalb des zulässigen Gebäudevolumens frei wählbar.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Fn1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Embrach Art. 31 Fussnote *",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14440,2283,2284,2285,2286,2287,2288,2293,15556,6884"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Wird bei Flachdachaufbauten eine offene oder verglaste Absturzsicherung (Geländer) erstellt und nicht gemäss § 278 Abs. 2 PBG zurückversetzt, sondern innerhalb von einem Meter ab Fassadenflucht angeordnet, ist ein Zuschlag zur Fassadenhöhe an dieser Stelle von max. 1.00 m möglich.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art33",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Embrach Art. 33",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14440,2283,2284,2285,2286,2287,2288,2293,15556,6884"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "In den Wohnzonen ist die geschlossene Überbauung bis zur jeweiligen zonengemässen Gebäude- bzw. Gesamtlänge gestattet.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art45_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Embrach Art. 45 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14440,2283,2284,2285,2286,2287,2288,2293,15556,6884"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Für Kleinbauten und Anbauten im Sinne der ABV gilt allseitig ein Grenzabstand von 3.50 m.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art45_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Embrach Art. 45 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14440,2283,2284,2285,2286,2287,2288,2293,15556,6884"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Der Grenzabstand von Kleinbauten und Anbauten kann auf 2.00 m reduziert werden, sofern die Fassadenlängen nicht mehr als 6.00 m betragen. Bei Kleinbauten und Anbauten wird die massgebliche Fassadenlänge zusammengerechnet, wenn diese den gegenseitigen Abstand von 4.00 m unterschreiten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Wortlaut maschinell aus dem PDF-Text gelesen (PDF S. 18), nicht am Original bestätigt",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art47_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Embrach Art. 47 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14440,2283,2284,2285,2286,2287,2288,2293,15556,6884"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Der grosse Grundabstand gilt grundsätzlich für die am meisten besonnte, in der Regel längere Hauptwohnseite. Im Zweifelsfall bestimmt die Baubehörde die massgebende Gebäudeseite. Der kleine Grundabstand gilt für die übrigen Gebäudeseiten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art47_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Embrach Art. 47 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14440,2283,2284,2285,2286,2287,2288,2293,15556,6884"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Der kleine Grundabstand ist bei einer Fassadenlänge von mehr als 12.00 m Länge um ein Fünftel der Mehrlänge zu erhöhen, jedoch höchstens um 5.00 m. Für die Gebäudeseite, welche gegenüber dem grossen Grundabstand (Abs. 1) liegt, ist kein Mehrlängenzuschlag zu beachten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art47_Abs3",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Embrach Art. 47 Abs. 3",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14440,2283,2284,2285,2286,2287,2288,2293,15556,6884"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Der grosse Grundabstand ist bei Fassaden von mehr als 20.00 m Länge um ein Fünftel der Mehrlänge zu erhöhen, jedoch höchstens um 7.00 m.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art47_Abs4",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Embrach Art. 47 Abs. 4",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14440,2283,2284,2285,2286,2287,2288,2293,15556,6884"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Bei der Berechnung der für den Mehrlängenzuschlag massgeblichen Fassadenlänge werden die Fassadenlängen von Hauptgebäuden, deren Gebäudeabstand 7.00 m unterschreitet, zusammengerechnet",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Im Druck ohne Schlusspunkt.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art48",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Embrach Art. 48",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=14440,2283,2284,2285,2286,2287,2288,2293,15556,6884"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Wo keine Baulinien festgelegt sind, haben unterirdische Bauten und Unterniveaubauten einen Abstand von 3.50 m gegenüber kommunalen Strassen, Plätzen und öffentlichen Wegen einzuhalten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2021-12-13",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Wortlaut maschinell aus dem PDF-Text gelesen (PDF S. 18), nicht am Original bestätigt",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art12_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Neftenbach Art. 12 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Im Druck eine Tabelle (Art. 12 Abs. 1: Tabelle «Allgemeine Masse» je Zone); kein Wortlaut übernommen, Werte stehen an den Grenzwerten.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art12_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Neftenbach Art. 12 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Wird bei Flachdachbauten mit Attikageschoss eine offene oder verglaste Absturzsicherung (Brüstung, Geländer) nicht gemäss § 278 Abs. 2 PBG zurückversetzt, sondern in der Fassadenflucht angeordnet, darf die Fassadenhöhe (traufseitig) um 1 m erhöht werden.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Ohne das Stichwort «Fassadenhöhenzuschlag:» am Anfang des Absatzes.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art13",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Neftenbach Art. 13",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Hauptgebäude, deren Gebäudeabstand 6 m unterschreitet, werden für die Bestimmung der Gebäudelänge zusammengerechnet.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art14_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Neftenbach Art. 14 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Bei Attikageschossen darf die Gesamtbreite aller Dachaufbauten 1/3 der betreffenden Fassadenlänge nicht übersteigen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art17",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Neftenbach Art. 17",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Der grosse Grundabstand gilt für die Hauptwohnseite. Für die übrigen Gebäudeseiten gilt der kleine Grundabstand.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art18",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Neftenbach Art. 18",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Bei Fassaden von mehr als 16 m Länge ist der Grundabstand um einen Viertel der Mehrlänge, jedoch höchstens um 5 m zu erhöhen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art37_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Neftenbach Art. 37 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Kleinbauten, die nicht für den dauernden Aufenthalt von Menschen bestimmt sind und deren Gesamthöhe 4 m, bei Schrägdächern 5 m, nicht übersteigt, können in einem Abstand von 3.5 m von Grenzen und Gebäuden erstellt werden, sofern ihre Grundfläche je 50 m² nicht übersteigt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art37_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Neftenbach Art. 37 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Bei der Berechnung der Gebäudelänge und der Fassadenmehrlänge sind Kleinbauten und Anbauten bis zu einer Grundfläche von höchstens 50 m² nicht zu berücksichtigen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art39",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Neftenbach Art. 39",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Wo Baulinien entlang von Gemeindestrassen fehlen, ist für oberirdische Gebäude ein Strassenabstand von 6.00 m und ein Abstand zu öffentlichen und privaten Wegen von 3.50 m zu beachten. Unterirdische Bauten und Unterniveaubauten haben allgemein einen Abstand von 3.00 m einzuhalten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Richterswil Art. 3 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=15093,2283,2284,2285,2286,2287,2288,2293,5515"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Im Druck eine Tabelle (Art. 3 Abs. 1: Tabelle der Massvorschriften je Zone, mit Fussnoten 1) und 2)); kein Wortlaut übernommen, Werte stehen an den Grenzwerten.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Fn2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Richterswil Art. 3 Abs. 1 Fussnote 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=15093,2283,2284,2285,2286,2287,2288,2293,5515"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Beträgt die durchschnittliche Hangneigung des Grundstücks in Richtung der Falllinie gemessen mehr als 15 %, ist in den Zonen W2/30 und WG2/30 eine traufseitige Fassadenhöhe von max. 8.1 m talseits und in den Zonen W3/50 und WG3/60 eine traufseitige Fassadenhöhe von max. 11.4 m talseits zulässig (Grundmass). Dabei ist kein Mehrhöhenzuschlag zu beachten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Wortlaut maschinell aus dem PDF-Text gelesen (PDF S. 5), nicht am Original bestätigt",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art8_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Richterswil Art. 8 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=15093,2283,2284,2285,2286,2287,2288,2293,5515"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Die geschlossene Bauweise ist zulässig. Die Gesamtlänge darf die in der jeweiligen Zone zulässige Gebäudelänge nicht überschreiten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Gesamtlänge der geschlossenen Bauweise; Wortlaut maschinell aus dem PDF-Text gelesen, nicht am Original bestätigt",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Richterswil Art. 3 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=15093,2283,2284,2285,2286,2287,2288,2293,5515"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Die Anordnung des grossen Grundabstandes kann frei gewählt werden.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art4",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Richterswil Art. 4",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=15093,2283,2284,2285,2286,2287,2288,2293,5515"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Bei der Bestimmung der Gebäudelänge sind Kleinbauten und Anbauten im Sinne von § 273 PBG nicht mitzuzählen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art5_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Richterswil Art. 5 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=15093,2283,2284,2285,2286,2287,2288,2293,5515"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Misst eine Fassadenlänge in den Zonen W2/30 und WG2/30 mehr als 20 m und in den Zonen W3/50 und WG3/60 mehr als 30 m, so ist der kleine Grundabstand um die Hälfte der Mehrlänge bis auf maximal 10 m zu vergrössern.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art5_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Richterswil Art. 5 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=15093,2283,2284,2285,2286,2287,2288,2293,5515"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Bei der Berechnung der für die Mehrlängenzuschläge massgeblichen Fassadenlängen werden die Fassadenlängen von Gebäuden, deren Gebäudeabstand 8 m unterschreiten, zusammengerechnet.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art6_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Richterswil Art. 6 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=15093,2283,2284,2285,2286,2287,2288,2293,5515"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "In den Wohnzonen sind Gewerbebetriebe bis zu zwei Dritteln der zonengemäss zulässigen anrechenbaren Geschossfläche gestattet, sofern damit keine den Wohnwert des Quartiers herabsetzenden Immissionen, insbesondere durch Rauch, Russ, lästige Dünste, Lärm oder Erschütterungen verbunden sind und die bauliche Gestaltung den Charakter des Quartiers nicht beeinträchtigt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art9_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Richterswil Art. 9 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=15093,2283,2284,2285,2286,2287,2288,2293,5515"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Bei Attikageschossen dürfen Dachaufbauten das vorgeschriebene Mass der Rückversetzung auf maximal einem Drittel der betreffenden Fassadenlänge unterschreiten. Geländer, Brüstungen, Dachvorsprünge sowie Konstruktionen für Sonnenschutzelemente sind von dieser Regelung ausgenommen und unter Vorbehalt der Vorschriften zur Fassadenhöhe auf der gesamten Fassadenlänge zulässig.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art9_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Richterswil Art. 9 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=15093,2283,2284,2285,2286,2287,2288,2293,5515"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Bei Schrägdächern sind Dachaufbauten und Dacheinschnitte nur im 1. Dachgeschoss auf maximal einem Drittel der betreffenden Fassadenlänge zulässig.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art37",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Richterswil Art. 37",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Richterswil"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=15093,2283,2284,2285,2286,2287,2288,2293,5515"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Gegenüber Strassen und Wegen ohne Baulinien ist für unterirdische Bauten und Unterniveaubauten unter Vorbehalt von Art. 18 Abs. 2 BZO ein Abstand von mindestens 2 m einzuhalten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2022-09-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Wortlaut maschinell aus dem PDF-Text gelesen (PDF S. 22), nicht am Original bestätigt",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#IVHB_A1_Z2.4",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "IVHB Anhang 1 Ziffer 2.4",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#IVHB"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://www.bpuk.ch/fileadmin/Dokumente/bpuk/public/de/konkordate/ivhb/Interkantonale_Vereinbarung_ueber_die_Harmonisierung_der_Baubegriffe.pdf"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2015-05-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#IVHB_A1_Z2.5",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "IVHB Anhang 1 Ziffer 2.5",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#IVHB"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://www.bpuk.ch/fileadmin/Dokumente/bpuk/public/de/konkordate/ivhb/Interkantonale_Vereinbarung_ueber_die_Harmonisierung_der_Baubegriffe.pdf"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2015-05-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#IVHB_A1_Z6.3",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "IVHB Anhang 1 Ziffer 6.3",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#IVHB"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://www.bpuk.ch/fileadmin/Dokumente/bpuk/public/de/konkordate/ivhb/Interkantonale_Vereinbarung_ueber_die_Harmonisierung_der_Baubegriffe.pdf"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2015-05-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#IVHB_A1_Z6.4",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "IVHB Anhang 1 Ziffer 6.4",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#IVHB"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://www.bpuk.ch/fileadmin/Dokumente/bpuk/public/de/konkordate/ivhb/Interkantonale_Vereinbarung_ueber_die_Harmonisierung_der_Baubegriffe.pdf"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2015-05-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#LSV_ganz",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Lärmschutz-Verordnung (LSV), SR 814.41",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#LSV"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://www.fedlex.admin.ch/eli/cc/1987/338_338_338/de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_49_Abs2_lita",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 49 Abs. 2 lit. a",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Soweit für die einzelnen Zonenarten nichts Abweichendes bestimmt ist, sind Regelungen gestattet über: a. Ausnützungs-, Baumassen-, Überbauungs- und Grünflächenziffern sowie Bestimmungen über eine Mindestausnützung,",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_66_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 66 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Die Linien sind in einem Abstand von 30 m von der Waldgrenze festzusetzen; bei kleinen Waldparzellen oder bei besonderen örtlichen Verhältnissen können sie näher an oder weiter von der Waldgrenze gezogen werden.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_67",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 67",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "1 Die Bau- und Zonenordnung kann gegenüber im Zonenplan eingetragenen Gewässern Linien festlegen, die über den Gewässerraum hinausgehen und vom Grenzabstand gegenüber Nachbargrundstücken abweichen. 2 Mit der Festlegung können die zulässigen Nutzungen geregelt werden.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_69-73",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG §§ 69–73",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "§ 69. Die Bau- und Zonenordnung kann in den Bauzonen allgemein, zonen- oder gebietsweise Arealüberbauungen zulassen. Dabei sind Mindestarealflächen festzulegen. § 70. [aufgehoben] § 71. 1 Die Bauten und Anlagen sowie deren Umschwung müssen besonders gut gestaltet sowie zweckmässig ausgestattet und ausgerüstet sein. 2 Bei der Beurteilung sind insbesondere folgende Merkmale zu beachten: a. Beziehung zum Ortsbild sowie zur baulichen und landschaftlichen Umgebung, b. kubische Gliederung und architektonischer Ausdruck der Gebäude, c. Lage, Zweckbestimmung, Umfang und Gestaltung der Umgebungsanlagen sowie ökologischer Wert der Begrünung, d. Wohnlichkeit und Wohnhygiene, e. Versorgungs- und Entsorgungslösung, f. Art und Grad der Ausrüstung, g. Berücksichtigung des Lokalklimas. 3 Arealüberbauungen können auch bereits überbaute Grundstücke umfassen, wenn die Überbauung als ganzes den Anforderungen genügt. § 72. 1 Die Bau- und Zonenordnung kann Bauvorschriften enthalten, die von den Bestimmungen für die Regelbauweise und von den kantonalen Mindestabständen abweichen. 2 Die Abstände gegenüber Waldungen, Gewässern, Nachbargrundstücken und Strassen − ausser solchen, die vorwiegend der Arealerschliessung dienen − dürfen nicht verringert werden. 3 Bei Arealen unterschiedlicher Zonenzugehörigkeit sind beschränkte Ausnützungsverschiebungen zulässig. § 73. 1 Die baurechtliche Bewilligung setzt eine vollständige Baueingabe voraus. 2 Mit der baurechtlichen Bewilligung sind Nebenbestimmungen zu verbinden, die sichern, dass während des Bestands der bewilligten Überbauung a. das Areal weder stärker ausgenützt noch wesentlich anders als nach den bewilligten Plänen überbaut wird, b. die Grünflächen und sonstigen Umgebungsanlagen sowie die Ausstattungen und Ausrüstungen dem plangemässen Zweck erhalten bleiben.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_79",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 79",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "1 Sonderbauvorschriften ermöglichen und erleichtern die freiere Überbauung bestimmter geeigneter Gebiete nach einheitlichen Gestaltungsgrundsätzen. 2 Sie können ferner die Voraussetzungen für besondere Nutzungsarten schaffen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_100_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 100 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Verkehrsbaulinien und Baulinien für Versorgungsleitungen und Industriegeleise beziehen sich auf die projizierte Fassadenlinie.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_238_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 238 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Bauten, Anlagen und Umschwung sind für sich und in ihrem Zusammenhang mit der baulichen und landschaftlichen Umgebung im ganzen und in ihren einzelnen Teilen so zu gestalten, dass eine befriedigende Gesamtwirkung erreicht wird; diese Anforderung gilt auch für Materialien und Farben.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_260",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 260",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "1 Der Grenzabstand ist die Entfernung zwischen der projizierten Fassadenlinie und der Grundstücksgrenze. 2 Der Gebäudeabstand ist die Entfernung zwischen den projizierten Fassadenlinien zweier Gebäude. 3 Die Grenz- und Gebäudeabstände sind bei seitlich gegliederten Gebäuden für jeden Teil getrennt zu messen. Für Gebäudeteile, welche die für die Regelüberbauung zulässige Fassadenhöhe überschreiten, sind sie um das Mass der Mehrhöhe zu vergrössern. 4 Gebäude, deren Gesamthöhe nicht mehr als 1,5 m beträgt und die eine Bodenfläche von höchstens 2 m² überlagern, müssen keine Grenz- und Gebäudeabstände einhalten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_262_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 262 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Gebäude dürfen die im Zonenplan festgelegte Waldabstandslinie nicht überschreiten; ausserhalb des Bauzonengebiets beträgt der Abstand von der forstrechtlichen Waldgrenze 30 m.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_264_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 264 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Der Abstand von Gebäuden gegenüber Verkehrsanlagen wird in erster Linie durch die bestehenden oder voraussichtlich nötigen Verkehrsbaulinien bestimmt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_265_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 265 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Fehlen Baulinien für öffentliche und private Strassen und Plätze sowie für öffentliche Wege und erscheint eine Festsetzung nicht nötig, so haben oberirdische Gebäude einen Abstand von 6 m gegenüber Strassen und Plätzen und von 3,5 m gegenüber Wegen einzuhalten, sofern die Bau- und Zonenordnung keine anderen Abstände vorschreibt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_267",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 267",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "1 Unter Strasse ist das ganze Strassengebiet einschliesslich der Trottoire und Schutzstreifen zu verstehen. 2 Ist eine Strasse noch nicht dem Planungsrecht entsprechend ausgebaut, ist die voraussichtliche spätere Strassengrenze massgebend.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_270_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 270 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Alle andern Gebäude dürfen, sofern nicht der Grenzbau vorgeschrieben oder erlaubt ist, die im Abstand von 3,5 m parallel zur Grenze verlaufende Linie nicht überschreiten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_270_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 270 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Der Abstand von 3,5 m gilt ohne Rücksicht auf Lage und Tiefe der beteiligten Grundstücke seitlich innerhalb von 20 m ab der Verkehrsbaulinie oder der sie ersetzenden Baubegrenzungslinie; ab 12 m über dem massgebenden Terrain vergrössert er sich weiter hinten und rückwärtig um das Mass der Mehrhöhe, unter Vorbehalt der Bestimmungen für Hochhäuser, jedoch höchstens auf 16,5 m.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_271",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 271",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Der Abstand zwischen Gebäuden, die Grenzabstände einhalten müssen, hat ohne Rücksicht auf Grundstückgrenzen der Summe der beidseitig nötigen Grenzabstände zu entsprechen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_273",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 273",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Wo die Bau- und Zonenordnung nichts anderes bestimmt, dürfen Kleinbauten und Anbauten in einem Abstand von 3,5 m von andern Gebäuden errichtet werden.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_274_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 274 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Steht ein nachbarliches Gebäude näher an der Grenze, als es nach den Bauvorschriften zulässig ist, so genügt als Abstand die Summe aus dem Grenzabstand, den das neue Bauvorhaben benötigt, und dem kantonalrechtlichen Mindestgrenzabstand.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_275_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 275 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Dachgeschosse sind Geschosse mit einer Kniestockhöhe bis 1,5 m.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_275_Abs3",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 275 Abs. 3",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Untergeschosse sind Geschosse, bei denen die Oberkante des fertigen Bodens des darüber liegenden Geschosses, gemessen in der Fassadenflucht, im Mittel höchstens um 2,5 m über die Fassadenlinie hinausragt, an keiner Stelle aber mehr als 3 m.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_275_Abs4",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 275 Abs. 4",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Attikageschosse sind auf Flachdächern aufgesetzte, zusätzliche Geschosse. Das Attikageschoss muss bei den fiktiven Traufseiten gegenüber dem darunter liegenden Geschoss um das halbe Mass seiner Höhe zurückversetzt sein.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_275_Abs5",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 275 Abs. 5",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Die Kniestockhöhe ist der Höhenunterschied zwischen der Oberkante des Dachgeschossbodens im Rohbau und der Schnittlinie der Fassadenflucht mit der Oberkante der Dachkonstruktion.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_276_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 276 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "In allen Bauzonen können Vollgeschosse durch Dach-, Attika- oder Untergeschosse ersetzt werden; zusammengerechnet dürfen sie jedoch die erlaubte Zahl der Vollgeschosse nicht überschreiten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_278_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 278 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Bei Flachdachbauten wird die Fassadenhöhe bis zur Oberkante der Brüstung bzw. des Geländers gemessen, es sei denn, die Brüstung oder das Geländer ist um mindestens 1 m gegenüber der Fassadenflucht zurückversetzt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_280_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 280 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Giebelseitig erhöht sich das zulässige Mass um die sich aus der Dachneigung von 45° ergebende Höhe, höchstens aber um 7 m, sofern die Bau- und Zonenordnung nichts anderes bestimmt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_280_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 280 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Bei Attikageschossen erhöht sich die Fassadenhöhe auf den fassadenbündigen Seiten um 3,3 m, sofern die Bau- und Zonenordnung nichts anderes bestimmt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_280_Abs4",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 280 Abs. 4",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Wird die Konstruktionsstärke der Wärmedämmung grösser als 20 cm, so darf die zulässige Fassadenhöhe im entsprechenden Umfang, jedoch höchstens um 25 cm, überschritten werden.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_292",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 292",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Wo kein geringeres oder grösseres Mass bestimmt ist, dürfen Dachaufbauten, ausgenommen Kamine, Anlagen zur Nutzung von Sonnenenergie und kleinere technisch bedingte Aufbauten, insgesamt nicht breiter als die Hälfte der betreffenden Fassadenlänge sein, sofern sie a. bei Schrägdächern über die tatsächliche Dachebene hinausragen, b. bei Flachdächern das vorgeschriebene Mass der Rückversetzungen unterschreiten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_302_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 302 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Wohn- und Schlafräume sind mit Fenstern zu versehen, die über dem Erdreich liegen, ins Freie führen und in ausreichendem Masse geöffnet werden können; die Fensterfläche hat wenigstens einen Zehntel der Bodenfläche zu betragen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_304_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 304 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Die lichte Höhe von Räumen beträgt mindestens 2,4 m; in Kernzonen gilt eine lichte Höhe von mindestens 2,3 m.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#PBG_304_Abs3",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PBG § 304 Abs. 3",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "In Dachräumen muss die lichte Höhe gemäss Abs. 2 wenigstens über der halben Bodenfläche vorhanden sein.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2026-10-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#WsG_ganz",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Wassergesetz (WsG), LS 724.1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#WsG"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=724.1"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2026-06-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#ErlassForm",
+  "@type": [
+   "http://www.w3.org/ns/shacl#NodeShape"
+  ],
+  "http://www.w3.org/ns/shacl#property": [
+   {
+    "@id": "_:n3-224"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-224",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#minCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#maxCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#GesetzesstelleForm",
+  "@type": [
+   "http://www.w3.org/ns/shacl#NodeShape"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Jede Gesetzesstelle hat eine Bezeichnung und gehört zu genau einem Erlass mit Bezeichnung; ein Wortlaut steht nur mit seinem Stand.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#targetClass": [
+   {
+    "@id": "https://w3id.org/ivhb#Gesetzesstelle"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#property": [
+   {
+    "@id": "_:n3-215"
+   },
+   {
+    "@id": "_:n3-216"
+   },
+   {
+    "@id": "_:n3-217"
+   },
+   {
+    "@id": "_:n3-218"
+   },
+   {
+    "@id": "_:n3-219"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#or": [
+   {
+    "@id": "_:n3-220"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-220",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
+   {
+    "@id": "_:n3-221"
+   }
+  ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
+   {
+    "@id": "_:n3-222"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-222",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
+   {
+    "@id": "_:n3-223"
+   }
+  ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
+   {
+    "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-223",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "https://w3id.org/ivhb#wortlautStand"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#minCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-221",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "https://w3id.org/ivhb#wortlaut"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#maxCount": [
+   {
+    "@value": "0",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-219",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "https://w3id.org/ivhb#wortlautStand"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#maxCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#datatype": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-218",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "https://w3id.org/ivhb#wortlaut"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#maxCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#datatype": [
+   {
+    "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-217",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "http://purl.org/dc/terms/date"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#maxCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#datatype": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-216",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "http://purl.org/dc/terms/isPartOf"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#minCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#maxCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#node": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ErlassForm"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-215",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#minCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#maxCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#RechtsgrundlageForm",
+  "@type": [
+   "http://www.w3.org/ns/shacl#NodeShape"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Jeder Grenzwert, Zuschlag und jede Vorlage zeigt auf mindestens eine Gesetzesstelle oder trägt eine Begründung (höchstens eine).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#targetClass": [
+   {
+    "@id": "https://w3id.org/ivhb#Grenzwert"
+   },
+   {
+    "@id": "https://w3id.org/ivhb#Zuschlag"
+   },
+   {
+    "@id": "https://w3id.org/ivhb#Vorlage"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#or": [
+   {
+    "@id": "_:n3-209"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#property": [
+   {
+    "@id": "_:n3-213"
+   },
+   {
+    "@id": "_:n3-214"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-214",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "https://w3id.org/ivhb#rechtsgrundlage"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#class": [
+   {
+    "@id": "https://w3id.org/ivhb#Gesetzesstelle"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-213",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "https://w3id.org/ivhb#begruendung"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#maxCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#datatype": [
+   {
+    "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-209",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
+   {
+    "@id": "_:n3-210"
+   }
+  ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
+   {
+    "@id": "_:n3-211"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-211",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
+   {
+    "@id": "_:n3-212"
+   }
+  ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
+   {
+    "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-212",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "https://w3id.org/ivhb#begruendung"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#minCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-210",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "https://w3id.org/ivhb#rechtsgrundlage"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#minCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ]
+ }
+]

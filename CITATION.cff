@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Wenn Sie diese Ontologie verwenden, zitieren Sie sie bitte so."
+type: dataset
+title: "IVHB Grundontologie für IFC-Prüfung + Erweiterungen Kanton Zürich"
+abstract: >-
+  Maschinenlesbare Fassung der harmonisierten Baubegriffe der Schweiz (IVHB, Anhang 1) mit Messweisen,
+  Regeln des Kantons Zürich (PBG, ABV) und IFC-Merkmalen für die automatische Prüfung von
+  Baugesuchen aus einem BIM-Modell.
+authors:
+  - family-names: Keller
+    given-names: Liane
+    affiliation: "Fachhochschule Nordwestschweiz (FHNW), MSc VDC"
+  - family-names: Müller
+    given-names: David
+    affiliation: "Fachhochschule Nordwestschweiz (FHNW), MSc VDC"
+version: "0.3"
+date-released: 2026-12-10
+license: CC-BY-4.0
+url: "https://w3id.org/ivhb"
+repository-code: "https://github.com/BIMAEC/ivhb"
+keywords:
+  - IVHB
+  - Baurecht
+  - Ontologie
+  - IFC
+  - BIM
+  - SHACL
+  - Kanton Zürich
+# OFFEN: Nach dem GitHub-Release hier die DOI von Zenodo eintragen (Form: doi: 10.5281/zenodo.NNNNNNN).
+# doi: 10.5281/zenodo.NNNNNNN

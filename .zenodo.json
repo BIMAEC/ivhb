@@ -1,0 +1,18 @@
+{
+  "title": "IVHB Grundontologie für IFC-Prüfung + Erweiterungen Kanton Zürich",
+  "upload_type": "dataset",
+  "description": "Maschinenlesbare Fassung der harmonisierten Baubegriffe der Schweiz (IVHB, Anhang 1) mit Messweisen, Regeln des Kantons Zürich (PBG, ABV) und IFC-Merkmalen für die automatische Prüfung von Baugesuchen aus einem BIM-Modell. Die Ontologie ist keine amtliche Veröffentlichung; massgebend ist der Rechtstext.",
+  "creators": [
+    { "name": "Keller, Liane", "affiliation": "Fachhochschule Nordwestschweiz (FHNW), MSc VDC" },
+    { "name": "Müller, David", "affiliation": "Fachhochschule Nordwestschweiz (FHNW), MSc VDC" }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "deu",
+  "version": "0.3",
+  "keywords": ["IVHB", "Baurecht", "Ontologie", "IFC", "BIM", "SHACL", "Kanton Zürich"],
+  "related_identifiers": [
+    { "relation": "isIdenticalTo", "identifier": "https://w3id.org/ivhb", "scheme": "url" },
+    { "relation": "isSupplementedBy", "identifier": "https://github.com/BIMAEC/IVHB-IFC-Checker", "scheme": "url", "resource_type": "software" }
+  ]
+}

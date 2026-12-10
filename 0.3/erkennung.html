@@ -1,0 +1,1702 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ivhb Modul erkennung</title>
+<style>
+body{font:15px/1.5 system-ui,sans-serif;margin:0 auto;padding:16px;max-width:1200px;color:#111;background:#fff}
+a{color:#111}.t{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:8px 0 24px}th,td{border:1px solid #999;padding:4px 8px;text-align:left;vertical-align:top}
+section{border-top:1px solid #999;padding-top:4px;overflow-wrap:anywhere}section:target{border-top:4px solid #111}pre{overflow-x:auto;background:#f2f2f2;padding:8px}
+</style>
+</head>
+<body>
+<h1>ivhb Modul erkennung</h1>
+<p><strong>Nicht amtlich.</strong> Erzeugt aus der Ontologie. Version 0.3, Stand 2026-12-10.</p>
+<p><a href="erkennung.ttl">Turtle</a> · <a href="erkennung.jsonld">JSON-LD</a> · <a href="../index.html">alle Module</a></p>
+<h2>Begriffe dieser Datei</h2>
+<section id="Abbildung">
+<h3>ivhba:Abbildung</h3>
+<p><code>https://w3id.org/ivhb/ableitung#Abbildung</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></td></tr>
+<tr><td>rdfs:label</td><td>Abbildung einer IFC-Angabe <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Eine Angabe des IFC-Modells in der Form einer Facette der Information Delivery Specification (IDS): Attribut, Merkmal, Teil von, Klassifikation oder Material, und wohin sie im Ist-Graphen kommt. <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="Erkennung">
+<h3>ivhba:Erkennung</h3>
+<p><code>https://w3id.org/ivhb/ableitung#Erkennung</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></td></tr>
+<tr><td>rdfs:label</td><td>Erkennungsregel <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Regel, nach der ein Begriff des Ist-Graphen aus dem IFC-Modell entsteht: IFC-Klasse, Bedingung und erkannter Begriff. <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="IdsSpezifikation">
+<h3>ivhba:IdsSpezifikation</h3>
+<p><code>https://w3id.org/ivhb/ableitung#IdsSpezifikation</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></td></tr>
+<tr><td>rdfs:label</td><td>IDS-Spezifikation <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Spezifikation der IDS 1.0: Kennung, Titel, Reihenfolge, Pflicht, Anleitung und Verweise auf eine Erkennungsregel und ihre Abbildungen. Klasse, Merkmal und Werte stehen an Regel und Abbildung. <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Absturzsicherung_imGeschoss">
+<h3>ivhba:abb_Absturzsicherung_imGeschoss</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Absturzsicherung_imGeschoss</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:nurFuer</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRailing">ifc43:IfcRailing</a></td></tr>
+<tr><td>ivhba:facette</td><td>partOf</td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuildingStorey">ifc43:IfcBuildingStorey</a></td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="https://w3id.org/bot#containsElement">bot:containsElement</a></td></tr>
+<tr><td>ivhba:zumGanzen</td><td>true</td></tr>
+<tr><td>ivhba:enthaltenIn</td><td><a href="ableitung.html#abb_Bauteil_imGeschoss">ivhba:abb_Bauteil_imGeschoss</a></td></tr>
+<tr><td>dct:source</td><td>IDS 1.0 <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Geländer im Geschoss, direkt oder als Teil eines Ganzen im Geschoss, etwa einer Treppe; darum ohne bestimmte Beziehung (in IDS 1.0 optional). <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Bauteil_Ifc43">
+<h3>ivhba:abb_Bauteil_Ifc43</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Bauteil_Ifc43</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>0</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#type">rdf:type</a></td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: ifc43Klasse()</td></tr>
+<tr><td>dct:source</td><td>bSDD IFC 4.3 <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Die IFC-4.3-Klasse mit Untertyp (etwa ifc43:IfcSlabROOF), wenn bSDD ihn kennt, sonst die Klasse; dazu alle Oberklassen. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Bauteil_Klasse">
+<h3>ivhba:abb_Bauteil_Klasse</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Bauteil_Klasse</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>1</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="merkmale.html#ifcKlasse">ifcp:ifcKlasse</a></td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: normKlasse()</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Bauteil_Klassifikationen">
+<h3>ivhba:abb_Bauteil_Klassifikationen</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Bauteil_Klassifikationen</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>5</td></tr>
+<tr><td>ivhba:facette</td><td>classification</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: klassifikationen()</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Bauteil_Merkmale">
+<h3>ivhba:abb_Bauteil_Merkmale</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Bauteil_Merkmale</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>4</td></tr>
+<tr><td>ivhba:facette</td><td>property</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: merkmale()</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Bauteil_Name">
+<h3>ivhba:abb_Bauteil_Name</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Bauteil_Name</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>2</td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>Name</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="http://www.w3.org/2000/01/rdf-schema#label">rdfs:label</a></td></tr>
+<tr><td>ivhba:literal</td><td>text</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Bauteil_Oeffnung">
+<h3>ivhba:abb_Bauteil_Oeffnung</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Bauteil_Oeffnung</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>8</td></tr>
+<tr><td>ivhba:facette</td><td>partOf</td></tr>
+<tr><td>ivhba:beziehung</td><td>IFCRELFILLSELEMENT</td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOpeningElement">ifc43:IfcOpeningElement</a></td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="https://w3id.org/bot#hostsElement">bot:hostsElement</a></td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="https://w3id.org/bot#hasSubElement">bot:hasSubElement</a></td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="ivhb.html#traegtOeffnung">ivhb:traegtOeffnung</a></td></tr>
+<tr><td>ivhba:zumGanzen</td><td>true</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: oeffnungWand()</td></tr>
+<tr><td>dct:source</td><td>BOT 0.3.2 <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>bot:hostsElement ist in BOT 0.3.2 als veraltet markiert; die Abbildung schreibt es mit bot:hasSubElement und ivhb:traegtOeffnung. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Das Ganze ist das Bauteil, in dem die gefüllte Öffnung liegt (IfcRelFillsElement, dann IfcRelVoidsElement). <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Bauteil_OverallHeight">
+<h3>ivhba:abb_Bauteil_OverallHeight</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Bauteil_OverallHeight</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>10</td></tr>
+<tr><td>ivhba:nurFuer</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow">ifc43:IfcWindow</a></td></tr>
+<tr><td>ivhba:nurFuer</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDoor">ifc43:IfcDoor</a></td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>OverallHeight</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="merkmale.html#OverallHeight">ifcp:OverallHeight</a></td></tr>
+<tr><td>ivhba:literal</td><td>zahl</td></tr>
+<tr><td>ivhba:faktor</td><td>laengeneinheit</td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Bauteil_OverallWidth">
+<h3>ivhba:abb_Bauteil_OverallWidth</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Bauteil_OverallWidth</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>9</td></tr>
+<tr><td>ivhba:nurFuer</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow">ifc43:IfcWindow</a></td></tr>
+<tr><td>ivhba:nurFuer</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDoor">ifc43:IfcDoor</a></td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>OverallWidth</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="merkmale.html#OverallWidth">ifcp:OverallWidth</a></td></tr>
+<tr><td>ivhba:literal</td><td>zahl</td></tr>
+<tr><td>ivhba:faktor</td><td>laengeneinheit</td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Bauteil_TeilVon">
+<h3>ivhba:abb_Bauteil_TeilVon</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Bauteil_TeilVon</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>7</td></tr>
+<tr><td>ivhba:facette</td><td>partOf</td></tr>
+<tr><td>ivhba:beziehung</td><td>IFCRELAGGREGATES</td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcElement">ifc43:IfcElement</a></td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="https://w3id.org/bot#hasSubElement">bot:hasSubElement</a></td></tr>
+<tr><td>ivhba:zumGanzen</td><td>true</td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Bauteil_direktImGeschoss">
+<h3>ivhba:abb_Bauteil_direktImGeschoss</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Bauteil_direktImGeschoss</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:facette</td><td>partOf</td></tr>
+<tr><td>ivhba:beziehung</td><td>IFCRELCONTAINEDINSPATIALSTRUCTURE</td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuildingStorey">ifc43:IfcBuildingStorey</a></td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="https://w3id.org/bot#containsElement">bot:containsElement</a></td></tr>
+<tr><td>ivhba:zumGanzen</td><td>true</td></tr>
+<tr><td>ivhba:enthaltenIn</td><td><a href="ableitung.html#abb_Bauteil_imGeschoss">ivhba:abb_Bauteil_imGeschoss</a></td></tr>
+<tr><td>rdfs:comment</td><td>Der direkte Fall von abb_Bauteil_imGeschoss (IfcRelContainedInSpatialStructure), ohne den Weg über das Ganze. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Bauteil_imGeschoss">
+<h3>ivhba:abb_Bauteil_imGeschoss</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Bauteil_imGeschoss</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>6</td></tr>
+<tr><td>ivhba:facette</td><td>partOf</td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuildingStorey">ifc43:IfcBuildingStorey</a></td></tr>
+<tr><td>ivhba:beziehung</td><td>IFCRELCONTAINEDINSPATIALSTRUCTURE</td></tr>
+<tr><td>ivhba:beziehung</td><td>IFCRELAGGREGATES</td></tr>
+<tr><td>ivhba:beziehung</td><td>IFCRELFILLSELEMENT</td></tr>
+<tr><td>ivhba:beziehung</td><td>IFCRELVOIDSELEMENT</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="https://w3id.org/bot#containsElement">bot:containsElement</a></td></tr>
+<tr><td>ivhba:zumGanzen</td><td>true</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: container()</td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Direkt enthalten (IfcRelContainedInSpatialStructure), sonst über das Ganze (Aggregat, gefüllte Öffnung, geschnittenes Bauteil). <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Crs_Name">
+<h3>ivhba:abb_Crs_Name</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Crs_Name</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>Name</td></tr>
+<tr><td>ivhba:wert</td><td>EPSG:2056</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>Viewer lib/geo/reproject.ts (fakten.ts liest es nicht)</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Crs_VerticalDatum">
+<h3>ivhba:abb_Crs_VerticalDatum</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Crs_VerticalDatum</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>VerticalDatum</td></tr>
+<tr><td>ivhba:muster</td><td>(EPSG:)?5728|LN ?02</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: hoehenbezug (Fakten.hoehenbezug, src/pruefen/hoehenbezug.ts)</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Gebaeude_Klasse">
+<h3>ivhba:abb_Gebaeude_Klasse</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Gebaeude_Klasse</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>1</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="merkmale.html#ifcKlasse">ifcp:ifcKlasse</a></td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: normKlasse()</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Gebaeude_Klassifikationen">
+<h3>ivhba:abb_Gebaeude_Klassifikationen</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Gebaeude_Klassifikationen</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>5</td></tr>
+<tr><td>ivhba:facette</td><td>classification</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: klassifikationen()</td></tr>
+<tr><td>rdfs:comment</td><td>Je Klassifikation ifcp:Klassifikation.&lt;System&gt; = Identification, sonst Name. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Gebaeude_Merkmale">
+<h3>ivhba:abb_Gebaeude_Merkmale</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Gebaeude_Merkmale</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>4</td></tr>
+<tr><td>ivhba:facette</td><td>property</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: merkmale()</td></tr>
+<tr><td>rdfs:comment</td><td>Alle Property Sets und Quantity Sets, eigene und vom Typ geerbte; Standard-Merkmale (Pset_*) unter ihrem bSDD-Namen, die übrigen unter ifcp:&lt;Pset&gt;.&lt;Name&gt;. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Gebaeude_Name">
+<h3>ivhba:abb_Gebaeude_Name</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Gebaeude_Name</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>2</td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>Name</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="http://www.w3.org/2000/01/rdf-schema#label">rdfs:label</a></td></tr>
+<tr><td>ivhba:literal</td><td>text</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Gebaeude_PredefinedType">
+<h3>ivhba:abb_Gebaeude_PredefinedType</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Gebaeude_PredefinedType</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>3</td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>PredefinedType</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="merkmale.html#PredefinedType">ifcp:PredefinedType</a></td></tr>
+<tr><td>ivhba:literal</td><td>aufzaehlung</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Gebaeude_imGrundstueck">
+<h3>ivhba:abb_Gebaeude_imGrundstueck</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Gebaeude_imGrundstueck</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>6</td></tr>
+<tr><td>ivhba:facette</td><td>partOf</td></tr>
+<tr><td>ivhba:beziehung</td><td>IFCRELAGGREGATES</td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSite">ifc43:IfcSite</a></td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="https://w3id.org/bot#hasBuilding">bot:hasBuilding</a></td></tr>
+<tr><td>ivhba:zumGanzen</td><td>true</td></tr>
+<tr><td>dct:source</td><td>BOT 0.3.2 bot:hasBuilding</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Geschoss_Elevation">
+<h3>ivhba:abb_Geschoss_Elevation</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Geschoss_Elevation</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>6</td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>Elevation</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="merkmale.html#ifcElevation">ifcp:ifcElevation</a></td></tr>
+<tr><td>ivhba:literal</td><td>zahl</td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Elevation wie im Modell, ohne Umrechnung der Längeneinheit. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Geschoss_Hoehe">
+<h3>ivhba:abb_Geschoss_Hoehe</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Geschoss_Hoehe</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>7</td></tr>
+<tr><td>ivhba:gruppe</td><td>B</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="ableitung.html#hoeheWelt">ivhba:hoeheWelt</a></td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: welthoehe()</td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Höhe des Geschosses in Landeshöhe, aus seiner Platzierung und der Kartenumrechnung (ivhba:erk_Kartenumrechnung). <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Geschoss_Klasse">
+<h3>ivhba:abb_Geschoss_Klasse</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Geschoss_Klasse</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>1</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="merkmale.html#ifcKlasse">ifcp:ifcKlasse</a></td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: normKlasse()</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Geschoss_Klassifikationen">
+<h3>ivhba:abb_Geschoss_Klassifikationen</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Geschoss_Klassifikationen</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>5</td></tr>
+<tr><td>ivhba:facette</td><td>classification</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: klassifikationen()</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Geschoss_Merkmale">
+<h3>ivhba:abb_Geschoss_Merkmale</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Geschoss_Merkmale</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>4</td></tr>
+<tr><td>ivhba:facette</td><td>property</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: merkmale()</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Geschoss_Name">
+<h3>ivhba:abb_Geschoss_Name</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Geschoss_Name</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>2</td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>Name</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="http://www.w3.org/2000/01/rdf-schema#label">rdfs:label</a></td></tr>
+<tr><td>ivhba:literal</td><td>text</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Geschoss_PredefinedType">
+<h3>ivhba:abb_Geschoss_PredefinedType</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Geschoss_PredefinedType</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>3</td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>PredefinedType</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="merkmale.html#PredefinedType">ifcp:PredefinedType</a></td></tr>
+<tr><td>ivhba:literal</td><td>aufzaehlung</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Geschoss_imGebaeude">
+<h3>ivhba:abb_Geschoss_imGebaeude</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Geschoss_imGebaeude</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>0</td></tr>
+<tr><td>ivhba:facette</td><td>partOf</td></tr>
+<tr><td>ivhba:beziehung</td><td>IFCRELAGGREGATES</td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuilding">ifc43:IfcBuilding</a></td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="https://w3id.org/bot#hasStorey">bot:hasStorey</a></td></tr>
+<tr><td>ivhba:zumGanzen</td><td>true</td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Karte_Eastings">
+<h3>ivhba:abb_Karte_Eastings</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Karte_Eastings</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>Eastings</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: karte</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Karte_Northings">
+<h3>ivhba:abb_Karte_Northings</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Karte_Northings</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>Northings</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: karte</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Karte_OrthogonalHeight">
+<h3>ivhba:abb_Karte_OrthogonalHeight</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Karte_OrthogonalHeight</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>OrthogonalHeight</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: karte</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Karte_Scale">
+<h3>ivhba:abb_Karte_Scale</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Karte_Scale</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>Scale</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: karte</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Karte_XAxisAbscissa">
+<h3>ivhba:abb_Karte_XAxisAbscissa</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Karte_XAxisAbscissa</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>XAxisAbscissa</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: karte</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Karte_XAxisOrdinate">
+<h3>ivhba:abb_Karte_XAxisOrdinate</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Karte_XAxisOrdinate</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>XAxisOrdinate</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: karte</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Platte_LoadBearing">
+<h3>ivhba:abb_Platte_LoadBearing</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Platte_LoadBearing</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:nurFuer</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab">ifc43:IfcSlab</a></td></tr>
+<tr><td>ivhba:nurFuer</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBeam">ifc43:IfcBeam</a></td></tr>
+<tr><td>ivhba:facette</td><td>property</td></tr>
+<tr><td>ivhba:merkmal</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LoadBearing">bsddp:LoadBearing</a></td></tr>
+<tr><td>ivhba:propertySet</td><td>Pset_SlabCommon</td></tr>
+<tr><td>ivhba:propertySet</td><td>Pset_BeamCommon</td></tr>
+<tr><td>ivhba:datentyp</td><td>IFCBOOLEAN</td></tr>
+<tr><td>ivhba:enthaltenIn</td><td><a href="ableitung.html#abb_Bauteil_Merkmale">ivhba:abb_Bauteil_Merkmale</a></td></tr>
+<tr><td>skos:editorialNote</td><td>Grenze: nur an IfcSlab und IfcBeam gelesen. Sparren als IfcMember ohne Angabe fallen aus der Dachkonstruktion, sobald eine Platte tragend ist. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Raum_FinishCeilingHeight">
+<h3>ivhba:abb_Raum_FinishCeilingHeight</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Raum_FinishCeilingHeight</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:facette</td><td>property</td></tr>
+<tr><td>ivhba:merkmal</td><td><a href="merkmale.html#Qto_SpaceBaseQuantities.FinishCeilingHeight">ifcp:Qto_SpaceBaseQuantities.FinishCeilingHeight</a></td></tr>
+<tr><td>ivhba:datentyp</td><td>IFCLENGTHMEASURE</td></tr>
+<tr><td>ivhba:enthaltenIn</td><td><a href="ableitung.html#abb_Raum_Merkmale">ivhba:abb_Raum_Merkmale</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Raum_Klasse">
+<h3>ivhba:abb_Raum_Klasse</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Raum_Klasse</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>1</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="merkmale.html#ifcKlasse">ifcp:ifcKlasse</a></td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: normKlasse()</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Raum_Klassifikationen">
+<h3>ivhba:abb_Raum_Klassifikationen</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Raum_Klassifikationen</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>5</td></tr>
+<tr><td>ivhba:facette</td><td>classification</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: klassifikationen()</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Raum_LongName">
+<h3>ivhba:abb_Raum_LongName</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Raum_LongName</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>6</td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>LongName</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="merkmale.html#ifcLongName">ifcp:ifcLongName</a></td></tr>
+<tr><td>ivhba:literal</td><td>text</td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Raum_Merkmale">
+<h3>ivhba:abb_Raum_Merkmale</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Raum_Merkmale</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>4</td></tr>
+<tr><td>ivhba:facette</td><td>property</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: merkmale()</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Raum_Name">
+<h3>ivhba:abb_Raum_Name</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Raum_Name</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>2</td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>Name</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="http://www.w3.org/2000/01/rdf-schema#label">rdfs:label</a></td></tr>
+<tr><td>ivhba:literal</td><td>text</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Raum_Nutzungsangabe">
+<h3>ivhba:abb_Raum_Nutzungsangabe</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Raum_Nutzungsangabe</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:facette</td><td>property</td></tr>
+<tr><td>ivhba:merkmal</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OccupancyType">bsddp:OccupancyType</a></td></tr>
+<tr><td>ivhba:propertySet</td><td>Pset_SpaceOccupancyRequirements</td></tr>
+<tr><td>ivhba:datentyp</td><td>IFCLABEL</td></tr>
+<tr><td>ivhba:werteAus</td><td><a href="ableitung.html#MP_Nutzung_Wohnen">ivhba:MP_Nutzung_Wohnen</a></td></tr>
+<tr><td>ivhba:werteAus</td><td><a href="ableitung.html#MP_Nutzung_Gewerbe">ivhba:MP_Nutzung_Gewerbe</a></td></tr>
+<tr><td>ivhba:bedingung</td><td>[ ivhba:abbildung <a href="ableitung.html#abb_Raum_SIA416">ivhba:abb_Raum_SIA416</a> ; ivhba:wert HNF ]</td></tr>
+<tr><td>ivhba:enthaltenIn</td><td><a href="ableitung.html#abb_Raum_Merkmale">ivhba:abb_Raum_Merkmale</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Raum_PredefinedType">
+<h3>ivhba:abb_Raum_PredefinedType</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Raum_PredefinedType</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>3</td></tr>
+<tr><td>ivhba:facette</td><td>attribute</td></tr>
+<tr><td>ivhba:name</td><td>PredefinedType</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="merkmale.html#PredefinedType">ifcp:PredefinedType</a></td></tr>
+<tr><td>ivhba:literal</td><td>aufzaehlung</td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Raum_SIA416">
+<h3>ivhba:abb_Raum_SIA416</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Raum_SIA416</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:facette</td><td>classification</td></tr>
+<tr><td>ivhba:system</td><td>SIA 416</td></tr>
+<tr><td>ivhba:wert</td><td>HNF</td></tr>
+<tr><td>ivhba:wert</td><td>NNF</td></tr>
+<tr><td>ivhba:wert</td><td>VF</td></tr>
+<tr><td>ivhba:wert</td><td>FF</td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="merkmale.html#Klassifikation.SIA%20416">ifcp:Klassifikation.SIA%20416</a></td></tr>
+<tr><td>ivhba:enthaltenIn</td><td><a href="ableitung.html#abb_Raum_Klassifikationen">ivhba:abb_Raum_Klassifikationen</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Raum_imGeschoss">
+<h3>ivhba:abb_Raum_imGeschoss</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Raum_imGeschoss</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:reihe</td><td>7</td></tr>
+<tr><td>ivhba:facette</td><td>partOf</td></tr>
+<tr><td>ivhba:beziehung</td><td>IFCRELAGGREGATES</td></tr>
+<tr><td>ivhba:beziehung</td><td>IFCRELCONTAINEDINSPATIALSTRUCTURE</td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuildingStorey">ifc43:IfcBuildingStorey</a></td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="https://w3id.org/bot#hasSpace">bot:hasSpace</a></td></tr>
+<tr><td>ivhba:zumGanzen</td><td>true</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: aggregatOderContainer()</td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Raum_imGeschossAggregat">
+<h3>ivhba:abb_Raum_imGeschossAggregat</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Raum_imGeschossAggregat</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:facette</td><td>partOf</td></tr>
+<tr><td>ivhba:beziehung</td><td>IFCRELAGGREGATES</td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuildingStorey">ifc43:IfcBuildingStorey</a></td></tr>
+<tr><td>ivhba:praedikat</td><td><a href="https://w3id.org/bot#hasSpace">bot:hasSpace</a></td></tr>
+<tr><td>ivhba:zumGanzen</td><td>true</td></tr>
+<tr><td>ivhba:enthaltenIn</td><td><a href="ableitung.html#abb_Raum_imGeschoss">ivhba:abb_Raum_imGeschoss</a></td></tr>
+<tr><td>rdfs:comment</td><td>Der Fall von abb_Raum_imGeschoss, den die IDS verlangt: der Raum ist Teil des Geschosses (IfcRelAggregates). <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Vorhangfassade_IsExternal">
+<h3>ivhba:abb_Vorhangfassade_IsExternal</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Vorhangfassade_IsExternal</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:nurFuer</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCurtainWall">ifc43:IfcCurtainWall</a></td></tr>
+<tr><td>ivhba:facette</td><td>property</td></tr>
+<tr><td>ivhba:merkmal</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/IsExternal">bsddp:IsExternal</a></td></tr>
+<tr><td>ivhba:propertySet</td><td>Pset_CurtainWallCommon</td></tr>
+<tr><td>ivhba:datentyp</td><td>IFCBOOLEAN</td></tr>
+<tr><td>ivhba:enthaltenIn</td><td><a href="ableitung.html#abb_Bauteil_Merkmale">ivhba:abb_Bauteil_Merkmale</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="abb_Wand_IsExternal">
+<h3>ivhba:abb_Wand_IsExternal</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abb_Wand_IsExternal</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Abbildung">ivhba:Abbildung</a></td></tr>
+<tr><td>ivhba:nurFuer</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall">ifc43:IfcWall</a></td></tr>
+<tr><td>ivhba:facette</td><td>property</td></tr>
+<tr><td>ivhba:merkmal</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/IsExternal">bsddp:IsExternal</a></td></tr>
+<tr><td>ivhba:propertySet</td><td>Pset_WallCommon</td></tr>
+<tr><td>ivhba:datentyp</td><td>IFCBOOLEAN</td></tr>
+<tr><td>ivhba:enthaltenIn</td><td><a href="ableitung.html#abb_Bauteil_Merkmale">ivhba:abb_Bauteil_Merkmale</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="abbildung">
+<h3>ivhba:abbildung</h3>
+<p><code>https://w3id.org/ivhb/ableitung#abbildung</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>Abbildung <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Von der Regel zu ihren Abbildungen; von einer Bedingung oder IDS-Anforderung zur Abbildung, auf die sie sich bezieht. <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="anforderung">
+<h3>ivhba:anforderung</h3>
+<p><code>https://w3id.org/ivhb/ableitung#anforderung</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>Anforderung <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>IDS 1.0</td></tr>
+<tr><td>rdfs:comment</td><td>Anforderung einer IDS-Spezifikation: Verweis auf eine Abbildung und Pflicht. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="anleitung">
+<h3>ivhba:anleitung</h3>
+<p><code>https://w3id.org/ivhb/ableitung#anleitung</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>Anleitung <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>IDS 1.0 (instructions)</td></tr>
+<tr><td>rdfs:comment</td><td>Anleitung für den Planer. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="ausgewertetDurch">
+<h3>ivhba:ausgewertetDurch</h3>
+<p><code>https://w3id.org/ivhb/ableitung#ausgewertetDurch</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>ausgewertet durch <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Auswahl, Ableitung, Mass oder Regel der Ontologie, die die Erkennung auswertet. <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="bedingung">
+<h3>ivhba:bedingung</h3>
+<p><code>https://w3id.org/ivhb/ableitung#bedingung</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>Bedingung <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Was ein Objekt erfüllen muss: Abbildungen mit Wert (ohne Wert muss die Angabe vorhanden sein) oder ausgeschlossene Klassen (ivhba:wert false). An einer Klassifikations-Abbildung gilt diese nur für Objekte mit dem Wert. <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="berechnetDurch">
+<h3>ivhba:berechnetDurch</h3>
+<p><code>https://w3id.org/ivhb/ableitung#berechnetDurch</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>berechnet durch <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Verweis auf die Umsetzung einer Abbildung, die nicht als Abfrage in der Ontologie steht, etwa Geometrie, Platzierung oder alle Property Sets. <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="beziehung">
+<h3>ivhba:beziehung</h3>
+<p><code>https://w3id.org/ivhb/ableitung#beziehung</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>IFC-Beziehung <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>IDS 1.0</td></tr>
+<tr><td>rdfs:comment</td><td>Beziehung zum Ganzen (Facette partOf), etwa IFCRELAGGREGATES. Mehrere Werte sind Alternativen, auch hintereinander (Fenster, Öffnung, Wand, Geschoss); die IDS lässt die Beziehung dann weg. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="datentyp">
+<h3>ivhba:datentyp</h3>
+<p><code>https://w3id.org/ivhb/ableitung#datentyp</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>IFC-Datentyp <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>IDS 1.0</td></tr>
+<tr><td>rdfs:comment</td><td>Datentyp für die IDS (dataType), z. B. IFCBOOLEAN. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="enthaltenIn">
+<h3>ivhba:enthaltenIn</h3>
+<p><code>https://w3id.org/ivhb/ableitung#enthaltenIn</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>enthalten in <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Die Angabe schreibt die genannte allgemeine Abbildung (z. B. alle Psets); diese Abbildung benennt sie für Bedingung und IDS. <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="entitaet">
+<h3>ivhba:entitaet</h3>
+<p><code>https://w3id.org/ivhb/ableitung#entitaet</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>IFC-Entität ohne bSDD-Klasse <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>IFC 4.3 <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>bSDD führt IfcMapConversion und IfcProjectedCRS nicht als Klasse. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Name der IFC-Entität in Grossbuchstaben, wenn bSDD keine Klasse hat. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Abschluss">
+<h3>ivhba:erk_Abschluss</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Abschluss</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Abschluss eines Gebäudeteils (BMZ) <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>rdfs:comment</td><td>Wände, Vorhangfassaden, Türen und Fenster, die einen Gebäudeteil umgrenzen (offene Gebäudeteile der Baumassenziffer). <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>§ 258 Abs. 3 PBG <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Die Auswahl der Bauteile ist eine eigene Festlegung. <small>@de</small></td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="ableitung.html#Abschluesse">ivhba:Abschluesse</a></td></tr>
+<tr><td>ivhba:schreibtTyp</td><td><a href="ableitung.html#Abschlusselement">ivhba:Abschlusselement</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall">ifc43:IfcWall</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCurtainWall">ifc43:IfcCurtainWall</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDoor">ifc43:IfcDoor</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow">ifc43:IfcWindow</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ableitung.html#Abschluesse">ivhba:Abschluesse</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Absturzsicherung">
+<h3>ivhba:erk_Absturzsicherung</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Absturzsicherung</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Absturzsicherung (Brüstung, Geländer) <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>rdfs:comment</td><td>Geländer (IfcRailing) und Brüstung (IfcWallPARAPET) im Geschoss, auch als Teil einer Treppe. <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>§ 278 Abs. 2 PBG; IVHB Anhang 1, Ziffer 2.4 (Begriff im Text)</td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="ivhb.html#Absturzsicherung">ivhb:Absturzsicherung</a></td></tr>
+<tr><td>ivhba:schreibtTyp</td><td><a href="ivhb.html#Absturzsicherung">ivhb:Absturzsicherung</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRailing">ifc43:IfcRailing</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWallPARAPET">ifc43:IfcWallPARAPET</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Absturzsicherung_imGeschoss">ivhba:abb_Absturzsicherung_imGeschoss</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ableitung.html#Absturzsicherungen">ivhba:Absturzsicherungen</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Aussenwand">
+<h3>ivhba:erk_Aussenwand</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Aussenwand</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Aussenwand <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>rdfs:comment</td><td>Wand oder Vorhangfassade mit IsExternal = wahr; sie bildet die Fassadenflucht und zählt als Aussenwand für die Ausnützungsziffer. Ohne IsExternal keine Aussenwand. <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>PBG ZH § 255 Abs. 2</td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="ivhb.html#Aussenwand">ivhb:Aussenwand</a></td></tr>
+<tr><td>ivhba:schreibtTyp</td><td><a href="ivhb.html#Aussenwand">ivhb:Aussenwand</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall">ifc43:IfcWall</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCurtainWall">ifc43:IfcCurtainWall</a></td></tr>
+<tr><td>ivhba:bedingung</td><td>[ ivhba:abbildung <a href="ableitung.html#abb_Wand_IsExternal">ivhba:abb_Wand_IsExternal</a> ; ivhba:abbildung <a href="ableitung.html#abb_Vorhangfassade_IsExternal">ivhba:abb_Vorhangfassade_IsExternal</a> ; ivhba:wert true ]</td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ableitung.html#Aussenwaende">ivhba:Aussenwaende</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ivhb.html#istAussenwand">ivhb:istAussenwand</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Bauteil">
+<h3>ivhba:erk_Bauteil</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Bauteil</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Bauteil <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>ivhba:reihe</td><td>5</td></tr>
+<tr><td>rdfs:comment</td><td>Jedes IfcElement wird bot:Element mit seiner ifc43-Klasse (samt Oberklassen), liegt im Geschoss (Container), ist Teil eines Ganzen oder füllt eine Öffnung in einem Bauteil. <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>BOT 0.3.2 bot:Element; bSDD IFC 4.3</td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="https://w3id.org/bot#Element">bot:Element</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcElement">ifc43:IfcElement</a></td></tr>
+<tr><td>ivhba:ziel</td><td><a href="https://w3id.org/bot#Element">bot:Element</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Bauteil_Ifc43">ivhba:abb_Bauteil_Ifc43</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Bauteil_Klasse">ivhba:abb_Bauteil_Klasse</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Bauteil_Name">ivhba:abb_Bauteil_Name</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Bauteil_Merkmale">ivhba:abb_Bauteil_Merkmale</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Bauteil_Klassifikationen">ivhba:abb_Bauteil_Klassifikationen</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Bauteil_imGeschoss">ivhba:abb_Bauteil_imGeschoss</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Bauteil_direktImGeschoss">ivhba:abb_Bauteil_direktImGeschoss</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Bauteil_TeilVon">ivhba:abb_Bauteil_TeilVon</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Bauteil_Oeffnung">ivhba:abb_Bauteil_Oeffnung</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Bauteil_OverallWidth">ivhba:abb_Bauteil_OverallWidth</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Bauteil_OverallHeight">ivhba:abb_Bauteil_OverallHeight</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Wand_IsExternal">ivhba:abb_Wand_IsExternal</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Vorhangfassade_IsExternal">ivhba:abb_Vorhangfassade_IsExternal</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Platte_LoadBearing">ivhba:abb_Platte_LoadBearing</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Dachelement">
+<h3>ivhba:erk_Dachelement</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Dachelement</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Dachelement <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>rdfs:comment</td><td>IfcRoof oder Dachplatte: Kandidat der Dachkonstruktion und Prüfung «Dach vorhanden». <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="ableitung.html#Dachelement">ivhba:Dachelement</a></td></tr>
+<tr><td>ivhba:schreibtTyp</td><td><a href="ableitung.html#Dachelement">ivhba:Dachelement</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRoof">ifc43:IfcRoof</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlabROOF">ifc43:IfcSlabROOF</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ivhb.html#Dachkonstruktion">ivhb:Dachkonstruktion</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ableitung.html#DQ_DachVorhanden">ivhba:DQ_DachVorhanden</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Dachkonstruktion">
+<h3>ivhba:erk_Dachkonstruktion</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Dachkonstruktion</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Dachkonstruktion <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>dct:source</td><td>IVHB Anhang 1, Ziffern 5.1–5.3 (Begriff im Text)</td></tr>
+<tr><td>rdfs:comment</td><td>Dachelemente samt ihren Bauteilen der Dachkonstruktion (Platten, Stäbe, Träger, ohne Beläge; ivhba:teilKlasse). Es zählen die tragenden (LoadBearing = wahr); trägt keines die Angabe, zählen alle. Wände, Fenster und Türen im Dach zählen nicht (Lukarne = Dachaufbau, § 292 PBG). <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Lukarne als Dachaufbau: Erläuterungen BPUK 2010 S. 11. <small>@de</small></td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="ivhb.html#Dachkonstruktion">ivhb:Dachkonstruktion</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRoof">ifc43:IfcRoof</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlabROOF">ifc43:IfcSlabROOF</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Platte_LoadBearing">ivhba:abb_Platte_LoadBearing</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ivhb.html#Dachkonstruktion">ivhb:Dachkonstruktion</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ableitung.html#giebelseiteRezept">ivhba:giebelseiteRezept</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Dachplatte">
+<h3>ivhba:erk_Dachplatte</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Dachplatte</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Dachplatte <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>rdfs:comment</td><td>IfcSlab mit PredefinedType ROOF; allein oder im IfcRoof. <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="ableitung.html#Dachplatte">ivhba:Dachplatte</a></td></tr>
+<tr><td>ivhba:schreibtTyp</td><td><a href="ableitung.html#Dachplatte">ivhba:Dachplatte</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlabROOF">ifc43:IfcSlabROOF</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ableitung.html#vorsprungRezept">ivhba:vorsprungRezept</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_EnergiesparenderGebaeudeteil">
+<h3>ivhba:erk_EnergiesparenderGebaeudeteil</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_EnergiesparenderGebaeudeteil</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Energiesparender Gebäudeteil <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>dct:source</td><td>§ 10 lit. c, § 11, § 13 Abs. 2 ABV</td></tr>
+<tr><td>rdfs:comment</td><td>Raum, dessen Name einen energiesparenden Gebäudeteil nennt (ivhb:namenshinweis). <small>@de</small></td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="ivhb.html#EnergiesparenderGebaeudeteil">ivhb:EnergiesparenderGebaeudeteil</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSpace">ifc43:IfcSpace</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Raum_Name">ivhba:abb_Raum_Name</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Raum_LongName">ivhba:abb_Raum_LongName</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ivhb.html#Einstufen_EnergiesparenderTeil">ivhb:Einstufen_EnergiesparenderTeil</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Fenster">
+<h3>ivhba:erk_Fenster</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Fenster</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Fenster (Hauptwohnseite) <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>rdfs:comment</td><td>Fenster mit Öffnung in der Wand und Grösse; bestimmt die Hauptwohnseite nach Fenstern. <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>BZO der Gemeinden (Hauptwohnseite) <small>@de</small></td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="ableitung.html#fensterBegrenztRaum">ivhba:fensterBegrenztRaum</a></td></tr>
+<tr><td>ivhba:schreibtTyp</td><td><a href="ableitung.html#Fenster">ivhba:Fenster</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow">ifc43:IfcWindow</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Bauteil_Oeffnung">ivhba:abb_Bauteil_Oeffnung</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Bauteil_OverallWidth">ivhba:abb_Bauteil_OverallWidth</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Bauteil_OverallHeight">ivhba:abb_Bauteil_OverallHeight</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ableitung.html#fensterBegrenztRaum">ivhba:fensterBegrenztRaum</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_FertigeDecke">
+<h3>ivhba:erk_FertigeDecke</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_FertigeDecke</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Fertige Decke (Elemente) <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>rdfs:comment</td><td>Platten, Dächer, Träger, Stäbe, Beläge und Platten des Geschosses samt Teilen; die Unterkante misst die lichte Höhe von oben. <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>IVHB Anhang 1, Ziffer 5.4 (Begriff im Text)</td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="ivhb.html#FertigeDecke">ivhb:FertigeDecke</a></td></tr>
+<tr><td>ivhba:schreibtTyp</td><td><a href="ableitung.html#Deckenelement">ivhba:Deckenelement</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab">ifc43:IfcSlab</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRoof">ifc43:IfcRoof</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBeam">ifc43:IfcBeam</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMember">ifc43:IfcMember</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCovering">ifc43:IfcCovering</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPlate">ifc43:IfcPlate</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ivhb.html#FertigeDecke">ivhb:FertigeDecke</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_FertigerBoden">
+<h3>ivhba:erk_FertigerBoden</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_FertigerBoden</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Fertiger Boden (Elemente) <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>rdfs:comment</td><td>Platten und Bodenbeläge des Geschosses samt Teilen; die Oberkante misst die lichte Höhe von unten. <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>IVHB Anhang 1, Ziffer 5.4 (Begriff im Text)</td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="ivhb.html#FertigerBoden">ivhb:FertigerBoden</a></td></tr>
+<tr><td>ivhba:schreibtTyp</td><td><a href="ableitung.html#Bodenelement">ivhba:Bodenelement</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab">ifc43:IfcSlab</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCovering">ifc43:IfcCovering</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ivhb.html#FertigerBoden">ivhb:FertigerBoden</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Gebaeude">
+<h3>ivhba:erk_Gebaeude</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Gebaeude</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Gebäude <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>ivhba:reihe</td><td>1</td></tr>
+<tr><td>rdfs:comment</td><td>Jedes IfcBuilding wird ein bot:Building mit Name, Klasse, Merkmalen und Klassifikationen; liegt es in einem IfcSite, gehört es zu diesem Bauplatz. <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>BOT 0.3.2 bot:Building</td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="https://w3id.org/bot#Building">bot:Building</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuilding">ifc43:IfcBuilding</a></td></tr>
+<tr><td>ivhba:ziel</td><td><a href="https://w3id.org/bot#Building">bot:Building</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Gebaeude_Klasse">ivhba:abb_Gebaeude_Klasse</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Gebaeude_Name">ivhba:abb_Gebaeude_Name</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Gebaeude_PredefinedType">ivhba:abb_Gebaeude_PredefinedType</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Gebaeude_Merkmale">ivhba:abb_Gebaeude_Merkmale</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Gebaeude_Klassifikationen">ivhba:abb_Gebaeude_Klassifikationen</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Gebaeude_imGrundstueck">ivhba:abb_Gebaeude_imGrundstueck</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Geschoss">
+<h3>ivhba:erk_Geschoss</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Geschoss</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Geschoss <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>ivhba:reihe</td><td>3</td></tr>
+<tr><td>rdfs:comment</td><td>Jedes IfcBuildingStorey wird ein bot:Storey im Gebäude, mit der Elevation wie im Modell und der Höhe in Landeshöhe (ivhba:hoeheWelt). <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>BOT 0.3.2 bot:Storey</td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="https://w3id.org/bot#Storey">bot:Storey</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuildingStorey">ifc43:IfcBuildingStorey</a></td></tr>
+<tr><td>ivhba:ziel</td><td><a href="https://w3id.org/bot#Storey">bot:Storey</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Geschoss_imGebaeude">ivhba:abb_Geschoss_imGebaeude</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Geschoss_Klasse">ivhba:abb_Geschoss_Klasse</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Geschoss_Name">ivhba:abb_Geschoss_Name</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Geschoss_PredefinedType">ivhba:abb_Geschoss_PredefinedType</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Geschoss_Merkmale">ivhba:abb_Geschoss_Merkmale</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Geschoss_Klassifikationen">ivhba:abb_Geschoss_Klassifikationen</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Geschoss_Elevation">ivhba:abb_Geschoss_Elevation</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Geschoss_Hoehe">ivhba:abb_Geschoss_Hoehe</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Geschossboden">
+<h3>ivhba:erk_Geschossboden</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Geschossboden</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Geschossboden (Platte ausser Dach und Podest) <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>dct:source</td><td>IVHB Anhang 1, Ziffer 5.3 (Dachgeschossboden) <small>@de</small></td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="ableitung.html#Geschossboeden">ivhba:Geschossboeden</a></td></tr>
+<tr><td>ivhba:schreibtTyp</td><td><a href="ableitung.html#Geschossboden">ivhba:Geschossboden</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab">ifc43:IfcSlab</a></td></tr>
+<tr><td>rdfs:comment</td><td>Ohne ifc43:IfcSlabROOF und ifc43:IfcSlabLANDING. <small>@de</small></td></tr>
+<tr><td>ivhba:bedingung</td><td>[ ivhba:klasse <a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlabROOF">ifc43:IfcSlabROOF</a> ; ivhba:klasse <a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlabLANDING">ifc43:IfcSlabLANDING</a> ; ivhba:wert false ]</td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ableitung.html#Geschossboeden">ivhba:Geschossboeden</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Grundstueck">
+<h3>ivhba:erk_Grundstueck</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Grundstueck</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Bauplatz (IfcSite) <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>ivhba:reihe</td><td>2</td></tr>
+<tr><td>dct:source</td><td>BOT 0.3.2 bot:Site</td></tr>
+<tr><td>rdfs:comment</td><td>Nur der Knoten; das Grundstück im Rechtssinn (ivhb:Grundstueck) kommt aus der amtlichen Vermessung (Gruppe C). <small>@de</small></td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="https://w3id.org/bot#Site">bot:Site</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSite">ifc43:IfcSite</a></td></tr>
+<tr><td>ivhba:ziel</td><td><a href="https://w3id.org/bot#Site">bot:Site</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Innenwand">
+<h3>ivhba:erk_Innenwand</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Innenwand</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Innenwand (innere Trennwand) <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>rdfs:comment</td><td>Wand oder Vorhangfassade mit IsExternal = falsch; sie zählt in der Ausnützungsziffer mit (§ 255 Abs. 2 PBG «samt inneren Trennwänden»). <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>PBG ZH § 255 Abs. 2</td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="ivhb.html#Innenwand">ivhb:Innenwand</a></td></tr>
+<tr><td>ivhba:schreibtTyp</td><td><a href="ivhb.html#Innenwand">ivhb:Innenwand</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall">ifc43:IfcWall</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCurtainWall">ifc43:IfcCurtainWall</a></td></tr>
+<tr><td>ivhba:bedingung</td><td>[ ivhba:abbildung <a href="ableitung.html#abb_Wand_IsExternal">ivhba:abb_Wand_IsExternal</a> ; ivhba:abbildung <a href="ableitung.html#abb_Vorhangfassade_IsExternal">ivhba:abb_Vorhangfassade_IsExternal</a> ; ivhba:wert false ]</td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ivhb.html#azGeschossflaeche">ivhb:azGeschossflaeche</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Kartenumrechnung">
+<h3>ivhba:erk_Kartenumrechnung</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Kartenumrechnung</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Georeferenz (Kartenumrechnung) <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>rdfs:comment</td><td>Die erste IfcMapConversion, die nicht die Identität ist; sie rechnet Lage und Höhen des Modells in Landeskoordinaten um. <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Voraussetzung für den Vergleich mit Daten in Landeskoordinaten, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>ivhba:entitaet</td><td>IFCMAPCONVERSION</td></tr>
+<tr><td>ivhba:berechnetDurch</td><td>fakten.ts: karte (Fakten.kartenumrechnung)</td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Karte_Eastings">ivhba:abb_Karte_Eastings</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Karte_Northings">ivhba:abb_Karte_Northings</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Karte_OrthogonalHeight">ivhba:abb_Karte_OrthogonalHeight</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Karte_XAxisAbscissa">ivhba:abb_Karte_XAxisAbscissa</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Karte_XAxisOrdinate">ivhba:abb_Karte_XAxisOrdinate</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Karte_Scale">ivhba:abb_Karte_Scale</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Koordinatensystem">
+<h3>ivhba:erk_Koordinatensystem</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Koordinatensystem</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Koordinatensystem (LV95, Höhenbezug) <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>rdfs:comment</td><td>IfcProjectedCRS mit Name (LV95) und Höhenbezug (VerticalDatum, LN02). <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Voraussetzung für den Vergleich mit Daten in Landeskoordinaten, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>ivhba:entitaet</td><td>IFCPROJECTEDCRS</td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Crs_Name">ivhba:abb_Crs_Name</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Crs_VerticalDatum">ivhba:abb_Crs_VerticalDatum</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Messbauteil">
+<h3>ivhba:erk_Messbauteil</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Messbauteil</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Bauteil der Messungen <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Die Bauteilklassen, aus denen die Elementgruppen der Messungen wählen (Wände, Dächer, Böden, Decken, Abschlüsse, Bauvolumen). Geländer zählen nicht dazu; sie sind oft Teil einer Treppe. <small>@de</small></td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="ableitung.html#Bauvolumenelemente">ivhba:Bauvolumenelemente</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall">ifc43:IfcWall</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCurtainWall">ifc43:IfcCurtainWall</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab">ifc43:IfcSlab</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRoof">ifc43:IfcRoof</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDoor">ifc43:IfcDoor</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow">ifc43:IfcWindow</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcColumn">ifc43:IfcColumn</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBeam">ifc43:IfcBeam</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMember">ifc43:IfcMember</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPlate">ifc43:IfcPlate</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCovering">ifc43:IfcCovering</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcStair">ifc43:IfcStair</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ableitung.html#Bauvolumenelemente">ivhba:Bauvolumenelemente</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Nutzungsraum">
+<h3>ivhba:erk_Nutzungsraum</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Nutzungsraum</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Raum ausser Geschossraum <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Der Geschossraum (GFA) umfasst das ganze Geschoss und zählt darum nicht als Nutzungsraum. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Räume, die Fläche, Flächenart (SIA 416), Ausnützung und Hauptwohnraum tragen: IfcSpace ausser PredefinedType GFA (der Geschossraum umfasst das ganze Geschoss). <small>@de</small></td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="https://w3id.org/bot#Space">bot:Space</a></td></tr>
+<tr><td>ivhba:schreibtTyp</td><td><a href="ableitung.html#Nutzungsraum">ivhba:Nutzungsraum</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSpace">ifc43:IfcSpace</a></td></tr>
+<tr><td>ivhba:bedingung</td><td>[ ivhba:abbildung <a href="ableitung.html#abb_Raum_PredefinedType">ivhba:abb_Raum_PredefinedType</a> ; ivhba:wert GFA ; ivhba:nicht true ]</td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ableitung.html#raumflaeche">ivhba:raumflaeche</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ableitung.html#azAnrechenbar">ivhba:azAnrechenbar</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Raum">
+<h3>ivhba:erk_Raum</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Raum</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Raum <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>ivhba:reihe</td><td>4</td></tr>
+<tr><td>rdfs:comment</td><td>Jedes IfcSpace (auch GFA) wird bot:Space im Geschoss, mit Name, LongName, PredefinedType, Merkmalen und Klassifikationen. <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>BOT 0.3.2 bot:Space</td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="https://w3id.org/bot#Space">bot:Space</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSpace">ifc43:IfcSpace</a></td></tr>
+<tr><td>ivhba:ziel</td><td><a href="https://w3id.org/bot#Space">bot:Space</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Raum_Klasse">ivhba:abb_Raum_Klasse</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Raum_Name">ivhba:abb_Raum_Name</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Raum_PredefinedType">ivhba:abb_Raum_PredefinedType</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Raum_Merkmale">ivhba:abb_Raum_Merkmale</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Raum_Klassifikationen">ivhba:abb_Raum_Klassifikationen</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Raum_LongName">ivhba:abb_Raum_LongName</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Raum_imGeschoss">ivhba:abb_Raum_imGeschoss</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Raum_imGeschossAggregat">ivhba:abb_Raum_imGeschossAggregat</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Raum_FinishCeilingHeight">ivhba:abb_Raum_FinishCeilingHeight</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Raum_SIA416">ivhba:abb_Raum_SIA416</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Raum_Nutzungsangabe">ivhba:abb_Raum_Nutzungsangabe</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Traeger">
+<h3>ivhba:erk_Traeger</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Traeger</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Träger einer Dachkonstruktion <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>rdfs:comment</td><td>Stützen und Wände, die eine Dachkonstruktion ohne Wandumriss tragen. <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="ableitung.html#Traeger">ivhba:Traeger</a></td></tr>
+<tr><td>ivhba:schreibtTyp</td><td><a href="ableitung.html#Dachtraeger">ivhba:Dachtraeger</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcColumn">ifc43:IfcColumn</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall">ifc43:IfcWall</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ableitung.html#Traeger">ivhba:Traeger</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_TragendesBauteil">
+<h3>ivhba:erk_TragendesBauteil</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_TragendesBauteil</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Platte oder Träger mit Angabe «tragend» <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Gruppierung von IFC-Klassen für die Dachkonstruktion, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Platten und Träger mit LoadBearing. Ein Dach ist als tragendes und nicht tragendes Element oder als einzelne Sparren modelliert; zur Dachkonstruktion zählen die tragenden. <small>@de</small></td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="ivhb.html#Dachkonstruktion">ivhb:Dachkonstruktion</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab">ifc43:IfcSlab</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBeam">ifc43:IfcBeam</a></td></tr>
+<tr><td>ivhba:abbildung</td><td><a href="ableitung.html#abb_Platte_LoadBearing">ivhba:abb_Platte_LoadBearing</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ivhb.html#Dachkonstruktion">ivhb:Dachkonstruktion</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Tuer">
+<h3>ivhba:erk_Tuer</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Tuer</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Tür (Zugang) <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>rdfs:comment</td><td>Tür im Geschoss; welche Räume sie verbindet, sagt ivhba:tuerBegrenztRaum. <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="ableitung.html#Tuer">ivhba:Tuer</a></td></tr>
+<tr><td>ivhba:schreibtTyp</td><td><a href="ableitung.html#Tuer">ivhba:Tuer</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDoor">ifc43:IfcDoor</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ableitung.html#tuerBegrenztRaumRezept">ivhba:tuerBegrenztRaumRezept</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_VorspringenderGebaeudeteil">
+<h3>ivhba:erk_VorspringenderGebaeudeteil</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_VorspringenderGebaeudeteil</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Vorspringender Gebäudeteil (Kandidaten) <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>B</td></tr>
+<tr><td>dct:source</td><td>IVHB Anhang 1, Ziffer 3.4 (Begriff im Text); § 6c ABV</td></tr>
+<tr><td>skos:editorialNote</td><td>Auslegung, nicht amtlich bestätigt: Kandidaten nur aus Platten, Dachelementen des Baukörpers, Vordächern und Erkern. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Kandidaten für vorspringende Gebäudeteile: Platten, Dachelemente des Baukörpers, Vordächer und Erker. Ob ein Teil vorspringt, entscheidet die Geometrie: ausserhalb der Fassadenflucht, Tiefe und Breite. <small>@de</small></td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="ivhb.html#VorspringenderGebaeudeteil">ivhb:VorspringenderGebaeudeteil</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab">ifc43:IfcSlab</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRoof">ifc43:IfcRoof</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall">ifc43:IfcWall</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ableitung.html#vorsprungRezept">ivhba:vorsprungRezept</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erk_Wand">
+<h3>ivhba:erk_Wand</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erk_Wand</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#Erkennung">ivhba:Erkennung</a></td></tr>
+<tr><td>rdfs:label</td><td>Wand <small>@de</small></td></tr>
+<tr><td>ivhba:gruppe</td><td>A</td></tr>
+<tr><td>rdfs:comment</td><td>Wand oder Vorhangfassade. Glasfassade wie Wand. <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>ivhba:erkennt</td><td><a href="ableitung.html#Wand">ivhba:Wand</a></td></tr>
+<tr><td>ivhba:schreibtTyp</td><td><a href="ableitung.html#Wand">ivhba:Wand</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall">ifc43:IfcWall</a></td></tr>
+<tr><td>ivhba:klasse</td><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCurtainWall">ifc43:IfcCurtainWall</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ableitung.html#wandGrundflaecheRezept">ivhba:wandGrundflaecheRezept</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ableitung.html#wandBegrenztRaumRezept">ivhba:wandBegrenztRaumRezept</a></td></tr>
+<tr><td>ivhba:ausgewertetDurch</td><td><a href="ableitung.html#azGeschossflaeche_Regel">ivhba:azGeschossflaeche_Regel</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="erkennt">
+<h3>ivhba:erkennt</h3>
+<p><code>https://w3id.org/ivhb/ableitung#erkennt</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>erkennt den Begriff <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Der Begriff (bot:, ivhb:, ivhba:), den die Regel erkennt. <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="facette">
+<h3>ivhba:facette</h3>
+<p><code>https://w3id.org/ivhb/ableitung#facette</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>IDS-Facette <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>IDS 1.0 (buildingSMART)</td></tr>
+<tr><td>rdfs:comment</td><td>attribute, property, partOf, classification oder material. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="faktor">
+<h3>ivhba:faktor</h3>
+<p><code>https://w3id.org/ivhb/ableitung#faktor</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>Faktor <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>«laengeneinheit»: der Wert wird mit der Längeneinheit des Modells in Meter umgerechnet. <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="ids_01">
+<h3>ivhba:ids_01</h3>
+<p><code>https://w3id.org/ivhb/ableitung#ids_01</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#IdsSpezifikation">ivhba:IdsSpezifikation</a></td></tr>
+<tr><td>dct:identifier</td><td>01</td></tr>
+<tr><td>ivhba:regel</td><td><a href="ableitung.html#erk_Kartenumrechnung">ivhba:erk_Kartenumrechnung</a></td></tr>
+<tr><td>rdfs:label</td><td>Georeferenz (Kartenumrechnung) <small>@de</small></td></tr>
+<tr><td>ivhba:reihe</td><td>1</td></tr>
+<tr><td>ivhba:pflicht</td><td>true</td></tr>
+<tr><td>rdfs:comment</td><td>Lage in Landeskoordinaten (LV95): Parzelle, Zone, Nachbarn, Terrain und alle Geometrie werden darin verglichen; die Höhen der Geschosse werden in Landeshöhe umgerechnet. <small>@de</small></td></tr>
+<tr><td>ivhba:anleitung</td><td>Genau eine IfcMapConversion mit Eastings, Northings und OrthogonalHeight. <small>@de</small></td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 1 ; ivhba:abbildung <a href="ableitung.html#abb_Karte_Northings">ivhba:abb_Karte_Northings</a> ; ivhba:pflicht true ]</td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 2 ; ivhba:abbildung <a href="ableitung.html#abb_Karte_OrthogonalHeight">ivhba:abb_Karte_OrthogonalHeight</a> ; ivhba:pflicht true ]</td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 3 ; ivhba:abbildung <a href="ableitung.html#abb_Karte_Eastings">ivhba:abb_Karte_Eastings</a> ; ivhba:pflicht true ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="ids_02">
+<h3>ivhba:ids_02</h3>
+<p><code>https://w3id.org/ivhb/ableitung#ids_02</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#IdsSpezifikation">ivhba:IdsSpezifikation</a></td></tr>
+<tr><td>dct:identifier</td><td>02</td></tr>
+<tr><td>ivhba:regel</td><td><a href="ableitung.html#erk_Koordinatensystem">ivhba:erk_Koordinatensystem</a></td></tr>
+<tr><td>rdfs:label</td><td>Koordinatensystem LV95 <small>@de</small></td></tr>
+<tr><td>ivhba:reihe</td><td>2</td></tr>
+<tr><td>ivhba:pflicht</td><td>true</td></tr>
+<tr><td>rdfs:comment</td><td>Zielsystem ist LV95 (EPSG:2056); alle Geometrie wird darin mit Parzelle und Nachbarumrissen der amtlichen Vermessung verglichen. <small>@de</small></td></tr>
+<tr><td>ivhba:anleitung</td><td>IfcProjectedCRS mit Name «EPSG:2056». <small>@de</small></td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 1 ; ivhba:abbildung <a href="ableitung.html#abb_Crs_Name">ivhba:abb_Crs_Name</a> ; ivhba:pflicht true ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="ids_03">
+<h3>ivhba:ids_03</h3>
+<p><code>https://w3id.org/ivhb/ableitung#ids_03</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#IdsSpezifikation">ivhba:IdsSpezifikation</a></td></tr>
+<tr><td>dct:identifier</td><td>03</td></tr>
+<tr><td>ivhba:regel</td><td><a href="ableitung.html#erk_Gebaeude">ivhba:erk_Gebaeude</a></td></tr>
+<tr><td>rdfs:label</td><td>Gebäude <small>@de</small></td></tr>
+<tr><td>ivhba:reihe</td><td>3</td></tr>
+<tr><td>ivhba:pflicht</td><td>true</td></tr>
+<tr><td>rdfs:comment</td><td>Jedes IfcBuilding ist ein Gebäude; alle Bauteile werden über seine Geschosse gefunden. Ein freistehender Nebenbau (Kleinbaute) ist ein eigenes IfcBuilding; ein Anbau darf im Hauptgebäude liegen. <small>@de</small></td></tr>
+<tr><td>ivhba:anleitung</td><td>Je Gebäude ein IfcBuilding mit Namen, z.B. Haupthaus, Garage. Freistehende Nebenbauten als eigenes IfcBuilding. <small>@de</small></td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 1 ; ivhba:abbildung <a href="ableitung.html#abb_Gebaeude_Name">ivhba:abb_Gebaeude_Name</a> ; ivhba:pflicht true ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="ids_04">
+<h3>ivhba:ids_04</h3>
+<p><code>https://w3id.org/ivhb/ableitung#ids_04</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#IdsSpezifikation">ivhba:IdsSpezifikation</a></td></tr>
+<tr><td>dct:identifier</td><td>04</td></tr>
+<tr><td>ivhba:regel</td><td><a href="ableitung.html#erk_Geschoss">ivhba:erk_Geschoss</a></td></tr>
+<tr><td>rdfs:label</td><td>Geschosse <small>@de</small></td></tr>
+<tr><td>ivhba:reihe</td><td>4</td></tr>
+<tr><td>ivhba:pflicht</td><td>true</td></tr>
+<tr><td>rdfs:comment</td><td>Geschosse im Gebäude. Die Geschossart folgt aus der Geometrie (Ausragung, Dach, Rücksprung), die Höhe aus der Platzierung; der Name gibt nur einen Hinweis. <small>@de</small></td></tr>
+<tr><td>ivhba:anleitung</td><td>IfcBuildingStorey mit Elevation (Oberkante fertiger Boden, § 275 Abs. 3 PBG) im Gebäude. <small>@de</small></td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 1 ; ivhba:abbildung <a href="ableitung.html#abb_Geschoss_imGebaeude">ivhba:abb_Geschoss_imGebaeude</a> ; ivhba:pflicht true ]</td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 2 ; ivhba:abbildung <a href="ableitung.html#abb_Geschoss_Elevation">ivhba:abb_Geschoss_Elevation</a> ; ivhba:pflicht true ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="ids_05">
+<h3>ivhba:ids_05</h3>
+<p><code>https://w3id.org/ivhb/ableitung#ids_05</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#IdsSpezifikation">ivhba:IdsSpezifikation</a></td></tr>
+<tr><td>dct:identifier</td><td>05</td></tr>
+<tr><td>ivhba:regel</td><td><a href="ableitung.html#erk_Raum">ivhba:erk_Raum</a></td></tr>
+<tr><td>rdfs:label</td><td>Räume im Geschoss <small>@de</small></td></tr>
+<tr><td>ivhba:reihe</td><td>5</td></tr>
+<tr><td>ivhba:pflicht</td><td>true</td></tr>
+<tr><td>rdfs:comment</td><td>Jeder Raum gehört zu seinem Geschoss (Ausnützungsziffer je Geschoss, anrechenbare Räume im Untergeschoss). Allein die Flächenart nach SIA 416 bestimmt anrechenbare Räume, Wohn- und Gewerbeanteil und Hauptwohnräume. Dazu die Höhe bis Unterkante fertige Decke. <small>@de</small></td></tr>
+<tr><td>ivhba:anleitung</td><td>Jeder Raum (IfcSpace) dem Geschoss untergeordnet, mit einer IfcClassificationReference HNF, NNF, VF oder FF im System «SIA 416» und mit Qto_SpaceBaseQuantities.FinishCeilingHeight. <small>@de</small></td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 1 ; ivhba:abbildung <a href="ableitung.html#abb_Raum_imGeschossAggregat">ivhba:abb_Raum_imGeschossAggregat</a> ; ivhba:pflicht true ]</td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 2 ; ivhba:abbildung <a href="ableitung.html#abb_Raum_SIA416">ivhba:abb_Raum_SIA416</a> ]</td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 3 ; ivhba:abbildung <a href="ableitung.html#abb_Raum_FinishCeilingHeight">ivhba:abb_Raum_FinishCeilingHeight</a> ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="ids_06">
+<h3>ivhba:ids_06</h3>
+<p><code>https://w3id.org/ivhb/ableitung#ids_06</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#IdsSpezifikation">ivhba:IdsSpezifikation</a></td></tr>
+<tr><td>dct:identifier</td><td>06</td></tr>
+<tr><td>ivhba:regel</td><td><a href="ableitung.html#erk_Nutzungsraum">ivhba:erk_Nutzungsraum</a></td></tr>
+<tr><td>rdfs:label</td><td>Nutzungsangabe je HNF-Raum <small>@de</small></td></tr>
+<tr><td>ivhba:reihe</td><td>6</td></tr>
+<tr><td>ivhba:pflicht</td><td>false</td></tr>
+<tr><td>rdfs:comment</td><td>Nutzung (Wohnen oder Gewerbe) der Räume mit Hauptnutzfläche, für Wohn- und Gewerbeanteil. Andere Werte zählen wie ein fehlender Wert; fehlt die Angabe und verlangt die Zone einen Anteil, ist er nicht prüfbar. <small>@de</small></td></tr>
+<tr><td>ivhba:anleitung</td><td>Je Raum mit Flächenart HNF Pset_SpaceOccupancyRequirements.OccupancyType mit der Nutzung Wohnen oder Gewerbe (erlaubte Werte: siehe Anforderung; Gross- und Kleinschreibung egal). <small>@de</small></td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 1 ; ivhba:abbildung <a href="ableitung.html#abb_Raum_Nutzungsangabe">ivhba:abb_Raum_Nutzungsangabe</a> ; ivhba:pflicht true ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="ids_07">
+<h3>ivhba:ids_07</h3>
+<p><code>https://w3id.org/ivhb/ableitung#ids_07</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#IdsSpezifikation">ivhba:IdsSpezifikation</a></td></tr>
+<tr><td>dct:identifier</td><td>07</td></tr>
+<tr><td>ivhba:regel</td><td><a href="ableitung.html#erk_Aussenwand">ivhba:erk_Aussenwand</a></td></tr>
+<tr><td>rdfs:label</td><td>Aussenwände gekennzeichnet <small>@de</small></td></tr>
+<tr><td>ivhba:reihe</td><td>7</td></tr>
+<tr><td>ivhba:pflicht</td><td>true</td></tr>
+<tr><td>rdfs:comment</td><td>Fassadenflucht und Fassadenlinie entstehen nur aus Wänden mit IsExternal = wahr; dieselbe Angabe trennt für die Ausnützungsziffer Aussen- und Innenwände. Ohne sie gibt es keine Fassade. <small>@de</small></td></tr>
+<tr><td>ivhba:anleitung</td><td>Pset_WallCommon.IsExternal an jeder Wand: wahr für Aussenwände, falsch für Innenwände. <small>@de</small></td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 1 ; ivhba:abbildung <a href="ableitung.html#abb_Wand_IsExternal">ivhba:abb_Wand_IsExternal</a> ; ivhba:pflicht true ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="ids_08">
+<h3>ivhba:ids_08</h3>
+<p><code>https://w3id.org/ivhb/ableitung#ids_08</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#IdsSpezifikation">ivhba:IdsSpezifikation</a></td></tr>
+<tr><td>dct:identifier</td><td>08</td></tr>
+<tr><td>ivhba:regel</td><td><a href="ableitung.html#erk_Aussenwand">ivhba:erk_Aussenwand</a></td></tr>
+<tr><td>rdfs:label</td><td>Vorhangfassade als Aussenwand gekennzeichnet <small>@de</small></td></tr>
+<tr><td>ivhba:reihe</td><td>8</td></tr>
+<tr><td>ivhba:pflicht</td><td>false</td></tr>
+<tr><td>rdfs:comment</td><td>Eine Vorhangfassade mit IsExternal = wahr gehört wie eine Aussenwand zur Fassadenflucht und zählt für die Ausnützungsziffer; sie schliesst auch offene Gebäudeteile ab (Baumassenziffer). Nur bei Modellen mit Vorhangfassaden. <small>@de</small></td></tr>
+<tr><td>ivhba:anleitung</td><td>Pset_CurtainWallCommon.IsExternal an jeder Vorhangfassade. <small>@de</small></td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 1 ; ivhba:abbildung <a href="ableitung.html#abb_Vorhangfassade_IsExternal">ivhba:abb_Vorhangfassade_IsExternal</a> ; ivhba:pflicht true ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="ids_09">
+<h3>ivhba:ids_09</h3>
+<p><code>https://w3id.org/ivhb/ableitung#ids_09</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#IdsSpezifikation">ivhba:IdsSpezifikation</a></td></tr>
+<tr><td>dct:identifier</td><td>09</td></tr>
+<tr><td>ivhba:regel</td><td><a href="ableitung.html#erk_TragendesBauteil">ivhba:erk_TragendesBauteil</a></td></tr>
+<tr><td>rdfs:label</td><td>Dachkonstruktion tragend gekennzeichnet <small>@de</small></td></tr>
+<tr><td>ivhba:reihe</td><td>9</td></tr>
+<tr><td>ivhba:pflicht</td><td>false</td></tr>
+<tr><td>rdfs:comment</td><td>Zur Dachkonstruktion zählen die höchsten tragenden Elemente (LoadBearing = wahr), für die Gesamthöhe und je Fassade. Das Dach ist als tragendes und nicht tragendes Element oder als einzelne Sparren modelliert. Trägt kein Dachelement die Angabe, zählen alle, mit Hinweis. Optional. <small>@de</small></td></tr>
+<tr><td>ivhba:anleitung</td><td>Wenn möglich LoadBearing (wahr/falsch) an jeder Platte (Pset_SlabCommon) und jedem Träger (Pset_BeamCommon). <small>@de</small></td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 1 ; ivhba:abbildung <a href="ableitung.html#abb_Platte_LoadBearing">ivhba:abb_Platte_LoadBearing</a> ; ivhba:pflicht true ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="ids_10">
+<h3>ivhba:ids_10</h3>
+<p><code>https://w3id.org/ivhb/ableitung#ids_10</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#IdsSpezifikation">ivhba:IdsSpezifikation</a></td></tr>
+<tr><td>dct:identifier</td><td>10</td></tr>
+<tr><td>ivhba:regel</td><td><a href="ableitung.html#erk_Fenster">ivhba:erk_Fenster</a></td></tr>
+<tr><td>rdfs:label</td><td>Fenster: Wand, Breite, Höhe <small>@de</small></td></tr>
+<tr><td>ivhba:reihe</td><td>10</td></tr>
+<tr><td>ivhba:pflicht</td><td>false</td></tr>
+<tr><td>rdfs:comment</td><td>Hauptwohnseite nach Fenstern: die Fensterfläche aus Breite und Höhe, die Seite über die Wand, die das Fenster trägt, der Raum über das Geschoss. Nur bei Modellen mit Fenstern. <small>@de</small></td></tr>
+<tr><td>ivhba:anleitung</td><td>Jedes IfcWindow füllt eine Öffnung in seiner Wand, Vorhangfassade, Dachplatte oder seinem Dach, liegt im Geschoss und hat OverallWidth und OverallHeight. <small>@de</small></td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 1 ; ivhba:abbildung <a href="ableitung.html#abb_Bauteil_Oeffnung">ivhba:abb_Bauteil_Oeffnung</a> ; ivhba:pflicht true ]</td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 2 ; ivhba:abbildung <a href="ableitung.html#abb_Bauteil_direktImGeschoss">ivhba:abb_Bauteil_direktImGeschoss</a> ; ivhba:pflicht true ]</td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 3 ; ivhba:abbildung <a href="ableitung.html#abb_Bauteil_OverallWidth">ivhba:abb_Bauteil_OverallWidth</a> ; ivhba:pflicht true ]</td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 4 ; ivhba:abbildung <a href="ableitung.html#abb_Bauteil_OverallHeight">ivhba:abb_Bauteil_OverallHeight</a> ; ivhba:pflicht true ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="ids_11">
+<h3>ivhba:ids_11</h3>
+<p><code>https://w3id.org/ivhb/ableitung#ids_11</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="ableitung.html#IdsSpezifikation">ivhba:IdsSpezifikation</a></td></tr>
+<tr><td>dct:identifier</td><td>11</td></tr>
+<tr><td>ivhba:regel</td><td><a href="ableitung.html#erk_Messbauteil">ivhba:erk_Messbauteil</a></td></tr>
+<tr><td>rdfs:label</td><td>Bauteile im Geschoss <small>@de</small></td></tr>
+<tr><td>ivhba:reihe</td><td>11</td></tr>
+<tr><td>ivhba:pflicht</td><td>true</td></tr>
+<tr><td>rdfs:comment</td><td>Alle Elementgruppen der Messungen laufen über die Geschosse; ein Bauteil, das in keinem Geschoss liegt, fehlt in jeder Messung. <small>@de</small></td></tr>
+<tr><td>ivhba:anleitung</td><td>Jedes Bauteil liegt in einem IfcBuildingStorey (IfcRelContainedInSpatialStructure), direkt. <small>@de</small></td></tr>
+<tr><td>ivhba:anforderung</td><td>[ ivhba:reihe 1 ; ivhba:abbildung <a href="ableitung.html#abb_Bauteil_imGeschoss">ivhba:abb_Bauteil_imGeschoss</a> ; ivhba:pflicht true ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="klasse">
+<h3>ivhba:klasse</h3>
+<p><code>https://w3id.org/ivhb/ableitung#klasse</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>IFC-Klasse <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>bSDD IFC 4.3</td></tr>
+<tr><td>rdfs:comment</td><td>Klasse aus bSDD IFC 4.3 (ifc43:, auch Untertyp wie IfcSlabROOF); mehrere = Vereinigung. An Regel, Bedingung (ausgeschlossene Klassen) oder Abbildung (Klasse des Ganzen bei partOf). <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="literal">
+<h3>ivhba:literal</h3>
+<p><code>https://w3id.org/ivhb/ableitung#literal</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>Literalart <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>text (leer = keins), zahl (xsd:double), aufzaehlung (IFC-Aufzählung ohne Punkte). <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="merkmal">
+<h3>ivhba:merkmal</h3>
+<p><code>https://w3id.org/ivhb/ableitung#merkmal</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>Merkmal <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Die Merkmale stehen in der Ontologie der IFC-Merkmale (bsddp:, ifcp:). <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Merkmal aus dem IFC-Modell (bsddp: oder ifcp:), zugleich das Prädikat im Ist-Graphen. <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="muster">
+<h3>ivhba:muster</h3>
+<p><code>https://w3id.org/ivhb/ableitung#muster</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>Muster <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>IDS 1.0</td></tr>
+<tr><td>rdfs:comment</td><td>Muster (regulärer Ausdruck), dem der Wert der Angabe entsprechen muss, z. B. der Höhenbezug VerticalDatum. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="name">
+<h3>ivhba:name</h3>
+<p><code>https://w3id.org/ivhb/ableitung#name</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>Attributname <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>IFC 4.3</td></tr>
+<tr><td>rdfs:comment</td><td>Name des IFC-Attributs (facette attribute). <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="nicht">
+<h3>ivhba:nicht</h3>
+<p><code>https://w3id.org/ivhb/ableitung#nicht</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>nicht <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>true an einer Bedingung mit Abbildung und Wert: die Angabe darf diesen Wert nicht haben (fehlt sie, ist die Bedingung erfüllt). <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="nurFuer">
+<h3>ivhba:nurFuer</h3>
+<p><code>https://w3id.org/ivhb/ableitung#nurFuer</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>nur für <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Die Abbildung gilt nur für Objekte dieser Klasse(n); die IDS-Anwendbarkeit wird darauf eingeschränkt. <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="pflicht">
+<h3>ivhba:pflicht</h3>
+<p><code>https://w3id.org/ivhb/ableitung#pflicht</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>Pflicht <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>IDS 1.0</td></tr>
+<tr><td>rdfs:comment</td><td>IDS: true = minOccurs 1 bzw. required, false = optional. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="praedikat">
+<h3>ivhba:praedikat</h3>
+<p><code>https://w3id.org/ivhb/ableitung#praedikat</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>Prädikat im Ist-Graphen <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Prädikat, das die Abbildung im Ist-Graphen schreibt (mehrere in dieser Reihenfolge). <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="predefinedType">
+<h3>ivhba:predefinedType</h3>
+<p><code>https://w3id.org/ivhb/ableitung#predefinedType</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>PredefinedType <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>IFC 4.3</td></tr>
+<tr><td>rdfs:comment</td><td>Die Regel gilt nur für diese PredefinedTypes (einer von). An einer IDS-Spezifikation: die Anwendbarkeit gilt nur für diese PredefinedTypes, enger als die Regel. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="propertySet">
+<h3>ivhba:propertySet</h3>
+<p><code>https://w3id.org/ivhb/ableitung#propertySet</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>Property Set <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>IFC 4.3</td></tr>
+<tr><td>rdfs:comment</td><td>Pset eines bsddp:-Merkmals (das bSDD-Merkmal steht in mehreren Psets). <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="regel">
+<h3>ivhba:regel</h3>
+<p><code>https://w3id.org/ivhb/ableitung#regel</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>Regel <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Verbindet die IDS-Spezifikation mit ihrer Erkennungsregel. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Erkennungsregel einer IDS-Spezifikation. <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="reihe">
+<h3>ivhba:reihe</h3>
+<p><code>https://w3id.org/ivhb/ableitung#reihe</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>Reihenfolge <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>IDS 1.0</td></tr>
+<tr><td>rdfs:comment</td><td>Reihenfolge der Ausführung (Regel, Abbildung) bzw. in der IDS (Spezifikation, Anforderung). <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="schreibtTyp">
+<h3>ivhba:schreibtTyp</h3>
+<p><code>https://w3id.org/ivhb/ableitung#schreibtTyp</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>schreibt Typ <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Klasse, die jedes Objekt erhält, das Klasse und Bedingungen der Regel erfüllt. Abfragen fragen nach dieser Klasse, nicht nach IFC-Klasse oder Merkmal. <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="schreibweise">
+<h3>ivhba:schreibweise</h3>
+<p><code>https://w3id.org/ivhb/ableitung#schreibweise</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>weitere Schreibweise <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>IFC 4.3 <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Weitere Schreibweise des IFC-Namens, etwa in IFC 4.3. Beide gelten: im Ist-Graphen unter demselben Prädikat, in der IDS als Aufzählung. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="system">
+<h3>ivhba:system</h3>
+<p><code>https://w3id.org/ivhb/ableitung#system</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>Klassifikationssystem <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>IFC 4.3</td></tr>
+<tr><td>rdfs:comment</td><td>Name der IfcClassification (facette classification). <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="wert">
+<h3>ivhba:wert</h3>
+<p><code>https://w3id.org/ivhb/ableitung#wert</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>Wert <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>IDS 1.0</td></tr>
+<tr><td>rdfs:comment</td><td>Erlaubter Wert (einer von) an der Abbildung, bzw. geforderter Wert in einer Bedingung. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="werteAus">
+<h3>ivhba:werteAus</h3>
+<p><code>https://w3id.org/ivhb/ableitung#werteAus</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>Werte aus Messparameter <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Die erlaubten Werte stehen als ivhb:parameter an den genannten Messparametern. In der IDS stehen sie als Aufzählung; die Prüfung liest sie ohne Rücksicht auf Gross- und Kleinschreibung. <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="ziel">
+<h3>ivhba:ziel</h3>
+<p><code>https://w3id.org/ivhb/ableitung#ziel</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>Ziel im Ist-Graphen <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>rdf:type, den die Regel jedem Objekt ihrer IFC-Klasse gibt. <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="zumGanzen">
+<h3>ivhba:zumGanzen</h3>
+<p><code>https://w3id.org/ivhb/ableitung#zumGanzen</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></td></tr>
+<tr><td>rdfs:label</td><td>zum Ganzen <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff. <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>true: Subjekt des Tripels ist das Ganze (Gebäude, Geschoss, Wand), Objekt der erkannte Knoten. <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="erkennung">
+<h3>https://w3id.org/ivhb/erkennung</h3>
+<p><code>https://w3id.org/ivhb/erkennung</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#Ontology">owl:Ontology</a></td></tr>
+<tr><td>adms:status</td><td>Vorschlag <small>@de</small></td></tr>
+<tr><td>dct:license</td><td><a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a></td></tr>
+<tr><td>dct:creator</td><td>Liane Keller</td></tr>
+<tr><td>dct:creator</td><td>David Müller</td></tr>
+<tr><td>dct:bibliographicCitation</td><td>Masterarbeit MSc VDC, FHNW, HS 2026 <small>@de</small></td></tr>
+<tr><td>owl:versionIRI</td><td><a href="https://w3id.org/ivhb/0.3/erkennung">https://w3id.org/ivhb/0.3/erkennung</a></td></tr>
+<tr><td>owl:imports</td><td><a href="https://w3id.org/ivhb/zh">https://w3id.org/ivhb/zh</a></td></tr>
+<tr><td>owl:imports</td><td><a href="https://w3id.org/ivhb/recht-zh">https://w3id.org/ivhb/recht-zh</a></td></tr>
+<tr><td>owl:imports</td><td><a href="https://w3id.org/ivhb/recht-gemeinden">https://w3id.org/ivhb/recht-gemeinden</a></td></tr>
+<tr><td>owl:imports</td><td><a href="https://w3id.org/ivhb/regeln">https://w3id.org/ivhb/regeln</a></td></tr>
+<tr><td>rdfs:label</td><td>Erkennung der Begriffe im IFC (IDS) <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+</body>
+</html>

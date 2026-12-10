@@ -1,0 +1,79 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ivhb: <https://w3id.org/ivhb#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/ivhb/recht-gemeinden> a owl:Ontology ;
+  adms:status "Vorschlag"@de ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dct:creator "Liane Keller" , "David Müller" ;
+  dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
+  owl:versionIRI <https://w3id.org/ivhb/0.3/recht-gemeinden> ;
+  owl:imports <https://w3id.org/ivhb/geo3d#> , <https://w3id.org/ivhb/messung> , <https://w3id.org/ivhb/sia416> , <https://w3id.org/ivhb/ifcp/> , <https://w3id.org/ivhb/erlasse> , <https://w3id.org/ivhb/quellen> , <https://w3id.org/ivhb/zh> ;
+  rdfs:label "Grenzwerte der Gemeinden ohne Zonendatei"@de .
+
+# Zonen ohne Zonendatei, auf die die Grenzwerte unten zeigen.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_WG5_5_0> a ivhb:Bauzone .
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W1> a ivhb:Bauzone .
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2B> a ivhb:Bauzone .
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2C> a ivhb:Bauzone .
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W3> a ivhb:Bauzone .
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_Z4> a ivhb:Bauzone .
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W3_50> a ivhb:Bauzone .
+
+# ============================================================================
+# Grenzwerte der Gemeinden ohne Zonendatei
+#
+# Bau- und Zonenordnung (ivhb:inZone), aus recht-zh.ttl hierher verschoben, Werte und IRIs unverändert. Keine Zonendatei: eine nur mit dem Anteil
+# löst kantonale Werte aus (Probe EFH_Grundlage als Z4: 0 → 17 Urteile, 16 davon kantonal). Über die Zonen-IRI gelten die Werte auch
+# neben Werten aus der Atlas-Antwort.
+# ============================================================================
+
+# Die zwei Zonen der Testgemeinden, die einen Anteil verlangen (Wortlaut maschinell aus dem PDF-Text der BZO gelesen, nicht am Original bestätigt).
+#   Die Testparzellen dieser zwei Gemeinden liegen nicht darin (Embrach W3, Bassersdorf W2L 1.5); in Elgg W2A und Richterswil W2/30 gilt
+#   ein Gewerbeanteil an der anrechenbaren Geschossfläche (unten und in den Zonendateien).
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_Z4__wohnanteil> a ivhb:Grenzwert ; ivhb:fuerMass ivhb:wohnanteil ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ; ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_Z4> ; ivhb:operator ivhb:Hoechstens ;
+  ivhb:wert 0.66667 ; ivhb:fundstelle "BZO Embrach, Art. 30 Abs. 2"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art30_Abs2> ;
+  rdfs:comment "Zentrumszone Z4: Wohnanteil höchstens 2/3 der zu Wohn- und Arbeitszwecken anrechenbaren Gesamtnutzfläche des Gebäudes (2/3 auf 5 Stellen aufgerundet, damit genau 2/3 erfüllt). «Gesamtnutzfläche» in der BZO nicht definiert, gerechnet als Summe ivhb:azGeschossflaeche wie Bassersdorf."@de ;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de .
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_WG5__gewerbeanteil> a ivhb:Grenzwert ; ivhb:fuerMass ivhb:gewerbeanteil ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ; ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_WG5_5_0> ; ivhb:operator ivhb:Mindestens ;
+  ivhb:wert 0.25 ; ivhb:fundstelle "BZO Bassersdorf, Art. 33 Abs. 2"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art33_Abs2> ;
+  rdfs:comment "Zone WG5/5.0: Gewerbeanteil mindestens 25 % der Gesamtnutzfläche (Art. 61: Summe ivhb:azGeschossflaeche vor § 255 Abs. 3)."@de ;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de .
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_WG5__wohnanteil> a ivhb:Grenzwert ; ivhb:fuerMass ivhb:wohnanteil ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ; ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_WG5_5_0> ; ivhb:operator ivhb:Mindestens ;
+  ivhb:wert 0.25 ; ivhb:fundstelle "BZO Bassersdorf, Art. 33 Abs. 2"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art33_Abs2> ;
+  rdfs:comment "Zone WG5/5.0: Wohnanteil mindestens 25 % der Gesamtnutzfläche (Art. 61: Summe ivhb:azGeschossflaeche vor § 255 Abs. 3)."@de ;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de .
+# Gewerbeanteil an der anrechenbaren Geschossfläche. Elgg W2A und Richterswil W2/30 stehen in ihren
+#   Zonendateien (hier würden sie über dieselbe Zonen-IRI auch neben Werten aus der Atlas-Antwort wirken); die Zonen ohne Zonendatei hier.
+#   Elgg W2C und W3: BZO Art. 49; Richterswil WG2/30 und WG3/60 hebt Art. 7 Abs. 2 auf (kein Grenzwert).
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W1__gewerbeanteil> a ivhb:Grenzwert ; ivhb:fuerMass ivhb:gewerbeanteilGeschossflaeche ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ; ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W1> ; ivhb:operator ivhb:Hoechstens ;
+  ivhb:wert 0.33334 ; ivhb:fundstelle "BZO Elgg, Art. 48"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art48> ;
+  rdfs:comment "Höchstens 1/3 der realisierten anrechenbaren Geschossfläche in gemischt genutzten Gebäuden (1/3 auf 5 Stellen aufgerundet, damit genau 1/3 erfüllt). Der Text nennt Büros und nicht störende Dienstleistungsbetriebe, gemessen wird die Nutzung GEWERBE."@de ;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de .
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2B__gewerbeanteil> a ivhb:Grenzwert ; ivhb:fuerMass ivhb:gewerbeanteilGeschossflaeche ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ; ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2B> ; ivhb:operator ivhb:Hoechstens ;
+  ivhb:wert 0.33334 ; ivhb:fundstelle "BZO Elgg, Art. 48"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art48> ;
+  rdfs:comment "Wie Elgg W1. Der Text nennt Büros und nicht störende Dienstleistungsbetriebe, gemessen wird die Nutzung GEWERBE."@de ;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de .
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2C__gewerbeanteil> a ivhb:Grenzwert ; ivhb:fuerMass ivhb:gewerbeanteilGeschossflaeche ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ; ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2C> ; ivhb:operator ivhb:Hoechstens ;
+  ivhb:wert 0.25 ; ivhb:fundstelle "BZO Elgg, Art. 49"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art49> ;
+  rdfs:comment "Höchstens 1/4 der realisierten anrechenbaren Geschossfläche. Der Text nennt Büros und nicht störende Dienstleistungsbetriebe, gemessen wird die Nutzung GEWERBE."@de ;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de .
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W3__gewerbeanteil> a ivhb:Grenzwert ; ivhb:fuerMass ivhb:gewerbeanteilGeschossflaeche ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ; ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W3> ; ivhb:operator ivhb:Hoechstens ;
+  ivhb:wert 0.25 ; ivhb:fundstelle "BZO Elgg, Art. 49"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art49> ;
+  rdfs:comment "Höchstens 1/4 der realisierten anrechenbaren Geschossfläche. Der Text nennt Büros und nicht störende Dienstleistungsbetriebe, gemessen wird die Nutzung GEWERBE."@de ;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de .
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W3_50__gewerbeanteil> a ivhb:Grenzwert ; ivhb:fuerMass ivhb:gewerbeanteilZulaessig ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ; ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W3_50> ; ivhb:operator ivhb:Hoechstens ;
+  ivhb:wert 0.66667 ; ivhb:fundstelle "BZO Richterswil, Art. 6 Abs. 1"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art6_Abs1> ;
+  rdfs:comment "Höchstens 2/3 der zonengemäss zulässigen anrechenbaren Geschossfläche (2/3 auf 5 Stellen aufgerundet, damit genau 2/3 erfüllt)."@de ;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de .

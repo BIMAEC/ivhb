@@ -1,0 +1,86 @@
+[
+ {
+  "@id": "https://w3id.org/ivhb/baukasten#Dachprojektion",
+  "@type": [
+   "https://w3id.org/ivhb/baukasten#Operation"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Umrisse aus der Projektion getragener Netze",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Umrisse aus der Projektion getragener Dachnetze ausserhalb der Fassadenflucht; sich schneidende Projektionen werden vereinigt, zu kleine Teile fallen weg.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/baukasten#Fassadenflucht",
+  "@type": [
+   "https://w3id.org/ivhb/baukasten#Operation"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Fassadenflucht aus den Aussenwänden",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Umriss der Aussenwände im Grundriss: offene Wandzüge zu Ringen verbunden, kleine Spalten geschlossen, vereinfacht; zu kleine Teile fallen weg.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/baukasten#FlaecheMitMindesthoehe",
+  "@type": [
+   "https://w3id.org/ivhb/baukasten#Operation"
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/baukasten#TerrainMinimum",
+  "@type": [
+   "https://w3id.org/ivhb/baukasten#Operation"
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/baukasten#HoechsteLinieOberseite",
+  "@type": [
+   "https://w3id.org/ivhb/baukasten#Operation"
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/baukasten#Grundrissprojektion",
+  "@type": [
+   "https://w3id.org/ivhb/baukasten#Operation"
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/baukasten#Operation",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Basisoperation des Geometrie-Baukastens",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ }
+]

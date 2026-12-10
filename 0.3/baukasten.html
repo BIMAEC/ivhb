@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ivhb Namensraum baukasten</title>
+<style>
+body{font:15px/1.5 system-ui,sans-serif;margin:0 auto;padding:16px;max-width:1200px;color:#111;background:#fff}
+a{color:#111}.t{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:8px 0 24px}th,td{border:1px solid #999;padding:4px 8px;text-align:left;vertical-align:top}
+section{border-top:1px solid #999;padding-top:4px;overflow-wrap:anywhere}section:target{border-top:4px solid #111}pre{overflow-x:auto;background:#f2f2f2;padding:8px}
+</style>
+</head>
+<body>
+<h1>ivhb Namensraum baukasten</h1>
+<p><strong>Nicht amtlich.</strong> Erzeugt aus der Ontologie. Version 0.3, Stand 2026-12-10.</p>
+<p><a href="baukasten.ttl">Turtle</a> · <a href="baukasten.jsonld">JSON-LD</a> · <a href="../index.html">alle Module</a></p>
+<h2>Begriffe dieses Namensraums (mit den Begriffen des Namensraums aus anderen Modulen)</h2>
+<section id="Dachprojektion">
+<h3>bk:Dachprojektion</h3>
+<p><code>https://w3id.org/ivhb/baukasten#Dachprojektion</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="baukasten.html#Operation">bk:Operation</a></td></tr>
+<tr><td>rdfs:label</td><td>Umrisse aus der Projektion getragener Netze <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Umrisse aus der Projektion getragener Dachnetze ausserhalb der Fassadenflucht; sich schneidende Projektionen werden vereinigt, zu kleine Teile fallen weg. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="Fassadenflucht">
+<h3>bk:Fassadenflucht</h3>
+<p><code>https://w3id.org/ivhb/baukasten#Fassadenflucht</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="baukasten.html#Operation">bk:Operation</a></td></tr>
+<tr><td>rdfs:label</td><td>Fassadenflucht aus den Aussenwänden <small>@de</small></td></tr>
+<tr><td>rdfs:comment</td><td>Umriss der Aussenwände im Grundriss: offene Wandzüge zu Ringen verbunden, kleine Spalten geschlossen, vereinfacht; zu kleine Teile fallen weg. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="FlaecheMitMindesthoehe">
+<h3>bk:FlaecheMitMindesthoehe</h3>
+<p><code>https://w3id.org/ivhb/baukasten#FlaecheMitMindesthoehe</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="baukasten.html#Operation">bk:Operation</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="Grundrissprojektion">
+<h3>bk:Grundrissprojektion</h3>
+<p><code>https://w3id.org/ivhb/baukasten#Grundrissprojektion</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="baukasten.html#Operation">bk:Operation</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="HoechsteLinieOberseite">
+<h3>bk:HoechsteLinieOberseite</h3>
+<p><code>https://w3id.org/ivhb/baukasten#HoechsteLinieOberseite</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="baukasten.html#Operation">bk:Operation</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="Operation">
+<h3>bk:Operation</h3>
+<p><code>https://w3id.org/ivhb/baukasten#Operation</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></td></tr>
+<tr><td>rdfs:label</td><td>Basisoperation des Geometrie-Baukastens <small>@de</small></td></tr>
+<tr><td>dct:source</td><td>Eigene Festlegung <small>@de</small></td></tr>
+<tr><td>skos:editorialNote</td><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn. <small>@de</small></td></tr>
+</tbody></table></div>
+</section>
+<section id="TerrainMinimum">
+<h3>bk:TerrainMinimum</h3>
+<p><code>https://w3id.org/ivhb/baukasten#TerrainMinimum</code></p>
+<div class="t"><table><thead><tr><th>Eigenschaft</th><th>Wert</th></tr></thead><tbody>
+<tr><td>rdf:type</td><td><a href="baukasten.html#Operation">bk:Operation</a></td></tr>
+</tbody></table></div>
+</section>
+</body>
+</html>
