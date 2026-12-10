@@ -1,0 +1,616 @@
+[
+ {
+  "@id": "https://w3id.org/ivhb/ifcp/PredefinedType",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#string"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Untertyp eines IFC-Elements (Attribut PredefinedType).",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IFC 4.3 (ISO 16739-1:2024)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PredefinedType (IFC-Attribut)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ifcp/ifcName": [
+   {
+    "@value": "PredefinedType"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Untertyp eines IFC-Elements. Bei Räumen kennzeichnet «GFA» den Geschossraum; Bauteile tragen den Typ in der IFC-4.3-Klasse (etwa ifc43:IfcSlabROOF).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcp/OverallHeight",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Höhe der Öffnung eines Fensters oder einer Tür (Attribut OverallHeight), in m.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IFC 4.3 (ISO 16739-1:2024)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "OverallHeight (IFC-Attribut)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ifcp/ifcName": [
+   {
+    "@value": "OverallHeight"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "An Fenster und Tür (IfcWindow, IfcDoor): Attribut OverallHeight, Höhe der Öffnung in m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcp/OverallWidth",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Breite der Öffnung eines Fensters oder einer Tür (Attribut OverallWidth), in m.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IFC 4.3 (ISO 16739-1:2024)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "OverallWidth (IFC-Attribut)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ifcp/ifcName": [
+   {
+    "@value": "OverallWidth"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "An Fenster und Tür (IfcWindow, IfcDoor): Attribut OverallWidth, Breite der Öffnung in m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcp/ifcLongName",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#string"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Langname eines Raums (Attribut LongName von IfcSpace), wie im Modell.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IFC 4.3 (ISO 16739-1:2024)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "LongName des Raums (IFC-Attribut)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ifcp/ifcName": [
+   {
+    "@value": "LongName"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Am Raum (IfcSpace): Attribut LongName, roh wie im Modell.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcp/ifcElevation",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#double"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Höhenlage eines Geschosses (Attribut Elevation von IfcBuildingStorey), wie im Modell.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IFC 4.3 (ISO 16739-1:2024)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Elevation des Geschosses (IFC-Attribut)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ifcp/ifcName": [
+   {
+    "@value": "Elevation"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Am Geschoss (IfcBuildingStorey): Attribut Elevation, roh wie im Modell.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcp/ifcKlasse",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#string"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Name der IFC-Klasse eines Elements, wie im Modell.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IFC 4.3 (ISO 16739-1:2024)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "IFC-Klasse (wie im Modell)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Name der IFC-Klasse (Industry Foundation Classes) wie im Modell, etwa IfcWallStandardCase; an Gebäude, Geschoss, Raum und Bauteil.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcp/Klassifikation.SIA%20416",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#string"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Flächenart eines Raums nach SIA 416, angegeben als Klassifikation im Modell.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Flächenart nach SIA 416 (Klassifikation)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Flächenart des Raums nach SIA 416 (Norm des Schweizerischen Ingenieur- und Architektenvereins): Hauptnutzfläche (HNF), Nebennutzfläche (NNF), Verkehrsfläche (VF), Funktionsfläche (FF), Konstruktionsfläche (KF).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcp/Qto_WallBaseQuantities.NetFootprintArea",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Grundfläche einer Wand im Grundriss, netto (ohne Öffnungen), wie sie das Modell als Mengenangabe führt.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IFC 4.3 (ISO 16739-1:2024)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Netto-Grundfläche der Wand (Qto)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ifcp/pset": [
+   {
+    "@value": "Qto_WallBaseQuantities"
+   }
+  ],
+  "https://w3id.org/ivhb/ifcp/ifcName": [
+   {
+    "@value": "NetFootprintArea"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NetFootprintArea"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcp/Qto_WallBaseQuantities.GrossFootprintArea",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Grundfläche einer Wand im Grundriss, brutto, wie sie das Modell als Mengenangabe führt.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IFC 4.3 (ISO 16739-1:2024)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Brutto-Grundfläche der Wand (Qto)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ifcp/pset": [
+   {
+    "@value": "Qto_WallBaseQuantities"
+   }
+  ],
+  "https://w3id.org/ivhb/ifcp/ifcName": [
+   {
+    "@value": "GrossFootprintArea"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GrossFootprintArea"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcp/Qto_SpaceBaseQuantities.FinishCeilingHeight",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Höhe vom fertigen Boden bis zur Unterkante der fertigen Decke eines Raums, wie sie das Modell als Mengenangabe führt.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IFC 4.3 (ISO 16739-1:2024)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Höhe bis Unterkante fertige Decke (Qto)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ifcp/pset": [
+   {
+    "@value": "Qto_SpaceBaseQuantities"
+   }
+  ],
+  "https://w3id.org/ivhb/ifcp/ifcName": [
+   {
+    "@value": "FinishCeilingHeight"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Angabe des Planers; die lichte Höhe wird gegen die Geometrie geprüft.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/FinishCeilingHeight"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcp/Qto_SpaceBaseQuantities.GrossFloorArea",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Bruttogrundfläche eines Raums, wie sie das Modell als Mengenangabe führt.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IFC 4.3 (ISO 16739-1:2024)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bruttogrundfläche des Raums (Qto)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ifcp/pset": [
+   {
+    "@value": "Qto_SpaceBaseQuantities"
+   }
+  ],
+  "https://w3id.org/ivhb/ifcp/ifcName": [
+   {
+    "@value": "GrossFloorArea"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GrossFloorArea"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcp/Qto_SpaceBaseQuantities.NetFloorArea",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Nettogrundfläche eines Raums, wie sie das Modell als Mengenangabe führt.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IFC 4.3 (ISO 16739-1:2024)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Nettogrundfläche des Raums (Qto)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ifcp/pset": [
+   {
+    "@value": "Qto_SpaceBaseQuantities"
+   }
+  ],
+  "https://w3id.org/ivhb/ifcp/ifcName": [
+   {
+    "@value": "NetFloorArea"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NetFloorArea"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcp/ifcName",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Name im IFC",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Name des Merkmals im IFC, ohne Prozentkodierung.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Angabe, wo ein Merkmal im IFC steht (Property Set, Name); die IFC-Norm schreibt das nicht als Begriff vor.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcp/pset",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "aus Property Set",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Name des Property Sets oder Quantity Sets im IFC, aus dem das Merkmal gelesen wird.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Angabe, wo ein Merkmal im IFC steht (Property Set, Name); die IFC-Norm schreibt das nicht als Begriff vor.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcp/",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Ontology"
+  ],
+  "http://www.w3.org/ns/adms#status": [
+   {
+    "@value": "Vorschlag",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/license": [
+   {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "http://purl.org/dc/terms/creator": [
+   {
+    "@value": "Liane Keller"
+   },
+   {
+    "@value": "David Müller"
+   }
+  ],
+  "http://purl.org/dc/terms/bibliographicCitation": [
+   {
+    "@value": "Masterarbeit MSc VDC, FHNW, HS 2026",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#versionIRI": [
+   {
+    "@id": "https://w3id.org/ivhb/0.3/ifcp"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#imports": [
+   {
+    "@id": "https://w3id.org/ivhb"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "IVHB: Merkmale aus dem IFC (eigene Psets, Qto, Attribute)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#versionInfo": [
+   {
+    "@value": "0.3"
+   }
+  ],
+  "http://purl.org/dc/terms/issued": [
+   {
+    "@value": "2026-12-09",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ }
+]

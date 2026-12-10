@@ -1,0 +1,462 @@
+# Erkennung der Begriffe im IFC-Modell (Industry Foundation Classes)
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix ivhba: <https://w3id.org/ivhb/ableitung#> .
+@prefix ivhb:  <https://w3id.org/ivhb#> .
+@prefix bot:   <https://w3id.org/bot#> .
+@prefix ifc43: <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/> .
+@prefix bsddp: <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/> .
+@prefix ifcp:  <https://w3id.org/ivhb/ifcp/> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+# Grenze (ontologie/README.md): LoadBearing nur an IfcSlab und IfcBeam; Sparren als IfcMember ohne Angabe fallen weg, sobald eine Platte tragend ist.
+<https://w3id.org/ivhb/erkennung> a owl:Ontology ;
+  adms:status "Vorschlag"@de ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dct:creator "Liane Keller" , "David Müller" ;
+  dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
+  owl:versionIRI <https://w3id.org/ivhb/0.3/erkennung> ;
+  owl:imports <https://w3id.org/ivhb/zh> , <https://w3id.org/ivhb/recht-zh> , <https://w3id.org/ivhb/recht-gemeinden> , <https://w3id.org/ivhb/regeln> ;
+  rdfs:label "Erkennung der Begriffe im IFC (IDS)"@de .
+
+# ---------------------------------------------------------------------------------------------------------------------------
+# Vokabular (Namespace ivhba:, unter w3id)
+# ---------------------------------------------------------------------------------------------------------------------------
+ivhba:Erkennung a owl:Class ; rdfs:label "Erkennungsregel"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff."@de ;
+  rdfs:comment "Regel, nach der ein Begriff des Ist-Graphen aus dem IFC-Modell entsteht: IFC-Klasse, Bedingung und erkannter Begriff."@de .
+ivhba:Abbildung a owl:Class ; rdfs:label "Abbildung einer IFC-Angabe"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff."@de ;
+  rdfs:comment "Eine Angabe des IFC-Modells in der Form einer Facette der Information Delivery Specification (IDS): Attribut, Merkmal, Teil von, Klassifikation oder Material, und wohin sie im Ist-Graphen kommt."@de .
+ivhba:IdsSpezifikation a owl:Class ; rdfs:label "IDS-Spezifikation"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff."@de ;
+  rdfs:comment "Spezifikation der IDS 1.0: Kennung, Titel, Reihenfolge, Pflicht, Anleitung und Verweise auf eine Erkennungsregel und ihre Abbildungen. Klasse, Merkmal und Werte stehen an Regel und Abbildung."@de .
+
+ivhba:erkennt a owl:AnnotationProperty ; rdfs:label "erkennt den Begriff"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff."@de ;
+  rdfs:comment "Der Begriff (bot:, ivhb:, ivhba:), den die Regel erkennt."@de .
+ivhba:klasse a owl:AnnotationProperty ; rdfs:label "IFC-Klasse"@de ; dct:source "bSDD IFC 4.3" ;
+  rdfs:comment "Klasse aus bSDD IFC 4.3 (ifc43:, auch Untertyp wie IfcSlabROOF); mehrere = Vereinigung. An Regel, Bedingung (ausgeschlossene Klassen) oder Abbildung (Klasse des Ganzen bei partOf)."@de .
+ivhba:entitaet a owl:AnnotationProperty ; rdfs:label "IFC-Entität ohne bSDD-Klasse"@de ; dct:source "IFC 4.3"@de ; skos:editorialNote "bSDD führt IfcMapConversion und IfcProjectedCRS nicht als Klasse."@de ;
+  rdfs:comment "Name der IFC-Entität in Grossbuchstaben, wenn bSDD keine Klasse hat."@de .
+ivhba:predefinedType a owl:AnnotationProperty ; rdfs:label "PredefinedType"@de ; dct:source "IFC 4.3" ;
+  rdfs:comment "Die Regel gilt nur für diese PredefinedTypes (einer von). An einer IDS-Spezifikation: die Anwendbarkeit gilt nur für diese PredefinedTypes, enger als die Regel."@de .
+ivhba:ziel a owl:AnnotationProperty ; rdfs:label "Ziel im Ist-Graphen"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff."@de ;
+  rdfs:comment "rdf:type, den die Regel jedem Objekt ihrer IFC-Klasse gibt."@de .
+ivhba:schreibtTyp a owl:AnnotationProperty ; rdfs:label "schreibt Typ"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff."@de ;
+  rdfs:comment "Klasse, die jedes Objekt erhält, das Klasse und Bedingungen der Regel erfüllt. Abfragen fragen nach dieser Klasse, nicht nach IFC-Klasse oder Merkmal."@de .
+ivhba:nicht a owl:AnnotationProperty ; rdfs:label "nicht"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff."@de ;
+  rdfs:comment "true an einer Bedingung mit Abbildung und Wert: die Angabe darf diesen Wert nicht haben (fehlt sie, ist die Bedingung erfüllt)."@de .
+ivhba:reihe a owl:AnnotationProperty ; rdfs:label "Reihenfolge"@de ; dct:source "IDS 1.0" ;
+  rdfs:comment "Reihenfolge der Ausführung (Regel, Abbildung) bzw. in der IDS (Spezifikation, Anforderung)."@de .
+ivhba:abbildung a owl:AnnotationProperty ; rdfs:label "Abbildung"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff."@de ;
+  rdfs:comment "Von der Regel zu ihren Abbildungen; von einer Bedingung oder IDS-Anforderung zur Abbildung, auf die sie sich bezieht."@de .
+ivhba:bedingung a owl:AnnotationProperty ; rdfs:label "Bedingung"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff."@de ;
+  rdfs:comment "Was ein Objekt erfüllen muss: Abbildungen mit Wert (ohne Wert muss die Angabe vorhanden sein) oder ausgeschlossene Klassen (ivhba:wert false). An einer Klassifikations-Abbildung gilt diese nur für Objekte mit dem Wert."@de .
+ivhba:ausgewertetDurch a owl:AnnotationProperty ; rdfs:label "ausgewertet durch"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff."@de ;
+  rdfs:comment "Auswahl, Ableitung, Mass oder Regel der Ontologie, die die Erkennung auswertet."@de .
+ivhba:facette a owl:AnnotationProperty ; rdfs:label "IDS-Facette"@de ; dct:source "IDS 1.0 (buildingSMART)" ;
+  rdfs:comment "attribute, property, partOf, classification oder material."@de .
+ivhba:name a owl:AnnotationProperty ; rdfs:label "Attributname"@de ; dct:source "IFC 4.3" ; rdfs:comment "Name des IFC-Attributs (facette attribute)."@de .
+ivhba:merkmal a owl:AnnotationProperty ; rdfs:label "Merkmal"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Die Merkmale stehen in der Ontologie der IFC-Merkmale (bsddp:, ifcp:)."@de ;
+  rdfs:comment "Merkmal aus dem IFC-Modell (bsddp: oder ifcp:), zugleich das Prädikat im Ist-Graphen."@de .
+ivhba:propertySet a owl:AnnotationProperty ; rdfs:label "Property Set"@de ; dct:source "IFC 4.3" ; rdfs:comment "Pset eines bsddp:-Merkmals (das bSDD-Merkmal steht in mehreren Psets)."@de .
+ivhba:datentyp a owl:AnnotationProperty ; rdfs:label "IFC-Datentyp"@de ; dct:source "IDS 1.0" ; rdfs:comment "Datentyp für die IDS (dataType), z. B. IFCBOOLEAN."@de .
+ivhba:beziehung a owl:AnnotationProperty ; rdfs:label "IFC-Beziehung"@de ; dct:source "IDS 1.0" ; rdfs:comment "Beziehung zum Ganzen (Facette partOf), etwa IFCRELAGGREGATES. Mehrere Werte sind Alternativen, auch hintereinander (Fenster, Öffnung, Wand, Geschoss); die IDS lässt die Beziehung dann weg."@de .
+ivhba:system a owl:AnnotationProperty ; rdfs:label "Klassifikationssystem"@de ; dct:source "IFC 4.3" ; rdfs:comment "Name der IfcClassification (facette classification)."@de .
+ivhba:nurFuer a owl:AnnotationProperty ; rdfs:label "nur für"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff."@de ;
+  rdfs:comment "Die Abbildung gilt nur für Objekte dieser Klasse(n); die IDS-Anwendbarkeit wird darauf eingeschränkt."@de .
+ivhba:praedikat a owl:AnnotationProperty ; rdfs:label "Prädikat im Ist-Graphen"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff."@de ; rdfs:comment "Prädikat, das die Abbildung im Ist-Graphen schreibt (mehrere in dieser Reihenfolge)."@de .
+ivhba:zumGanzen a owl:AnnotationProperty ; rdfs:label "zum Ganzen"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff."@de ;
+  rdfs:comment "true: Subjekt des Tripels ist das Ganze (Gebäude, Geschoss, Wand), Objekt der erkannte Knoten."@de .
+ivhba:literal a owl:AnnotationProperty ; rdfs:label "Literalart"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff."@de ;
+  rdfs:comment "text (leer = keins), zahl (xsd:double), aufzaehlung (IFC-Aufzählung ohne Punkte)."@de .
+ivhba:faktor a owl:AnnotationProperty ; rdfs:label "Faktor"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff."@de ; rdfs:comment "«laengeneinheit»: der Wert wird mit der Längeneinheit des Modells in Meter umgerechnet."@de .
+ivhba:berechnetDurch a owl:AnnotationProperty ; rdfs:label "berechnet durch"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff."@de ;
+  rdfs:comment "Verweis auf die Umsetzung einer Abbildung, die nicht als Abfrage in der Ontologie steht, etwa Geometrie, Platzierung oder alle Property Sets."@de .
+ivhba:schreibweise a owl:AnnotationProperty ; rdfs:label "weitere Schreibweise"@de ; dct:source "IFC 4.3"@de ;
+  rdfs:comment "Weitere Schreibweise des IFC-Namens, etwa in IFC 4.3. Beide gelten: im Ist-Graphen unter demselben Prädikat, in der IDS als Aufzählung."@de .
+ivhba:enthaltenIn a owl:AnnotationProperty ; rdfs:label "enthalten in"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff."@de ;
+  rdfs:comment "Die Angabe schreibt die genannte allgemeine Abbildung (z. B. alle Psets); diese Abbildung benennt sie für Bedingung und IDS."@de .
+ivhba:muster a owl:AnnotationProperty ; rdfs:label "Muster"@de ; dct:source "IDS 1.0" ; rdfs:comment "Muster (regulärer Ausdruck), dem der Wert der Angabe entsprechen muss, z. B. der Höhenbezug VerticalDatum."@de .
+ivhba:wert a owl:AnnotationProperty ; rdfs:label "Wert"@de ; dct:source "IDS 1.0" ; rdfs:comment "Erlaubter Wert (einer von) an der Abbildung, bzw. geforderter Wert in einer Bedingung."@de .
+ivhba:werteAus a owl:AnnotationProperty ; rdfs:label "Werte aus Messparameter"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff."@de ;
+  rdfs:comment "Die erlaubten Werte stehen als ivhb:parameter an den genannten Messparametern. In der IDS stehen sie als Aufzählung; die Prüfung liest sie ohne Rücksicht auf Gross- und Kleinschreibung."@de .
+ivhba:pflicht a owl:AnnotationProperty ; rdfs:label "Pflicht"@de ; dct:source "IDS 1.0" ; rdfs:comment "IDS: true = minOccurs 1 bzw. required, false = optional."@de .
+ivhba:regel a owl:AnnotationProperty ; rdfs:label "Regel"@de ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Verbindet die IDS-Spezifikation mit ihrer Erkennungsregel."@de ; rdfs:comment "Erkennungsregel einer IDS-Spezifikation."@de .
+ivhba:anforderung a owl:AnnotationProperty ; rdfs:label "Anforderung"@de ; dct:source "IDS 1.0" ; rdfs:comment "Anforderung einer IDS-Spezifikation: Verweis auf eine Abbildung und Pflicht."@de .
+ivhba:anleitung a owl:AnnotationProperty ; rdfs:label "Anleitung"@de ; dct:source "IDS 1.0 (instructions)" ; rdfs:comment "Anleitung für den Planer."@de .
+
+# ---------------------------------------------------------------------------------------------------------------------------
+# Erkennungsregeln
+# ---------------------------------------------------------------------------------------------------------------------------
+ivhba:erk_Gebaeude a ivhba:Erkennung ;
+  rdfs:label "Gebäude"@de ; ivhba:gruppe "A" ; ivhba:reihe 1 ;
+  rdfs:comment "Jedes IfcBuilding wird ein bot:Building mit Name, Klasse, Merkmalen und Klassifikationen; liegt es in einem IfcSite, gehört es zu diesem Bauplatz."@de ;
+  dct:source "BOT 0.3.2 bot:Building" ;
+  ivhba:erkennt bot:Building ; ivhba:klasse ifc43:IfcBuilding ; ivhba:ziel bot:Building ;
+  ivhba:abbildung ivhba:abb_Gebaeude_Klasse , ivhba:abb_Gebaeude_Name , ivhba:abb_Gebaeude_PredefinedType , ivhba:abb_Gebaeude_Merkmale ,
+    ivhba:abb_Gebaeude_Klassifikationen , ivhba:abb_Gebaeude_imGrundstueck .
+ivhba:abb_Gebaeude_Klasse a ivhba:Abbildung ; ivhba:reihe 1 ; ivhba:praedikat ifcp:ifcKlasse ; ivhba:berechnetDurch "fakten.ts: normKlasse()" .
+ivhba:abb_Gebaeude_Name a ivhba:Abbildung ; ivhba:reihe 2 ; ivhba:facette "attribute" ; ivhba:name "Name" ; ivhba:praedikat rdfs:label ; ivhba:literal "text" .
+ivhba:abb_Gebaeude_PredefinedType a ivhba:Abbildung ; ivhba:reihe 3 ; ivhba:facette "attribute" ; ivhba:name "PredefinedType" ; ivhba:praedikat ifcp:PredefinedType ; ivhba:literal "aufzaehlung" .
+ivhba:abb_Gebaeude_Merkmale a ivhba:Abbildung ; ivhba:reihe 4 ; ivhba:facette "property" ; ivhba:berechnetDurch "fakten.ts: merkmale()" ;
+  rdfs:comment "Alle Property Sets und Quantity Sets, eigene und vom Typ geerbte; Standard-Merkmale (Pset_*) unter ihrem bSDD-Namen, die übrigen unter ifcp:<Pset>.<Name>."@de .
+ivhba:abb_Gebaeude_Klassifikationen a ivhba:Abbildung ; ivhba:reihe 5 ; ivhba:facette "classification" ; ivhba:berechnetDurch "fakten.ts: klassifikationen()" ;
+  rdfs:comment "Je Klassifikation ifcp:Klassifikation.<System> = Identification, sonst Name."@de .
+ivhba:abb_Gebaeude_imGrundstueck a ivhba:Abbildung ; ivhba:reihe 6 ; ivhba:facette "partOf" ; ivhba:beziehung "IFCRELAGGREGATES" ; ivhba:klasse ifc43:IfcSite ;
+  ivhba:praedikat bot:hasBuilding ; ivhba:zumGanzen true ; dct:source "BOT 0.3.2 bot:hasBuilding" .
+
+ivhba:erk_Grundstueck a ivhba:Erkennung ;
+  rdfs:label "Bauplatz (IfcSite)"@de ; ivhba:gruppe "A" ; ivhba:reihe 2 ;
+  dct:source "BOT 0.3.2 bot:Site" ;
+  rdfs:comment "Nur der Knoten; das Grundstück im Rechtssinn (ivhb:Grundstueck) kommt aus der amtlichen Vermessung (Gruppe C)."@de ;
+  ivhba:erkennt bot:Site ; ivhba:klasse ifc43:IfcSite ; ivhba:ziel bot:Site .
+
+ivhba:erk_Geschoss a ivhba:Erkennung ;
+  rdfs:label "Geschoss"@de ; ivhba:gruppe "A" ; ivhba:reihe 3 ;
+  rdfs:comment "Jedes IfcBuildingStorey wird ein bot:Storey im Gebäude, mit der Elevation wie im Modell und der Höhe in Landeshöhe (ivhba:hoeheWelt)."@de ;
+  dct:source "BOT 0.3.2 bot:Storey" ;
+  ivhba:erkennt bot:Storey ; ivhba:klasse ifc43:IfcBuildingStorey ; ivhba:ziel bot:Storey ;
+  ivhba:abbildung ivhba:abb_Geschoss_imGebaeude , ivhba:abb_Geschoss_Klasse , ivhba:abb_Geschoss_Name , ivhba:abb_Geschoss_PredefinedType ,
+    ivhba:abb_Geschoss_Merkmale , ivhba:abb_Geschoss_Klassifikationen , ivhba:abb_Geschoss_Elevation , ivhba:abb_Geschoss_Hoehe .
+ivhba:abb_Geschoss_imGebaeude a ivhba:Abbildung ; ivhba:reihe 0 ; ivhba:facette "partOf" ; ivhba:beziehung "IFCRELAGGREGATES" ; ivhba:klasse ifc43:IfcBuilding ;
+  ivhba:praedikat bot:hasStorey ; ivhba:zumGanzen true ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff."@de .
+ivhba:abb_Geschoss_Klasse a ivhba:Abbildung ; ivhba:reihe 1 ; ivhba:praedikat ifcp:ifcKlasse ; ivhba:berechnetDurch "fakten.ts: normKlasse()" .
+ivhba:abb_Geschoss_Name a ivhba:Abbildung ; ivhba:reihe 2 ; ivhba:facette "attribute" ; ivhba:name "Name" ; ivhba:praedikat rdfs:label ; ivhba:literal "text" .
+ivhba:abb_Geschoss_PredefinedType a ivhba:Abbildung ; ivhba:reihe 3 ; ivhba:facette "attribute" ; ivhba:name "PredefinedType" ; ivhba:praedikat ifcp:PredefinedType ; ivhba:literal "aufzaehlung" .
+ivhba:abb_Geschoss_Merkmale a ivhba:Abbildung ; ivhba:reihe 4 ; ivhba:facette "property" ; ivhba:berechnetDurch "fakten.ts: merkmale()" .
+ivhba:abb_Geschoss_Klassifikationen a ivhba:Abbildung ; ivhba:reihe 5 ; ivhba:facette "classification" ; ivhba:berechnetDurch "fakten.ts: klassifikationen()" .
+ivhba:abb_Geschoss_Elevation a ivhba:Abbildung ; ivhba:reihe 6 ; ivhba:facette "attribute" ; ivhba:name "Elevation" ; ivhba:praedikat ifcp:ifcElevation ; ivhba:literal "zahl" ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff."@de ; rdfs:comment "Elevation wie im Modell, ohne Umrechnung der Längeneinheit."@de .
+ivhba:abb_Geschoss_Hoehe a ivhba:Abbildung ; ivhba:reihe 7 ; ivhba:gruppe "B" ; ivhba:praedikat ivhba:hoeheWelt ;
+  ivhba:berechnetDurch "fakten.ts: welthoehe()" ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff."@de ;
+  rdfs:comment "Höhe des Geschosses in Landeshöhe, aus seiner Platzierung und der Kartenumrechnung (ivhba:erk_Kartenumrechnung)."@de .
+
+ivhba:erk_Raum a ivhba:Erkennung ;
+  rdfs:label "Raum"@de ; ivhba:gruppe "A" ; ivhba:reihe 4 ;
+  rdfs:comment "Jedes IfcSpace (auch GFA) wird bot:Space im Geschoss, mit Name, LongName, PredefinedType, Merkmalen und Klassifikationen."@de ;
+  dct:source "BOT 0.3.2 bot:Space" ;
+  ivhba:erkennt bot:Space ; ivhba:klasse ifc43:IfcSpace ; ivhba:ziel bot:Space ;
+  ivhba:abbildung ivhba:abb_Raum_Klasse , ivhba:abb_Raum_Name , ivhba:abb_Raum_PredefinedType , ivhba:abb_Raum_Merkmale , ivhba:abb_Raum_Klassifikationen ,
+    ivhba:abb_Raum_LongName , ivhba:abb_Raum_imGeschoss , ivhba:abb_Raum_imGeschossAggregat ,
+    ivhba:abb_Raum_FinishCeilingHeight , ivhba:abb_Raum_SIA416 , ivhba:abb_Raum_Nutzungsangabe .
+ivhba:abb_Raum_Klasse a ivhba:Abbildung ; ivhba:reihe 1 ; ivhba:praedikat ifcp:ifcKlasse ; ivhba:berechnetDurch "fakten.ts: normKlasse()" .
+ivhba:abb_Raum_Name a ivhba:Abbildung ; ivhba:reihe 2 ; ivhba:facette "attribute" ; ivhba:name "Name" ; ivhba:praedikat rdfs:label ; ivhba:literal "text" .
+ivhba:abb_Raum_PredefinedType a ivhba:Abbildung ; ivhba:reihe 3 ; ivhba:facette "attribute" ; ivhba:name "PredefinedType" ; ivhba:praedikat ifcp:PredefinedType ; ivhba:literal "aufzaehlung" .
+ivhba:abb_Raum_Merkmale a ivhba:Abbildung ; ivhba:reihe 4 ; ivhba:facette "property" ; ivhba:berechnetDurch "fakten.ts: merkmale()" .
+ivhba:abb_Raum_Klassifikationen a ivhba:Abbildung ; ivhba:reihe 5 ; ivhba:facette "classification" ; ivhba:berechnetDurch "fakten.ts: klassifikationen()" .
+ivhba:abb_Raum_LongName a ivhba:Abbildung ; ivhba:reihe 6 ; ivhba:facette "attribute" ; ivhba:name "LongName" ; ivhba:praedikat ifcp:ifcLongName ; ivhba:literal "text" ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff."@de .
+ivhba:abb_Raum_imGeschoss a ivhba:Abbildung ; ivhba:reihe 7 ; ivhba:facette "partOf" ; ivhba:beziehung "IFCRELAGGREGATES" , "IFCRELCONTAINEDINSPATIALSTRUCTURE" ; ivhba:klasse ifc43:IfcBuildingStorey ;
+  ivhba:praedikat bot:hasSpace ; ivhba:zumGanzen true ; ivhba:berechnetDurch "fakten.ts: aggregatOderContainer()" ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff."@de .
+ivhba:abb_Raum_imGeschossAggregat a ivhba:Abbildung ; ivhba:facette "partOf" ; ivhba:beziehung "IFCRELAGGREGATES" ; ivhba:klasse ifc43:IfcBuildingStorey ;
+  ivhba:praedikat bot:hasSpace ; ivhba:zumGanzen true ; ivhba:enthaltenIn ivhba:abb_Raum_imGeschoss ;
+  rdfs:comment "Der Fall von abb_Raum_imGeschoss, den die IDS verlangt: der Raum ist Teil des Geschosses (IfcRelAggregates)."@de .
+# ---- Merkmale des Raums ----
+ivhba:abb_Raum_FinishCeilingHeight a ivhba:Abbildung ; ivhba:facette "property" ; ivhba:merkmal ifcp:Qto_SpaceBaseQuantities.FinishCeilingHeight ;
+  ivhba:datentyp "IFCLENGTHMEASURE" ; ivhba:enthaltenIn ivhba:abb_Raum_Merkmale .
+ivhba:abb_Raum_SIA416 a ivhba:Abbildung ; ivhba:facette "classification" ; ivhba:system "SIA 416" ; ivhba:wert "HNF", "NNF", "VF", "FF" ;
+  ivhba:praedikat <https://w3id.org/ivhb/ifcp/Klassifikation.SIA%20416> ;
+  ivhba:enthaltenIn ivhba:abb_Raum_Klassifikationen .
+ivhba:abb_Raum_Nutzungsangabe a ivhba:Abbildung ; ivhba:facette "property" ; ivhba:merkmal bsddp:OccupancyType ;
+  ivhba:propertySet "Pset_SpaceOccupancyRequirements" ; ivhba:datentyp "IFCLABEL" ; ivhba:werteAus ivhba:MP_Nutzung_Wohnen , ivhba:MP_Nutzung_Gewerbe ;
+  ivhba:bedingung [ ivhba:abbildung ivhba:abb_Raum_SIA416 ; ivhba:wert "HNF" ] ;
+  ivhba:enthaltenIn ivhba:abb_Raum_Merkmale .
+
+ivhba:erk_Bauteil a ivhba:Erkennung ;
+  rdfs:label "Bauteil"@de ; ivhba:gruppe "A" ; ivhba:reihe 5 ;
+  rdfs:comment "Jedes IfcElement wird bot:Element mit seiner ifc43-Klasse (samt Oberklassen), liegt im Geschoss (Container), ist Teil eines Ganzen oder füllt eine Öffnung in einem Bauteil."@de ;
+  dct:source "BOT 0.3.2 bot:Element; bSDD IFC 4.3" ;
+  ivhba:erkennt bot:Element ; ivhba:klasse ifc43:IfcElement ; ivhba:ziel bot:Element ;
+  ivhba:abbildung ivhba:abb_Bauteil_Ifc43 , ivhba:abb_Bauteil_Klasse , ivhba:abb_Bauteil_Name , ivhba:abb_Bauteil_Merkmale , ivhba:abb_Bauteil_Klassifikationen ,
+    ivhba:abb_Bauteil_imGeschoss , ivhba:abb_Bauteil_direktImGeschoss , ivhba:abb_Bauteil_TeilVon , ivhba:abb_Bauteil_Oeffnung , ivhba:abb_Bauteil_OverallWidth , ivhba:abb_Bauteil_OverallHeight ,
+    ivhba:abb_Wand_IsExternal , ivhba:abb_Vorhangfassade_IsExternal , ivhba:abb_Platte_LoadBearing .
+ivhba:abb_Bauteil_Ifc43 a ivhba:Abbildung ; ivhba:reihe 0 ; ivhba:praedikat rdf:type ; ivhba:berechnetDurch "fakten.ts: ifc43Klasse()" ;
+  dct:source "bSDD IFC 4.3"@de ;
+  rdfs:comment "Die IFC-4.3-Klasse mit Untertyp (etwa ifc43:IfcSlabROOF), wenn bSDD ihn kennt, sonst die Klasse; dazu alle Oberklassen."@de .
+ivhba:abb_Bauteil_Klasse a ivhba:Abbildung ; ivhba:reihe 1 ; ivhba:praedikat ifcp:ifcKlasse ; ivhba:berechnetDurch "fakten.ts: normKlasse()" .
+ivhba:abb_Bauteil_Name a ivhba:Abbildung ; ivhba:reihe 2 ; ivhba:facette "attribute" ; ivhba:name "Name" ; ivhba:praedikat rdfs:label ; ivhba:literal "text" .
+ivhba:abb_Bauteil_Merkmale a ivhba:Abbildung ; ivhba:reihe 4 ; ivhba:facette "property" ; ivhba:berechnetDurch "fakten.ts: merkmale()" .
+ivhba:abb_Bauteil_Klassifikationen a ivhba:Abbildung ; ivhba:reihe 5 ; ivhba:facette "classification" ; ivhba:berechnetDurch "fakten.ts: klassifikationen()" .
+ivhba:abb_Bauteil_imGeschoss a ivhba:Abbildung ; ivhba:reihe 6 ; ivhba:facette "partOf" ; ivhba:klasse ifc43:IfcBuildingStorey ;
+  ivhba:beziehung "IFCRELCONTAINEDINSPATIALSTRUCTURE" , "IFCRELAGGREGATES" , "IFCRELFILLSELEMENT" , "IFCRELVOIDSELEMENT" ;
+  ivhba:praedikat bot:containsElement ; ivhba:zumGanzen true ; ivhba:berechnetDurch "fakten.ts: container()" ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff."@de ;
+  rdfs:comment "Direkt enthalten (IfcRelContainedInSpatialStructure), sonst über das Ganze (Aggregat, gefüllte Öffnung, geschnittenes Bauteil)."@de .
+ivhba:abb_Bauteil_direktImGeschoss a ivhba:Abbildung ; ivhba:facette "partOf" ; ivhba:beziehung "IFCRELCONTAINEDINSPATIALSTRUCTURE" ;
+  ivhba:klasse ifc43:IfcBuildingStorey ; ivhba:praedikat bot:containsElement ; ivhba:zumGanzen true ; ivhba:enthaltenIn ivhba:abb_Bauteil_imGeschoss ;
+  rdfs:comment "Der direkte Fall von abb_Bauteil_imGeschoss (IfcRelContainedInSpatialStructure), ohne den Weg über das Ganze."@de .
+ivhba:abb_Bauteil_TeilVon a ivhba:Abbildung ; ivhba:reihe 7 ; ivhba:facette "partOf" ; ivhba:beziehung "IFCRELAGGREGATES" ; ivhba:klasse ifc43:IfcElement ;
+  ivhba:praedikat bot:hasSubElement ; ivhba:zumGanzen true ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff."@de .
+ivhba:abb_Bauteil_Oeffnung a ivhba:Abbildung ; ivhba:reihe 8 ; ivhba:facette "partOf" ; ivhba:beziehung "IFCRELFILLSELEMENT" ; ivhba:klasse ifc43:IfcOpeningElement ;
+  ivhba:praedikat bot:hostsElement , bot:hasSubElement , ivhb:traegtOeffnung ; ivhba:zumGanzen true ; ivhba:berechnetDurch "fakten.ts: oeffnungWand()" ;
+  dct:source "BOT 0.3.2"@de ; skos:editorialNote "bot:hostsElement ist in BOT 0.3.2 als veraltet markiert; die Abbildung schreibt es mit bot:hasSubElement und ivhb:traegtOeffnung."@de ;
+  rdfs:comment "Das Ganze ist das Bauteil, in dem die gefüllte Öffnung liegt (IfcRelFillsElement, dann IfcRelVoidsElement)."@de .
+ivhba:abb_Bauteil_OverallWidth a ivhba:Abbildung ; ivhba:reihe 9 ; ivhba:nurFuer ifc43:IfcWindow , ifc43:IfcDoor ; ivhba:facette "attribute" ; ivhba:name "OverallWidth" ;
+  ivhba:praedikat ifcp:OverallWidth ; ivhba:literal "zahl" ; ivhba:faktor "laengeneinheit" ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff."@de .
+ivhba:abb_Bauteil_OverallHeight a ivhba:Abbildung ; ivhba:reihe 10 ; ivhba:nurFuer ifc43:IfcWindow , ifc43:IfcDoor ; ivhba:facette "attribute" ; ivhba:name "OverallHeight" ;
+  ivhba:praedikat ifcp:OverallHeight ; ivhba:literal "zahl" ; ivhba:faktor "laengeneinheit" ; dct:source "Eigene Festlegung"@de ; skos:editorialNote "Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff."@de .
+# ---- Merkmale der Bauteile ----
+ivhba:abb_Wand_IsExternal a ivhba:Abbildung ; ivhba:nurFuer ifc43:IfcWall ; ivhba:facette "property" ; ivhba:merkmal bsddp:IsExternal ;
+  ivhba:propertySet "Pset_WallCommon" ; ivhba:datentyp "IFCBOOLEAN" ; ivhba:enthaltenIn ivhba:abb_Bauteil_Merkmale .
+ivhba:abb_Vorhangfassade_IsExternal a ivhba:Abbildung ; ivhba:nurFuer ifc43:IfcCurtainWall ; ivhba:facette "property" ; ivhba:merkmal bsddp:IsExternal ;
+  ivhba:propertySet "Pset_CurtainWallCommon" ; ivhba:datentyp "IFCBOOLEAN" ; ivhba:enthaltenIn ivhba:abb_Bauteil_Merkmale .
+ivhba:abb_Platte_LoadBearing a ivhba:Abbildung ; ivhba:nurFuer ifc43:IfcSlab , ifc43:IfcBeam ; ivhba:facette "property" ; ivhba:merkmal bsddp:LoadBearing ;
+  ivhba:propertySet "Pset_SlabCommon" , "Pset_BeamCommon" ; ivhba:datentyp "IFCBOOLEAN" ; ivhba:enthaltenIn ivhba:abb_Bauteil_Merkmale ;
+  skos:editorialNote "Grenze: nur an IfcSlab und IfcBeam gelesen. Sparren als IfcMember ohne Angabe fallen aus der Dachkonstruktion, sobald eine Platte tragend ist."@de .
+
+ivhba:erk_Kartenumrechnung a ivhba:Erkennung ;
+  rdfs:label "Georeferenz (Kartenumrechnung)"@de ; ivhba:gruppe "A" ;
+  rdfs:comment "Die erste IfcMapConversion, die nicht die Identität ist; sie rechnet Lage und Höhen des Modells in Landeskoordinaten um."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Voraussetzung für den Vergleich mit Daten in Landeskoordinaten, kein Rechtsbegriff."@de ;
+  ivhba:entitaet "IFCMAPCONVERSION" ; ivhba:berechnetDurch "fakten.ts: karte (Fakten.kartenumrechnung)" ;
+  ivhba:abbildung ivhba:abb_Karte_Eastings , ivhba:abb_Karte_Northings , ivhba:abb_Karte_OrthogonalHeight , ivhba:abb_Karte_XAxisAbscissa ,
+    ivhba:abb_Karte_XAxisOrdinate , ivhba:abb_Karte_Scale .
+ivhba:abb_Karte_Eastings a ivhba:Abbildung ; ivhba:facette "attribute" ; ivhba:name "Eastings" ; ivhba:berechnetDurch "fakten.ts: karte" .
+ivhba:abb_Karte_Northings a ivhba:Abbildung ; ivhba:facette "attribute" ; ivhba:name "Northings" ; ivhba:berechnetDurch "fakten.ts: karte" .
+ivhba:abb_Karte_OrthogonalHeight a ivhba:Abbildung ; ivhba:facette "attribute" ; ivhba:name "OrthogonalHeight" ; ivhba:berechnetDurch "fakten.ts: karte" .
+ivhba:abb_Karte_XAxisAbscissa a ivhba:Abbildung ; ivhba:facette "attribute" ; ivhba:name "XAxisAbscissa" ; ivhba:berechnetDurch "fakten.ts: karte" .
+ivhba:abb_Karte_XAxisOrdinate a ivhba:Abbildung ; ivhba:facette "attribute" ; ivhba:name "XAxisOrdinate" ; ivhba:berechnetDurch "fakten.ts: karte" .
+ivhba:abb_Karte_Scale a ivhba:Abbildung ; ivhba:facette "attribute" ; ivhba:name "Scale" ; ivhba:berechnetDurch "fakten.ts: karte" .
+
+ivhba:erk_Koordinatensystem a ivhba:Erkennung ;
+  rdfs:label "Koordinatensystem (LV95, Höhenbezug)"@de ; ivhba:gruppe "A" ;
+  rdfs:comment "IfcProjectedCRS mit Name (LV95) und Höhenbezug (VerticalDatum, LN02)."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Voraussetzung für den Vergleich mit Daten in Landeskoordinaten, kein Rechtsbegriff."@de ;
+  ivhba:entitaet "IFCPROJECTEDCRS" ;
+  ivhba:abbildung ivhba:abb_Crs_Name , ivhba:abb_Crs_VerticalDatum .
+ivhba:abb_Crs_Name a ivhba:Abbildung ; ivhba:facette "attribute" ; ivhba:name "Name" ; ivhba:wert "EPSG:2056" ;
+  ivhba:berechnetDurch "Viewer lib/geo/reproject.ts (fakten.ts liest es nicht)" .
+ivhba:abb_Crs_VerticalDatum a ivhba:Abbildung ; ivhba:facette "attribute" ; ivhba:name "VerticalDatum" ; ivhba:muster "(EPSG:)?5728|LN ?02" ;
+  ivhba:berechnetDurch "fakten.ts: hoehenbezug (Fakten.hoehenbezug, src/pruefen/hoehenbezug.ts)" .
+
+ivhba:erk_Wand a ivhba:Erkennung ;
+  rdfs:label "Wand"@de ; ivhba:gruppe "A" ;
+  rdfs:comment "Wand oder Vorhangfassade. Glasfassade wie Wand."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff."@de ;
+  ivhba:erkennt ivhba:Wand ; ivhba:schreibtTyp ivhba:Wand ; ivhba:klasse ifc43:IfcWall , ifc43:IfcCurtainWall ;
+  ivhba:ausgewertetDurch ivhba:wandGrundflaecheRezept , ivhba:wandBegrenztRaumRezept , ivhba:azGeschossflaeche_Regel .
+ivhba:erk_Dachplatte a ivhba:Erkennung ;
+  rdfs:label "Dachplatte"@de ; ivhba:gruppe "A" ;
+  rdfs:comment "IfcSlab mit PredefinedType ROOF; allein oder im IfcRoof."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff."@de ;
+  ivhba:erkennt ivhba:Dachplatte ; ivhba:schreibtTyp ivhba:Dachplatte ; ivhba:klasse ifc43:IfcSlabROOF ;
+  ivhba:ausgewertetDurch ivhba:vorsprungRezept .
+ivhba:erk_Dachelement a ivhba:Erkennung ;
+  rdfs:label "Dachelement"@de ; ivhba:gruppe "A" ;
+  rdfs:comment "IfcRoof oder Dachplatte: Kandidat der Dachkonstruktion und Prüfung «Dach vorhanden»."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff."@de ;
+  ivhba:erkennt ivhba:Dachelement ; ivhba:schreibtTyp ivhba:Dachelement ; ivhba:klasse ifc43:IfcRoof , ifc43:IfcSlabROOF ;
+  ivhba:ausgewertetDurch ivhb:Dachkonstruktion , ivhba:DQ_DachVorhanden .
+ivhba:erk_Aussenwand a ivhba:Erkennung ;
+  rdfs:label "Aussenwand"@de ; ivhba:gruppe "A" ;
+  rdfs:comment "Wand oder Vorhangfassade mit IsExternal = wahr; sie bildet die Fassadenflucht und zählt als Aussenwand für die Ausnützungsziffer. Ohne IsExternal keine Aussenwand."@de ;
+  dct:source "PBG ZH § 255 Abs. 2" ;
+  ivhba:erkennt ivhb:Aussenwand ; ivhba:schreibtTyp ivhb:Aussenwand ; ivhba:klasse ifc43:IfcWall , ifc43:IfcCurtainWall ;
+  ivhba:bedingung [ ivhba:abbildung ivhba:abb_Wand_IsExternal , ivhba:abb_Vorhangfassade_IsExternal ; ivhba:wert true ] ;
+  ivhba:ausgewertetDurch ivhba:Aussenwaende , ivhb:istAussenwand .
+ivhba:erk_Innenwand a ivhba:Erkennung ;
+  rdfs:label "Innenwand (innere Trennwand)"@de ; ivhba:gruppe "A" ;
+  rdfs:comment "Wand oder Vorhangfassade mit IsExternal = falsch; sie zählt in der Ausnützungsziffer mit (§ 255 Abs. 2 PBG «samt inneren Trennwänden»)."@de ;
+  dct:source "PBG ZH § 255 Abs. 2" ;
+  ivhba:erkennt ivhb:Innenwand ; ivhba:schreibtTyp ivhb:Innenwand ; ivhba:klasse ifc43:IfcWall , ifc43:IfcCurtainWall ;
+  ivhba:bedingung [ ivhba:abbildung ivhba:abb_Wand_IsExternal , ivhba:abb_Vorhangfassade_IsExternal ; ivhba:wert false ] ;
+  ivhba:ausgewertetDurch ivhb:azGeschossflaeche .
+ivhba:erk_Absturzsicherung a ivhba:Erkennung ;
+  rdfs:label "Absturzsicherung (Brüstung, Geländer)"@de ; ivhba:gruppe "A" ;
+  rdfs:comment "Geländer (IfcRailing) und Brüstung (IfcWallPARAPET) im Geschoss, auch als Teil einer Treppe."@de ;
+  dct:source "§ 278 Abs. 2 PBG; IVHB Anhang 1, Ziffer 2.4 (Begriff im Text)" ;
+  ivhba:erkennt ivhb:Absturzsicherung ; ivhba:schreibtTyp ivhb:Absturzsicherung ; ivhba:klasse ifc43:IfcRailing , ifc43:IfcWallPARAPET ;
+  ivhba:abbildung ivhba:abb_Absturzsicherung_imGeschoss ;
+  ivhba:ausgewertetDurch ivhba:Absturzsicherungen .
+ivhba:abb_Absturzsicherung_imGeschoss a ivhba:Abbildung ; ivhba:nurFuer ifc43:IfcRailing ; ivhba:facette "partOf" ; ivhba:klasse ifc43:IfcBuildingStorey ;
+  ivhba:praedikat bot:containsElement ; ivhba:zumGanzen true ; ivhba:enthaltenIn ivhba:abb_Bauteil_imGeschoss ;
+  dct:source "IDS 1.0"@de ;
+  rdfs:comment "Geländer im Geschoss, direkt oder als Teil eines Ganzen im Geschoss, etwa einer Treppe; darum ohne bestimmte Beziehung (in IDS 1.0 optional)."@de .
+ivhba:erk_VorspringenderGebaeudeteil a ivhba:Erkennung ;
+  rdfs:label "Vorspringender Gebäudeteil (Kandidaten)"@de ; ivhba:gruppe "B" ;
+  dct:source "IVHB Anhang 1, Ziffer 3.4 (Begriff im Text); § 6c ABV" ;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt: Kandidaten nur aus Platten, Dachelementen des Baukörpers, Vordächern und Erkern."@de ;
+  rdfs:comment "Kandidaten für vorspringende Gebäudeteile: Platten, Dachelemente des Baukörpers, Vordächer und Erker. Ob ein Teil vorspringt, entscheidet die Geometrie: ausserhalb der Fassadenflucht, Tiefe und Breite."@de ;
+  ivhba:erkennt ivhb:VorspringenderGebaeudeteil ; ivhba:klasse ifc43:IfcSlab , ifc43:IfcRoof , ifc43:IfcWall ;
+  ivhba:ausgewertetDurch ivhba:vorsprungRezept .
+ivhba:erk_Dachkonstruktion a ivhba:Erkennung ;
+  rdfs:label "Dachkonstruktion"@de ; ivhba:gruppe "A" ;
+  dct:source "IVHB Anhang 1, Ziffern 5.1–5.3 (Begriff im Text)" ;
+  rdfs:comment "Dachelemente samt ihren Bauteilen der Dachkonstruktion (Platten, Stäbe, Träger, ohne Beläge; ivhba:teilKlasse). Es zählen die tragenden (LoadBearing = wahr); trägt keines die Angabe, zählen alle. Wände, Fenster und Türen im Dach zählen nicht (Lukarne = Dachaufbau, § 292 PBG)."@de ; skos:editorialNote "Lukarne als Dachaufbau: Erläuterungen BPUK 2010 S. 11."@de ;
+  ivhba:erkennt ivhb:Dachkonstruktion ; ivhba:klasse ifc43:IfcRoof , ifc43:IfcSlabROOF ;
+  ivhba:abbildung ivhba:abb_Platte_LoadBearing ;
+  ivhba:ausgewertetDurch ivhb:Dachkonstruktion , ivhba:giebelseiteRezept .
+ivhba:erk_TragendesBauteil a ivhba:Erkennung ;
+  rdfs:label "Platte oder Träger mit Angabe «tragend»"@de ; ivhba:gruppe "A" ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Gruppierung von IFC-Klassen für die Dachkonstruktion, kein Rechtsbegriff."@de ;
+  rdfs:comment "Platten und Träger mit LoadBearing. Ein Dach ist als tragendes und nicht tragendes Element oder als einzelne Sparren modelliert; zur Dachkonstruktion zählen die tragenden."@de ;
+  ivhba:erkennt ivhb:Dachkonstruktion ; ivhba:klasse ifc43:IfcSlab , ifc43:IfcBeam ;
+  ivhba:abbildung ivhba:abb_Platte_LoadBearing ;
+  ivhba:ausgewertetDurch ivhb:Dachkonstruktion .
+ivhba:erk_FertigerBoden a ivhba:Erkennung ;
+  rdfs:label "Fertiger Boden (Elemente)"@de ; ivhba:gruppe "A" ;
+  rdfs:comment "Platten und Bodenbeläge des Geschosses samt Teilen; die Oberkante misst die lichte Höhe von unten."@de ;
+  dct:source "IVHB Anhang 1, Ziffer 5.4 (Begriff im Text)" ;
+  ivhba:erkennt ivhb:FertigerBoden ; ivhba:schreibtTyp ivhba:Bodenelement ; ivhba:klasse ifc43:IfcSlab , ifc43:IfcCovering ;
+  ivhba:ausgewertetDurch ivhb:FertigerBoden .
+ivhba:erk_FertigeDecke a ivhba:Erkennung ;
+  rdfs:label "Fertige Decke (Elemente)"@de ; ivhba:gruppe "A" ;
+  rdfs:comment "Platten, Dächer, Träger, Stäbe, Beläge und Platten des Geschosses samt Teilen; die Unterkante misst die lichte Höhe von oben."@de ;
+  dct:source "IVHB Anhang 1, Ziffer 5.4 (Begriff im Text)" ;
+  ivhba:erkennt ivhb:FertigeDecke ; ivhba:schreibtTyp ivhba:Deckenelement ; ivhba:klasse ifc43:IfcSlab , ifc43:IfcRoof , ifc43:IfcBeam , ifc43:IfcMember , ifc43:IfcCovering , ifc43:IfcPlate ;
+  ivhba:ausgewertetDurch ivhb:FertigeDecke .
+ivhba:erk_Geschossboden a ivhba:Erkennung ;
+  rdfs:label "Geschossboden (Platte ausser Dach und Podest)"@de ; ivhba:gruppe "A" ;
+  dct:source "IVHB Anhang 1, Ziffer 5.3 (Dachgeschossboden)"@de ;
+  ivhba:erkennt ivhba:Geschossboeden ; ivhba:schreibtTyp ivhba:Geschossboden ; ivhba:klasse ifc43:IfcSlab ;
+  rdfs:comment "Ohne ifc43:IfcSlabROOF und ifc43:IfcSlabLANDING."@de ;
+  ivhba:bedingung [ ivhba:klasse ifc43:IfcSlabROOF , ifc43:IfcSlabLANDING ; ivhba:wert false ] ;
+  ivhba:ausgewertetDurch ivhba:Geschossboeden .
+ivhba:erk_Traeger a ivhba:Erkennung ;
+  rdfs:label "Träger einer Dachkonstruktion"@de ; ivhba:gruppe "A" ;
+  rdfs:comment "Stützen und Wände, die eine Dachkonstruktion ohne Wandumriss tragen."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff."@de ;
+  ivhba:erkennt ivhba:Traeger ; ivhba:schreibtTyp ivhba:Dachtraeger ; ivhba:klasse ifc43:IfcColumn , ifc43:IfcWall ;
+  ivhba:ausgewertetDurch ivhba:Traeger .
+ivhba:erk_Abschluss a ivhba:Erkennung ;
+  rdfs:label "Abschluss eines Gebäudeteils (BMZ)"@de ; ivhba:gruppe "A" ;
+  rdfs:comment "Wände, Vorhangfassaden, Türen und Fenster, die einen Gebäudeteil umgrenzen (offene Gebäudeteile der Baumassenziffer)."@de ;
+  dct:source "§ 258 Abs. 3 PBG"@de ; skos:editorialNote "Die Auswahl der Bauteile ist eine eigene Festlegung."@de ;
+  ivhba:erkennt ivhba:Abschluesse ; ivhba:schreibtTyp ivhba:Abschlusselement ; ivhba:klasse ifc43:IfcWall , ifc43:IfcCurtainWall , ifc43:IfcDoor , ifc43:IfcWindow ;
+  ivhba:ausgewertetDurch ivhba:Abschluesse .
+ivhba:erk_Fenster a ivhba:Erkennung ;
+  rdfs:label "Fenster (Hauptwohnseite)"@de ; ivhba:gruppe "A" ;
+  rdfs:comment "Fenster mit Öffnung in der Wand und Grösse; bestimmt die Hauptwohnseite nach Fenstern."@de ;
+  dct:source "BZO der Gemeinden (Hauptwohnseite)"@de ;
+  ivhba:erkennt ivhba:fensterBegrenztRaum ; ivhba:schreibtTyp ivhba:Fenster ; ivhba:klasse ifc43:IfcWindow ;
+  ivhba:abbildung ivhba:abb_Bauteil_Oeffnung , ivhba:abb_Bauteil_OverallWidth , ivhba:abb_Bauteil_OverallHeight ;
+  ivhba:ausgewertetDurch ivhba:fensterBegrenztRaum .
+ivhba:erk_Tuer a ivhba:Erkennung ;
+  rdfs:label "Tür (Zugang)"@de ; ivhba:gruppe "A" ;
+  rdfs:comment "Tür im Geschoss; welche Räume sie verbindet, sagt ivhba:tuerBegrenztRaum."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff."@de ;
+  ivhba:erkennt ivhba:Tuer ; ivhba:schreibtTyp ivhba:Tuer ; ivhba:klasse ifc43:IfcDoor ;
+  ivhba:ausgewertetDurch ivhba:tuerBegrenztRaumRezept .
+ivhba:erk_Nutzungsraum a ivhba:Erkennung ;
+  rdfs:label "Raum ausser Geschossraum"@de ; ivhba:gruppe "A" ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Der Geschossraum (GFA) umfasst das ganze Geschoss und zählt darum nicht als Nutzungsraum."@de ;
+  rdfs:comment "Räume, die Fläche, Flächenart (SIA 416), Ausnützung und Hauptwohnraum tragen: IfcSpace ausser PredefinedType GFA (der Geschossraum umfasst das ganze Geschoss)."@de ;
+  ivhba:erkennt bot:Space ; ivhba:schreibtTyp ivhba:Nutzungsraum ; ivhba:klasse ifc43:IfcSpace ;
+  # Geschossräume (GFA) werden nicht modelliert; der Ausschluss bleibt für ältere Modelle.
+  ivhba:bedingung [ ivhba:abbildung ivhba:abb_Raum_PredefinedType ; ivhba:wert "GFA" ; ivhba:nicht true ] ;
+  ivhba:ausgewertetDurch ivhba:raumflaeche , ivhba:azAnrechenbar .
+ivhba:erk_Messbauteil a ivhba:Erkennung ;
+  rdfs:label "Bauteil der Messungen"@de ; ivhba:gruppe "A" ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff."@de ;
+  rdfs:comment "Die Bauteilklassen, aus denen die Elementgruppen der Messungen wählen (Wände, Dächer, Böden, Decken, Abschlüsse, Bauvolumen). Geländer zählen nicht dazu; sie sind oft Teil einer Treppe."@de ;
+  ivhba:erkennt ivhba:Bauvolumenelemente ;
+  ivhba:klasse ifc43:IfcWall, ifc43:IfcCurtainWall, ifc43:IfcSlab, ifc43:IfcRoof, ifc43:IfcDoor, ifc43:IfcWindow, ifc43:IfcColumn, ifc43:IfcBeam, ifc43:IfcMember, ifc43:IfcPlate, ifc43:IfcCovering, ifc43:IfcStair ;
+  ivhba:ausgewertetDurch ivhba:Bauvolumenelemente .
+ivhba:erk_EnergiesparenderGebaeudeteil a ivhba:Erkennung ;
+  rdfs:label "Energiesparender Gebäudeteil"@de ; ivhba:gruppe "A" ;
+  dct:source "§ 10 lit. c, § 11, § 13 Abs. 2 ABV" ;
+  rdfs:comment "Raum, dessen Name einen energiesparenden Gebäudeteil nennt (ivhb:namenshinweis)."@de ;
+  ivhba:erkennt ivhb:EnergiesparenderGebaeudeteil ; ivhba:klasse ifc43:IfcSpace ;
+  ivhba:abbildung ivhba:abb_Raum_Name , ivhba:abb_Raum_LongName ;
+  ivhba:ausgewertetDurch ivhb:Einstufen_EnergiesparenderTeil .
+
+# ---------------------------------------------------------------------------------------------------------------------------
+# IDS-Spezifikationen (Information Delivery Specification)
+# ---------------------------------------------------------------------------------------------------------------------------
+ivhba:ids_01 a ivhba:IdsSpezifikation ; dct:identifier "01" ; ivhba:regel ivhba:erk_Kartenumrechnung ;
+  rdfs:label "Georeferenz (Kartenumrechnung)"@de ; ivhba:reihe 1 ; ivhba:pflicht true ;
+  rdfs:comment "Lage in Landeskoordinaten (LV95): Parzelle, Zone, Nachbarn, Terrain und alle Geometrie werden darin verglichen; die Höhen der Geschosse werden in Landeshöhe umgerechnet."@de ;
+  ivhba:anleitung "Genau eine IfcMapConversion mit Eastings, Northings und OrthogonalHeight."@de ;
+  ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Karte_Northings ; ivhba:pflicht true ] ,
+    [ ivhba:reihe 2 ; ivhba:abbildung ivhba:abb_Karte_OrthogonalHeight ; ivhba:pflicht true ] ,
+    [ ivhba:reihe 3 ; ivhba:abbildung ivhba:abb_Karte_Eastings ; ivhba:pflicht true ] .
+
+ivhba:ids_02 a ivhba:IdsSpezifikation ; dct:identifier "02" ; ivhba:regel ivhba:erk_Koordinatensystem ;
+  rdfs:label "Koordinatensystem LV95"@de ; ivhba:reihe 2 ; ivhba:pflicht true ;
+  rdfs:comment "Zielsystem ist LV95 (EPSG:2056); alle Geometrie wird darin mit Parzelle und Nachbarumrissen der amtlichen Vermessung verglichen."@de ;
+  ivhba:anleitung "IfcProjectedCRS mit Name «EPSG:2056»."@de ;
+  ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Crs_Name ; ivhba:pflicht true ] .
+
+ivhba:ids_03 a ivhba:IdsSpezifikation ; dct:identifier "03" ; ivhba:regel ivhba:erk_Gebaeude ;
+  rdfs:label "Gebäude"@de ; ivhba:reihe 3 ; ivhba:pflicht true ;
+  rdfs:comment "Jedes IfcBuilding ist ein Gebäude; alle Bauteile werden über seine Geschosse gefunden. Ein freistehender Nebenbau (Kleinbaute) ist ein eigenes IfcBuilding; ein Anbau darf im Hauptgebäude liegen."@de ;
+  ivhba:anleitung "Je Gebäude ein IfcBuilding mit Namen, z.B. Haupthaus, Garage. Freistehende Nebenbauten als eigenes IfcBuilding."@de ;
+  ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Gebaeude_Name ; ivhba:pflicht true ] .
+
+ivhba:ids_04 a ivhba:IdsSpezifikation ; dct:identifier "04" ; ivhba:regel ivhba:erk_Geschoss ;
+  rdfs:label "Geschosse"@de ; ivhba:reihe 4 ; ivhba:pflicht true ;
+  rdfs:comment "Geschosse im Gebäude. Die Geschossart folgt aus der Geometrie (Ausragung, Dach, Rücksprung), die Höhe aus der Platzierung; der Name gibt nur einen Hinweis."@de ;
+  ivhba:anleitung "IfcBuildingStorey mit Elevation (Oberkante fertiger Boden, § 275 Abs. 3 PBG) im Gebäude."@de ;
+  ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Geschoss_imGebaeude ; ivhba:pflicht true ] ,
+    [ ivhba:reihe 2 ; ivhba:abbildung ivhba:abb_Geschoss_Elevation ; ivhba:pflicht true ] .
+
+ivhba:ids_05 a ivhba:IdsSpezifikation ; dct:identifier "05" ; ivhba:regel ivhba:erk_Raum ;
+  rdfs:label "Räume im Geschoss"@de ; ivhba:reihe 5 ; ivhba:pflicht true ;
+  rdfs:comment "Jeder Raum gehört zu seinem Geschoss (Ausnützungsziffer je Geschoss, anrechenbare Räume im Untergeschoss). Allein die Flächenart nach SIA 416 bestimmt anrechenbare Räume, Wohn- und Gewerbeanteil und Hauptwohnräume. Dazu die Höhe bis Unterkante fertige Decke."@de ;
+  ivhba:anleitung "Jeder Raum (IfcSpace) dem Geschoss untergeordnet, mit einer IfcClassificationReference HNF, NNF, VF oder FF im System «SIA 416» und mit Qto_SpaceBaseQuantities.FinishCeilingHeight."@de ;
+  ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Raum_imGeschossAggregat ; ivhba:pflicht true ] ,
+    [ ivhba:reihe 2 ; ivhba:abbildung ivhba:abb_Raum_SIA416 ] ,
+    [ ivhba:reihe 3 ; ivhba:abbildung ivhba:abb_Raum_FinishCeilingHeight ] .
+
+ivhba:ids_06 a ivhba:IdsSpezifikation ; dct:identifier "06" ; ivhba:regel ivhba:erk_Nutzungsraum ;
+  rdfs:label "Nutzungsangabe je HNF-Raum"@de ; ivhba:reihe 6 ; ivhba:pflicht false ;
+  rdfs:comment "Nutzung (Wohnen oder Gewerbe) der Räume mit Hauptnutzfläche, für Wohn- und Gewerbeanteil. Andere Werte zählen wie ein fehlender Wert; fehlt die Angabe und verlangt die Zone einen Anteil, ist er nicht prüfbar."@de ;
+  ivhba:anleitung "Je Raum mit Flächenart HNF Pset_SpaceOccupancyRequirements.OccupancyType mit der Nutzung Wohnen oder Gewerbe (erlaubte Werte: siehe Anforderung; Gross- und Kleinschreibung egal)."@de ;
+  ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Raum_Nutzungsangabe ; ivhba:pflicht true ] .
+
+ivhba:ids_07 a ivhba:IdsSpezifikation ; dct:identifier "07" ; ivhba:regel ivhba:erk_Aussenwand ;
+  rdfs:label "Aussenwände gekennzeichnet"@de ; ivhba:reihe 7 ; ivhba:pflicht true ;
+  rdfs:comment "Fassadenflucht und Fassadenlinie entstehen nur aus Wänden mit IsExternal = wahr; dieselbe Angabe trennt für die Ausnützungsziffer Aussen- und Innenwände. Ohne sie gibt es keine Fassade."@de ;
+  ivhba:anleitung "Pset_WallCommon.IsExternal an jeder Wand: wahr für Aussenwände, falsch für Innenwände."@de ;
+  ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Wand_IsExternal ; ivhba:pflicht true ] .
+
+ivhba:ids_08 a ivhba:IdsSpezifikation ; dct:identifier "08" ; ivhba:regel ivhba:erk_Aussenwand ;
+  rdfs:label "Vorhangfassade als Aussenwand gekennzeichnet"@de ; ivhba:reihe 8 ; ivhba:pflicht false ;
+  rdfs:comment "Eine Vorhangfassade mit IsExternal = wahr gehört wie eine Aussenwand zur Fassadenflucht und zählt für die Ausnützungsziffer; sie schliesst auch offene Gebäudeteile ab (Baumassenziffer). Nur bei Modellen mit Vorhangfassaden."@de ;
+  ivhba:anleitung "Pset_CurtainWallCommon.IsExternal an jeder Vorhangfassade."@de ;
+  ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Vorhangfassade_IsExternal ; ivhba:pflicht true ] .
+
+ivhba:ids_09 a ivhba:IdsSpezifikation ; dct:identifier "09" ; ivhba:regel ivhba:erk_TragendesBauteil ;
+  rdfs:label "Dachkonstruktion tragend gekennzeichnet"@de ; ivhba:reihe 9 ; ivhba:pflicht false ;
+  rdfs:comment "Zur Dachkonstruktion zählen die höchsten tragenden Elemente (LoadBearing = wahr), für die Gesamthöhe und je Fassade. Das Dach ist als tragendes und nicht tragendes Element oder als einzelne Sparren modelliert. Trägt kein Dachelement die Angabe, zählen alle, mit Hinweis. Optional."@de ;
+  ivhba:anleitung "Wenn möglich LoadBearing (wahr/falsch) an jeder Platte (Pset_SlabCommon) und jedem Träger (Pset_BeamCommon)."@de ;
+  ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Platte_LoadBearing ; ivhba:pflicht true ] .
+
+ivhba:ids_10 a ivhba:IdsSpezifikation ; dct:identifier "10" ; ivhba:regel ivhba:erk_Fenster ;
+  rdfs:label "Fenster: Wand, Breite, Höhe"@de ; ivhba:reihe 10 ; ivhba:pflicht false ;
+  rdfs:comment "Hauptwohnseite nach Fenstern: die Fensterfläche aus Breite und Höhe, die Seite über die Wand, die das Fenster trägt, der Raum über das Geschoss. Nur bei Modellen mit Fenstern."@de ;
+  ivhba:anleitung "Jedes IfcWindow füllt eine Öffnung in seiner Wand, Vorhangfassade, Dachplatte oder seinem Dach, liegt im Geschoss und hat OverallWidth und OverallHeight."@de ;
+  ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Bauteil_Oeffnung ; ivhba:pflicht true ] ,
+    [ ivhba:reihe 2 ; ivhba:abbildung ivhba:abb_Bauteil_direktImGeschoss ; ivhba:pflicht true ] ,
+    [ ivhba:reihe 3 ; ivhba:abbildung ivhba:abb_Bauteil_OverallWidth ; ivhba:pflicht true ] ,
+    [ ivhba:reihe 4 ; ivhba:abbildung ivhba:abb_Bauteil_OverallHeight ; ivhba:pflicht true ] .
+
+ivhba:ids_11 a ivhba:IdsSpezifikation ; dct:identifier "11" ; ivhba:regel ivhba:erk_Messbauteil ;
+  rdfs:label "Bauteile im Geschoss"@de ; ivhba:reihe 11 ; ivhba:pflicht true ;
+  rdfs:comment "Alle Elementgruppen der Messungen laufen über die Geschosse; ein Bauteil, das in keinem Geschoss liegt, fehlt in jeder Messung."@de ;
+  ivhba:anleitung "Jedes Bauteil liegt in einem IfcBuildingStorey (IfcRelContainedInSpatialStructure), direkt."@de ;
+  ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Bauteil_imGeschoss ; ivhba:pflicht true ] .
+
+# ---- Herkunft der Begriffe ohne Rechtsquelle (eigene Festlegung, mit Begründung) ----
+ivhba:Erkennung skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:Abbildung skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:IdsSpezifikation skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:erkennt skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:ziel skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:schreibtTyp skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:nicht skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:abbildung skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:bedingung skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:ausgewertetDurch skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:merkmal skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:nurFuer skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:praedikat skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:zumGanzen skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:literal skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:faktor skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:berechnetDurch skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:enthaltenIn skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:werteAus skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .
+ivhba:regel skos:editorialNote "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn."@de .

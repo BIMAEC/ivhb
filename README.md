@@ -28,6 +28,7 @@ Bezeichner (w3id.org). Sie leiten auf die Seiten dieses Repositories weiter, je 
 | Pfad | Inhalt |
 |---|---|
 | `latest/` | Neueste Fassung: je Modul `<modul>.ttl`, `<modul>.jsonld` und `<modul>.html` |
+| `latest/modul/` | Jedes Modul genau so, wie es ist (`https://w3id.org/ivhb/modul/<name>`) |
 | `0.3/` | Version 0.3, vorerst eine Kopie von `latest/` |
 | `index.html` | Übersicht aller Module |
 
@@ -41,6 +42,8 @@ Die Module sind in vier Schichten geordnet. Eine Datei nennt nur Begriffe aus ti
 | 2 Messen | `sia416`, `merkmale`, `erlasse`, `quellen` | Flächenarten nach SIA 416; Merkmale aus dem IFC; Erlasse und Gesetzesstellen; Quellen der Geodaten |
 | 3 Kanton | `ivhb-zh`, `recht-zh`, `recht-gemeinden` | Zürcher Begriffe und Vorlagen; Rechtsdaten des Kantons und der Gemeinden |
 | 4 Regeln | `regeln`, `erkennung`, `kontext`, `erlasse-kontrolle` | Regeln und Formen; Erkennung der Begriffe im IFC; Kontext der Parzelle; Kontrolle der Gesetzesstellen |
+
+Je Namensraum gibt es eine Seite gleichen Namens mit allen seinen Begriffen. Zu den Modulen oben kommen darum die Seiten `ifcm`, `ifcp`, `regeldatei` und `quelle`; `zh` ist dieselbe Seite wie `ivhb-zh`.
 
 
 ## Zitierweise

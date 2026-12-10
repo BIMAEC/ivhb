@@ -1,0 +1,131 @@
+# Begriffe der Namensräume https://w3id.org/ivhb/ifcp/ aus anderen Modulen (erzeugt)
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix owl: <http://www.w3.org/2002/07/owl#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix dct: <http://purl.org/dc/terms/>.
+@prefix sh: <http://www.w3.org/ns/shacl#>.
+@prefix qudt: <http://qudt.org/schema/qudt/>.
+@prefix unit: <http://qudt.org/vocab/unit/>.
+@prefix bot: <https://w3id.org/bot#>.
+@prefix ivhb: <https://w3id.org/ivhb#>.
+@prefix ivhba: <https://w3id.org/ivhb/ableitung#>.
+@prefix bk: <https://w3id.org/ivhb/baukasten#>.
+@prefix sia416: <https://w3id.org/ivhb/sia416#>.
+@prefix geo3d: <https://w3id.org/ivhb/geo3d#>.
+@prefix ifcm: <https://w3id.org/ivhb/ifcm#>.
+@prefix ifcp: <https://w3id.org/ivhb/ifcp/>.
+@prefix bsddp: <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/>.
+@prefix ifc43: <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/>.
+@prefix erl: <https://w3id.org/ivhb/erlasse#>.
+@prefix adms: <http://www.w3.org/ns/adms#>.
+
+ifcp:PredefinedType a owl:DatatypeProperty;
+    rdfs:range xsd:string;
+    skos:definition "Untertyp eines IFC-Elements (Attribut PredefinedType)."@de;
+    dct:source "IFC 4.3 (ISO 16739-1:2024)"@de;
+    rdfs:label "PredefinedType (IFC-Attribut)"@de;
+    ifcp:ifcName "PredefinedType";
+    rdfs:comment "Untertyp eines IFC-Elements. Bei Räumen kennzeichnet «GFA» den Geschossraum; Bauteile tragen den Typ in der IFC-4.3-Klasse (etwa ifc43:IfcSlabROOF)."@de.
+ifcp:OverallHeight a owl:DatatypeProperty;
+    rdfs:range xsd:decimal;
+    skos:definition "Höhe der Öffnung eines Fensters oder einer Tür (Attribut OverallHeight), in m."@de;
+    dct:source "IFC 4.3 (ISO 16739-1:2024)"@de;
+    rdfs:label "OverallHeight (IFC-Attribut)"@de;
+    ifcp:ifcName "OverallHeight";
+    rdfs:comment "An Fenster und Tür (IfcWindow, IfcDoor): Attribut OverallHeight, Höhe der Öffnung in m."@de.
+ifcp:OverallWidth a owl:DatatypeProperty;
+    rdfs:range xsd:decimal;
+    skos:definition "Breite der Öffnung eines Fensters oder einer Tür (Attribut OverallWidth), in m."@de;
+    dct:source "IFC 4.3 (ISO 16739-1:2024)"@de;
+    rdfs:label "OverallWidth (IFC-Attribut)"@de;
+    ifcp:ifcName "OverallWidth";
+    rdfs:comment "An Fenster und Tür (IfcWindow, IfcDoor): Attribut OverallWidth, Breite der Öffnung in m."@de.
+ifcp:ifcLongName a owl:DatatypeProperty;
+    rdfs:range xsd:string;
+    skos:definition "Langname eines Raums (Attribut LongName von IfcSpace), wie im Modell."@de;
+    dct:source "IFC 4.3 (ISO 16739-1:2024)"@de;
+    rdfs:label "LongName des Raums (IFC-Attribut)"@de;
+    ifcp:ifcName "LongName";
+    rdfs:comment "Am Raum (IfcSpace): Attribut LongName, roh wie im Modell."@de.
+ifcp:ifcElevation a owl:DatatypeProperty;
+    rdfs:range xsd:double;
+    skos:definition "Höhenlage eines Geschosses (Attribut Elevation von IfcBuildingStorey), wie im Modell."@de;
+    dct:source "IFC 4.3 (ISO 16739-1:2024)"@de;
+    rdfs:label "Elevation des Geschosses (IFC-Attribut)"@de;
+    ifcp:ifcName "Elevation";
+    rdfs:comment "Am Geschoss (IfcBuildingStorey): Attribut Elevation, roh wie im Modell."@de.
+ifcp:ifcKlasse a owl:DatatypeProperty;
+    rdfs:range xsd:string;
+    skos:definition "Name der IFC-Klasse eines Elements, wie im Modell."@de;
+    dct:source "IFC 4.3 (ISO 16739-1:2024)"@de;
+    rdfs:label "IFC-Klasse (wie im Modell)"@de;
+    rdfs:comment "Name der IFC-Klasse (Industry Foundation Classes) wie im Modell, etwa IfcWallStandardCase; an Gebäude, Geschoss, Raum und Bauteil."@de.
+<https://w3id.org/ivhb/ifcp/Klassifikation.SIA%20416> a owl:DatatypeProperty;
+    rdfs:range xsd:string;
+    skos:definition "Flächenart eines Raums nach SIA 416, angegeben als Klassifikation im Modell."@de;
+    dct:source "SIA 416"@de;
+    rdfs:label "Flächenart nach SIA 416 (Klassifikation)"@de;
+    rdfs:comment "Flächenart des Raums nach SIA 416 (Norm des Schweizerischen Ingenieur- und Architektenvereins): Hauptnutzfläche (HNF), Nebennutzfläche (NNF), Verkehrsfläche (VF), Funktionsfläche (FF), Konstruktionsfläche (KF)."@de.
+ifcp:Qto_WallBaseQuantities.NetFootprintArea a owl:DatatypeProperty;
+    rdfs:range xsd:decimal;
+    skos:definition "Grundfläche einer Wand im Grundriss, netto (ohne Öffnungen), wie sie das Modell als Mengenangabe führt."@de;
+    dct:source "IFC 4.3 (ISO 16739-1:2024)"@de;
+    rdfs:label "Netto-Grundfläche der Wand (Qto)"@de;
+    ifcp:pset "Qto_WallBaseQuantities";
+    ifcp:ifcName "NetFootprintArea";
+    skos:closeMatch bsddp:NetFootprintArea.
+ifcp:Qto_WallBaseQuantities.GrossFootprintArea a owl:DatatypeProperty;
+    rdfs:range xsd:decimal;
+    skos:definition "Grundfläche einer Wand im Grundriss, brutto, wie sie das Modell als Mengenangabe führt."@de;
+    dct:source "IFC 4.3 (ISO 16739-1:2024)"@de;
+    rdfs:label "Brutto-Grundfläche der Wand (Qto)"@de;
+    ifcp:pset "Qto_WallBaseQuantities";
+    ifcp:ifcName "GrossFootprintArea";
+    skos:closeMatch bsddp:GrossFootprintArea.
+ifcp:Qto_SpaceBaseQuantities.FinishCeilingHeight a owl:DatatypeProperty;
+    rdfs:range xsd:decimal;
+    skos:definition "Höhe vom fertigen Boden bis zur Unterkante der fertigen Decke eines Raums, wie sie das Modell als Mengenangabe führt."@de;
+    dct:source "IFC 4.3 (ISO 16739-1:2024)"@de;
+    rdfs:label "Höhe bis Unterkante fertige Decke (Qto)"@de;
+    ifcp:pset "Qto_SpaceBaseQuantities";
+    ifcp:ifcName "FinishCeilingHeight";
+    rdfs:comment "Angabe des Planers; die lichte Höhe wird gegen die Geometrie geprüft."@de;
+    skos:closeMatch bsddp:FinishCeilingHeight.
+ifcp:Qto_SpaceBaseQuantities.GrossFloorArea a owl:DatatypeProperty;
+    rdfs:range xsd:decimal;
+    skos:definition "Bruttogrundfläche eines Raums, wie sie das Modell als Mengenangabe führt."@de;
+    dct:source "IFC 4.3 (ISO 16739-1:2024)"@de;
+    rdfs:label "Bruttogrundfläche des Raums (Qto)"@de;
+    ifcp:pset "Qto_SpaceBaseQuantities";
+    ifcp:ifcName "GrossFloorArea";
+    skos:closeMatch bsddp:GrossFloorArea.
+ifcp:Qto_SpaceBaseQuantities.NetFloorArea a owl:DatatypeProperty;
+    rdfs:range xsd:decimal;
+    skos:definition "Nettogrundfläche eines Raums, wie sie das Modell als Mengenangabe führt."@de;
+    dct:source "IFC 4.3 (ISO 16739-1:2024)"@de;
+    rdfs:label "Nettogrundfläche des Raums (Qto)"@de;
+    ifcp:pset "Qto_SpaceBaseQuantities";
+    ifcp:ifcName "NetFloorArea";
+    skos:closeMatch bsddp:NetFloorArea.
+ifcp:ifcName a owl:AnnotationProperty;
+    rdfs:label "Name im IFC"@de;
+    rdfs:comment "Name des Merkmals im IFC, ohne Prozentkodierung."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe, wo ein Merkmal im IFC steht (Property Set, Name); die IFC-Norm schreibt das nicht als Begriff vor."@de.
+ifcp:pset a owl:AnnotationProperty;
+    rdfs:label "aus Property Set"@de;
+    rdfs:comment "Name des Property Sets oder Quantity Sets im IFC, aus dem das Merkmal gelesen wird."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe, wo ein Merkmal im IFC steht (Property Set, Name); die IFC-Norm schreibt das nicht als Begriff vor."@de.
+<https://w3id.org/ivhb/ifcp/> a owl:Ontology;
+    adms:status "Vorschlag"@de;
+    dct:license <https://creativecommons.org/licenses/by/4.0/>;
+    dct:creator "Liane Keller", "David Müller";
+    dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de;
+    owl:versionIRI <https://w3id.org/ivhb/0.3/ifcp>;
+    owl:imports <https://w3id.org/ivhb>;
+    rdfs:label "IVHB: Merkmale aus dem IFC (eigene Psets, Qto, Attribute)"@de;
+    owl:versionInfo "0.3";
+    dct:issued "2026-12-09"^^xsd:date.

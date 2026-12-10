@@ -1,0 +1,3618 @@
+[
+ {
+  "@id": "https://w3id.org/ivhb/recht-zh",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Ontology"
+  ],
+  "http://www.w3.org/ns/adms#status": [
+   {
+    "@value": "Vorschlag",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/license": [
+   {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "http://purl.org/dc/terms/creator": [
+   {
+    "@value": "Liane Keller"
+   },
+   {
+    "@value": "David Müller"
+   }
+  ],
+  "http://purl.org/dc/terms/bibliographicCitation": [
+   {
+    "@value": "Masterarbeit MSc VDC, FHNW, HS 2026",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#versionIRI": [
+   {
+    "@id": "https://w3id.org/ivhb/0.3/recht-zh"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#imports": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/messung"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/sia416"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ifcp/"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/quellen"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/zh"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Rechtsdaten Kanton Zürich (PBG, ABV)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#versionInfo": [
+   {
+    "@value": "0.3"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Einstufung_Kleinbaute_Flach",
+  "@type": [
+   "https://w3id.org/ivhb#Einstufungsregel"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Kleinbaute/Anbaute (Gesamthöhe ≤ 4.0 m)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#setzt": [
+   {
+    "@id": "https://w3id.org/ivhb#istKleinbaute"
+   }
+  ],
+  "https://w3id.org/ivhb#anKlasse": [
+   {
+    "@id": "https://w3id.org/bot#Building"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-70"
+   },
+   {
+    "@id": "_:n3-71"
+   },
+   {
+    "@id": "_:n3-72"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 2a Abs. 1 und 2 ABV; Leitfaden S. 8",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV_2a_Abs1"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV_2a_Abs2"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-70",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#grundflaeche"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "50.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-71",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#gesamtHoehe"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "4.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-72",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#hatHauptnutzflaeche"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Einstufung_Kleinbaute_Schraegdach",
+  "@type": [
+   "https://w3id.org/ivhb#Einstufungsregel"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Kleinbaute/Anbaute mit Schrägdach (Gesamthöhe ≤ 5.0 m)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#setzt": [
+   {
+    "@id": "https://w3id.org/ivhb#istKleinbaute"
+   }
+  ],
+  "https://w3id.org/ivhb#anKlasse": [
+   {
+    "@id": "https://w3id.org/bot#Building"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-73"
+   },
+   {
+    "@id": "_:n3-74"
+   },
+   {
+    "@id": "_:n3-75"
+   },
+   {
+    "@id": "_:n3-76"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 2a Abs. 1 und 2 ABV; Leitfaden S. 8",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV_2a_Abs1"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV_2a_Abs2"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-73",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#grundflaeche"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "50.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-74",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#gesamtHoehe"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "5.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-75",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#schraegdach"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-76",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#hatHauptnutzflaeche"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#MP_Nebennutzung_Name",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#parameter": [
+   {
+    "@value": "garage"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Nebennutzung: Gebäude mit diesem Namensteil haben nur Nebennutzflächen (Garage)",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416 und SIA d0165 (Fahrzeugabstellfläche = NNF); § 2a ABV",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Einstufung_ZuHoch_Flach",
+  "@type": [
+   "https://w3id.org/ivhb#Einstufungsregel"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "zu hoch für eine Kleinbaute (Gesamthöhe > 4.0 m)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#setzt": [
+   {
+    "@id": "https://w3id.org/ivhb#zuHochFuerKleinbaute"
+   }
+  ],
+  "https://w3id.org/ivhb#anKlasse": [
+   {
+    "@id": "https://w3id.org/bot#Building"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-77"
+   },
+   {
+    "@id": "_:n3-78"
+   },
+   {
+    "@id": "_:n3-79"
+   },
+   {
+    "@id": "_:n3-80"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 2a Abs. 1 und 2 ABV",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV_2a_Abs1"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV_2a_Abs2"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-77",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#grundflaeche"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "50.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-78",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#gesamtHoehe"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "4.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-79",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#schraegdach"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-80",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#hatHauptnutzflaeche"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Einstufung_ZuHoch_Schraegdach",
+  "@type": [
+   "https://w3id.org/ivhb#Einstufungsregel"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "zu hoch für eine Kleinbaute mit Schrägdach (Gesamthöhe > 5.0 m)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#setzt": [
+   {
+    "@id": "https://w3id.org/ivhb#zuHochFuerKleinbaute"
+   }
+  ],
+  "https://w3id.org/ivhb#anKlasse": [
+   {
+    "@id": "https://w3id.org/bot#Building"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-81"
+   },
+   {
+    "@id": "_:n3-82"
+   },
+   {
+    "@id": "_:n3-83"
+   },
+   {
+    "@id": "_:n3-84"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 2a Abs. 1 und 2 ABV",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV_2a_Abs1"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV_2a_Abs2"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-81",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#grundflaeche"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "50.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-82",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#gesamtHoehe"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "5.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-83",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#schraegdach"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-84",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#hatHauptnutzflaeche"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Einstufung_Untergeschoss",
+  "@type": [
+   "https://w3id.org/ivhb#Einstufungsregel"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Untergeschoss (Ausragung im Mittel und höchstens nach § 275 Abs. 3 PBG)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#setztKlasse": [
+   {
+    "@id": "https://w3id.org/ivhb#Untergeschoss"
+   }
+  ],
+  "https://w3id.org/ivhb#anKlasse": [
+   {
+    "@id": "https://w3id.org/bot#Storey"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-85"
+   },
+   {
+    "@id": "_:n3-86"
+   }
+  ],
+  "https://w3id.org/ivhb#namenshinweis": [
+   {
+    "@value": "^ug|unter|keller"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Ohne Geschoss darüber gibt es keine Ausragung und damit kein Untergeschoss (z. B. die Garage im EG).",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 275 Abs. 3 PBG, § 29 ABV; Leitfaden S. 30",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_275_Abs3"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV_29"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-85",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#ugAusragungMittel"
+   }
+  ],
+  "https://w3id.org/ivhb#wertAus": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Untergeschoss_Mittel"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-86",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#ugAusragungMaximum"
+   }
+  ],
+  "https://w3id.org/ivhb#wertAus": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Untergeschoss_Maximum"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Einstufung_Dachgeschoss",
+  "@type": [
+   "https://w3id.org/ivhb#Einstufungsregel"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Dachgeschoss (Dach bildet den oberen Abschluss, Kniestockhöhe höchstens zulässig)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#setztKlasse": [
+   {
+    "@id": "https://w3id.org/ivhb#Dachgeschoss"
+   }
+  ],
+  "https://w3id.org/ivhb#anKlasse": [
+   {
+    "@id": "https://w3id.org/bot#Storey"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-87"
+   },
+   {
+    "@id": "_:n3-88"
+   }
+  ],
+  "https://w3id.org/ivhb#namenshinweis": [
+   {
+    "@value": "^dg|dach|estrich"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Dach über dem Geschoss ohne Geschoss dazwischen: ivhb:geschossHoeheBisDach ist gemessen. Die Kniestockhöhe steht am Geschoss, das die Geschossplatte enthält.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Auslegung, nicht amtlich bestätigt: Kniestockhöhe am Geschoss, das die Geschossplatte enthält.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "IVHB 6.3; § 275 Abs. 2 und 5 PBG; Leitfaden S. 32",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#IVHB_A1_Z6.3"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_275_Abs2"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_275_Abs5"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-87",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#geschossHoeheBisDach"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "0",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-88",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassHoechstensGrenzwert"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#kniestockHoehe"
+   }
+  ],
+  "https://w3id.org/ivhb#wertAus": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Kniestockhoehe_Dachgeschoss"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Einstufung_Attikageschoss",
+  "@type": [
+   "https://w3id.org/ivhb#Einstufungsregel"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Attikageschoss (auf einem Flachdach, Traufseiten mindestens um den Anteil der Höhe zurückversetzt)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#setztKlasse": [
+   {
+    "@id": "https://w3id.org/ivhb#Attikageschoss"
+   }
+  ],
+  "https://w3id.org/ivhb#anKlasse": [
+   {
+    "@id": "https://w3id.org/bot#Storey"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-89"
+   },
+   {
+    "@id": "_:n3-90"
+   }
+  ],
+  "https://w3id.org/ivhb#namenshinweis": [
+   {
+    "@value": "attika"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Bezugsmass der Rückversetzung ist die Höhe vom Boden bis Oberkante Dach (ivhb:geschossHoeheBisDach); es ist austauschbar.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Auslegung, nicht amtlich bestätigt: welche Höhe des Attikageschosses als Bezug der Rückversetzung zählt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "IVHB 6.4; § 275 Abs. 4 PBG; Leitfaden S. 34",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#IVHB_A1_Z6.4"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_275_Abs4"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-89",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#flachdachDarunter"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-90",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassMindestensAnteilVon"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#ruecksprungTraufseiten"
+   }
+  ],
+  "https://w3id.org/ivhb#wertAus": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Attikageschoss_Rueckversetzung"
+   }
+  ],
+  "https://w3id.org/ivhb#bezugMass": [
+   {
+    "@id": "https://w3id.org/ivhb#geschossHoeheBisDach"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Einstufung_Hauptwohnraum",
+  "@type": [
+   "https://w3id.org/ivhb#Einstufungsregel"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Hauptwohnraum (HNF mit Fenster)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#setzt": [
+   {
+    "@id": "https://w3id.org/ivhb#istHauptwohnraum"
+   }
+  ],
+  "https://w3id.org/ivhb#anKlasse": [
+   {
+    "@id": "https://w3id.org/bot#Space"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-91"
+   },
+   {
+    "@id": "_:n3-92"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Elgg Art. 63 Abs. 4 (sinngemäss für die BZO, die die Hauptwohnseite nach Fenstern bestimmen)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Elgg_Art63_Abs4"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "Auslegung, nicht amtlich bestätigt: Hauptwohnraum = Raum mit Hauptnutzfläche (SIA 416) und Fenster",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-91",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#WertPasst"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#raumtypSia416"
+   }
+  ],
+  "https://w3id.org/ivhb#muster": [
+   {
+    "@value": "^HNF$"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-92",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#HatElementInKlasse"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/bot#adjacentElement"
+   }
+  ],
+  "https://w3id.org/ivhb#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Unterniveaubaute_Ueberragen",
+  "@type": [
+   "https://w3id.org/ivhb#ZuercherMass"
+  ],
+  "https://w3id.org/ivhb#massBegriff": [
+   {
+    "@id": "https://w3id.org/ivhb#Unterniveaubaute"
+   }
+  ],
+  "https://w3id.org/ivhb#massArt": [
+   {
+    "@value": "max"
+   }
+  ],
+  "https://w3id.org/ivhb#massWert": [
+   {
+    "@value": "0.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#massEinheit": [
+   {
+    "@value": "m"
+   }
+  ],
+  "https://w3id.org/ivhb#massBezug": [
+   {
+    "@value": "Überragen des massgebenden bzw. tiefer gelegten Terrains in der Fassadenflucht, an keiner Stelle; im Bereich der Erschliessung ab massgebendem Terrain"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "§ 2c ABV; Leitfaden S. 11",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Einstufung_UnterirdischeBaute",
+  "@type": [
+   "https://w3id.org/ivhb#Einstufungsregel"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Unterirdische Baute (überragt das Terrain in der Fassadenflucht nirgends)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#setztKlasse": [
+   {
+    "@id": "https://w3id.org/ivhb#UnterirdischeBaute"
+   }
+  ],
+  "https://w3id.org/ivhb#anKlasse": [
+   {
+    "@id": "https://w3id.org/bot#Building"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-93"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Erschliessung, Geländer und Brüstungen nicht ausgenommen (Messweise H6).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Auslegung, nicht amtlich bestätigt: Erschliessung, Geländer und Brüstungen nicht ausgenommen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "IVHB 2.4; § 2b ABV",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#IVHB_A1_Z2.4"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV_2b"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-93",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#terrainUeberragen"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "0",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Einstufung_Unterniveaubaute",
+  "@type": [
+   "https://w3id.org/ivhb#Einstufungsregel"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Unterniveaubaute (überragt das Terrain in der Fassadenflucht an keiner Stelle um mehr als das zulässige Mass)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#setztKlasse": [
+   {
+    "@id": "https://w3id.org/ivhb#Unterniveaubaute"
+   }
+  ],
+  "https://w3id.org/ivhb#anKlasse": [
+   {
+    "@id": "https://w3id.org/bot#Building"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-94"
+   },
+   {
+    "@id": "_:n3-95"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Im Bereich der Erschliessung ab massgebendem Terrain: nicht getrennt gemessen (Messweise H6).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Auslegung, nicht amtlich bestätigt: Bereich der Erschliessung nicht getrennt gemessen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "IVHB 2.5; § 2c ABV",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#IVHB_A1_Z2.5"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV_2c"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-94",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#terrainUeberragen"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "0",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-95",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#terrainUeberragen"
+   }
+  ],
+  "https://w3id.org/ivhb#wertAus": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Unterniveaubaute_Ueberragen"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Kniestockhoehe_Dachgeschoss",
+  "@type": [
+   "https://w3id.org/ivhb#ZuercherMass"
+  ],
+  "https://w3id.org/ivhb#massBegriff": [
+   {
+    "@id": "https://w3id.org/ivhb#kniestockHoehe"
+   }
+  ],
+  "https://w3id.org/ivhb#massArt": [
+   {
+    "@value": "max"
+   }
+  ],
+  "https://w3id.org/ivhb#massWert": [
+   {
+    "@value": "1.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#massEinheit": [
+   {
+    "@value": "m"
+   }
+  ],
+  "https://w3id.org/ivhb#massBezug": [
+   {
+    "@value": "Kniestockhöhe eines Dachgeschosses; Messweise § 275 Abs. 5 PBG (Oberkante Dachgeschossboden im Rohbau bis Schnittlinie Fassadenflucht mit Oberkante Dachkonstruktion)"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "§ 275 Abs. 2 und 5 PBG; Leitfaden S. 27 und 32",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Untergeschoss_Mittel",
+  "@type": [
+   "https://w3id.org/ivhb#ZuercherMass"
+  ],
+  "https://w3id.org/ivhb#massBegriff": [
+   {
+    "@id": "https://w3id.org/ivhb#Untergeschoss"
+   }
+  ],
+  "https://w3id.org/ivhb#massArt": [
+   {
+    "@value": "max"
+   }
+  ],
+  "https://w3id.org/ivhb#massWert": [
+   {
+    "@value": "2.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#massEinheit": [
+   {
+    "@value": "m"
+   }
+  ],
+  "https://w3id.org/ivhb#massBezug": [
+   {
+    "@value": "Oberkante des fertigen Bodens des darüber liegenden Geschosses, gemessen in der Fassadenflucht, im Mittel über der Fassadenlinie (Summe der Fassadenflächen über der Fassadenlinie geteilt durch die Länge der projizierten Fassadenlinie)"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "§ 275 Abs. 3 PBG, § 29 ABV; Leitfaden S. 30",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Untergeschoss_Maximum",
+  "@type": [
+   "https://w3id.org/ivhb#ZuercherMass"
+  ],
+  "https://w3id.org/ivhb#massBegriff": [
+   {
+    "@id": "https://w3id.org/ivhb#Untergeschoss"
+   }
+  ],
+  "https://w3id.org/ivhb#massArt": [
+   {
+    "@value": "max"
+   }
+  ],
+  "https://w3id.org/ivhb#massWert": [
+   {
+    "@value": "3",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb#massEinheit": [
+   {
+    "@value": "m"
+   }
+  ],
+  "https://w3id.org/ivhb#massBezug": [
+   {
+    "@value": "dasselbe Mass, an keiner Stelle überschritten"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "§ 275 Abs. 3 PBG; Leitfaden S. 30",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Attikageschoss_Rueckversetzung",
+  "@type": [
+   "https://w3id.org/ivhb#ZuercherMass"
+  ],
+  "https://w3id.org/ivhb#massBegriff": [
+   {
+    "@id": "https://w3id.org/ivhb#Attikageschoss"
+   }
+  ],
+  "https://w3id.org/ivhb#massArt": [
+   {
+    "@value": "min"
+   }
+  ],
+  "https://w3id.org/ivhb#massWert": [
+   {
+    "@value": "0.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#massEinheit": [
+   {
+    "@value": "Anteil"
+   }
+  ],
+  "https://w3id.org/ivhb#massBezug": [
+   {
+    "@value": "Rückversetzung gegenüber dem darunter liegenden Geschoss an den fiktiven Traufseiten, als Anteil der Höhe des Attikageschosses (bisher faktisch die ganze Geschosshöhe); die kürzere Fassade gilt in der Regel als Giebelseite"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "§ 275 Abs. 4 PBG; Leitfaden S. 34",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Dachaufbauten_Kanton",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#dachaufbautenAnteil"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "0.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 292 PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_292"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Dachaufbauten (ohne Kamine, Solaranlagen, kleinere technisch bedingte Aufbauten) insgesamt höchstens die Hälfte der betreffenden Fassadenlänge, wo die BZO nichts anderes bestimmt (jeder Grenzwert der Zone hat den besseren Rang).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Auslegung, nicht amtlich bestätigt: § 292 PBG als prüfbarer Grenzwert je traufseitiger Fassade (Leitfaden S. 46).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_FlachdachAufbauten_Kanton",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#flachdachAufbautenAnteil"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "0.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 292 lit. b PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_292"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Bei Flachdächern zählen nur Aufbauten, die das vorgeschriebene Mass der Rückversetzung (§ 275 Abs. 4 PBG) unterschreiten; ihre Breite höchstens die Hälfte der betreffenden Fassadenlänge, wo die BZO nichts anderes bestimmt.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Wintergarten_Ausnuetzung",
+  "@type": [
+   "https://w3id.org/ivhb#ZuercherMass"
+  ],
+  "https://w3id.org/ivhb#massBegriff": [
+   {
+    "@id": "https://w3id.org/ivhb#ausnuetzungsziffer"
+   }
+  ],
+  "https://w3id.org/ivhb#massArt": [
+   {
+    "@value": "Anteil max"
+   }
+  ],
+  "https://w3id.org/ivhb#massWert": [
+   {
+    "@value": "0.2",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#massEinheit": [
+   {
+    "@value": "Anteil"
+   }
+  ],
+  "https://w3id.org/ivhb#massBezug": [
+   {
+    "@value": "nicht anrechenbar bis zu 20 % der Summe aller anrechenbaren Geschossflächen (verglaste Balkone, Veranden, Loggien, Wintergärten, Windfänge ohne heiztechnische Installationen, soweit energiesparend; bisher 10 %)"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Rechtsgrundlage vorhanden, wirkt auf die Ist-Fläche (Abzug), nicht auf die Ziffer; nicht angewandt, erkannte Teile werden als Hinweis gemeldet.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "§ 10 lit. c ABV; Leitfaden S. 47",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Wintergarten_Ueberbauung",
+  "@type": [
+   "https://w3id.org/ivhb#ZuercherMass"
+  ],
+  "https://w3id.org/ivhb#massBegriff": [
+   {
+    "@id": "https://w3id.org/ivhb#ueberbauungsziffer"
+   }
+  ],
+  "https://w3id.org/ivhb#massArt": [
+   {
+    "@value": "Zuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb#massWert": [
+   {
+    "@value": "0.2",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#massEinheit": [
+   {
+    "@value": "Anteil"
+   }
+  ],
+  "https://w3id.org/ivhb#massBezug": [
+   {
+    "@value": "Erhöhung der zonengemässen Überbauungsziffer um bis zu 20 % der Grundziffer für energiesparende Gebäudeteile"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Rechtsgrundlage vorhanden (Kann-Vorschrift, «bis zu»); nicht angewandt, erkannte Teile werden als Hinweis gemeldet.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "§ 11 ABV; Leitfaden S. 42 und 48",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Wintergarten_Baumasse",
+  "@type": [
+   "https://w3id.org/ivhb#ZuercherMass"
+  ],
+  "https://w3id.org/ivhb#massBegriff": [
+   {
+    "@id": "https://w3id.org/ivhb#baumassenziffer"
+   }
+  ],
+  "https://w3id.org/ivhb#massArt": [
+   {
+    "@value": "Zuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb#massWert": [
+   {
+    "@value": "0.2",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#massEinheit": [
+   {
+    "@value": "Anteil"
+   }
+  ],
+  "https://w3id.org/ivhb#massBezug": [
+   {
+    "@value": "zusätzliche Baumassenziffer von 20 % der zonengemässen Grundziffer für energiesparende Gebäudeteile"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Rechtsgrundlage vorhanden (zusätzliche Ziffer nur für diese Teile); nicht angewandt, erkannte Teile werden als Hinweis gemeldet.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "§ 13 Abs. 2 ABV; Leitfaden S. 40 und 49",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Grundabstand_Kanton",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#grenzAbstand"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "3.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 270 Abs. 1 PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_270_Abs1"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Gilt nur, wenn die BZO keinen Grenzabstand nennt (jeder Grenzwert der Zone hat den besseren Rang). Mehrhöhe nach Abs. 2: ivhb:ZH_Mehrhoehe_Kanton.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Wortlaut § 270 Abs. 1 PBG am PDF geprüft: «Alle andern Gebäude dürfen, sofern nicht der Grenzbau vorgeschrieben oder erlaubt ist, die im Abstand von 3,5 m parallel zur Grenze verlaufende Linie nicht überschreiten.»",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Mehrhoehe_Kanton",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Mehrhoehe"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#betragsart": [
+   {
+    "@id": "https://w3id.org/ivhb#AnteilUeberSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#fassadenHoehe"
+   }
+  ],
+  "https://w3id.org/ivhb#anteil": [
+   {
+    "@value": "1.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "12.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#grenzeNichtUeber": [
+   {
+    "@value": "16.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 270 Abs. 2 PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_270_Abs2"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Mehrhöhe: um die Fassadenhöhe der Seite über 12 m wächst der Grenzabstand, höchstens auf 16,5 m. Gilt, sofern die BZO keinen eigenen Mehrhöhenzuschlag nennt.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Gebaeudeabstand_Gebaeude",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gebaeudeAbstandGebaeude"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "3.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 271, § 273, § 274 Abs. 1 PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_271"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_273"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_274_Abs1"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Zum Nachbargebäude: 3.5 m als Anteil des Nachbarn (§ 270 Abs. 1, § 274 Abs. 1 PBG) plus der eigene Grenzabstand (§ 271 PBG); an einer Kleinbaute oder Anbaute nur 3.5 m (§ 273 PBG). Den Grenzabstand des Nachbarn kennen die Daten nicht: «verletzt» ist sicher, «eingehalten» kann zu mild sein.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Auslegung, nicht amtlich bestätigt: 3.5 m als Anteil des Nachbarn ist eine Untergrenze.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Gebaeudeabstand_EigenerGrenzabstand",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gebaeudeAbstandGebaeude"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#betragsart": [
+   {
+    "@id": "https://w3id.org/ivhb#GrenzeVonMass"
+   }
+  ],
+  "https://w3id.org/ivhb#bezugMass": [
+   {
+    "@id": "https://w3id.org/ivhb#grenzAbstand"
+   }
+  ],
+  "https://w3id.org/ivhb#ausnahme": [
+   {
+    "@id": "_:n3-96"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 271 PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_271"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Der eigene nötige Grenzabstand an derselben Seite (Grenze der Prüfung ivhb:grenzAbstand); nicht an Kleinbauten und Anbauten (§ 273 PBG).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-96",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#istKleinbaute"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Gebaeudeabstand_Kleinbauten",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gebaeudeAbstandKleinbaute"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "3.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 273 PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_273"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Gegenüber einer Kleinbaute oder Anbaute (ivhb:istKleinbaute nach den Einstufungsregeln) 3.5 m, wo die BZO nichts anderes bestimmt, für jedes Gebäude auf der andern Seite, auch eine Kleinbaute.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Baulinienabstand_Verkehr",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#baulinienUeberschreitung"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "0.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 264 Abs. 1, § 100 Abs. 1 PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_264_Abs1"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_100_Abs1"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Die projizierte Fassadenlinie darf die Verkehrsbaulinie nicht überschreiten: Überschreitung je Gebäude höchstens 0. Je Gebäude, nur Überschreitungen.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Strassenabstand_Kanton",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#strassenAbstand"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "6.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 265 Abs. 1, § 267 PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_265_Abs1"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_267"
+   }
+  ],
+  "https://w3id.org/ivhb#ausnahme": [
+   {
+    "@id": "_:n3-97"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Ohne Verkehrsbaulinie 6 m gegenüber Strassen und Plätzen, gemessen ab der Grenze des Strassengebiets. Offen: 3.5 m gegenüber Wegen, sobald die Art der Strassenparzelle in den Daten ist. Werte der BZO über die Zonendateien.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-97",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#KontextNichtInKlasse"
+   }
+  ],
+  "https://w3id.org/ivhb#klasse": [
+   {
+    "@id": "https://w3id.org/ivhb#UnterirdischeBaute"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "§ 265 Abs. 1 PBG («oberirdische Gebäude»)",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_GiebelZuschlag",
+  "https://w3id.org/ivhb#anteil": [
+   {
+    "@value": "0.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "0.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_GiebelZuschlag_Kanton",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_GiebelZuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#hoechstwert": [
+   {
+    "@value": "7.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 280 Abs. 1 PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_280_Abs1"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Höchstens 7 m, sofern die BZO nichts anderes bestimmt.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_AttikaZuschlag_Kanton",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_AttikaZuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#betragsart": [
+   {
+    "@id": "https://w3id.org/ivhb#BetragFest"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "3.3",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 280 Abs. 2 PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_280_Abs2"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#WertStatus",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Status eines Werts",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wie sicher ein Rechtswert ist. Ohne Angabe: aus dem Gesetzestext übernommen.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Einordnung der Rechtswerte nach ihrer Sicherheit, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Angabe zu Fundstellen und Rechtswerten (Artikel, Randtitel, Status); macht die Herkunft eines Werts im Bericht lesbar.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#MoeglicherWert",
+  "@type": [
+   "https://w3id.org/ivhb#WertStatus"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "möglicher Wert (Rückfall)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wert aus einer Baurechtsauskunft oder einer Regelvermutung, gilt nur als Rückfall: eine Linie im Plan oder ein Wert der BZO geht vor. Das Urteil zählt wie jedes andere; der Status steht im Bericht.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Einordnung der Rechtswerte nach ihrer Sicherheit, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#wertStatus",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#ObjectProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb#Grenzwert"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "https://w3id.org/ivhb#WertStatus"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Status des Werts",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Einordnung der Rechtswerte nach ihrer Sicherheit, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Angabe zu Fundstellen und Rechtswerten (Artikel, Randtitel, Status); macht die Herkunft eines Werts im Bericht lesbar.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#gewaesserAbstand",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty",
+   "https://w3id.org/ivhb#Pruefgroesse"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://qudt.org/schema/qudt/hasUnit": [
+   {
+    "@id": "http://qudt.org/vocab/unit/M"
+   }
+  ],
+  "https://w3id.org/ivhb#gemessenAn": [
+   {
+    "@id": "https://w3id.org/ivhb#Fassadenabschnitt"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Gewässerabstand",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Kleinster Abstand der projizierten Fassadenlinie der Seite zu einem öffentlichen Oberflächengewässer. Geprüft nur, wo die BZO einen Wert nennt; eine Gewässerabstandslinie (§ 67 PBG) gilt zusätzlich. Ohne Messung. Die 5 m des aufgehobenen § 21 WWG sind nur ein Hinweis (ivhb:H24_Gewaesserabstand).",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "§ 67 PBG; BZO der Gemeinden",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#operator": [
+   {
+    "@id": "https://w3id.org/ivhb#Mindestens"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#waldabstandslinienUeberschreitung",
+  "https://w3id.org/ivhb#operator": [
+   {
+    "@id": "https://w3id.org/ivhb#Hoechstens"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Waldabstandslinie_Kanton",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Waldabstandslinie",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#waldabstandslinienUeberschreitung"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "0.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 262 Abs. 1 PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_262_Abs1"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Gebäude dürfen die Waldabstandslinie des Zonenplans nicht überschreiten: Überschreitung je Gebäude höchstens 0, wie die Baulinie.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#gewaesserabstandslinienUeberschreitung",
+  "https://w3id.org/ivhb#operator": [
+   {
+    "@id": "https://w3id.org/ivhb#Hoechstens"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_Gewaesserabstandslinie_Kanton",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Gewässerabstandslinie",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gewaesserabstandslinienUeberschreitung"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "0.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 67 PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_67"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Gebäude dürfen die Gewässerabstandslinie nicht überschreiten: Überschreitung je Gebäude höchstens 0, wie die Baulinie (§ 67 Abs. 1 PBG). Die Linie geht über den Gewässerraum hinaus; der Gewässerabstand gilt daneben weiter (als Hinweis ivhb:H24_Gewaesserabstand).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Auslegung, nicht amtlich bestätigt: «nicht überschreiten» wie § 262 Abs. 1 für die Waldabstandslinie gelesen.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_WaldAbstand_Kanton",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Waldabstand",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#waldAbstand"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "30.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#wertStatus": [
+   {
+    "@id": "https://w3id.org/ivhb#MoeglicherWert"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 262 Abs. 1 PBG; § 66 Abs. 2 PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_262_Abs1"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_66_Abs2"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Rückfallwert (ivhb:MoeglicherWert): 30 m nach § 262 Abs. 1 PBG, Wortlaut von § 262 und § 66 PBG geprüft. Gemessen von der forstrechtlichen Waldgrenze; die Waldabstandslinie im Zonenplan geht vor.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_LichteHoehe_Kanton",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#lichteHoehe"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "2.4",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 304 Abs. 2 PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_304_Abs2"
+   }
+  ],
+  "https://w3id.org/ivhb#ausnahme": [
+   {
+    "@id": "_:n3-98"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nur in Räumen mit Hauptnutzfläche nach SIA 416 (§ 299 Abs. 1 PBG: Wohn-, Schlaf-, Arbeitsräume und Küchen); nicht im Dachgeschoss (ivhb:ZH_LichteHoehe_Dachraum, § 304 Abs. 3 PBG) und nicht in Kernzonen (ivhb:ZH_LichteHoehe_Kernzone).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-98",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#inKernzone"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_LichteHoehe_Kernzone",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#lichteHoehe"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "2.3",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 304 Abs. 2 PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_304_Abs2"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-99"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "In Kernzonen, nicht im Dachgeschoss (dort ivhb:ZH_LichteHoehe_Dachraum_Kernzone) und nur HNF (Bedingungen am Mass).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-99",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#inKernzone"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#lichteHoeheHalbeFlaeche",
+  "https://w3id.org/ivhb#ersetzt": [
+   {
+    "@id": "https://w3id.org/ivhb#lichteHoehe"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_LichteHoehe_Dachraum",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#lichteHoeheHalbeFlaeche"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "2.4",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 304 Abs. 3 PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_304_Abs3"
+   }
+  ],
+  "https://w3id.org/ivhb#ausnahme": [
+   {
+    "@id": "_:n3-100"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "§ 304 Abs. 3 PBG: im Dachgeschoss genügt die Mindesthöhe über wenigstens der halben Bodenfläche. Nur HNF (Bedingung am Mass); nicht in Kernzonen (Abs. 3 verweist auf Abs. 2: dort 2,3 m, ivhb:ZH_LichteHoehe_Dachraum_Kernzone).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-100",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#inKernzone"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_LichteHoehe_Dachraum_Kernzone",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#lichteHoeheHalbeFlaeche"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "2.3",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 304 Abs. 2 und 3 PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_304_Abs2"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_304_Abs3"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-101"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Dachraum in Kernzonen, 2,3 m über wenigstens der halben Bodenfläche (Abs. 3 «gemäss Abs. 2»). Nur HNF.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-101",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#inKernzone"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_MP_Gebaeudelaenge_OhneKleinbauten",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#fuerMessweise": [
+   {
+    "@id": "https://w3id.org/ivhb#Gebaeudelaenge_Messweise"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#parameter": [
+   {
+    "@value": "Kleinbauten und Anbauten zählen nicht zur Gebäudelänge"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 28 Abs. 3 ABV",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Anbauten fallen ausser Ansatz, sofern die BZO nicht etwas anderes bestimmt (§ 28 Abs. 3 ABV).",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "Kleinbauten sind freistehende Gebäude (IVHB Anhang 1, Ziffer 2.2) und gehören darum nicht zur Fassadenlinie eines anderen Gebäudes.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_MP_Mehrlaenge_OhneKleinbauten",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#fuerMessweise": [
+   {
+    "@id": "https://w3id.org/ivhb#Mehrlaenge_Messweise"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#parameter": [
+   {
+    "@value": "Kleinbauten zählen für die Mehrlänge nicht"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 25 ABV",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV_25"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#ZH_MP_Mehrlaenge_Messung",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#fuerMessweise": [
+   {
+    "@id": "https://w3id.org/ivhb#Mehrlaenge_Messweise"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#parameter": [
+   {
+    "@value": "Fassadenlänge nach §§ 22–23 ABV"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§§ 22–23 ABV",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ABV_22-24"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Grenze: § 24 ABV (gegliederte Fassaden) ist nicht abgebildet; die Fassadenlänge wird ohne Gliederung gemessen.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#hinweisFundstelle",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#ObjectProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb#Bauzone"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Fundstelle eines Hinweises",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Knoten mit ivhb:hinweisart, ivhb:artikel, ivhb:randtitel.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Angabe zu Hinweisen im Bericht: trennt Hinweise ohne Urteil von Urteilen und nennt, wann ein Hinweis erscheint.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#artikel",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Artikel der BZO",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Angabe zu Fundstellen und Rechtswerten (Artikel, Randtitel, Status); macht die Herkunft eines Werts im Bericht lesbar.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#randtitel",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Randtitel des Artikels",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Angabe zu Fundstellen und Rechtswerten (Artikel, Randtitel, Status); macht die Herkunft eines Werts im Bericht lesbar.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H01_Gestaltung",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Gestaltung, Einordnung, Ortsbild",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Die BZO stellt Anforderungen an Gestaltung, Einordnung oder Ortsbild. Sie sind nicht messbar und werden nicht geprüft; bitte am Plan prüfen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisTextKanton": [
+   {
+    "@value": "Bauten, Anlagen und Umschwung sind so zu gestalten, dass mit der baulichen und landschaftlichen Umgebung eine befriedigende Gesamtwirkung erreicht wird, auch bei Materialien und Farben (§ 238 Abs. 1 PBG). Nicht messbar, nicht geprüft; bitte am Plan prüfen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 238 Abs. 1 PBG; BZO",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_238_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "BZO der Gemeinde: die Stelle steht am Grenzwert der Zone",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H02_Laerm",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Lärm, Immissionen, Empfindlichkeitsstufe",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Die BZO regelt Lärm oder Immissionen (Empfindlichkeitsstufe, Störfallvorsorge). Der Lärmschutznachweis ist nicht Teil der Prüfung; bitte separat nachweisen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisTextKanton": [
+   {
+    "@value": "Für den Lärmschutz gilt Bundesrecht (Lärmschutz-Verordnung). Die Empfindlichkeitsstufe der Zone liegt nicht vor. Der Lärmschutznachweis ist nicht Teil der Prüfung; bitte separat nachweisen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "Lärmschutz-Verordnung des Bundes; BZO",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#LSV_ganz"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "BZO der Gemeinde: die Stelle steht am Grenzwert der Zone. Der Lärmschutznachweis ist nicht Teil der Prüfung (Eigene Festlegung).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Der Hinweis nennt die Empfindlichkeitsstufe, wenn der GIS-Zonenplan sie liefert; Modelle und Messwerte liefern sie nicht.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H03_Nutzweise",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Nutzweise",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Die BZO beschränkt die zulässigen Nutzungen dieser Zone. Geprüft wird nur der Anteil Wohnen und Gewerbe, wo die Zone einen Grenzwert hat und die Räume eine Nutzungsangabe tragen; andere Nutzungen werden nicht geprüft.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H04_Wohnanteil",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Wohnanteil, Nutzungsaufteilung",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Die BZO schreibt einen Wohnanteil oder Grenzen für Büro- und Verkaufsflächen vor. Geprüft wird der Anteil Wohnen und Gewerbe, wo die Zone einen Grenzwert hat und die Räume eine Nutzungsangabe tragen; Büro- und Verkaufsflächen nicht.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H05_Aussenwaende",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Brennbare Aussenwände",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Die BZO regelt brennbare Aussenwände. Das Material der Wände steht nicht im Modell; bitte prüfen.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H06_Abstellplaetze",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Abstellplätze",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Die BZO oder die Parkplatzverordnung der Gemeinde regelt Abstellplätze. Anzahl und Lage werden nicht geprüft.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H07_Wohnhygiene",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Wohnhygiene: Fensterfläche",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisTextKanton": [
+   {
+    "@value": "Wohn- und Schlafräume brauchen Fenster; die Fensterfläche muss wenigstens einen Zehntel der Bodenfläche betragen (§ 302 Abs. 2 PBG). Das wird nicht geprüft.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#kantonNurWenn": [
+   {
+    "@id": "https://w3id.org/ivhb#hatHauptnutzflaeche"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 302 Abs. 2 PBG",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_302_Abs2"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nur bei Gebäuden mit Hauptnutzfläche, als Näherung für «Wohnräume im Modell».",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Auslegung, nicht amtlich bestätigt: Gebäude mit Hauptnutzfläche als Näherung für «Wohnräume im Modell».",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H08_Solar",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Solaranlagen, Energie",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Die BZO regelt Solaranlagen oder Energiesysteme. Das wird nicht geprüft.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H09_Arealueberbauung",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Arealüberbauung",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "In dieser Zone sind Arealüberbauungen mit Bonus möglich. Die Prüfung gilt nur für die Regelbauweise; ein Bonus wird nicht eingerechnet.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO; PBG §§ 69–73",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_69-73"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "BZO der Gemeinde: die Stelle steht am Grenzwert der Zone",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H10_Bautypen",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Terrassenhäuser, Hochhäuser, Bautypen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Die BZO kennt für diese Zone eigene Bautypen mit eigenen Massen. Sie werden nicht geprüft.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H11_Gestaltungsplan",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Gestaltungsplan, Sonderbauvorschriften",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Für das Gebiet gilt eine Gestaltungsplanpflicht oder gelten Sonderbauvorschriften. Abweichende Masse sind möglich und werden nicht geprüft.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO; §§ 83 ff. PBG (Gestaltungspläne); § 79 PBG (Sonderbauvorschriften)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_79"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "BZO der Gemeinde: die Stelle steht am Grenzwert der Zone",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H12_Erleichterungen",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Erleichterungen, Bonus",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Die BZO erlaubt Erleichterungen oder einen Bonus unter Bedingungen. Der Zuschlag wird nicht eingerechnet.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H13_Umgebung",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Umgebung, Freiräume",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Die BZO regelt Umgebungsgestaltung, Spiel- und Ruheflächen oder Begrünung. Geprüft wird nur die Grünflächenziffer.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H14_Bestand",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bestand, Umbau, Ersatzbau",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Für bestehende Gebäude, Umbauten und Ersatzbauten gelten eigene Regeln. Die Prüfung gilt für Neubauten.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H15_Dachform",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Dachform, Dachgestaltung",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Die BZO schreibt eine Dachform oder Dachgestaltung vor. Die Dachneigung wird gemessen, wo die BZO einen Wert nennt; die Dachform wird nicht geprüft.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H16_Dachaufbauten",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Dachaufbauten",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Die BZO regelt Dachaufbauten, Dacheinschnitte oder Dachfenster. Das wird nicht geprüft.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisTextKanton": [
+   {
+    "@value": "Dachaufbauten (ohne Kamine, Solaranlagen und kleinere technisch bedingte Aufbauten) dürfen insgesamt höchstens halb so breit sein wie die betreffende Fassade, wo kein anderes Mass bestimmt ist (§ 292 PBG). Das wird nicht geprüft.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 292 PBG; BZO",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#PBG_292"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "BZO der Gemeinde: die Stelle steht am Grenzwert der Zone",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H17_Stellung",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Stellung, Firstrichtung",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Die BZO regelt die Stellung oder Firstrichtung der Bauten. Sie wird nicht geprüft.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H18_Hoehenbeschraenkung",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Höhenbeschränkung, Flugsicherheit",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Für das Gebiet gilt eine besondere Höhenbeschränkung (zum Beispiel Flugsicherheit). Sie wird nicht geprüft.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H19_Balkone",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Balkone, Erker, Dachvorsprünge (kommunal)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Die BZO regelt Balkone oder Dachvorsprünge zusätzlich zu § 6c ABV. Nur die kantonale Regel wird geprüft.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H20_Messvorschriften",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Besondere Messvorschriften",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Die BZO ändert die Messweise. Die Prüfung wendet sie nicht an; Urteile können abweichen.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H21_Bewilligung",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bewilligung, Fachberatung, Gutachten",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Die BZO verlangt eine Bewilligung, ein Gutachten oder eine Fachberatung. Das wird nicht geprüft.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H22_Baubereich",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Baubereich, Mantellinien",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Für das Grundstück kann ein Baubereich oder eine Mantellinie aus einem Gestaltungsplan gelten (IVHB Anhang 1, Ziff. 7.4). Die Daten fehlen; bitte prüfen.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Gilt, wo die Zone H11 regelt.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H23_HwsZweifel",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Zweifelsregel der Hauptwohnseite",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisText": [
+   {
+    "@value": "Die Hauptwohnseite ist nicht eindeutig. Für diesen Fall regelt die BZO: «In Zweifelsfällen bestimmt die zuständige Gemeindebehörde die für den grossen Grundabstand massgeblichen Gebäudeseiten» (BZO Bassersdorf Art. 27 Abs. 1) oder «Im Zweifelsfall bestimmt die Baubehörde die massgebende Gebäudeseite» (BZO Embrach Art. 47 Abs. 1). Die Prüfung legt die Seite nicht fest; bitte von der Behörde bestimmen lassen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#nurBeiUnklarerHauptwohnseite": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Gilt, wo die BZO der Zone die Zweifelsfälle der Behörde überlässt.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#H24_Gewaesserabstand",
+  "@type": [
+   "https://w3id.org/ivhb#Hinweisart"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Gewässerabstand 5 m",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#KantonalesRecht"
+   }
+  ],
+  "https://w3id.org/ivhb#merkmalArt": [
+   {
+    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisTextKanton": [
+   {
+    "@value": "Abstand von 5 m zu offenen und eingedolten öffentlichen Oberflächengewässern (früher § 21 Abs. 1 WWG, aufgehoben): nur Hinweis, nicht geprüft. Er gilt auch neben einer Gewässerabstandslinie (§ 67 PBG). Das Wassergesetz (WsG, LS 724.1, in Kraft seit 01.06.2026) kennt keine feste 5-m-Regel; der Gewässerraum (GSchV) ist nicht modelliert. Bitte am Plan prüfen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "§ 21 Abs. 1 WWG (aufgehoben; amtlicher Text nicht geprüft); WsG, LS 724.1 (gelesen 01.12.2026, ZH-Lex)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#WsG_ganz"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "§ 21 Abs. 1 WWG (aufgehoben; amtlicher Text nicht geprüft)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "WsG und WsV (LS 724.11) nennen keinen festen Abstand von 5 m; sie regeln den Gewässerraum (§§ 17–21 WsG), bis dahin Uferstreifen (§ 130 WsG; § 213 WsV: 8 m bei stehenden Gewässern bis 0,5 ha). Wortlaut der GSchV nicht gelesen. Der Hinweis steht an jedem Hauptgebäude.",
+    "@language": "de"
+   }
+  ]
+ }
+]

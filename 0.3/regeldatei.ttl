@@ -1,0 +1,175 @@
+# Begriffe der Namensräume https://w3id.org/ivhb/regeldatei# aus anderen Modulen (erzeugt)
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix owl: <http://www.w3.org/2002/07/owl#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix dct: <http://purl.org/dc/terms/>.
+@prefix sh: <http://www.w3.org/ns/shacl#>.
+@prefix qudt: <http://qudt.org/schema/qudt/>.
+@prefix unit: <http://qudt.org/vocab/unit/>.
+@prefix bot: <https://w3id.org/bot#>.
+@prefix ivhb: <https://w3id.org/ivhb#>.
+@prefix ivhba: <https://w3id.org/ivhb/ableitung#>.
+@prefix bk: <https://w3id.org/ivhb/baukasten#>.
+@prefix sia416: <https://w3id.org/ivhb/sia416#>.
+@prefix geo3d: <https://w3id.org/ivhb/geo3d#>.
+@prefix ifcm: <https://w3id.org/ivhb/ifcm#>.
+@prefix ifcp: <https://w3id.org/ivhb/ifcp/>.
+@prefix bsddp: <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/>.
+@prefix ifc43: <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/>.
+@prefix erl: <https://w3id.org/ivhb/erlasse#>.
+@prefix adms: <http://www.w3.org/ns/adms#>.
+
+<https://w3id.org/ivhb/regeldatei#anmerkung_ueberbauungsart> a owl:AnnotationProperty;
+    rdfs:label "Anmerkung zur Überbauungsart"@de;
+    rdfs:comment "Hinweis zur Regelung der offenen oder geschlossenen Überbauung."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#fundstelle_ueberbauungsart> a owl:AnnotationProperty;
+    rdfs:label "Fundstelle der Überbauungsart"@de;
+    rdfs:comment "Artikel der Bau- und Zonenordnung zur offenen oder geschlossenen Überbauung."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#anmerkung> a owl:AnnotationProperty;
+    rdfs:label "Anmerkung"@de;
+    rdfs:comment "Hinweis zu einem Punkt, der nicht als Wert eingetragen ist."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#bzoFassung> a owl:AnnotationProperty;
+    rdfs:label "Fassung der BZO"@de;
+    rdfs:comment "Fassung der Bau- und Zonenordnung, gegen die die Zone gelesen ist."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#gemeinde> a owl:AnnotationProperty;
+    rdfs:label "Gemeinde"@de;
+    rdfs:comment "Name der Gemeinde der Zone."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#geprueftVon> a owl:AnnotationProperty;
+    rdfs:label "geprüft von"@de;
+    rdfs:comment "Wer den Wert durchgesehen hat."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#geprueftAm> a owl:AnnotationProperty;
+    rdfs:label "geprüft am"@de;
+    rdfs:comment "Datum der Durchsicht gegen die Bau- und Zonenordnung."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#pruefstand> a owl:AnnotationProperty;
+    rdfs:label "Prüfstand"@de;
+    rdfs:comment "Stand der Durchsicht eines Werts: entwurf, durchgesehen oder fiktiv (Testzone)."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#folge> a owl:AnnotationProperty;
+    rdfs:label "Folge"@de;
+    rdfs:comment "Was gilt, wenn die Zone den Punkt nicht regelt (z. B. der kantonale Wert)."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#quelle> a owl:AnnotationProperty;
+    rdfs:label "Quelle"@de;
+    rdfs:comment "Woher die Angabe stammt: Artikel der Bau- und Zonenordnung oder Begründung."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#punkt> a owl:AnnotationProperty;
+    rdfs:label "Punkt"@de;
+    rdfs:comment "Kennung des geregelten oder nicht geregelten Gegenstands (z. B. grenzabstand_klein)."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#nichtValidiert> a owl:AnnotationProperty;
+    rdfs:label "nicht validiert"@de;
+    rdfs:comment "Ein Punkt, dessen Wert nicht gegen den Wortlaut geprüft ist und darum kein Urteil trägt; ein leerer Knoten mit rd:punkt."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#nichtGeregelt> a owl:AnnotationProperty;
+    rdfs:label "nicht geregelt"@de;
+    rdfs:comment "Ein Punkt, den die Bau- und Zonenordnung der Zone nicht regelt; ein leerer Knoten mit rd:punkt und Quelle."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W3_50__gewerbeanteil> a ivhb:Grenzwert;
+    ivhb:fuerMass ivhb:gewerbeanteilZulaessig;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W3_50>;
+    ivhb:operator ivhb:Hoechstens;
+    ivhb:wert 0.66667;
+    ivhb:fundstelle "BZO Richterswil, Art. 6 Abs. 1"@de;
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art6_Abs1;
+    rdfs:comment "Höchstens 2/3 der zonengemäss zulässigen anrechenbaren Geschossfläche (2/3 auf 5 Stellen aufgerundet, damit genau 2/3 erfüllt)."@de;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W3__gewerbeanteil> a ivhb:Grenzwert;
+    ivhb:fuerMass ivhb:gewerbeanteilGeschossflaeche;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W3>;
+    ivhb:operator ivhb:Hoechstens;
+    ivhb:wert 0.25;
+    ivhb:fundstelle "BZO Elgg, Art. 49"@de;
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art49;
+    rdfs:comment "Höchstens 1/4 der realisierten anrechenbaren Geschossfläche. Der Text nennt Büros und nicht störende Dienstleistungsbetriebe, gemessen wird die Nutzung GEWERBE."@de;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2C__gewerbeanteil> a ivhb:Grenzwert;
+    ivhb:fuerMass ivhb:gewerbeanteilGeschossflaeche;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2C>;
+    ivhb:operator ivhb:Hoechstens;
+    ivhb:wert 0.25;
+    ivhb:fundstelle "BZO Elgg, Art. 49"@de;
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art49;
+    rdfs:comment "Höchstens 1/4 der realisierten anrechenbaren Geschossfläche. Der Text nennt Büros und nicht störende Dienstleistungsbetriebe, gemessen wird die Nutzung GEWERBE."@de;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2B__gewerbeanteil> a ivhb:Grenzwert;
+    ivhb:fuerMass ivhb:gewerbeanteilGeschossflaeche;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2B>;
+    ivhb:operator ivhb:Hoechstens;
+    ivhb:wert 0.33334;
+    ivhb:fundstelle "BZO Elgg, Art. 48"@de;
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art48;
+    rdfs:comment "Wie Elgg W1. Der Text nennt Büros und nicht störende Dienstleistungsbetriebe, gemessen wird die Nutzung GEWERBE."@de;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W1__gewerbeanteil> a ivhb:Grenzwert;
+    ivhb:fuerMass ivhb:gewerbeanteilGeschossflaeche;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W1>;
+    ivhb:operator ivhb:Hoechstens;
+    ivhb:wert 0.33334;
+    ivhb:fundstelle "BZO Elgg, Art. 48"@de;
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art48;
+    rdfs:comment "Höchstens 1/3 der realisierten anrechenbaren Geschossfläche in gemischt genutzten Gebäuden (1/3 auf 5 Stellen aufgerundet, damit genau 1/3 erfüllt). Der Text nennt Büros und nicht störende Dienstleistungsbetriebe, gemessen wird die Nutzung GEWERBE."@de;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_WG5__wohnanteil> a ivhb:Grenzwert;
+    ivhb:fuerMass ivhb:wohnanteil;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_WG5_5_0>;
+    ivhb:operator ivhb:Mindestens;
+    ivhb:wert 0.25;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 33 Abs. 2"@de;
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art33_Abs2;
+    rdfs:comment "Zone WG5/5.0: Wohnanteil mindestens 25 % der Gesamtnutzfläche (Art. 61: Summe ivhb:azGeschossflaeche vor § 255 Abs. 3)."@de;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_WG5__gewerbeanteil> a ivhb:Grenzwert;
+    ivhb:fuerMass ivhb:gewerbeanteil;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_WG5_5_0>;
+    ivhb:operator ivhb:Mindestens;
+    ivhb:wert 0.25;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 33 Abs. 2"@de;
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art33_Abs2;
+    rdfs:comment "Zone WG5/5.0: Gewerbeanteil mindestens 25 % der Gesamtnutzfläche (Art. 61: Summe ivhb:azGeschossflaeche vor § 255 Abs. 3)."@de;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_Z4__wohnanteil> a ivhb:Grenzwert;
+    ivhb:fuerMass ivhb:wohnanteil;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_Z4>;
+    ivhb:operator ivhb:Hoechstens;
+    ivhb:wert 0.66667;
+    ivhb:fundstelle "BZO Embrach, Art. 30 Abs. 2"@de;
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art30_Abs2;
+    rdfs:comment "Zentrumszone Z4: Wohnanteil höchstens 2/3 der zu Wohn- und Arbeitszwecken anrechenbaren Gesamtnutzfläche des Gebäudes (2/3 auf 5 Stellen aufgerundet, damit genau 2/3 erfüllt). «Gesamtnutzfläche» in der BZO nicht definiert, gerechnet als Summe ivhb:azGeschossflaeche wie Bassersdorf."@de;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W3_50> a ivhb:Bauzone.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_Z4> a ivhb:Bauzone.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W3> a ivhb:Bauzone.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2C> a ivhb:Bauzone.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2B> a ivhb:Bauzone.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W1> a ivhb:Bauzone.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_WG5_5_0> a ivhb:Bauzone.

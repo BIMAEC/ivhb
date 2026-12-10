@@ -1,0 +1,5427 @@
+[
+ {
+  "@id": "https://w3id.org/ivhb/erkennung",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Ontology"
+  ],
+  "http://www.w3.org/ns/adms#status": [
+   {
+    "@value": "Vorschlag",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/license": [
+   {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "http://purl.org/dc/terms/creator": [
+   {
+    "@value": "Liane Keller"
+   },
+   {
+    "@value": "David Müller"
+   }
+  ],
+  "http://purl.org/dc/terms/bibliographicCitation": [
+   {
+    "@value": "Masterarbeit MSc VDC, FHNW, HS 2026",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#versionIRI": [
+   {
+    "@id": "https://w3id.org/ivhb/0.3/erkennung"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#imports": [
+   {
+    "@id": "https://w3id.org/ivhb/zh"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/recht-zh"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/recht-gemeinden"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/regeln"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Erkennung der Begriffe im IFC (IDS)",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#Erkennung",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Erkennungsregel",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Regel, nach der ein Begriff des Ist-Graphen aus dem IFC-Modell entsteht: IFC-Klasse, Bedingung und erkannter Begriff.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#Abbildung",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Abbildung einer IFC-Angabe",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Eine Angabe des IFC-Modells in der Form einer Facette der Information Delivery Specification (IDS): Attribut, Merkmal, Teil von, Klassifikation oder Material, und wohin sie im Ist-Graphen kommt.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#IdsSpezifikation",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "IDS-Spezifikation",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Spezifikation der IDS 1.0: Kennung, Titel, Reihenfolge, Pflicht, Anleitung und Verweise auf eine Erkennungsregel und ihre Abbildungen. Klasse, Merkmal und Werte stehen an Regel und Abbildung.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erkennt",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "erkennt den Begriff",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Der Begriff (bot:, ivhb:, ivhba:), den die Regel erkennt.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#klasse",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "IFC-Klasse",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "bSDD IFC 4.3"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Klasse aus bSDD IFC 4.3 (ifc43:, auch Untertyp wie IfcSlabROOF); mehrere = Vereinigung. An Regel, Bedingung (ausgeschlossene Klassen) oder Abbildung (Klasse des Ganzen bei partOf).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#entitaet",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "IFC-Entität ohne bSDD-Klasse",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IFC 4.3",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "bSDD führt IfcMapConversion und IfcProjectedCRS nicht als Klasse.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Name der IFC-Entität in Grossbuchstaben, wenn bSDD keine Klasse hat.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#predefinedType",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "PredefinedType",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IFC 4.3"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Die Regel gilt nur für diese PredefinedTypes (einer von). An einer IDS-Spezifikation: die Anwendbarkeit gilt nur für diese PredefinedTypes, enger als die Regel.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#ziel",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Ziel im Ist-Graphen",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "rdf:type, den die Regel jedem Objekt ihrer IFC-Klasse gibt.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#schreibtTyp",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "schreibt Typ",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Klasse, die jedes Objekt erhält, das Klasse und Bedingungen der Regel erfüllt. Abfragen fragen nach dieser Klasse, nicht nach IFC-Klasse oder Merkmal.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#nicht",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "nicht",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "true an einer Bedingung mit Abbildung und Wert: die Angabe darf diesen Wert nicht haben (fehlt sie, ist die Bedingung erfüllt).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#reihe",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Reihenfolge",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IDS 1.0"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Reihenfolge der Ausführung (Regel, Abbildung) bzw. in der IDS (Spezifikation, Anforderung).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abbildung",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Abbildung",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Von der Regel zu ihren Abbildungen; von einer Bedingung oder IDS-Anforderung zur Abbildung, auf die sie sich bezieht.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#bedingung",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bedingung",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Was ein Objekt erfüllen muss: Abbildungen mit Wert (ohne Wert muss die Angabe vorhanden sein) oder ausgeschlossene Klassen (ivhba:wert false). An einer Klassifikations-Abbildung gilt diese nur für Objekte mit dem Wert.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#ausgewertetDurch",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "ausgewertet durch",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Auswahl, Ableitung, Mass oder Regel der Ontologie, die die Erkennung auswertet.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#facette",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "IDS-Facette",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IDS 1.0 (buildingSMART)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "attribute, property, partOf, classification oder material.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#name",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Attributname",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IFC 4.3"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Name des IFC-Attributs (facette attribute).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#merkmal",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Merkmal",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Die Merkmale stehen in der Ontologie der IFC-Merkmale (bsddp:, ifcp:).",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Merkmal aus dem IFC-Modell (bsddp: oder ifcp:), zugleich das Prädikat im Ist-Graphen.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#propertySet",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Property Set",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IFC 4.3"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Pset eines bsddp:-Merkmals (das bSDD-Merkmal steht in mehreren Psets).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#datentyp",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "IFC-Datentyp",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IDS 1.0"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Datentyp für die IDS (dataType), z. B. IFCBOOLEAN.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#beziehung",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "IFC-Beziehung",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IDS 1.0"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Beziehung zum Ganzen (Facette partOf), etwa IFCRELAGGREGATES. Mehrere Werte sind Alternativen, auch hintereinander (Fenster, Öffnung, Wand, Geschoss); die IDS lässt die Beziehung dann weg.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#system",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Klassifikationssystem",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IFC 4.3"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Name der IfcClassification (facette classification).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#nurFuer",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "nur für",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Die Abbildung gilt nur für Objekte dieser Klasse(n); die IDS-Anwendbarkeit wird darauf eingeschränkt.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#praedikat",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Prädikat im Ist-Graphen",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Prädikat, das die Abbildung im Ist-Graphen schreibt (mehrere in dieser Reihenfolge).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#zumGanzen",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "zum Ganzen",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "true: Subjekt des Tripels ist das Ganze (Gebäude, Geschoss, Wand), Objekt der erkannte Knoten.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#literal",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Literalart",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "text (leer = keins), zahl (xsd:double), aufzaehlung (IFC-Aufzählung ohne Punkte).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#faktor",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Faktor",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "«laengeneinheit»: der Wert wird mit der Längeneinheit des Modells in Meter umgerechnet.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#berechnetDurch",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "berechnet durch",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verweis auf die Umsetzung einer Abbildung, die nicht als Abfrage in der Ontologie steht, etwa Geometrie, Platzierung oder alle Property Sets.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#schreibweise",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "weitere Schreibweise",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IFC 4.3",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Weitere Schreibweise des IFC-Namens, etwa in IFC 4.3. Beide gelten: im Ist-Graphen unter demselben Prädikat, in der IDS als Aufzählung.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#enthaltenIn",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "enthalten in",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Die Angabe schreibt die genannte allgemeine Abbildung (z. B. alle Psets); diese Abbildung benennt sie für Bedingung und IDS.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#muster",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Muster",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IDS 1.0"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Muster (regulärer Ausdruck), dem der Wert der Angabe entsprechen muss, z. B. der Höhenbezug VerticalDatum.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#wert",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Wert",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IDS 1.0"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Erlaubter Wert (einer von) an der Abbildung, bzw. geforderter Wert in einer Bedingung.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#werteAus",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Werte aus Messparameter",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begriff der Erkennung aus dem IFC-Modell, kein Rechtsbegriff.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Die erlaubten Werte stehen als ivhb:parameter an den genannten Messparametern. In der IDS stehen sie als Aufzählung; die Prüfung liest sie ohne Rücksicht auf Gross- und Kleinschreibung.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#pflicht",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Pflicht",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IDS 1.0"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "IDS: true = minOccurs 1 bzw. required, false = optional.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#regel",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Regel",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Verbindet die IDS-Spezifikation mit ihrer Erkennungsregel.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Erkennungsregel einer IDS-Spezifikation.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#anforderung",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Anforderung",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IDS 1.0"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Anforderung einer IDS-Spezifikation: Verweis auf eine Abbildung und Pflicht.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#anleitung",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Anleitung",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IDS 1.0 (instructions)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Anleitung für den Planer.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Gebaeude",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Gebäude",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Jedes IfcBuilding wird ein bot:Building mit Name, Klasse, Merkmalen und Klassifikationen; liegt es in einem IfcSite, gehört es zu diesem Bauplatz.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "BOT 0.3.2 bot:Building"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/bot#Building"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuilding"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ziel": [
+   {
+    "@id": "https://w3id.org/bot#Building"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Gebaeude_Klasse"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Gebaeude_Name"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Gebaeude_PredefinedType"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Gebaeude_Merkmale"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Gebaeude_Klassifikationen"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Gebaeude_imGrundstueck"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Gebaeude_Klasse",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/ivhb/ifcp/ifcKlasse"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: normKlasse()"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Gebaeude_Name",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "2",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "Name"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#literal": [
+   {
+    "@value": "text"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Gebaeude_PredefinedType",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "3",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "PredefinedType"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/ivhb/ifcp/PredefinedType"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#literal": [
+   {
+    "@value": "aufzaehlung"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Gebaeude_Merkmale",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "4",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "property"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: merkmale()"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Alle Property Sets und Quantity Sets, eigene und vom Typ geerbte; Standard-Merkmale (Pset_*) unter ihrem bSDD-Namen, die übrigen unter ifcp:<Pset>.<Name>.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Gebaeude_Klassifikationen",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "5",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "classification"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: klassifikationen()"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Je Klassifikation ifcp:Klassifikation.<System> = Identification, sonst Name.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Gebaeude_imGrundstueck",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "6",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "partOf"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#beziehung": [
+   {
+    "@value": "IFCRELAGGREGATES"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSite"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/bot#hasBuilding"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#zumGanzen": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "BOT 0.3.2 bot:hasBuilding"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Grundstueck",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bauplatz (IfcSite)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "2",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "BOT 0.3.2 bot:Site"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nur der Knoten; das Grundstück im Rechtssinn (ivhb:Grundstueck) kommt aus der amtlichen Vermessung (Gruppe C).",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/bot#Site"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSite"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ziel": [
+   {
+    "@id": "https://w3id.org/bot#Site"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Geschoss",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Geschoss",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "3",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Jedes IfcBuildingStorey wird ein bot:Storey im Gebäude, mit der Elevation wie im Modell und der Höhe in Landeshöhe (ivhba:hoeheWelt).",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "BOT 0.3.2 bot:Storey"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/bot#Storey"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuildingStorey"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ziel": [
+   {
+    "@id": "https://w3id.org/bot#Storey"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_imGebaeude"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_Klasse"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_Name"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_PredefinedType"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_Merkmale"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_Klassifikationen"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_Elevation"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_Hoehe"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_imGebaeude",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "0",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "partOf"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#beziehung": [
+   {
+    "@value": "IFCRELAGGREGATES"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuilding"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/bot#hasStorey"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#zumGanzen": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_Klasse",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/ivhb/ifcp/ifcKlasse"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: normKlasse()"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_Name",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "2",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "Name"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#literal": [
+   {
+    "@value": "text"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_PredefinedType",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "3",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "PredefinedType"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/ivhb/ifcp/PredefinedType"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#literal": [
+   {
+    "@value": "aufzaehlung"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_Merkmale",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "4",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "property"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: merkmale()"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_Klassifikationen",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "5",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "classification"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: klassifikationen()"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_Elevation",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "6",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "Elevation"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/ivhb/ifcp/ifcElevation"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#literal": [
+   {
+    "@value": "zahl"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Elevation wie im Modell, ohne Umrechnung der Längeneinheit.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_Hoehe",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "7",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "B"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#hoeheWelt"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: welthoehe()"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Höhe des Geschosses in Landeshöhe, aus seiner Platzierung und der Kartenumrechnung (ivhba:erk_Kartenumrechnung).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Raum",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Raum",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "4",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Jedes IfcSpace (auch GFA) wird bot:Space im Geschoss, mit Name, LongName, PredefinedType, Merkmalen und Klassifikationen.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "BOT 0.3.2 bot:Space"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/bot#Space"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSpace"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ziel": [
+   {
+    "@id": "https://w3id.org/bot#Space"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_Klasse"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_Name"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_PredefinedType"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_Merkmale"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_Klassifikationen"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_LongName"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_imGeschoss"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_imGeschossAggregat"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_FinishCeilingHeight"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_SIA416"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_Nutzungsangabe"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_Klasse",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/ivhb/ifcp/ifcKlasse"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: normKlasse()"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_Name",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "2",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "Name"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#literal": [
+   {
+    "@value": "text"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_PredefinedType",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "3",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "PredefinedType"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/ivhb/ifcp/PredefinedType"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#literal": [
+   {
+    "@value": "aufzaehlung"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_Merkmale",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "4",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "property"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: merkmale()"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_Klassifikationen",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "5",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "classification"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: klassifikationen()"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_LongName",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "6",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "LongName"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/ivhb/ifcp/ifcLongName"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#literal": [
+   {
+    "@value": "text"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_imGeschoss",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "7",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "partOf"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#beziehung": [
+   {
+    "@value": "IFCRELAGGREGATES"
+   },
+   {
+    "@value": "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuildingStorey"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/bot#hasSpace"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#zumGanzen": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: aggregatOderContainer()"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_imGeschossAggregat",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "partOf"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#beziehung": [
+   {
+    "@value": "IFCRELAGGREGATES"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuildingStorey"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/bot#hasSpace"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#zumGanzen": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#enthaltenIn": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_imGeschoss"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Der Fall von abb_Raum_imGeschoss, den die IDS verlangt: der Raum ist Teil des Geschosses (IfcRelAggregates).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_FinishCeilingHeight",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "property"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#merkmal": [
+   {
+    "@id": "https://w3id.org/ivhb/ifcp/Qto_SpaceBaseQuantities.FinishCeilingHeight"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#datentyp": [
+   {
+    "@value": "IFCLENGTHMEASURE"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#enthaltenIn": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_Merkmale"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_SIA416",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "classification"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#system": [
+   {
+    "@value": "SIA 416"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#wert": [
+   {
+    "@value": "HNF"
+   },
+   {
+    "@value": "NNF"
+   },
+   {
+    "@value": "VF"
+   },
+   {
+    "@value": "FF"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/ivhb/ifcp/Klassifikation.SIA%20416"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#enthaltenIn": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_Klassifikationen"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_Nutzungsangabe",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "property"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#merkmal": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OccupancyType"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#propertySet": [
+   {
+    "@value": "Pset_SpaceOccupancyRequirements"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#datentyp": [
+   {
+    "@value": "IFCLABEL"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#werteAus": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#MP_Nutzung_Wohnen"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#MP_Nutzung_Gewerbe"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#bedingung": [
+   {
+    "@id": "_:n3-181"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#enthaltenIn": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_Merkmale"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-181",
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_SIA416"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#wert": [
+   {
+    "@value": "HNF"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Bauteil",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bauteil",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "5",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Jedes IfcElement wird bot:Element mit seiner ifc43-Klasse (samt Oberklassen), liegt im Geschoss (Container), ist Teil eines Ganzen oder füllt eine Öffnung in einem Bauteil.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "BOT 0.3.2 bot:Element; bSDD IFC 4.3"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/bot#Element"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcElement"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ziel": [
+   {
+    "@id": "https://w3id.org/bot#Element"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Ifc43"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Klasse"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Name"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Merkmale"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Klassifikationen"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_imGeschoss"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_direktImGeschoss"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_TeilVon"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Oeffnung"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_OverallWidth"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_OverallHeight"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Wand_IsExternal"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Vorhangfassade_IsExternal"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Platte_LoadBearing"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Ifc43",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "0",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: ifc43Klasse()"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "bSDD IFC 4.3",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Die IFC-4.3-Klasse mit Untertyp (etwa ifc43:IfcSlabROOF), wenn bSDD ihn kennt, sonst die Klasse; dazu alle Oberklassen.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Klasse",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/ivhb/ifcp/ifcKlasse"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: normKlasse()"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Name",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "2",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "Name"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#literal": [
+   {
+    "@value": "text"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Merkmale",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "4",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "property"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: merkmale()"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Klassifikationen",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "5",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "classification"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: klassifikationen()"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_imGeschoss",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "6",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "partOf"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuildingStorey"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#beziehung": [
+   {
+    "@value": "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+   },
+   {
+    "@value": "IFCRELAGGREGATES"
+   },
+   {
+    "@value": "IFCRELFILLSELEMENT"
+   },
+   {
+    "@value": "IFCRELVOIDSELEMENT"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/bot#containsElement"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#zumGanzen": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: container()"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Direkt enthalten (IfcRelContainedInSpatialStructure), sonst über das Ganze (Aggregat, gefüllte Öffnung, geschnittenes Bauteil).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_direktImGeschoss",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "partOf"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#beziehung": [
+   {
+    "@value": "IFCRELCONTAINEDINSPATIALSTRUCTURE"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuildingStorey"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/bot#containsElement"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#zumGanzen": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#enthaltenIn": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_imGeschoss"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Der direkte Fall von abb_Bauteil_imGeschoss (IfcRelContainedInSpatialStructure), ohne den Weg über das Ganze.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_TeilVon",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "7",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "partOf"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#beziehung": [
+   {
+    "@value": "IFCRELAGGREGATES"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcElement"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/bot#hasSubElement"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#zumGanzen": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Oeffnung",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "8",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "partOf"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#beziehung": [
+   {
+    "@value": "IFCRELFILLSELEMENT"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOpeningElement"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/bot#hostsElement"
+   },
+   {
+    "@id": "https://w3id.org/bot#hasSubElement"
+   },
+   {
+    "@id": "https://w3id.org/ivhb#traegtOeffnung"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#zumGanzen": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: oeffnungWand()"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "BOT 0.3.2",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "bot:hostsElement ist in BOT 0.3.2 als veraltet markiert; die Abbildung schreibt es mit bot:hasSubElement und ivhb:traegtOeffnung.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Das Ganze ist das Bauteil, in dem die gefüllte Öffnung liegt (IfcRelFillsElement, dann IfcRelVoidsElement).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_OverallWidth",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "9",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#nurFuer": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDoor"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "OverallWidth"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/ivhb/ifcp/OverallWidth"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#literal": [
+   {
+    "@value": "zahl"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#faktor": [
+   {
+    "@value": "laengeneinheit"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_OverallHeight",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "10",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#nurFuer": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDoor"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "OverallHeight"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/ivhb/ifcp/OverallHeight"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#literal": [
+   {
+    "@value": "zahl"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#faktor": [
+   {
+    "@value": "laengeneinheit"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Abbildung der IFC-Struktur in den Ist-Graphen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Wand_IsExternal",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#nurFuer": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "property"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#merkmal": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/IsExternal"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#propertySet": [
+   {
+    "@value": "Pset_WallCommon"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#datentyp": [
+   {
+    "@value": "IFCBOOLEAN"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#enthaltenIn": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Merkmale"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Vorhangfassade_IsExternal",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#nurFuer": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCurtainWall"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "property"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#merkmal": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/IsExternal"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#propertySet": [
+   {
+    "@value": "Pset_CurtainWallCommon"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#datentyp": [
+   {
+    "@value": "IFCBOOLEAN"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#enthaltenIn": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Merkmale"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Platte_LoadBearing",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#nurFuer": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBeam"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "property"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#merkmal": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LoadBearing"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#propertySet": [
+   {
+    "@value": "Pset_SlabCommon"
+   },
+   {
+    "@value": "Pset_BeamCommon"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#datentyp": [
+   {
+    "@value": "IFCBOOLEAN"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#enthaltenIn": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Merkmale"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Grenze: nur an IfcSlab und IfcBeam gelesen. Sparren als IfcMember ohne Angabe fallen aus der Dachkonstruktion, sobald eine Platte tragend ist.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Kartenumrechnung",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Georeferenz (Kartenumrechnung)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Die erste IfcMapConversion, die nicht die Identität ist; sie rechnet Lage und Höhen des Modells in Landeskoordinaten um.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Voraussetzung für den Vergleich mit Daten in Landeskoordinaten, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#entitaet": [
+   {
+    "@value": "IFCMAPCONVERSION"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: karte (Fakten.kartenumrechnung)"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_Eastings"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_Northings"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_OrthogonalHeight"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_XAxisAbscissa"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_XAxisOrdinate"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_Scale"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_Eastings",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "Eastings"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: karte"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_Northings",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "Northings"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: karte"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_OrthogonalHeight",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "OrthogonalHeight"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: karte"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_XAxisAbscissa",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "XAxisAbscissa"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: karte"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_XAxisOrdinate",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "XAxisOrdinate"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: karte"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_Scale",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "Scale"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: karte"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Koordinatensystem",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Koordinatensystem (LV95, Höhenbezug)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "IfcProjectedCRS mit Name (LV95) und Höhenbezug (VerticalDatum, LN02).",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Voraussetzung für den Vergleich mit Daten in Landeskoordinaten, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#entitaet": [
+   {
+    "@value": "IFCPROJECTEDCRS"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Crs_Name"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Crs_VerticalDatum"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Crs_Name",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "Name"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#wert": [
+   {
+    "@value": "EPSG:2056"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "Viewer lib/geo/reproject.ts (fakten.ts liest es nicht)"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Crs_VerticalDatum",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "attribute"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#name": [
+   {
+    "@value": "VerticalDatum"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#muster": [
+   {
+    "@value": "(EPSG:)?5728|LN ?02"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "fakten.ts: hoehenbezug (Fakten.hoehenbezug, src/pruefen/hoehenbezug.ts)"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Wand",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Wand",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wand oder Vorhangfassade. Glasfassade wie Wand.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Wand"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#schreibtTyp": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Wand"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCurtainWall"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#wandGrundflaecheRezept"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#wandBegrenztRaumRezept"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#azGeschossflaeche_Regel"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Dachplatte",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Dachplatte",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "IfcSlab mit PredefinedType ROOF; allein oder im IfcRoof.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Dachplatte"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#schreibtTyp": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Dachplatte"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlabROOF"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#vorsprungRezept"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Dachelement",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Dachelement",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "IfcRoof oder Dachplatte: Kandidat der Dachkonstruktion und Prüfung «Dach vorhanden».",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Dachelement"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#schreibtTyp": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Dachelement"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRoof"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlabROOF"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb#Dachkonstruktion"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#DQ_DachVorhanden"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Aussenwand",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Aussenwand",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wand oder Vorhangfassade mit IsExternal = wahr; sie bildet die Fassadenflucht und zählt als Aussenwand für die Ausnützungsziffer. Ohne IsExternal keine Aussenwand.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "PBG ZH § 255 Abs. 2"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb#Aussenwand"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#schreibtTyp": [
+   {
+    "@id": "https://w3id.org/ivhb#Aussenwand"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCurtainWall"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#bedingung": [
+   {
+    "@id": "_:n3-182"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Aussenwaende"
+   },
+   {
+    "@id": "https://w3id.org/ivhb#istAussenwand"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-182",
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Wand_IsExternal"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Vorhangfassade_IsExternal"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#wert": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Innenwand",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Innenwand (innere Trennwand)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wand oder Vorhangfassade mit IsExternal = falsch; sie zählt in der Ausnützungsziffer mit (§ 255 Abs. 2 PBG «samt inneren Trennwänden»).",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "PBG ZH § 255 Abs. 2"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb#Innenwand"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#schreibtTyp": [
+   {
+    "@id": "https://w3id.org/ivhb#Innenwand"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCurtainWall"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#bedingung": [
+   {
+    "@id": "_:n3-183"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb#azGeschossflaeche"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-183",
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Wand_IsExternal"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Vorhangfassade_IsExternal"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#wert": [
+   {
+    "@value": "false",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Absturzsicherung",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Absturzsicherung (Brüstung, Geländer)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Geländer (IfcRailing) und Brüstung (IfcWallPARAPET) im Geschoss, auch als Teil einer Treppe.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "§ 278 Abs. 2 PBG; IVHB Anhang 1, Ziffer 2.4 (Begriff im Text)"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb#Absturzsicherung"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#schreibtTyp": [
+   {
+    "@id": "https://w3id.org/ivhb#Absturzsicherung"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRailing"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWallPARAPET"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Absturzsicherung_imGeschoss"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Absturzsicherungen"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Absturzsicherung_imGeschoss",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#nurFuer": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRailing"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "partOf"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBuildingStorey"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/bot#containsElement"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#zumGanzen": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#enthaltenIn": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_imGeschoss"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IDS 1.0",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Geländer im Geschoss, direkt oder als Teil eines Ganzen im Geschoss, etwa einer Treppe; darum ohne bestimmte Beziehung (in IDS 1.0 optional).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_VorspringenderGebaeudeteil",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Vorspringender Gebäudeteil (Kandidaten)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "B"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IVHB Anhang 1, Ziffer 3.4 (Begriff im Text); § 6c ABV"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Auslegung, nicht amtlich bestätigt: Kandidaten nur aus Platten, Dachelementen des Baukörpers, Vordächern und Erkern.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Kandidaten für vorspringende Gebäudeteile: Platten, Dachelemente des Baukörpers, Vordächer und Erker. Ob ein Teil vorspringt, entscheidet die Geometrie: ausserhalb der Fassadenflucht, Tiefe und Breite.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb#VorspringenderGebaeudeteil"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRoof"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#vorsprungRezept"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Dachkonstruktion",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Dachkonstruktion",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IVHB Anhang 1, Ziffern 5.1–5.3 (Begriff im Text)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Dachelemente samt ihren Bauteilen der Dachkonstruktion (Platten, Stäbe, Träger, ohne Beläge; ivhba:teilKlasse). Es zählen die tragenden (LoadBearing = wahr); trägt keines die Angabe, zählen alle. Wände, Fenster und Türen im Dach zählen nicht (Lukarne = Dachaufbau, § 292 PBG).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Lukarne als Dachaufbau: Erläuterungen BPUK 2010 S. 11.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb#Dachkonstruktion"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRoof"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlabROOF"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Platte_LoadBearing"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb#Dachkonstruktion"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#giebelseiteRezept"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_TragendesBauteil",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Platte oder Träger mit Angabe «tragend»",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Gruppierung von IFC-Klassen für die Dachkonstruktion, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Platten und Träger mit LoadBearing. Ein Dach ist als tragendes und nicht tragendes Element oder als einzelne Sparren modelliert; zur Dachkonstruktion zählen die tragenden.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb#Dachkonstruktion"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBeam"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Platte_LoadBearing"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb#Dachkonstruktion"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_FertigerBoden",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Fertiger Boden (Elemente)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Platten und Bodenbeläge des Geschosses samt Teilen; die Oberkante misst die lichte Höhe von unten.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IVHB Anhang 1, Ziffer 5.4 (Begriff im Text)"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb#FertigerBoden"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#schreibtTyp": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Bodenelement"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCovering"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb#FertigerBoden"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_FertigeDecke",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Fertige Decke (Elemente)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Platten, Dächer, Träger, Stäbe, Beläge und Platten des Geschosses samt Teilen; die Unterkante misst die lichte Höhe von oben.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IVHB Anhang 1, Ziffer 5.4 (Begriff im Text)"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb#FertigeDecke"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#schreibtTyp": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Deckenelement"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRoof"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBeam"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMember"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCovering"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPlate"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb#FertigeDecke"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Geschossboden",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Geschossboden (Platte ausser Dach und Podest)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IVHB Anhang 1, Ziffer 5.3 (Dachgeschossboden)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Geschossboeden"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#schreibtTyp": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Geschossboden"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Ohne ifc43:IfcSlabROOF und ifc43:IfcSlabLANDING.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#bedingung": [
+   {
+    "@id": "_:n3-184"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Geschossboeden"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-184",
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlabROOF"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlabLANDING"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#wert": [
+   {
+    "@value": "false",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Traeger",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Träger einer Dachkonstruktion",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Stützen und Wände, die eine Dachkonstruktion ohne Wandumriss tragen.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Traeger"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#schreibtTyp": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Dachtraeger"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcColumn"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Traeger"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Abschluss",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Abschluss eines Gebäudeteils (BMZ)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wände, Vorhangfassaden, Türen und Fenster, die einen Gebäudeteil umgrenzen (offene Gebäudeteile der Baumassenziffer).",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "§ 258 Abs. 3 PBG",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Die Auswahl der Bauteile ist eine eigene Festlegung.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Abschluesse"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#schreibtTyp": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Abschlusselement"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCurtainWall"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDoor"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Abschluesse"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Fenster",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Fenster (Hauptwohnseite)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Fenster mit Öffnung in der Wand und Grösse; bestimmt die Hauptwohnseite nach Fenstern.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "BZO der Gemeinden (Hauptwohnseite)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#fensterBegrenztRaum"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#schreibtTyp": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Fenster"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Oeffnung"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_OverallWidth"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_OverallHeight"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#fensterBegrenztRaum"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Tuer",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Tür (Zugang)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Tür im Geschoss; welche Räume sie verbindet, sagt ivhba:tuerBegrenztRaum.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Tuer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#schreibtTyp": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Tuer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDoor"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#tuerBegrenztRaumRezept"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Nutzungsraum",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Raum ausser Geschossraum",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Der Geschossraum (GFA) umfasst das ganze Geschoss und zählt darum nicht als Nutzungsraum.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Räume, die Fläche, Flächenart (SIA 416), Ausnützung und Hauptwohnraum tragen: IfcSpace ausser PredefinedType GFA (der Geschossraum umfasst das ganze Geschoss).",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/bot#Space"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#schreibtTyp": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Nutzungsraum"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSpace"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#bedingung": [
+   {
+    "@id": "_:n3-185"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#raumflaeche"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#azAnrechenbar"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-185",
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_PredefinedType"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#wert": [
+   {
+    "@value": "GFA"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#nicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Messbauteil",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bauteil der Messungen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Die Bauteilklassen, aus denen die Elementgruppen der Messungen wählen (Wände, Dächer, Böden, Decken, Abschlüsse, Bauvolumen). Geländer zählen nicht dazu; sie sind oft Teil einer Treppe.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Bauvolumenelemente"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCurtainWall"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRoof"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDoor"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcColumn"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBeam"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMember"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPlate"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCovering"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcStair"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Bauvolumenelemente"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_EnergiesparenderGebaeudeteil",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Energiesparender Gebäudeteil",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "§ 10 lit. c, § 11, § 13 Abs. 2 ABV"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Raum, dessen Name einen energiesparenden Gebäudeteil nennt (ivhb:namenshinweis).",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb#EnergiesparenderGebaeudeteil"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSpace"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_Name"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_LongName"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb#Einstufen_EnergiesparenderTeil"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#ids_01",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#IdsSpezifikation"
+  ],
+  "http://purl.org/dc/terms/identifier": [
+   {
+    "@value": "01"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#regel": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#erk_Kartenumrechnung"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Georeferenz (Kartenumrechnung)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Lage in Landeskoordinaten (LV95): Parzelle, Zone, Nachbarn, Terrain und alle Geometrie werden darin verglichen; die Höhen der Geschosse werden in Landeshöhe umgerechnet.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anleitung": [
+   {
+    "@value": "Genau eine IfcMapConversion mit Eastings, Northings und OrthogonalHeight.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anforderung": [
+   {
+    "@id": "_:n3-186"
+   },
+   {
+    "@id": "_:n3-187"
+   },
+   {
+    "@id": "_:n3-188"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-186",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_Northings"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-187",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "2",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_OrthogonalHeight"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-188",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "3",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_Eastings"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#ids_02",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#IdsSpezifikation"
+  ],
+  "http://purl.org/dc/terms/identifier": [
+   {
+    "@value": "02"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#regel": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#erk_Koordinatensystem"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Koordinatensystem LV95",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "2",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Zielsystem ist LV95 (EPSG:2056); alle Geometrie wird darin mit Parzelle und Nachbarumrissen der amtlichen Vermessung verglichen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anleitung": [
+   {
+    "@value": "IfcProjectedCRS mit Name «EPSG:2056».",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anforderung": [
+   {
+    "@id": "_:n3-189"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-189",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Crs_Name"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#ids_03",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#IdsSpezifikation"
+  ],
+  "http://purl.org/dc/terms/identifier": [
+   {
+    "@value": "03"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#regel": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#erk_Gebaeude"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Gebäude",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "3",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Jedes IfcBuilding ist ein Gebäude; alle Bauteile werden über seine Geschosse gefunden. Ein freistehender Nebenbau (Kleinbaute) ist ein eigenes IfcBuilding; ein Anbau darf im Hauptgebäude liegen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anleitung": [
+   {
+    "@value": "Je Gebäude ein IfcBuilding mit Namen, z.B. Haupthaus, Garage. Freistehende Nebenbauten als eigenes IfcBuilding.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anforderung": [
+   {
+    "@id": "_:n3-190"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-190",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Gebaeude_Name"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#ids_04",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#IdsSpezifikation"
+  ],
+  "http://purl.org/dc/terms/identifier": [
+   {
+    "@value": "04"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#regel": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#erk_Geschoss"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Geschosse",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "4",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Geschosse im Gebäude. Die Geschossart folgt aus der Geometrie (Ausragung, Dach, Rücksprung), die Höhe aus der Platzierung; der Name gibt nur einen Hinweis.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anleitung": [
+   {
+    "@value": "IfcBuildingStorey mit Elevation (Oberkante fertiger Boden, § 275 Abs. 3 PBG) im Gebäude.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anforderung": [
+   {
+    "@id": "_:n3-191"
+   },
+   {
+    "@id": "_:n3-192"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-191",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_imGebaeude"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-192",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "2",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_Elevation"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#ids_05",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#IdsSpezifikation"
+  ],
+  "http://purl.org/dc/terms/identifier": [
+   {
+    "@value": "05"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#regel": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#erk_Raum"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Räume im Geschoss",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "5",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Jeder Raum gehört zu seinem Geschoss (Ausnützungsziffer je Geschoss, anrechenbare Räume im Untergeschoss). Allein die Flächenart nach SIA 416 bestimmt anrechenbare Räume, Wohn- und Gewerbeanteil und Hauptwohnräume. Dazu die Höhe bis Unterkante fertige Decke.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anleitung": [
+   {
+    "@value": "Jeder Raum (IfcSpace) dem Geschoss untergeordnet, mit einer IfcClassificationReference HNF, NNF, VF oder FF im System «SIA 416» und mit Qto_SpaceBaseQuantities.FinishCeilingHeight.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anforderung": [
+   {
+    "@id": "_:n3-193"
+   },
+   {
+    "@id": "_:n3-194"
+   },
+   {
+    "@id": "_:n3-195"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-193",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_imGeschossAggregat"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-194",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "2",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_SIA416"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-195",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "3",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_FinishCeilingHeight"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#ids_06",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#IdsSpezifikation"
+  ],
+  "http://purl.org/dc/terms/identifier": [
+   {
+    "@value": "06"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#regel": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#erk_Nutzungsraum"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Nutzungsangabe je HNF-Raum",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "6",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "false",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nutzung (Wohnen oder Gewerbe) der Räume mit Hauptnutzfläche, für Wohn- und Gewerbeanteil. Andere Werte zählen wie ein fehlender Wert; fehlt die Angabe und verlangt die Zone einen Anteil, ist er nicht prüfbar.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anleitung": [
+   {
+    "@value": "Je Raum mit Flächenart HNF Pset_SpaceOccupancyRequirements.OccupancyType mit der Nutzung Wohnen oder Gewerbe (erlaubte Werte: siehe Anforderung; Gross- und Kleinschreibung egal).",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anforderung": [
+   {
+    "@id": "_:n3-196"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-196",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_Nutzungsangabe"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#ids_07",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#IdsSpezifikation"
+  ],
+  "http://purl.org/dc/terms/identifier": [
+   {
+    "@value": "07"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#regel": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#erk_Aussenwand"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Aussenwände gekennzeichnet",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "7",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Fassadenflucht und Fassadenlinie entstehen nur aus Wänden mit IsExternal = wahr; dieselbe Angabe trennt für die Ausnützungsziffer Aussen- und Innenwände. Ohne sie gibt es keine Fassade.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anleitung": [
+   {
+    "@value": "Pset_WallCommon.IsExternal an jeder Wand: wahr für Aussenwände, falsch für Innenwände.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anforderung": [
+   {
+    "@id": "_:n3-197"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-197",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Wand_IsExternal"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#ids_08",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#IdsSpezifikation"
+  ],
+  "http://purl.org/dc/terms/identifier": [
+   {
+    "@value": "08"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#regel": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#erk_Aussenwand"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Vorhangfassade als Aussenwand gekennzeichnet",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "8",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "false",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Eine Vorhangfassade mit IsExternal = wahr gehört wie eine Aussenwand zur Fassadenflucht und zählt für die Ausnützungsziffer; sie schliesst auch offene Gebäudeteile ab (Baumassenziffer). Nur bei Modellen mit Vorhangfassaden.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anleitung": [
+   {
+    "@value": "Pset_CurtainWallCommon.IsExternal an jeder Vorhangfassade.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anforderung": [
+   {
+    "@id": "_:n3-198"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-198",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Vorhangfassade_IsExternal"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#ids_09",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#IdsSpezifikation"
+  ],
+  "http://purl.org/dc/terms/identifier": [
+   {
+    "@value": "09"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#regel": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#erk_TragendesBauteil"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Dachkonstruktion tragend gekennzeichnet",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "9",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "false",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Zur Dachkonstruktion zählen die höchsten tragenden Elemente (LoadBearing = wahr), für die Gesamthöhe und je Fassade. Das Dach ist als tragendes und nicht tragendes Element oder als einzelne Sparren modelliert. Trägt kein Dachelement die Angabe, zählen alle, mit Hinweis. Optional.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anleitung": [
+   {
+    "@value": "Wenn möglich LoadBearing (wahr/falsch) an jeder Platte (Pset_SlabCommon) und jedem Träger (Pset_BeamCommon).",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anforderung": [
+   {
+    "@id": "_:n3-199"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-199",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Platte_LoadBearing"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#ids_10",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#IdsSpezifikation"
+  ],
+  "http://purl.org/dc/terms/identifier": [
+   {
+    "@value": "10"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#regel": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#erk_Fenster"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Fenster: Wand, Breite, Höhe",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "10",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "false",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Hauptwohnseite nach Fenstern: die Fensterfläche aus Breite und Höhe, die Seite über die Wand, die das Fenster trägt, der Raum über das Geschoss. Nur bei Modellen mit Fenstern.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anleitung": [
+   {
+    "@value": "Jedes IfcWindow füllt eine Öffnung in seiner Wand, Vorhangfassade, Dachplatte oder seinem Dach, liegt im Geschoss und hat OverallWidth und OverallHeight.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anforderung": [
+   {
+    "@id": "_:n3-200"
+   },
+   {
+    "@id": "_:n3-201"
+   },
+   {
+    "@id": "_:n3-202"
+   },
+   {
+    "@id": "_:n3-203"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-200",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Oeffnung"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-201",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "2",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_direktImGeschoss"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-202",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "3",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_OverallWidth"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-203",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "4",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_OverallHeight"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#ids_11",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#IdsSpezifikation"
+  ],
+  "http://purl.org/dc/terms/identifier": [
+   {
+    "@value": "11"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#regel": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#erk_Messbauteil"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bauteile im Geschoss",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "11",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Alle Elementgruppen der Messungen laufen über die Geschosse; ein Bauteil, das in keinem Geschoss liegt, fehlt in jeder Messung.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anleitung": [
+   {
+    "@value": "Jedes Bauteil liegt in einem IfcBuildingStorey (IfcRelContainedInSpatialStructure), direkt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#anforderung": [
+   {
+    "@id": "_:n3-204"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-204",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_imGeschoss"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ }
+]

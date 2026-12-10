@@ -1,0 +1,734 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix bot:  <https://w3id.org/bot#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix ivhb: <https://w3id.org/ivhb#> .
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix sia416: <https://w3id.org/ivhb/sia416#> .
+@prefix ifc43: <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/> .
+@prefix ivhba: <https://w3id.org/ivhb/ableitung#> .
+
+# ============================================================================
+# IVHB-Ontologie, Erweiterung Kanton Zürich
+#
+# Enthält die Zürcher Begriffe und Vorlagen (was das Zürcher Recht zusätzlich zu oder abweichend vom
+# IVHB-Anhang 1 kennt). Die Zahlen aus PBG und ABV (Einstufungswerte, kantonale Grenzwerte
+# und Zuschläge, Referenzmasse) stehen in recht-zh.ttl, kantonales Recht; die Zahlen der Gemeinden in den
+# Zonendateien, Bau- und Zonenordnung. Hier stehen nur die kantonalen Messparameter mit ihrer Zahl
+# (Winkel der Mehrlänge, Toleranz, Brüstung, Rücksprung). Die Regeln stehen in regeln.ttl.
+#
+# Teil 1:
+#   Kantonale Abweichung (Ausnützungsziffer), BZO-Synonyme, Zürcher Masse (Referenz).
+# Teil 2: Recht als Daten für die Prüfung: Hauptwohnseite, kleiner und grosser
+#   Grundabstand, Kleinbauten (Einstufung und Grenzabstand), Mehrlänge, Zuschläge zur
+#   Fassadenhöhe, lichte Höhe, Messparameter.
+#
+# Kennzeichnung: skos:editorialNote «Auslegung, nicht amtlich bestätigt» = Fundstelle oder Auslegung offen, nicht gegen den Gesetzestext geprüft.
+# Stand des Leitfadens: 2017; spätere Gesetzesänderungen sind nicht geprüft.
+# ============================================================================
+
+<https://w3id.org/ivhb/zh> a owl:Ontology ;
+  adms:status "Vorschlag"@de ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dct:creator "Liane Keller" , "David Müller" ;
+  dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
+  owl:versionIRI <https://w3id.org/ivhb/0.3/zh> ;
+  owl:imports <https://w3id.org/ivhb/geo3d#> , <https://w3id.org/ivhb/messung> , <https://w3id.org/ivhb/sia416> , <https://w3id.org/ivhb/ifcp/> , <https://w3id.org/ivhb/erlasse> , <https://w3id.org/ivhb/quellen> ;
+  rdfs:label "IVHB-Ontologie, Erweiterung Kanton Zürich"@de ;
+  owl:versionInfo "0.3" ;
+  dct:issued "2026-12-09"^^xsd:date .
+
+# ############################################################################
+# TEIL 1: BEGRIFFE
+# ############################################################################
+
+# ----------------------------------------------------------------------------
+# Kantonale Abweichungen
+#
+# Mit Beschluss des Interkantonalen Organs (IOHB) vom 15. Januar 2009 sind die
+# Konkordatskantone von der Uebernahme der Geschossflaechenziffer befreit
+# (Leitfaden ZH 2017 S. 45). Der Kanton Zuerich behaelt darum die
+# Ausnuetzungsziffer anstelle dieses harmonisierten Regelungsgegenstands.
+# ivhb:KantonaleAbweichung dokumentiert genau diesen Fall; die zugehoerige
+# Annotation-Property ivhb:kantonaleAbweichungVon verweist auf den IVHB-
+# Begriff, den der kantonale Begriff ersetzt.
+# ----------------------------------------------------------------------------
+
+ivhb:KantonaleAbweichung a owl:Class ;
+  rdfs:label "Kantonale Abweichung"@de ;
+  rdfs:comment """Ein kantonaler Begriff, der anstelle eines harmonisierten IVHB-Regelungsgegenstands verwendet wird, ohne diesem zu widersprechen. Grundlage im Kanton Zürich: Beschluss des Interkantonalen Organs (IOHB) vom 15. Januar 2009 (Leitfaden ZH 2017 S. 45)."""@de .
+
+ivhb:kantonaleAbweichungVon a owl:AnnotationProperty ;
+  rdfs:label "kantonale Abweichung von"@de ;
+  rdfs:comment "Verknüpft einen kantonalen Begriff (ivhb:KantonaleAbweichung) mit dem IVHB-Regelungsgegenstand, den er im betreffenden Kanton ersetzt."@de .
+
+ivhb:ausnuetzungsziffer qudt:hasUnit unit:UNITLESS .   # Prüfgrösse ohne Masseinheit
+ivhb:ausnuetzungsziffer a owl:DatatypeProperty, ivhb:KantonaleAbweichung ;
+  skos:definition "Verhältnis der anrechenbaren Geschossflächen zur anrechenbaren Grundstücksfläche nach § 255 PBG; der Kanton Zürich wendet sie an Stelle der Geschossflächenziffer an."@de ;
+  rdfs:label "Ausnützungsziffer"@de ;
+  rdfs:domain ivhb:Grundstueck ;
+  rdfs:range xsd:decimal ;
+  skos:altLabel "AZ"@de ;
+  ivhb:kantonaleAbweichungVon ivhb:geschossflaechenziffer ;
+  skos:closeMatch ivhb:geschossflaechenziffer ;
+  rdfs:comment """Der Kanton Zürich übernimmt 29 der 30 IVHB-Begriffe, nicht die Geschossflächenziffer; es gilt die Ausnützungsziffer. Sie ist nur ähnlich (skos:closeMatch): angerechnet werden Räume für Wohnen, Arbeiten und dauernden Aufenthalt, in Dach-, Attika- und Untergeschossen nur über der Normalgeschossfläche."""@de ;
+  dct:source "Kanton Zürich, § 255 PBG (Ausnützungsziffer); Nichtübernahme der Geschossflächenziffer: Beschluss des Interkantonalen Organs (IOHB) vom 15. Januar 2009, Konkordatskantone sind von der Übernahme der GFZ befreit (Leitfaden Harmonisierung der Baubegriffe, Baudirektion ZH, 1. März 2017, S. 45)"@de .
+
+# ----------------------------------------------------------------------------
+# Wortlaut der Zuercher BZO (Synonyme zu IVHB-Begriffen)
+#
+# Die Gemeinden verwenden fuer dieselben Begriffe oft eigene Bezeichnungen.
+# Sie stehen hier als skos:altLabel an den Basisbegriffen, damit die Suche nach
+# Begriffen (z. B. in Prompts oder Abfragen) beide Schreibweisen kennt.
+# ----------------------------------------------------------------------------
+
+
+ivhb:gesamtHoehe
+  skos:altLabel "Gesamthöhe bis First"@de, "Gesamthöhe (GH)"@de, "grösste Höhe"@de .
+
+ivhb:fassadenHoehe
+  skos:altLabel "Traufseitige Fassadenhöhe"@de, "Fassadenhöhe traufseitig"@de, "Fassadenhöhe (generelles Mass)"@de .
+
+ivhb:vollgeschossZahl
+  skos:altLabel "Vollgeschosszahl"@de, "Geschosszahl"@de, "Vollgeschosse max."@de .
+
+# ----------------------------------------------------------------------------
+# Zuercher Masse (Referenz, keine Grenzwerte der Pruefung)
+#
+# Quelle aller Werte: Kanton Zuerich, Baudirektion, Harmonisierung der Baubegriffe,
+# Leitfaden vom 1. Maerz 2017 (S. = Seite im Leitfaden). Die IVHB selbst nennt nur
+# «zulaessiges Mass»; die Zahl legt der Kanton fest. Spaetere Aenderungen des
+# Gesetzes sind nicht eingearbeitet.
+# Werte, die geprueft werden, als Grenzwert oder Zuschlag in Teil 2 gefuehrt.
+# ----------------------------------------------------------------------------
+
+# Die Einträge (ZH_*-Masse) stehen in recht-zh.ttl.
+ivhb:ZuercherMass a owl:Class ;
+  rdfs:label "Zürcher Mass"@de ;
+  rdfs:comment "Ein Zahlenwert, den das Zürcher Recht (PBG, ABV) für ein «zulässiges Mass» der IVHB festlegt. Referenz und Dokumentation, kein Grenzwert der Prüfung: geprüft wird gegen die Grenzwerte (ivhb:Grenzwert) des Kantons und der Gemeinden."@de .
+
+ivhb:massBegriff a owl:AnnotationProperty ;
+  rdfs:comment "Der IVHB-Begriff, zu dem das Mass gehört."@de .
+ivhb:massArt a owl:AnnotationProperty ;
+  rdfs:comment "max (Höchstmass), min (Mindestmass), Anteil max (Höchstanteil), Zuschlag (Erhöhung eines anderen Masses)."@de .
+ivhb:massWert a owl:AnnotationProperty ;
+  rdfs:comment "Zahlenwert in der Einheit ivhb:massEinheit."@de .
+ivhb:massEinheit a owl:AnnotationProperty ;
+  rdfs:comment "m, m2 oder Anteil (0 bis 1, bezogen auf ivhb:massBezug)."@de .
+ivhb:massBezug a owl:AnnotationProperty ;
+  rdfs:comment "Wofür oder worauf sich der Wert bezieht (Messweise, Bezugsgrösse)."@de .
+
+# ############################################################################
+# TEIL 2: RECHT ALS DATEN
+# ############################################################################
+
+# ---- Ausnützungsziffer als Prüfgrösse (gemessen am Grundstück, Herleitung am Ende der Datei) ----
+ivhb:ausnuetzungsziffer a ivhb:Pruefgroesse .
+
+# ---- Operator je Mass: Voreinstellung des Kantons ----
+# Gilt, wenn weder der Grenzwert noch seine Vorlage einen Operator nennt (Regel Grenze_OperatorVomMass). Ein Grenzwert der Zone, der direkt
+# auf ein Mass zeigt (z. B. Vollgeschosse), ist damit ein Höchst- oder Mindestmass nach dieser Liste.
+# Offen: Fundstellen je Mass nicht einzeln belegt; die Liste übernimmt die früheren ivhb:vergleich der Prüfgrössen.
+ivhb:vollgeschossZahl ivhb:operator ivhb:Hoechstens .
+ivhb:dachgeschossZahl ivhb:operator ivhb:Hoechstens .
+ivhb:attikageschossZahl ivhb:operator ivhb:Hoechstens .
+ivhb:dachUndAttikageschossZahl ivhb:operator ivhb:Hoechstens .
+ivhb:untergeschossZahl ivhb:operator ivhb:Hoechstens .
+
+# Eigene Festlegung ohne Rechtsstelle (dct:source an der Bedingung): Kleinbauten und Anbauten (ivhb:istKleinbaute) werden nicht auf
+# Geschosszahlen; Grundfläche, Höhe, Grenzabstand, Gebäudeabstand und Gebäudelänge bleiben. Die Bedingung am Mass gilt für
+# jeden Grenzwert dieses Masses (Regel Grenze_BedingungVomMass).
+ivhb:vollgeschossZahl ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:istKleinbaute ; dct:source "Eigene Festlegung"@de ] , [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:zuHochFuerKleinbaute ; dct:source "Eigene Festlegung"@de ] .
+ivhb:untergeschossZahl ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:istKleinbaute ; dct:source "Eigene Festlegung"@de ] , [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:zuHochFuerKleinbaute ; dct:source "Eigene Festlegung"@de ] .
+ivhb:dachgeschossZahl ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:istKleinbaute ; dct:source "Eigene Festlegung"@de ] , [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:zuHochFuerKleinbaute ; dct:source "Eigene Festlegung"@de ] .
+ivhb:attikageschossZahl ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:istKleinbaute ; dct:source "Eigene Festlegung"@de ] , [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:zuHochFuerKleinbaute ; dct:source "Eigene Festlegung"@de ] .
+ivhb:dachUndAttikageschossZahl ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:istKleinbaute ; dct:source "Eigene Festlegung"@de ] , [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:zuHochFuerKleinbaute ; dct:source "Eigene Festlegung"@de ] .
+# § 269 PBG: Grenz- und Gebäudeabstände nicht an Bauten ohne Abstandsvorschriften (ivhb:abstandsfrei)
+ivhb:grenzAbstand ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:abstandsfrei ] .
+ivhb:grenzAbstand ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:geschlossenUeberbaut ] .
+ivhb:grenzAbstand ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:baulinieVorSeite ; ivhb:nurFuerUrteil true ] .   # § 264 Abs. 1 PBG: zur Verkehrsbaulinie hin gilt die Linie, nicht der Grenzabstand
+#    § 271 PBG: die Bedingung schliesst nur das Urteil über den Grenzabstand aus (ivhb:nurFuerUrteil).
+#    Als Bezug des Gebäudeabstands (ivhb:GrenzeVonMass) gilt der Grenzabstand der Seite weiter, wie ohne Baulinie: Grenze_Anwendbar, Grenze_BesterRang, Grenze_MitZuschlaegen rechnen
+#    ihn ohne Prüfknoten (kein Urteil, kein Zustand) als ivhb:bezugGrenze an der Prüfung des Gebäudeabstands, Grenze_AusAnderemMass nimmt sie.
+ivhb:gebaeudeAbstand ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:abstandsfrei ] .
+ivhb:gebaeudeAbstand ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:geschlossenUeberbaut ] .
+ivhb:gebaeudeAbstandGebaeude ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:abstandsfrei ] .
+ivhb:gebaeudeAbstandGebaeude ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:geschlossenUeberbaut ] .
+# Am Gebäudeabstand gilt § 272 PBG über ivhb:ueberVerkehrsraum am Abstand je Ziel: ausgeschlossen ist nur der Abstand über die
+#    Verkehrsbaulinie hinweg, nicht jede Seite mit einer Baulinie davor (keine Bedingung baulinieVorSeite).
+ivhb:gebaeudeAbstandKleinbaute ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:abstandsfrei ] .
+ivhb:gebaeudeAbstandKleinbaute ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:geschlossenUeberbaut ] .
+
+ivhb:gesamtHoehe ivhb:operator ivhb:Hoechstens .
+ivhb:fassadenHoehe ivhb:operator ivhb:Hoechstens .
+ivhb:kniestockHoehe ivhb:operator ivhb:Hoechstens .
+# Auslegung, nicht amtlich bestätigt: Masse eines Schrägdachs
+#   gelten nicht bei einem Flachdach (Bedingung am Mass, Grenze_BedingungVomMass gibt sie jedem Grenzwert weiter); bei einem Flachdach schreibt
+#   Urteil_NichtGeregelt «nicht anwendbar». Dachneigung und Dachaufbauten tragen die Bedingung an Vorlage bzw. Messung.
+# Merkmal: nur ein gemessenes Flachdach (ivhb:schraegdach false) schliesst aus; ohne Angabe gilt das Mass.
+ivhb:flachdach a owl:DatatypeProperty ; rdfs:domain bot:Building ; rdfs:range xsd:boolean ; rdfs:label "hat Flachdach"@de ;
+  rdfs:comment "Wahr, wenn ivhb:schraegdach am Gebäude gemessen falsch ist."@de ;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt: Masse eines Schrägdachs gelten nicht bei einem Flachdach."@de ; dct:source "Eigene Festlegung"@de .
+ivhb:kniestockHoehe ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:flachdach ; dct:source "Eigene Festlegung"@de ] .
+ivhb:dachNeigung ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:flachdach ; dct:source "Eigene Festlegung"@de ] .
+ivhb:dachaufbautenAnteil ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:flachdach ] .
+# Auslegung, nicht amtlich bestätigt: Dach- und Attikageschosse entweder gemeinsam oder einzeln (Regel Urteil_NichtAnwendbar): nennt die Zone den gemeinsamen Wert, sind
+#   die Einzelwerte nicht anwendbar, und umgekehrt.
+ivhb:dachUndAttikageschossZahl ivhb:ersetzt ivhb:dachgeschossZahl , ivhb:attikageschossZahl .
+ivhb:lichteHoehe ivhb:operator ivhb:Mindestens .
+ivhb:lichteHoeheHalbeFlaeche ivhb:operator ivhb:Mindestens .
+# Lichte Höhe (§ 304 Abs. 2 und 3 PBG; recht-zh.ttl): normale lichte Höhe ausserhalb, halbe Fläche im Dachgeschoss (Dachraum).
+ivhb:lichteHoehe ivhb:ausnahme [ ivhb:art ivhb:KontextNichtInKlasse ; ivhb:klasse ivhb:Dachgeschoss ] .
+ivhb:lichteHoeheHalbeFlaeche ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse ivhb:Dachgeschoss ] .
+# Die lichte Höhe gilt nur in Räumen mit Hauptnutzfläche nach SIA 416 (§ 299 Abs. 1
+#   PBG: §§ 300 ff. für Wohn-, Schlaf- und Arbeitsräume und Küchen). Der Raum ist sia416:Hauptnutzflaeche, wenn seine Klassifikation
+#   HNF sagt. NNF und VF: nicht anwendbar; ohne Klassifikation ebenso, dazu ein Hinweis.
+ivhb:lichteHoehe ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse sia416:Hauptnutzflaeche ] .
+ivhb:lichteHoeheHalbeFlaeche ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse sia416:Hauptnutzflaeche ] .
+# § 304 Abs. 2 PBG «in Kernzonen gilt eine lichte Höhe von mindestens 2,3 m».
+#   Kernzone: die Zonendatei sagt selbst «a ivhb:Bauzone , ivhb:Kernzone», keine Erkennung über den Namen. Nur für
+#   die lichte Höhe. Werte aus der Zonendatei ohne die Angabe: keine Kernzone. Werte aus der Atlas-Antwort ohne die Angabe:
+#   unbekannt, geprüft mit 2,4 m, dazu ein Hinweis.
+ivhb:Kernzone a owl:Class ; rdfs:subClassOf ivhb:Bauzone ; rdfs:label "Kernzone"@de ; dct:source "§ 50 PBG"@de ;
+  rdfs:comment "Angabe der Zonendatei (aus der BZO). Nur für die lichte Höhe, § 304 Abs. 2 und 3 PBG."@de .
+ivhb:inKernzone a owl:DatatypeProperty ; rdfs:domain ivhb:Grundstueck ; rdfs:range xsd:boolean ; rdfs:label "in Kernzone"@de ;
+  rdfs:comment "Wahr, wenn die massgebende Zone des Grundstücks eine ivhb:Kernzone ist. Bedingung der lichten Höhe 2,3 m (§ 304 Abs. 2 PBG)."@de ; dct:source "Eigene Festlegung"@de .
+ivhb:gebaeudeLaenge ivhb:operator ivhb:Hoechstens .
+ivhb:gesamtLaenge ivhb:operator ivhb:Hoechstens .
+ivhb:gebaeudeBreite ivhb:operator ivhb:Hoechstens .
+ivhb:grenzAbstand ivhb:operator ivhb:Mindestens .
+ivhb:gebaeudeAbstandGebaeude ivhb:operator ivhb:Mindestens .
+ivhb:gebaeudeAbstandKleinbaute ivhb:operator ivhb:Mindestens .
+ivhb:baulinienUeberschreitung ivhb:operator ivhb:Hoechstens .
+ivhb:strassenAbstand ivhb:operator ivhb:Mindestens .
+ivhb:dachNeigung ivhb:operator ivhb:Hoechstens .   # der Mindestwert über die Vorlage ivhb:ZH_Dachneigung_Min
+ivhb:baumassenziffer ivhb:operator ivhb:Hoechstens .
+ivhb:dachaufbautenAnteil ivhb:operator ivhb:Hoechstens .
+ivhb:flachdachAufbautenAnteil ivhb:operator ivhb:Hoechstens .
+# Aufbauten auf Flachdächern nur bei Gebäuden mit Attikageschoss (Neftenbach Art. 14 Abs. 2, Richterswil Art. 9 Abs. 2 «bei Attikageschossen»; § 292 lit. b
+#    mit der Rückversetzung nach § 275 Abs. 4 PBG). Sonst zählte ein zurückversetztes Vollgeschoss als Aufbau.
+#    Offen: Aufbauten auf Flachdächern ohne Attikageschoss (Treppenhaus, Lift) werden nicht geprüft.
+ivhb:flachdachAufbautenAnteil ivhb:auswahl [ ivhb:art ivhb:MassUeberSchwelle ; ivhb:mass ivhb:attikageschossZahl ; ivhb:schwelle 0 ; rdfs:label "nur mit Attikageschoss"@de ; dct:source "Neftenbach Art. 14 Abs. 2; Richterswil Art. 9 Abs. 2; § 275 Abs. 4 PBG"@de ] .
+ivhb:ueberbauungsziffer ivhb:operator ivhb:Hoechstens .
+ivhb:gruenflaechenziffer ivhb:operator ivhb:Mindestens .
+ivhb:ausnuetzungsziffer ivhb:operator ivhb:Hoechstens .
+
+# ---- Hauptwohnseite --------------------------------------------------------
+ivhb:Hauptwohnseite a owl:Class ; rdfs:subClassOf ivhb:Fassadenabschnitt ;
+  skos:definition "Fassadenabschnitt, an dem der grosse Grundabstand gilt; welche Seite es ist, bestimmt das Merkmal der Bau- und Zonenordnung."@de ;
+  rdfs:label "Hauptwohnseite"@de ;
+  rdfs:comment "Fassadenabschnitt, an dem der grosse Grundabstand gilt; welche Seite es ist, bestimmt das Merkmal der BZO (z. B. am stärksten nach Süden gerichtet). Je Gebäude genau eine (ivhb:GenauEineHauptwohnseite); sind mehrere Seiten gleich gut, gilt ivhb:hauptwohnseiteMehrdeutig."@de ;
+  dct:source "BZO der Gemeinden (Begriff kommunal)"@de ; skos:editorialNote "Abgrenzung und Messweise sind eine eigene Festlegung."@de .
+ivhb:AndereGebaeudeseite a owl:Class ; rdfs:subClassOf ivhb:Fassadenabschnitt ;
+  skos:definition "Fassadenabschnitt, an dem der kleine Grundabstand gilt."@de ;
+  rdfs:label "anderer Fassadenabschnitt"@de ; rdfs:comment "Fassadenabschnitt, an dem der kleine Grundabstand gilt."@de ; dct:source "Eigene Festlegung"@de .
+
+# ---- Grundabstände (Vorlagen; die Werte setzt die Zone) ---------------------
+# Grenzabstand der Kleinbauten, Reihenfolge:
+#   1. Nennt die BZO einen Grenzabstand für Kleinbauten, gilt er für Kleinbauten (Vorlage ZH_KleinbautenGrenzabstand,
+#      bei gleichem Rang vor dem kleinen und grossen Grundabstand: ivhb:vorrangVor).
+#   2. Sonst gilt auch für Kleinbauten der ordentliche kleine Grundabstand der Zone: Kleinbauten und Anbauten haben keine
+#      Hauptwohnseite.
+#   3. Nur wenn die BZO gar keinen Grenzabstand nennt, gilt das PBG (ZH_Grundabstand_Kanton, kantonales Recht).
+# Gross = Hauptwohnseite, klein = nicht Hauptwohnseite.
+ivhb:ZH_KleinerGrundabstand a ivhb:Vorlage ; ivhb:operator ivhb:Mindestens ; rdfs:label "kleiner Grundabstand"@de ;
+  ivhb:fuerMass ivhb:grenzAbstand ;
+  ivhb:auswahl [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:istHauptwohnseite ] ;
+  dct:source "BZO der Gemeinden; § 260 PBG"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#PBG_260> ; ivhb:begruendung "BZO der Gemeinde: die Stelle steht am Grenzwert der Zone"@de .
+ivhb:ZH_GrosserGrundabstand a ivhb:Vorlage ; ivhb:operator ivhb:Mindestens ; rdfs:label "grosser Grundabstand"@de ;
+  ivhb:fuerMass ivhb:grenzAbstand ; ivhb:istAus <https://w3id.org/ivhb/ableitung#grenzAbstandLotrecht> ;  # senkrecht zur Fassade (IVHB 7.1, Erläuterung): Messwert der Messart lotrecht
+  ivhb:auswahl [ ivhb:art ivhb:EigenschaftWahr ; ivhb:eigenschaft ivhb:istHauptwohnseite ] ;
+  dct:source "BZO der Gemeinden; § 260 PBG"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#PBG_260> ; ivhb:begruendung "BZO der Gemeinde: die Stelle steht am Grenzwert der Zone"@de .
+ivhb:ZH_KleinbautenGrenzabstand a ivhb:Vorlage ; ivhb:operator ivhb:Mindestens ; rdfs:label "Grenzabstand für Kleinbauten und Anbauten"@de ;
+  ivhb:fuerMass ivhb:grenzAbstand ;
+  ivhb:auswahl [ ivhb:art ivhb:EigenschaftWahr ; ivhb:eigenschaft ivhb:istKleinbaute ] ;
+  ivhb:vorrangVor ivhb:ZH_KleinerGrundabstand , ivhb:ZH_GrosserGrundabstand ;
+  rdfs:comment "Nur mit einem Wert der BZO. Ohne diesen Wert gibt es keinen eigenen Kleinbautenabstand: es gilt der ordentliche Grundabstand der Zone, nicht der Kanton."@de ;
+  dct:source "BZO der Gemeinden"@de ; ivhb:begruendung "BZO der Gemeinde: die Stelle steht am Grenzwert der Zone"@de .
+
+# ---- Mehrlänge ------------------------------------------
+# Gilt für jeden Grundabstand, ausser die BZO schliesst sie ausdrücklich aus (dann Zuschlag der Zone
+# mit ivhb:entfaellt true). Anteil, Schwelle und Höchstwert setzt die Zone. Kleinbauten zählen für die
+# Mehrlänge nicht (§ 25 ABV, Fundstelle an der Bedingung): die Vorlagen tragen die Ausnahme istKleinbaute. Reihenfolge: erst Mehrlänge, dann Mehrhöhe.
+ivhb:gegenueberHauptwohnseite a owl:DatatypeProperty ; rdfs:range xsd:boolean ; rdfs:label "liegt gegenüber der Hauptwohnseite"@de ;
+  skos:definition "Seite eines Gebäudes, die der Hauptwohnseite gegenüberliegt: ihre Richtung weicht höchstens um den Winkel, bis zu dem Seiten bei der Mehrlänge als gleich gerichtet gelten, von der Gegenrichtung der Hauptwohnseite ab."@de ;
+  dct:source "Eigene Festlegung"@de ;
+  skos:editorialNote "Begründung: macht Vorschriften wie BZO Embrach Art. 47 Abs. 2 prüfbar («Gebäudeseite, welche gegenüber dem grossen Grundabstand liegt»); das Recht nennt keinen Winkel."@de .
+ivhb:ZH_MehrlaengeKlein a ivhb:Vorlage ; rdfs:label "Mehrlängenzuschlag zum kleinen Grundabstand"@de ;
+  ivhb:fuerMass ivhb:grenzAbstand ; ivhb:betragsart ivhb:AnteilUeberSchwelle ; ivhb:mass ivhb:fassadenLaenge ; ivhb:reihenfolge 1 ;
+  ivhb:auswahl [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:istHauptwohnseite ] ; ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:istKleinbaute ; dct:source "§ 25 ABV"@de ] ;
+  dct:source "§§ 21–25 ABV; BZO der Gemeinden"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#ABV_21-25> , <https://w3id.org/ivhb/erlasse#ABV_25> ; ivhb:begruendung "BZO der Gemeinde: die Stelle steht am Grenzwert der Zone"@de .
+ivhb:ZH_MehrlaengeGross a ivhb:Vorlage ; rdfs:label "Mehrlängenzuschlag zum grossen Grundabstand"@de ;
+  ivhb:fuerMass ivhb:grenzAbstand ; ivhb:betragsart ivhb:AnteilUeberSchwelle ; ivhb:mass ivhb:fassadenLaenge ; ivhb:reihenfolge 1 ;
+  ivhb:auswahl [ ivhb:art ivhb:EigenschaftWahr ; ivhb:eigenschaft ivhb:istHauptwohnseite ] ; ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:istKleinbaute ; dct:source "§ 25 ABV"@de ] ;
+  dct:source "§§ 21–25 ABV; BZO der Gemeinden"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#ABV_21-25> , <https://w3id.org/ivhb/erlasse#ABV_25> ; ivhb:begruendung "BZO der Gemeinde: die Stelle steht am Grenzwert der Zone"@de .
+ivhb:ZH_Mehrhoehe a ivhb:Vorlage ; rdfs:label "Mehrhöhenzuschlag zum Grundabstand"@de ;
+  ivhb:fuerMass ivhb:grenzAbstand ; ivhb:reihenfolge 2 ;
+  rdfs:comment "Ohne Werte: die Zone setzt Betragsart und Zahlen, falls ihre BZO einen Mehrhöhenzuschlag kennt. Sonst gilt der Kanton: ivhb:ZH_Mehrhoehe_Kanton (§ 270 Abs. 2 PBG, Fassadenhöhe der Seite über 12 m, höchstens auf 16,5 m)."@de ;
+  dct:source "§ 270 Abs. 2 PBG; § 21 Abs. 2 ABV; BZO der Gemeinden"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#PBG_270_Abs2> , <https://w3id.org/ivhb/erlasse#ABV_21_Abs2> ; ivhb:begruendung "BZO der Gemeinde: die Stelle steht am Grenzwert der Zone"@de .
+
+# ---- Zuschläge zur Fassadenhöhe (§ 280 PBG) --------------------------------
+# Die Bedingungen liegen am Fassadenabschnitt; ohne Fassadenhöhe je Seite greifen diese Zuschläge nicht.
+ivhb:ZH_GiebelZuschlag a ivhb:Vorlage ; rdfs:label "Giebelzuschlag zur Fassadenhöhe"@de ;
+  ivhb:fuerMass ivhb:fassadenHoehe ;
+  ivhb:betragsart ivhb:AnteilUeberSchwelle ; ivhb:mass ivhb:fassadenLaenge ;
+  ivhb:auswahl [ ivhb:art ivhb:EigenschaftWahr ; ivhb:eigenschaft ivhb:giebelseite ] ;
+  # Anteil (45°) und Schwelle: recht-zh.ttl
+  rdfs:comment "Höhe aus 45° Dachneigung = halbe Giebelbreite (Anteil 0.5 der Fassadenlänge der Giebelseite). Den Höchstwert nennt der Kanton (7 m) oder die BZO."@de ;
+  dct:source "§ 280 Abs. 1 PBG; Leitfaden S. 23"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#PBG_280_Abs1> .
+ivhb:ZH_AttikaZuschlag a ivhb:Vorlage ; rdfs:label "Attikazuschlag zur Fassadenhöhe"@de ;
+  ivhb:fuerMass ivhb:fassadenHoehe ;
+  ivhb:auswahl [ ivhb:art ivhb:EigenschaftWahr ; ivhb:eigenschaft ivhb:attikaFassadenbuendig ] ;
+  # Auslegung, nicht amtlich bestätigt: nur mit Attikageschoss (§ 280 Abs. 2 PBG «bei Attikageschossen»); die Messung sieht nur die Lage
+  ivhb:auswahl [ ivhb:art ivhb:MassUeberSchwelle ; ivhb:mass ivhb:attikageschossZahl ; ivhb:schwelle 0 ] ;
+  dct:source "§ 280 Abs. 2 PBG; Leitfaden S. 24"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#PBG_280_Abs2> .
+ivhb:ZH_BruestungZuschlag a ivhb:Vorlage ; rdfs:label "Brüstungszuschlag zur Fassadenhöhe"@de ;
+  ivhb:fuerMass ivhb:fassadenHoehe ;
+  ivhb:auswahl [ ivhb:art ivhb:EigenschaftWahr ; ivhb:eigenschaft ivhb:bruestungInFassadenflucht ] ;
+  rdfs:comment "Ohne Wert: die Zone setzt ihn. Nur an Seiten von Gebäuden mit Flachdach (ivhb:bruestungInFassadenflucht); weitere Bedingungen (z. B. mit Attikageschoss, nur traufseitig) nennt die Zone nach ihrer BZO. «Offen oder verglast» und «an dieser Stelle» werden nicht unterschieden."@de ;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt: Attika-Bedingung nach dem Wortlaut der jeweiligen BZO in der Zone, nicht in der Vorlage."@de ;
+  dct:source "§ 278 Abs. 2 PBG; BZO der Gemeinden"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#PBG_278_Abs2> ; ivhb:begruendung "BZO der Gemeinde: die Stelle steht am Grenzwert der Zone"@de .
+
+# ---- Messparameter (TypeScript misst danach, kein Urteil) ------------------
+ivhb:ZH_Hauptwohnseite_Messweise a ivhb:Messweise ;
+  rdfs:label "Hauptwohnseite: Wahl der Seite nach dem Merkmal der BZO"@de ;
+  rdfs:comment "Die Zone nennt das Merkmal (z. B. sued, laengere_seite, fenster_hauptwohnraeume) und, falls geregelt, wer im Zweifel entscheidet. Bei einer Himmelsrichtung gilt die Seite mit dem kleinsten Winkel zu ihr, bis 1° mehr gleich gut; mehrere gleich gute Seiten verletzen «genau eine Hauptwohnseite»."@de ;
+  dct:source "BZO der Gemeinden"@de ; skos:editorialNote "Abgrenzung und Messweise sind eine eigene Festlegung."@de .
+
+# Merkmale der Hauptwohnseite, wie die Zonen sie im Messparameter nennen (Kennung), und wie sie ausgewertet werden (ivhb:merkmalArt).
+# Himmelsrichtungen: ivhb:HR_* in ivhb.ttl.
+ivhb:ZH_HWS_LaengereSeite a owl:NamedIndividual ; dct:source "BZO der Gemeinden"@de ; ivhb:kennung "laengere_seite" ; ivhb:merkmalArt ivhb:MA_LaengereSeite ; rdfs:label "längere Seite"@de .
+ivhb:ZH_HWS_FreiWaehlbar a owl:NamedIndividual ; dct:source "BZO der Gemeinden"@de ; ivhb:kennung "frei_waehlbar" ; ivhb:merkmalArt ivhb:MA_FreiWaehlbar ; rdfs:label "frei wählbar"@de .
+ivhb:ZH_HWS_BesonnteSeite a owl:NamedIndividual ; dct:source "BZO der Gemeinden"@de ; ivhb:kennung "besonnte_seite" ; ivhb:merkmalArt ivhb:MA_NurHinweis ; rdfs:label "besonnte Seite (Sonnenstand nicht ausgewertet)"@de .
+ivhb:ZH_HWS_FensterHauptwohnraeume a owl:NamedIndividual ; ivhb:kennung "fenster_hauptwohnraeume" ; ivhb:merkmalArt ivhb:MA_Fensterflaeche ;
+  rdfs:label "Fenster der Hauptwohnräume"@de ;
+  rdfs:comment "Die Seite mit der grössten Fensterfläche der Hauptwohnräume ; ohne Fenster an Hauptwohnräumen nicht bestimmbar."@de ;
+  dct:source "BZO Elgg Art. 63 Abs. 4"@de .
+
+# ---- Hauptwohnseite nach Fenstern ----
+ivhb:MA_Fensterflaeche a owl:NamedIndividual ; rdfs:label "grösste Fensterfläche der Hauptwohnräume"@de ; dct:source "Eigene Festlegung"@de .
+ivhb:istHauptwohnraum a owl:DatatypeProperty ; rdfs:domain bot:Space ; rdfs:range xsd:boolean ; rdfs:label "ist Hauptwohnraum"@de ;
+  rdfs:comment "Folgt aus den Einstufungsregeln des Kantons; eine Zone kann sie ersetzen."@de ; dct:source "BZO der Gemeinden"@de ; skos:editorialNote "Abgrenzung und Messweise sind eine eigene Festlegung."@de .
+
+ivhb:ZH_HWS_Hauptwohnseite a owl:NamedIndividual ; dct:source "Eigene Festlegung"@de ; ivhb:kennung "hauptwohnseite" ; ivhb:merkmalArt ivhb:MA_NichtAusModell ; rdfs:label "Hauptwohnseite ohne Merkmal"@de .
+
+# ---- Zusammenrechnen naher Gebäude ----
+# Zwei Vorlagen für den Messparameter der Zone; ivhb:wert = Schwelle in m («Gebäudeabstand unterschreitet …»). Ohne Wert der Zone
+# rechnet nichts zusammen (keine kantonale Schwelle). Partner: ein Hauptgebäude, zu dem eine Seite des Gebäudes (oder eine Seite des
+# Partners zum Gebäude) einen Gebäudeabstand unter der Schwelle hat (Abstand je Ziel: rdf:Statement über ivhb:gebaeudeAbstandZu mit rdf:value,
+# damit eine nähere Garage das Haus nicht verdeckt). An- und Kleinbauten (ivhb:istKleinbaute,
+# ivhb:Anbaute) zählen weder als Gebäude noch als Partner. Ketten (A–B–C) zählen: Rechnen_GebaeudeZusammenfassen setzt ivhb:zusammengerechnetMit je Paar, Rechnen_GebaeudelaengeZusammen und Rechnen_MehrlaengeZusammen
+# folgen ihm transitiv (zusammengerechnetMit+).
+# Belege (Cluster «Geschlossene Bauweise» und «Grenzbau, Zusammenbau, Näherbau»):
+#   Herrliberg BZO Art. 37 «Geschlossene Bauweise»: Gebäude unter dem Mindestabstand gelten als ein Gebäude.
+#   Oberengstringen BZO Art. 51 «Näherbau»: unter 3.50 m wird die Gebäudelänge zusammengerechnet.
+#   Oberweningen BZO 9.2.4 Abs. 1 «Fassadenlänge bei Näherbau»: unter 7.00 m werden die Fassadenlängen für die Mehrlänge zusammengerechnet.
+# Testgemeinden (Gesetzestext gelesen, PDF in 01_Literatur/01_Baureglemente):
+#   Neftenbach Art. 13: «Hauptgebäude, deren Gebäudeabstand 6 m unterschreitet, werden für die Bestimmung der Gebäudelänge zusammengerechnet.»
+#   Richterswil Art. 5 Abs. 2: Fassadenlängen für die Mehrlänge, Gebäudeabstand unter 8 m.
+#   Dürnten Ziffer 3.2 Abs. 2: Fassadenlängen von Hauptgebäuden für den Mehrlängenzuschlag, Abstand unter 7 m.
+#   Embrach Art. 47 Abs. 4: Fassadenlängen von Hauptgebäuden für den Mehrlängenzuschlag, Gebäudeabstand unter 7.00 m.
+#   Bassersdorf Art. 28: geschlossene Überbauung bis zur Gesamtlänge der zonengemässen Gebäudelänge; Elgg Art. 64: Grenzbau und
+#   geschlossene Bauweise erlaubt, sofern die Zone nichts anderes bestimmt; keine Abstandsschwelle.
+# Zustimmung des Nachbarn oder Dienstbarkeit (Grenz- und Näherbau) ist am Modell nicht prüfbar: Urteil_NichtPruefbarGruende-Hinweis, kein Urteil.
+ivhb:ZH_Zusammenrechnen_Gebaeudelaenge a ivhb:Vorlage ;
+  rdfs:label "Gebäudelänge: Hauptgebäude unter dem Abstand der Zone zusammenrechnen"@de ;
+  ivhb:fuerMessweise ivhb:Gebaeudelaenge_Messweise ;
+  rdfs:comment "Die Zone setzt die Schwelle (ivhb:wert, m). Die Länge des Partners mindert die Grenze der Gebäudelänge (Summe der Längen ≤ Höchstmass); ist der Partner ein Gebäude der amtlichen Vermessung, ist seine Länge unbekannt, ein Hinweis meldet es, und geprüft wird die eigene Länge allein."@de ;
+    skos:editorialNote "Ersetzt ivhb:ZH_MP_Gebaeudelaenge_Zusammenrechnen (Punkte 18 und 19)."@de ;
+  dct:source "BZO der Gemeinden (z. B. Herrliberg Art. 37, Oberengstringen Art. 51, Neftenbach Art. 13)"@de ; ivhb:begruendung "BZO der Gemeinden (z. B. Herrliberg Art. 37, Oberengstringen Art. 51, Neftenbach Art. 13)"@de .
+ivhb:ZH_Zusammenrechnen_Mehrlaenge a ivhb:Vorlage ;
+  rdfs:label "Mehrlänge: Fassadenlängen von Hauptgebäuden unter dem Abstand der Zone zusammenrechnen"@de ;
+  ivhb:fuerMessweise ivhb:Mehrlaenge_Messweise ;
+  rdfs:comment "Die Zone setzt die Schwelle (ivhb:wert, m). An einer Seite mit Mehrlängenzuschlag zählt die Fassadenlänge gleich gerichteter Seiten des Partners dazu (Winkel höchstens ivhb:ZH_MP_Mehrlaenge_Winkel); bei einem Partner der amtlichen Vermessung meldet es ein Hinweis."@de ;
+  dct:source "BZO der Gemeinden (z. B. Oberweningen 9.2.4, Richterswil Art. 5 Abs. 2, Embrach Art. 47 Abs. 4)"@de ; ivhb:begruendung "BZO der Gemeinden (z. B. Oberweningen 9.2.4, Richterswil Art. 5 Abs. 2, Embrach Art. 47 Abs. 4)"@de .
+ivhb:ZH_MP_Mehrlaenge_Winkel a ivhb:Messparameter ; ivhb:fuerMessweise ivhb:Mehrlaenge_Messweise ; ivhb:wert 45.0 ;
+  skos:editorialNote "Begründung: Schwelle, mit der die Prüfung ein Bauteil oder eine Seite einem Begriff zuordnet, den das Recht nur in Worten fasst; das Recht nennt keinen Wert."@de ;
+  rdfs:label "Mehrlänge: Seiten gelten als gleich gerichtet bis zu diesem Unterschied der Azimute (Grad)"@de ;
+  rdfs:comment "Ohne ivhb:inZone: gilt in allen Zonen."@de ;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt: Winkel ohne Rechtsbeleg."@de ; dct:source "Eigene Festlegung"@de .
+
+# ---- Überbauungsart offen/geschlossen (§ 286 PBG) ----
+# § 286 PBG: Abs. 1 «Wo nichts anderes bestimmt ist, sind Gebäude in offener Überbauung zu erstellen.» Abs. 2 «Die geschlossene
+# Überbauung kann samt der dabei zulässigen Bautiefe und Gesamtlänge durch die Bau- und Zonenordnung, durch Sonderbauvorschriften
+# und Gestaltungspläne, durch den Quartierplan oder durch den Baulinienplan vorgeschrieben oder erlaubt werden.»
+# § 31 Abs. 2 ABV: «Als geschlossen gilt eine Überbauung, bei der Gebäude einseitig oder mehrseitig zusammengebaut oder auf eine
+# Grenze gestellt sind oder gestellt werden dürfen bzw. müssen.»
+# Name «Überbauungsart» nach dem Wortlaut des PBG; «Bauweise» heisst im Runner schon Arealüberbauung/Terrassenhaus.
+# Die Zone trägt ivhb:ueberbauungsart (aus der BZO); ohne Angabe gilt die offene Überbauung (Abs. 1).
+# Wirkung: eine Seite an der Grenze (Grenzabstand) oder an einem anderen Gebäude (Gebäudeabstand) bis ZH_MP_Grenzbau_Toleranz
+# ist geschlossen überbaut; dort gelten Grenz- und Gebäudeabstände nicht (Bedingung an den vier Abstandsmassen oben). Strassenabstand,
+# Baulinien und alle übrigen Masse gelten weiter. Die Abstandsschwelle («Gebäude unter dem Abstand gelten als ein Gebäude») sind die
+# Vorlagen ZH_Zusammenrechnen_* oben, nicht doppelt.
+# Auslegung, nicht amtlich bestätigt: «seitliche Grenze»: jede Grenze zählt, auch die hintere; das Modell kennt keine Bautiefe. Gesamtlänge und Bautiefe (§ 287
+# PBG) nicht abgebildet; «vorgeschrieben» (Pflicht, an die Grenze zu bauen) nicht geprüft; Zustimmung des Nachbarn nicht am Modell prüfbar.
+ivhb:Ueberbauungsart a owl:Class ;
+  skos:definition "Offene oder geschlossene Überbauung einer Zone (§ 286 PBG), festgelegt in der Bau- und Zonenordnung."@de ;
+  rdfs:label "Überbauungsart"@de ;
+  rdfs:comment "Offene oder geschlossene Überbauung einer Zone (§ 286 PBG). Die BZO legt sie je Zone fest (ivhb:ueberbauungsart)."@de ;
+  dct:source "§ 286 PBG; § 31 ABV"@de .
+ivhb:OffeneUeberbauung a ivhb:Ueberbauungsart ;
+  skos:definition "Überbauungsart, bei der alle Grenz- und Gebäudeabstände gelten; sie gilt, wo nichts anderes bestimmt ist (§ 286 Abs. 1 PBG)."@de ;
+  rdfs:label "offene Überbauung"@de ;
+  rdfs:comment "Gilt, wo nichts anderes bestimmt ist; alle Grenz- und Gebäudeabstände gelten."@de ;
+  dct:source "§ 286 Abs. 1 PBG"@de .
+ivhb:GeschlosseneUeberbauung a ivhb:Ueberbauungsart ;
+  skos:definition "Überbauungsart, bei der Gebäude zusammengebaut oder auf die Grenze gestellt werden dürfen oder müssen; an solchen Seiten gelten keine Grenz- und Gebäudeabstände (§ 286 Abs. 2 PBG)."@de ;
+  rdfs:label "geschlossene Überbauung (erlaubt oder vorgeschrieben)"@de ;
+  rdfs:comment "Gebäude dürfen oder müssen zusammengebaut oder auf die Grenze gestellt werden; an solchen Seiten gelten keine Grenz- und Gebäudeabstände."@de ;
+  dct:source "§ 286 Abs. 2 PBG; § 31 Abs. 2 ABV"@de .
+ivhb:ueberbauungsart a owl:ObjectProperty ;
+  rdfs:domain ivhb:Bauzone ; rdfs:range ivhb:Ueberbauungsart ;
+  rdfs:label "Überbauungsart"@de ;
+  rdfs:comment "Was die BZO für die Zone festlegt (Bau- und Zonenordnung). Fehlt die Angabe, gilt ivhb:OffeneUeberbauung (§ 286 Abs. 1 PBG)."@de ;
+  dct:source "§ 286 PBG"@de .
+ivhb:geschlossenUeberbaut a owl:DatatypeProperty ;
+  rdfs:domain ivhb:Fassadenabschnitt ; rdfs:range xsd:boolean ;
+  rdfs:label "Seite geschlossen überbaut (auf die Grenze gestellt oder zusammengebaut)"@de ;
+  rdfs:comment "Gilt in Zonen mit geschlossener Überbauung, wenn der Grenz- oder Gebäudeabstand der Seite höchstens ZH_MP_Grenzbau_Toleranz beträgt. Grenz- und Gebäudeabstände dieser Seite tragen die Bedingung «nicht geschlossen überbaut»."@de ;
+  dct:source "§ 31 Abs. 2 ABV"@de .
+ivhb:ZH_MP_Grenzbau_Toleranz a ivhb:Messparameter ;
+  ivhb:fuerMessweise ivhb:Grenzabstand_Messweise ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:wert 0.10 ;
+  rdfs:label "Grenzbau: Seite gilt als auf die Grenze gestellt bis zu diesem Grenzabstand (m)"@de ;
+  ivhb:fundstelle "Eigene Festlegung: Messgenauigkeit, kein Rechtswert"@de ; ivhb:begruendung "Eigene Festlegung: Messgenauigkeit, kein Rechtswert"@de .
+
+ivhb:ZH_MP_Geschosshoehe_Gleich a ivhb:Messparameter ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:wert 0.01 ;
+  rdfs:label "Dachgeschoss: ein Geschoss liegt über einem Dachgeschoss, wenn es um mehr als diesen Wert höher liegt (m)"@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Toleranz für Fugen und Rundung im Modell, damit Teile, die sich im Bau berühren, auch in der Messung zusammengehören; das Recht nennt keinen Wert."@de .
+ivhb:ZH_MP_Fassadenlaenge_Gleich a ivhb:Messparameter ; ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:wert 0.001 ;
+  rdfs:label "Hauptwohnseite: Seiten gelten als gleich lang, wenn sie höchstens so viel voneinander abweichen (m)"@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Toleranz für Fugen und Rundung im Modell, damit Teile, die sich im Bau berühren, auch in der Messung zusammengehören; das Recht nennt keinen Wert."@de .
+ivhb:ZH_MP_Fensterflaeche_Gleich a ivhb:Messparameter ; ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:wert 0.0001 ;
+  rdfs:label "Hauptwohnseite: Fensterflächen gelten als gleich gross, wenn sie höchstens so viel voneinander abweichen (m²)"@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Toleranz für Fugen und Rundung im Modell, damit Teile, die sich im Bau berühren, auch in der Messung zusammengehören; das Recht nennt keinen Wert."@de .
+
+# ---- Dachneigung ----
+# Die BZO der 6 Testgemeinden nennen Neigungen nur in Kernzonen (Dachgestaltung), nicht in den 6 Testzonen (W-Zonen):
+#   Bassersdorf Art. 16 Abs. 1: «Hauptgebäude haben Satteldächer mit ortsüblicher Ausgestaltung und Neigung von 35° - 45° aufzuweisen.»
+#   Elgg Art. 32 Abs. 1: Satteldächer, «deren Dachneigungen zwischen 30° und 45° betragen»; Embrach Art. 12 Abs. 1: «Die Dachneigung
+#   hat minimal 36° und maximal 50° alter Teilung zu betragen.»; Richterswil Art. 22 Abs. 1 und Art. 27 Abs. 1: «zwischen 35 und 45°».
+#   Dürnten: «gleicher ortsüblicher Neigung» (ohne Zahl); Neftenbach: keine. Die Werte gelten für Hauptgebäude (nicht Kleinbauten).
+#   «Nur Hauptgebäude» ist eine Auswahl (RASE Selection), keine Ausnahme; Hauptgebäude = Gebäude, das keine Kleinbaute ist.
+#   Offen: die Kernzonen stehen nicht in den Zonendateien der Testzonen; geprüft wird im Spielfall.
+#   Nur bei Schrägdach (ivhb:schraegdach): ein Flachdach hat keine Neigung. Die Dachform («Satteldächer») wird nicht geprüft.
+ivhb:ZH_Dachneigung_Min a ivhb:Vorlage ; ivhb:operator ivhb:Mindestens ; ivhb:fuerMass ivhb:dachNeigung ;
+  ivhb:auswahl [ ivhb:art ivhb:EigenschaftWahr ; ivhb:eigenschaft ivhb:schraegdach ] , [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:istKleinbaute ; rdfs:label "nur Hauptgebäude"@de ] ;
+  rdfs:label "Dachneigung mindestens"@de ; dct:source "BZO der Gemeinden (Dachgestaltung)"@de ; ivhb:begruendung "BZO der Gemeinden (Dachgestaltung)"@de .
+# Höchstanteil der Dachaufbauten bei Schrägdach der Gemeinde (Richterswil Art. 9 Abs. 1: 1/3);
+#    ohne Wert der Zone gilt der Kanton (ZH_Dachaufbauten_Kanton, recht-zh.ttl, 1/2). Neftenbach Art. 14 Abs. 2 gilt bei
+#    Attikageschossen, also bei Flachdach (ZH_FlachdachAufbauten_Anteil, unten).
+ivhb:ZH_Dachaufbauten_Anteil a ivhb:Vorlage ; ivhb:operator ivhb:Hoechstens ; ivhb:fuerMass ivhb:dachaufbautenAnteil ;
+  rdfs:label "Dachaufbauten höchstens (Anteil der Fassadenlänge)"@de ; dct:source "BZO der Gemeinden (Dachgestaltung)"@de ; ivhb:begruendung "BZO der Gemeinden (Dachgestaltung)"@de .
+# Höchstanteil der Aufbauten bei Flachdach, die die Rückversetzung unterschreiten
+#    (Neftenbach Art. 14 Abs. 2, Richterswil Art. 9 Abs. 2: 1/3 bei Attikageschossen); ohne Wert der Zone gilt der Kanton
+#    (ZH_FlachdachAufbauten_Kanton, recht-zh.ttl, 1/2, § 292 lit. b PBG).
+ivhb:ZH_FlachdachAufbauten_Anteil a ivhb:Vorlage ; ivhb:operator ivhb:Hoechstens ; ivhb:fuerMass ivhb:flachdachAufbautenAnteil ;
+  rdfs:label "Dachaufbauten bei Flachdach höchstens (Anteil der Fassadenlänge)"@de ; dct:source "BZO der Gemeinden (Attikageschosse)"@de ; ivhb:begruendung "BZO der Gemeinden (Attikageschosse)"@de .
+ivhb:ZH_Dachneigung_Max a ivhb:Vorlage ; ivhb:operator ivhb:Hoechstens ; ivhb:fuerMass ivhb:dachNeigung ;
+  ivhb:auswahl [ ivhb:art ivhb:EigenschaftWahr ; ivhb:eigenschaft ivhb:schraegdach ] , [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:istKleinbaute ; rdfs:label "nur Hauptgebäude"@de ] ;
+  rdfs:label "Dachneigung höchstens"@de ; dct:source "BZO der Gemeinden (Dachgestaltung)"@de ; ivhb:begruendung "BZO der Gemeinden (Dachgestaltung)"@de .
+
+# ---- Mindestausnützung ----
+# § 49 Abs. 2 lit. a PBG: gestattet sind Regelungen über «Ausnützungs-, Baumassen-, Überbauungs- und Grünflächenziffern sowie
+# Bestimmungen über eine Mindestausnützung». Vorlage = Mass und Operator ≥; den Wert setzt die Zone (Grenzwert mit ivhb:vorlage).
+# Grenze_Gruppieren: eigene Gruppe neben dem Höchstwert desselben Masses, kein Gleichstand.
+ivhb:ZH_Mindestausnuetzung a ivhb:Vorlage ; ivhb:operator ivhb:Mindestens ; ivhb:fuerMass ivhb:ausnuetzungsziffer ;
+  rdfs:label "Mindestausnützung (Ausnützungsziffer)"@de ; dct:source "§ 49 Abs. 2 lit. a PBG"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#PBG_49_Abs2_lita> .
+ivhb:ZH_Mindestbaumasse a ivhb:Vorlage ; ivhb:operator ivhb:Mindestens ; ivhb:fuerMass ivhb:baumassenziffer ;
+  rdfs:label "Mindestausnützung (Baumassenziffer, Mindestdichte)"@de ; dct:source "§ 49 Abs. 2 lit. a PBG"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#PBG_49_Abs2_lita> .
+
+# ---- Herleitung: Kleinbauten zählen nicht zur Gebäudelänge ----
+# Anmerkung zu Abschnitt 9 in ivhb.ttl. Anbauten fallen ausser Ansatz (§ 28 Abs. 3 ABV); Kleinbauten sind freistehende Gebäude
+# (IVHB Anhang 1, Ziffer 2.2) und gehören darum nicht zur Gebäudelänge eines anderen Gebäudes.
+ivhb:gebaeudeLaenge ivhb:nichtAngerechnet ivhb:Kleinbaute .
+
+# ---- Herleitung: Ausnützungsziffer über SIA 416 (Stufe 1a) ----
+# Anmerkungen wie Abschnitt 9 in ivhb.ttl. Gegengelesen an § 255 PBG (Stand im PDF 01_Literatur/01_Baureglemente).
+# Ohne Wirkung auf das Prüfergebnis: der Ist-Wert der AZ kommt aus der Messweise (messung.ttl).
+# Raumflächen: die Flächenart folgt der Nutzung (SIA d0165): ein Kellerraum, der als Wohnraum dient, ist HNF.
+# Offen: VF nur, soweit sie zu anrechenbaren Räumen gehört (Abs. 2 «dazugehörige»);
+# Abs. 3 (Dach-, Attika- und Untergeschosse nur über der Normalgeschossfläche) gilt in Rechnen_AZ_Geschossflaeche (ivhb:azGeschossflaecheAngerechnet, unten);
+# Nebenräume nach Verordnung (Abs. 4, ABV).
+ivhb:azGeschossflaeche a owl:DatatypeProperty ;
+  skos:definition "Geschossfläche eines Geschosses, die für die Ausnützungsziffer zählt, bevor § 255 Abs. 3 PBG angewendet wird: Räume für Wohnen, Arbeiten oder dauernden Aufenthalt samt zugehörigen Erschliessungsflächen, Sanitärräumen und inneren Trennwänden."@de ;
+  rdfs:label "AZ-anrechenbare Geschossfläche"@de ;
+  rdfs:domain bot:Storey ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M2 ;
+  rdfs:comment "Anrechenbare Geschossfläche eines Geschosses vor § 255 Abs. 3 PBG: Räume für Wohnen, Arbeiten oder dauernden Aufenthalt mit den zugehörigen Erschliessungsflächen und Sanitärräumen samt inneren Trennwänden. Was nach Abs. 3 angerechnet wird, steht in ivhb:azGeschossflaecheAngerechnet."@de ;
+  dct:source "PBG ZH § 255 Abs. 2 bis 4"@de .
+
+ivhb:azGeschossflaeche ivhb:herleitungsart "Summe (nur anrechenbare Flächen)"@de ; ivhb:gemessenAn bot:Storey ;
+  ivhb:angerechnet sia416:Hauptnutzflaeche , ivhb:Sanitaerraum , sia416:Verkehrsflaeche , ivhb:Innenwand ;
+  ivhb:nichtAngerechnet sia416:Nebennutzflaeche , sia416:Funktionsflaeche , ivhb:Aussenwand .
+# NNF zählt nicht (Abstell-, Keller-, Technikräume, Garagen, Schutzräume), ausser den Sanitärräumen ausserhalb der Wohnung (NNF 7.1): das engere gilt.
+# Ein Sanitärraum in der Wohnung ist HNF 1.1 (Richtlinie Flächennachweis, Baudirektion ZH, 2025, S. 5) und zählt als HNF.
+
+# § 255 Abs. 3 PBG: in Dach-, Attika- und Untergeschossen nur der Teil über der
+# Normalgeschossfläche = zulässige AZ × anrechenbare Grundstücksfläche / zulässige Vollgeschosszahl (geltende Grenzwerte, Grenze_BesterRang).
+# Die Geschossart kommt aus der Einstufung. ivhb:azGeschossflaeche ist die Fläche vor Abs. 3, der angerechnete Teil heisst
+# ivhb:azGeschossflaecheAngerechnet. Rechnen_AZ_Geschossflaeche steht hier (kantonal) und braucht Grenzwerte, obwohl sie einen
+# Istwert schreibt: § 255 Abs. 3 definiert die Normalgeschossfläche selbst über die zulässigen Werte (zulässige Ausnützung verteilt
+# auf die zulässige Vollgeschosszahl); sie ist kein Mass am Gebäude.
+ivhb:azGeschossflaecheAngerechnet a owl:DatatypeProperty ; rdfs:domain bot:Storey ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M2 ;
+  skos:editorialNote "Umsetzung: Rechnen_AZ_Geschossflaeche."@de ;
+  rdfs:label "an die AZ angerechnete Geschossfläche (nach § 255 Abs. 3)"@de ;
+  rdfs:comment "Angerechnete Fläche je Geschoss: in Vollgeschossen die ganze ivhb:azGeschossflaeche, in Dach-, Attika- und Untergeschossen nur den Teil über der Normalgeschossfläche; ein Untergeschoss mit anrechenbaren Räumen ganz (ABV § 9). Ohne zulässige AZ oder Vollgeschosszahl die ganze Fläche."@de ;
+  dct:source "PBG ZH § 255 Abs. 3"@de .
+
+# ---- Gewerbeanteil an der anrechenbaren Geschossfläche (aGF, § 255 PBG) ----
+# Dieselben Teile wie ivhb:azGeschossflaeche (anrechenbare Räume, innere Trennwände):
+#  - anrechenbarer Raum mit Nutzungsangabe, ausser VF mit Zugang: seine Nutzung (Ermitteln_GewerbeanteilRaum);
+#  - VF, auch mit eigener Angabe: nach Zugang, zuerst direkt (Türen zu HNF-Räumen), ohne HNF-Tür über die benachbarten VF weiter (Auslegung, nicht amtlich bestätigt:
+#    sonst würde der Flur einer Wohnung über das Treppenhaus gemischt); gemischter Zugang im Verhältnis der erreichbaren
+#    HNF-Flächen (Auslegung, nicht amtlich bestätigt) (Ermitteln_Zugang, Ermitteln_GewerbeanteilRaum); kein Zugang: die Angabe der VF, ohne Angabe kein Anteil, Urteil_NichtPruefbarGruende «Zugang fehlt» (Ermitteln_RaumOhneZugang);
+#  - Innenwand: an Wohnen und Gewerbe 50/50, nur an einer Nutzung ganz zu ihr, an neutralen Räumen wie der Raum (Ermitteln_GewerbeanteilWand);
+#  - HNF ohne Angabe oder Raum ohne Fläche: kein Anteil (Urteil_NichtPruefbarGruende).
+# Sanitärräume in der Wohnung sind HNF 1.1 (Richtlinie Flächennachweis, Baudirektion ZH, 2025, S. 5), vom Wohnen nicht unterscheidbar (nicht über den Namen); sie brauchen also die Angabe.
+# Auslegung, nicht amtlich bestätigt: geteilt wird die angerechnete Fläche (Rechnen_AZ_Geschossflaeche, § 255 Abs. 3 und Deckel), je Geschoss im Verhältnis seiner Räume und Innenwände.
+ivhb:gewerbeanteilGeschossflaeche qudt:hasUnit unit:UNITLESS .   # Prüfgrösse ohne Masseinheit
+ivhb:gewerbeanteilGeschossflaeche a owl:DatatypeProperty , ivhb:Pruefgroesse ; rdfs:range xsd:decimal ; ivhb:gemessenAn bot:Building ;
+  skos:definition "Auf Gewerbe entfallender Teil der angerechneten Geschossfläche eines Gebäudes, geteilt durch diese Fläche."@de ;
+  skos:editorialNote "Umsetzung: Rechnen_AZ_GewerbeanteilGebaeude."@de ;
+  rdfs:label "Gewerbeanteil an der anrechenbaren Geschossfläche"@de ;
+  rdfs:comment "Auf Gewerbe entfallender Teil der angerechneten Geschossfläche des Gebäudes geteilt durch diese Fläche. Elgg Art. 48 und 49."@de ;
+  ivhb:auswahl [ ivhb:art ivhb:EigenschaftWahr ; ivhb:eigenschaft ivhb:hatHauptnutzflaeche ] ;
+  <https://w3id.org/ivhb/ableitung#brauchtNutzungsangabe> true ; dct:source "BZO der Gemeinden; § 255 PBG"@de .
+ivhb:gewerbeanteilZulaessig qudt:hasUnit unit:UNITLESS .   # Prüfgrösse ohne Masseinheit
+ivhb:gewerbeanteilZulaessig a owl:DatatypeProperty , ivhb:Pruefgroesse ; rdfs:range xsd:decimal ; ivhb:gemessenAn ivhb:Grundstueck ;
+  skos:definition "Auf Gewerbe entfallende angerechnete Geschossfläche aller Gebäude eines Grundstücks, geteilt durch die zulässige Ausnützungsziffer mal die anrechenbare Grundstücksfläche."@de ;
+  skos:editorialNote "Umsetzung: Rechnen_AZ_GewerbeanteilZulaessig."@de ;
+  rdfs:label "Gewerbeanteil an der zulässigen anrechenbaren Geschossfläche"@de ;
+  rdfs:comment "Auf Gewerbe entfallende angerechnete Geschossfläche aller Gebäude des Grundstücks geteilt durch zulässige Ausnützungsziffer × anrechenbare Grundstücksfläche. Richterswil Art. 6 Abs. 1."@de ;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt: je Grundstück, weil die zulässige Fläche am Grundstück hängt."@de ;
+  <https://w3id.org/ivhb/ableitung#brauchtNutzungsangabe> true ; dct:source "BZO der Gemeinden; § 255 PBG"@de .
+<https://w3id.org/ivhb/ableitung#teilGewerbeanteil> a owl:DatatypeProperty ; rdfs:range xsd:double ; rdfs:label "Gewerbeanteil des Teils"@de ;
+  skos:editorialNote "Umsetzung: Ermitteln_GewerbeanteilRaum, Ermitteln_GewerbeanteilWand."@de ;
+  rdfs:comment "0 bis 1: welcher Teil der Fläche eines anrechenbaren Raums oder einer Innenwand zum Gewerbe zählt, der Rest zum Wohnen."@de ;
+    dct:source "Eigene Festlegung"@de .
+<https://w3id.org/ivhb/ableitung#zugangZu> a owl:ObjectProperty ; rdfs:domain bot:Space ; rdfs:range bot:Space ; rdfs:label "Zugang zu"@de ;
+  skos:editorialNote "Umsetzung: Ermitteln_Zugang."@de ;
+  rdfs:comment "Von einer Verkehrsfläche (VF) durch eine Tür in einen HNF-Raum, oder, wenn sie keine Tür zu einem HNF-Raum hat, in jeden Raum dahinter."@de ;
+    dct:source "Eigene Festlegung"@de .
+<https://w3id.org/ivhb/ableitung#raumOhneZugang> a owl:ObjectProperty ; rdfs:range bot:Space ; rdfs:label "Raum ohne Zugang"@de ;
+  skos:editorialNote "Umsetzung: Ermitteln_RaumOhneZugang, Urteil_NichtPruefbarGruende."@de ;
+  rdfs:comment "Anrechenbare Verkehrsfläche ohne Gewerbeanteil: ohne Nutzungsangabe und ohne Tür zu einem HNF-Raum, oder ihre erreichbaren HNF-Räume haben keine Fläche, am Gebäude und am Grundstück. Dient der Begründung, warum ein Mass nicht prüfbar ist."@de ;
+    dct:source "Eigene Festlegung"@de .
+<https://w3id.org/ivhb/ableitung#geschossGewerbeanteil> a owl:DatatypeProperty ; rdfs:domain bot:Storey ; rdfs:range xsd:double ; rdfs:label "Gewerbeanteil des Geschosses"@de ;
+  skos:editorialNote "Umsetzung: Ermitteln_GewerbeanteilGeschoss, Ermitteln_WohnGewerbeanteil, Rechnen_AZ_GewerbeanteilGebaeude."@de ;
+  rdfs:comment "0 bis 1: Gewerbeanteil der anrechenbaren Räume und ihrer Innenwände im Geschoss; Grundlage für den Wohn- und Gewerbeanteil und für den Gewerbeanteil der Geschossfläche des Gebäudes."@de ;
+    dct:source "Eigene Festlegung"@de .
+<https://w3id.org/ivhb/ableitung#azGewerbeflaeche> a owl:DatatypeProperty ; rdfs:domain bot:Building ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M2 ; rdfs:label "angerechnete Geschossfläche Gewerbe"@de ;
+  skos:editorialNote "Umsetzung: Rechnen_AZ_GewerbeanteilGebaeude."@de ;
+  rdfs:comment "Auf Gewerbe entfallender Teil der angerechneten Geschossfläche des Gebäudes."@de ;
+    dct:source "Eigene Festlegung"@de .
+
+# Fehlt eine Abstandslinie, meldet Hinweis_KeineLinie «keine Linie vorhanden» (regeln.ttl, für alle Abstandslinien gleich).
+
+ivhb:ausnuetzungsziffer ivhb:herleitungsart "Verhältnis (Zähler: Summe der AZ-anrechenbaren Geschossflächen aller Geschosse)"@de ;
+  ivhb:gemessenAn ivhb:Grundstueck ;
+  ivhb:zaehler ivhb:azGeschossflaeche ; ivhb:nenner ivhb:anrechenbareGrundstuecksflaeche .
+
+ivhb:ZH_Fassadenhoehe_Flachdach_Messweise a ivhb:Messweise ;
+  rdfs:label "Fassadenhöhe bei Flachdachbauten: bis zum Höheren von Oberkante Dachkonstruktion und Oberkante Brüstung bzw. Geländer, wenn diese weniger als 1 m hinter der Fassadenflucht steht"@de ;
+  dct:source "§ 278 Abs. 2 PBG; Leitfaden ZH 2017 S. 23 und 25"@de .
+
+# ====================================================================================================
+# Begriffe und Messparameter des Kantons, die die Begriffe und die Messung nennen
+# ====================================================================================================
+# Auslegung, nicht amtlich bestätigt (Wertnamen offen): Werte von Pset_SpaceOccupancyRequirements.OccupancyType
+#   je HNF-Raum (Gross- und Kleinschreibung egal). Andere Werte zählen wie ein fehlender Wert (Ermitteln_GewerbeanteilRaum, Ermitteln_RaumOhneNutzung).
+<https://w3id.org/ivhb/ableitung#MP_Nutzung_Wohnen> a ivhb:Messparameter ; ivhb:parameter "WOHNEN" ;
+  dct:source "Eigene Festlegung"@de ;
+  skos:editorialNote "Begründung: Wert der IFC-Angabe OccupancyType, an dem die Prüfung die Nutzung eines Raums erkennt; die Werte legt die Modellvorgabe (IDS) fest."@de ;
+  rdfs:label "Nutzungsangabe Wohnen (OccupancyType)"@de ;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt: Wertname offen."@de .
+<https://w3id.org/ivhb/ableitung#MP_Nutzung_Gewerbe> a ivhb:Messparameter ; ivhb:parameter "GEWERBE" ;
+  dct:source "Eigene Festlegung"@de ;
+  skos:editorialNote "Begründung: Wert der IFC-Angabe OccupancyType, an dem die Prüfung die Nutzung eines Raums erkennt; die Werte legt die Modellvorgabe (IDS) fest."@de ;
+  rdfs:label "Nutzungsangabe Gewerbe (OccupancyType)"@de ;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt: Wertname offen."@de .
+# Ein Gebäude, das nur wegen der Gesamthöhe keine Kleinbaute oder
+#   Anbaute ist (Grundfläche höchstens 50 m², nur Nebennutzflächen, Gesamthöhe über 4.0 m bzw. 5.0 m bei Schrägdach; § 2a ABV, Wortlaut
+#   oben), wird nicht als Hauptgebäude geprüft: keine Geschosszahlen (ivhb-zh.ttl, wie Kleinbauten), kein Urteil_NichtPruefbarGruende dazu, dafür die Meldung
+#   «zu hoch für eine Kleinbaute» mit Höhe und Grenze. Auslegung, nicht amtlich bestätigt: Grenz- und Gebäudeabstand bleiben wie beim Hauptgebäude (kein Kleinbauten-Abstand).
+#   Offen: eine Zone mit eigener Kleinbauten-Einstufung (andere Fläche) ändert diese kantonalen Regeln nicht.
+ivhb:zuHochFuerKleinbaute a owl:DatatypeProperty ; rdfs:domain bot:Building ; rdfs:range xsd:boolean ;
+  rdfs:label "zu hoch für eine Kleinbaute"@de ;
+  rdfs:comment "Wahr, wenn das Gebäude alle Masse einer Kleinbaute oder Anbaute erfüllt ausser der Gesamthöhe (§ 2a ABV)."@de ;
+  dct:source "§ 2a Abs. 1 und 2 ABV"@de .
+# 8.3 Baumassenziffer: offene Gebäudeteile (§ 258 Abs. 3 PBG, S. 40)
+ivhb:ZH_OffenerGebaeudeteil_Umgrenzung a ivhb:ZuercherMass ;
+  ivhb:massBegriff ivhb:baumassenziffer ; ivhb:massArt "min" ; ivhb:massWert 0.5 ; ivhb:massEinheit "Anteil" ;
+  ivhb:massBezug "Anteil des Umrisses, der durch Abschlüsse (Wände) umgrenzt sein muss; offene Gebäudeteile, die weniger als zur Hälfte umgrenzt sind, werden nicht angerechnet (bisher: Witterungsbereich bis zur halben Raumhöhe)" ;
+  ivhb:festgelegtIn ivhb:KantonalesRecht ; dct:source "§ 258 Abs. 3 PBG; Leitfaden S. 40"@de .
+# ---- Fassadenhöhe bei Flachdachbauten bis Oberkante Brüstung bzw. Geländer ----
+# § 278 Abs. 2 PBG: «Bei Flachdachbauten wird die Fassadenhöhe bis zur Oberkante der Brüstung bzw. des Geländers gemessen, es sei
+# denn, die Brüstung oder das Geländer ist um mindestens 1 m gegenüber der Fassadenflucht zurückversetzt.»
+# Leitfaden ZH 2017 S. 25: «Bei Flachdächern ist bis zur Oberkante selbst von offenen, durchbrochenen oder verglasten Brüstungen
+# (Geländer usw.) zu messen. Davon kann nur abgewichen werden, wenn die Brüstung um mindestens 1 m von der Fassade zurückversetzt wird.»
+# Begriffe, Messweise und Regel Ermitteln_FassadenhoeheBisBruestung: ivhb-zh.ttl (Abschnitt Fassadenhöhe bei Flachdachbauten).
+ivhb:ZH_MP_Bruestung_Rueckversatz a ivhb:Messparameter ;
+  ivhb:fuerMessweise ivhb:ZH_Fassadenhoehe_Flachdach_Messweise ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:wert 1.0 ;
+  rdfs:label "Fassadenhöhe bei Flachdach: Brüstung oder Geländer zählt, wenn weniger als dieser Abstand hinter der Fassadenflucht (m)"@de ;
+  ivhb:fundstelle "§ 278 Abs. 2 PBG; Leitfaden ZH 2017 S. 23 und 25"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#PBG_278_Abs2> .
+# «Unbedeutend rückspringend» (§ 6d Abs. 2 ABV) als Zahlen der Messweise.
+# Ein Gebäudeteil, der um höchstens die Tiefe zurückspringt und höchstens den Anteil des zugehörigen Fassadenabschnitts
+# ausmacht, bleibt in der Fassadenflucht (beide Bedingungen).
+ivhb:ZH_MP_UnbedeutendRueckspringend_Tiefe a ivhb:Messparameter ;
+  ivhb:fuerMessweise ivhb:Fassadenflucht_Messweise ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:wert 1.5 ;
+  rdfs:label "unbedeutend rückspringend: höchstens so weit zurückversetzt (m)"@de ;
+  ivhb:fundstelle "§ 6d Abs. 2 ABV; Leitfaden 2017 S. 19"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#ABV_6d_Abs2> .
+ivhb:ZH_MP_UnbedeutendRueckspringend_Anteil a ivhb:Messparameter ;
+  ivhb:fuerMessweise ivhb:Fassadenflucht_Messweise ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:wert 0.2 ;
+  rdfs:label "unbedeutend rückspringend: höchstens dieser Anteil des zugehörigen Fassadenabschnitts (ein Fünftel)"@de ;
+  ivhb:fundstelle "§ 6d Abs. 2 ABV; Leitfaden 2017 S. 19"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#ABV_6d_Abs2> .
+
+# ====================================================================================================
+# Zürcher Messung: Messvorschriften und Angaben der Messung, die Zürcher Masse oder Messparameter nennen.
+# ====================================================================================================
+# Ermitteln_FassadenhoeheBisBruestung: bei Flachdach (kein ivhb:schraegdach) gilt das Höhere von der Oberkante (Dach, Krone) und der höchsten
+#    Absturzsicherung an der Seite, die weniger als ivhb:ZH_MP_Bruestung_Rueckversatz hinter der Fassadenflucht steht
+#    (= ivhba:bruestungOberkante der Regel Ermitteln_FassadenhoeheBisBruestung, hier aus denselben Rohfakten).
+ivhba:fassadenHoeheSeiteRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ;
+  ivhba:regel [ sh:construct """
+CONSTRUCT { ?s a ivhb:Fassadenabschnitt ; geo3d:fassadenHoeheRoh ?hs ; ivhb:fassadenHoehe ?h1mm ; ivhba:fassadenHoeheMesslinie ?linie ; ivhb:fassadenLaenge ?len ; ivhb:azimut ?az . } WHERE {
+  ?k a geo3d:Baukoerper ; geo3d:umriss ?u ; geo3d:seite ?s . ?s ivhb:giebelseite ?gs ; geo3d:oberkante ?ok ; geo:asWKT ?sw ; geo3d:laenge ?len .
+  ?ter a ivhba:Terrainquelle ; geo:hasGeometry/geo:asWKT ?tw .
+  ivhba:MP_Fassadenlinie_Probe ivhb:wert ?probe .
+  ivhb:fassadenHoehe ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)
+  OPTIONAL { SELECT ?s (MAX(?hb0) AS ?hb) WHERE {
+      ?e ivhb:absturzsicherungAn ?s ; ivhb:rueckversatz ?rv ; ivhb:oberkanteUeberFassadenlinie ?hb0 .
+      ivhb:ZH_MP_Bruestung_Rueckversatz ivhb:wert ?rvmax . FILTER(?rv < ?rvmax) } GROUP BY ?s }
+  BIND(geo3d:aufTerrain(?sw, ?tw, ?probe) AS ?fl)
+  BIND(geo3d:maxUeberLinie(?ok, ?fl) AS ?hs0)
+  FILTER(BOUND(?hs0))
+  BIND(IF(BOUND(?hb) && ?hb > ?hs0 && NOT EXISTS { ?k ivhb:schraegdach true }, ?hb, ?hs0) AS ?hs)
+  BIND(ROUND(?hs * ?je) / ?je AS ?h1mm)
+  BIND(geo3d:azimut(?sw, ?u) AS ?az)
+  BIND(IF(?hs = ?hs0, geo3d:lotlinie(?ok, ?fl), ?nichts) AS ?linie)   # nicht, wo die Absturzsicherung gilt
+}""" ] .
+# § 255 Abs. 2 PBG «samt inneren Trennwänden»:
+#  - eine Innenwand zählt, wenn sie an mindestens einen anrechenbaren Raum grenzt; fehlen die Raum-Wand-Grenzen im ganzen
+#    Geschoss, zählen alle Innenwände (Hinweis);
+#  - Räume und Innenwände zusammen höchstens die Fläche innerhalb der Aussenwände (Hinweis, wenn der Deckel greift).
+# Die Lesart zur Trennwand an nicht anrechenbaren Räumen ist nicht an einer Fundstelle geprüft.
+# Es zählt nur azAnrechenbar true, und eine Wand ohne IsExternal hat kein istAussenwand.
+# Eine innere Glastrennwand (ifc43:IfcCurtainWall mit IsExternal false) zählt wie jede andere Innenwand;
+#    das Material zählt nicht (ein ifc43:IfcWall aus Glas ist ohnehin eine Wand).
+ivhb:azGeschossflaeche ivhba:benoetigt ivhba:raumflaeche , ivhba:azAnrechenbar , ivhb:wandGrundflaeche , ivhb:istAussenwand ,
+    ivhba:wandBegrenztRaum , ivhba:flaecheInnerhalbAussenwaende ;
+  ivhba:ableitung [ a ivhba:Ableitung ; ivhba:stufe 2 ; ivhba:verfahren ivhba:Berechnung ; ivhba:regel ivhba:azGeschossflaeche_Regel ] ;
+  ivhba:hinweis [ rdfs:label "Raum-Wand-Grenzen fehlen im Geschoss: alle Innenwände zählen"@de ;
+    ivhba:elemente """SELECT ?e WHERE { $this a bot:Storey . BIND($this AS ?e)
+      FILTER NOT EXISTS { $this bot:containsElement ?x . ?x ivhba:wandBegrenztRaum ?y } }""" ] .
+# Die Regel als benannter Knoten: dieselbe für die Ableitung je Fokus ($this) und für alle Geschosse zusammen.
+ivhba:azGeschossflaeche_Regel a sh:SPARQLRule ; sh:construct """
+      CONSTRUCT { $this ivhb:azGeschossflaeche ?s } WHERE {
+        $this a bot:Storey .
+        # Hat ein anrechenbarer Raum keine Raumfläche (ohne Geometrie), ist die Fläche des Geschosses unbekannt, nicht kleiner
+        FILTER NOT EXISTS { $this bot:hasSpace ?rx . ?rx ivhba:azAnrechenbar true . FILTER NOT EXISTS { ?rx ivhba:raumflaeche ?fx } }
+        OPTIONAL { SELECT $this (SUM(?f) AS ?roh0) WHERE {
+            $this a bot:Storey .
+            { $this bot:hasSpace ?r . ?r ivhba:azAnrechenbar true ; ivhba:raumflaeche ?f }
+            UNION
+            { SELECT $this ?w (SAMPLE(?fw) AS ?f) WHERE {
+                $this bot:containsElement ?w . ?w a ivhba:Wand .
+                ?w ivhb:istAussenwand false ; ivhb:wandGrundflaeche ?fw .
+                { ?w ivhba:wandBegrenztRaum ?r2 . ?r2 ivhba:azAnrechenbar true }
+                UNION
+                { FILTER NOT EXISTS { $this bot:containsElement ?x . ?x ivhba:wandBegrenztRaum ?y } } } GROUP BY $this ?w }
+          } GROUP BY $this }
+        # Ohne anrechenbaren Raum und ohne Innenwand ist die Fläche 0 (nach SPARQL-Standard ergibt die leere
+        # Gruppe keine Zeile; rdflib lieferte 0, Oxigraph nichts)
+        BIND(COALESCE(?roh0, 0) AS ?roh)
+        OPTIONAL { $this ivhba:flaecheInnerhalbAussenwaende ?deckel }
+        BIND(IF(BOUND(?deckel) && ?roh > ?deckel, ?deckel, ?roh) AS ?s) }""" .
+ivhb:azGeschossflaeche ivhba:aufloesung 0.001 ; ivhba:geo3d ivhba:azGeschossflaecheRezept .
+ivhb:ausnuetzungsziffer ivhba:benoetigt ivhb:azGeschossflaeche ;
+  ivhba:ableitung [ a ivhba:Ableitung ; ivhba:stufe 2 ; ivhba:verfahren ivhba:Berechnung ;
+    ivhba:vorbedingung ivhba:DQ_GrundstuecksflaecheAusAV ;
+    ivhba:regel [ a sh:SPARQLRule ; sh:construct """
+      CONSTRUCT { $this ivhb:ausnuetzungsziffer ?az } WHERE {
+        { SELECT $this (SUM(?f) AS ?s) WHERE { ?b ivhb:stehtAuf $this ; bot:hasStorey ?st . ?st ivhb:azGeschossflaeche ?f } GROUP BY $this }
+        $this ivhb:anrechenbareGrundstuecksflaeche ?g . BIND(?s / ?g AS ?az) }""" ] ] .
+ivhb:gewerbeanteilGeschossflaeche ivhba:benoetigt ivhb:azGeschossflaeche , ivhb:istAussenwand , ivhb:wandGrundflaeche ,
+    ivhba:wandBegrenztRaum , ivhba:tuerBegrenztRaum .  # Einstieg für geo3d (masse=)
+ivhb:gewerbeanteilZulaessig ivhba:benoetigt ivhb:gewerbeanteilGeschossflaeche , ivhba:tuerBegrenztRaum .
+ivhb:wohnanteil ivhba:benoetigt ivhb:azGeschossflaeche , ivhb:istAussenwand , ivhb:wandGrundflaeche ,
+    ivhba:wandBegrenztRaum , ivhba:tuerBegrenztRaum .
+ivhb:gewerbeanteil ivhba:benoetigt ivhb:azGeschossflaeche , ivhb:istAussenwand , ivhb:wandGrundflaeche ,
+    ivhba:wandBegrenztRaum , ivhba:tuerBegrenztRaum .
+# Abhängigkeiten der Ausnützung als Daten (Regeln Rechnen_AZ_Geschossflaeche, Rechnen_AZ_Summe, Rechnen_AZ_GewerbeanteilGebaeude und
+# Rechnen_AZ_GewerbeanteilZulaessig in regeln.ttl). ivhba:benoetigt nennt die Istwerte, ivhb:bezugMass die Masse, deren zulässiger Wert
+# (geltender Grenzwert) in die Rechnung eingeht. Normalgeschossfläche nach § 255 Abs. 3 PBG = zulässige AZ × anrechenbare
+# Grundstücksfläche / zulässige Vollgeschosszahl.
+ivhb:azGeschossflaecheAngerechnet ivhba:benoetigt ivhb:azGeschossflaeche , ivhb:Dachgeschoss , ivhb:Attikageschoss , ivhb:Untergeschoss ,
+    ivhba:azAnrechenbar , ivhb:anrechenbareGrundstuecksflaeche ;
+  ivhb:bezugMass ivhb:ausnuetzungsziffer , ivhb:vollgeschossZahl .
+ivhb:anrechenbareGeschossflaeche ivhba:benoetigt ivhb:azGeschossflaecheAngerechnet .
+ivhb:ausnuetzungsziffer ivhba:benoetigt ivhb:azGeschossflaecheAngerechnet , ivhb:anrechenbareGrundstuecksflaeche .
+ivhb:gewerbeanteilGeschossflaeche ivhba:benoetigt ivhb:azGeschossflaecheAngerechnet .
+ivhb:gewerbeanteilZulaessig ivhba:benoetigt ivhb:anrechenbareGrundstuecksflaeche , ivhb:istKleinbaute ;
+  ivhb:bezugMass ivhb:ausnuetzungsziffer .
+
+# Rücksprung-Parameter der Fassadenflucht
+# Unbedeutend rückspringende Gebäudeteile (§ 6 Abs. 2 und § 6d Abs. 2 ABV) zählen nicht;
+# Wortlaut § 6d Abs. 2 ABV: «Unbedeutend rückspringende Gebäudeteile sind um höchstens 1,5 m gegenüber der Fassadenflucht
+# zurückversetzt und überschreiten einen Fünftel des zugehörigen Fassadenabschnitts nicht.» Die Regel
+# ivhba:fassadenfluchtRezept schliesst nach den Erkern rechteckige Rücksprünge bis zur Tiefe und zum Anteil (geo3d:ohneRuecksprunge);
+# die Werte stehen in dieser Datei; ohne sie bleibt die Fassadenflucht ohne Abzug der Rücksprünge. Offen: nur rechteckige
+# Nischen in einer Seite (E auf der Geraden von A); zurückgesetzte Ecken (L-Form) und schräge Rücksprünge bleiben offen.
+ivhba:Fassadenflucht_Rezept ivhba:ruecksprungTiefe ivhb:ZH_MP_UnbedeutendRueckspringend_Tiefe ; ivhba:ruecksprungAnteil ivhb:ZH_MP_UnbedeutendRueckspringend_Anteil .
+
+# Die Fassadenhöhe je Fassadenabschnitt. Die Seite eines Baukörpers (geo3d:seite) ist die
+#    ivhb:Fassadenabschnitt; sie trägt die Höhe über ihrer Fassadenlinie (einmal gerundet, R.3), Länge und Azimut (Normale nach aussen,
+#    Grad im Uhrzeigersinn ab Norden). Der Wert je Gebäude (unten) ist das Maximum je Art. Braucht das massgebende Terrain, darum
+#    nach dem Terrain (ivhba:benoetigt ivhb:MassgebendesTerrain).
+ivhba:fassadenHoeheSeite a owl:AnnotationProperty ; rdfs:label "Fassadenhöhe je Fassadenabschnitt (Regelknoten)"@de ;
+  ivhba:benoetigt ivhb:giebelseite , ivhb:MassgebendesTerrain , ivhb:absturzsicherungAn , ivhb:dachNeigung ; ivhba:geo3d ivhba:fassadenHoeheSeiteRezept .
+ivhba:azGeschossflaecheRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ; ivhba:regel ivhba:azGeschossflaeche_Regel .
+
+# Fassadenhöhe (IVHB 5.2) und Kniestock (IVHB 5.3) in geo3d als SPARQL.
+#    Je Baukörper (geo3d:Baukoerper, Zone aus ivhba:MP_Baukoerper_Zone) und Seite:
+#    Oberkante der Dachkonstruktion ohne Eindeckung an der Fassadenflucht; wo dort keine ist, ivhba:MP_Oberkante_Abstand dahinter
+#    (nicht im Rücksprung geo3d:zurueck); die Krone einer Aussenwand (0.05 m innen) zählt, wo sie höher liegt. Seite giebelseitig ab
+#    ivhba:MP_Giebel_Mindestanstieg; Seiten unter ivhba:MP_Seite_Mindestlaenge oder mit weniger als 2 Punkten zählen nicht.
+#    Fassadenhöhe = grösste traufseitige Seite über der Fassadenlinie (ivhba:MP_Fassadenlinie_Probe).
+#    Kniestock nur bei Steildach (eine Seite giebelseitig): oben = höchster Punkt der Oberkante über den traufseitigen Seiten,
+#    unten = höchster Geschossboden (ivhba:Geschossboeden, Mittelpunkt in geo3d:zoneBoden), mindestens ivhba:MP_Kniestock_Mindestabstand
+#    tiefer. Bauteile aus den Gruppen (ivhba:inGruppe).
+#    Seiten einmal in der Regel ivhba:giebelseiteRezept (ivhb:giebelseite, geo3d:oberkante); Krone an der Fassadenflucht ivhba:MP_Krone_Fang.
+ivhb:fassadenHoehe ivhba:aufloesung 0.001 ; ivhba:benoetigt ivhb:giebelseite , ivhba:fassadenHoeheSeite ; ivhba:geo3d ivhba:fassadenHoeheRezept .
+
+# Sanitärraum ausserhalb der Wohnung: Raumkategorie nach SIA d0165, nicht SIA 416; nur für § 255 PBG gebraucht.
+ivhb:Sanitaerraum a owl:Class ; rdfs:subClassOf sia416:Flaechenart ;
+  rdfs:label "Sanitärraum"@de ; dct:source "SIA d0165, NNF 7.1; Richtlinie Flächennachweis, Baudirektion Kanton Zürich, HBA-IMA, V1.1 vom 28.8.2025, S. 5"@de ;
+  sia416:teilVon sia416:Nebennutzflaeche ;
+  rdfs:comment "Bad, Dusche, WC ausserhalb einer Wohnung: Teil der NNF (7.1); für die Zürcher AZ trotzdem anrechenbar (§ 255 Abs. 2 PBG). Ein Sanitärraum in der Wohnung ist Hauptnutzfläche (HNF 1.1) und wird als HNF klassiert."@de .
+
+# Bebaubarer Bereich (messung.ttl): Abstand nach dem kleinen Grundabstand (hierher, Schichtenregel).
+ivhb:BF_BebaubarerBereich ivhba:abstandNachVorlage ivhb:ZH_KleinerGrundabstand .
+
+# ---- Herkunft der Begriffe ohne Rechtsquelle (eigene Festlegung, mit Begründung) ----
+ivhb:KantonaleAbweichung dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung)."@de .
+ivhb:kantonaleAbweichungVon dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung)."@de .
+ivhb:ZuercherMass dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung)."@de .
+ivhb:massBegriff dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung)."@de .
+ivhb:massArt dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung)."@de .
+ivhb:massWert dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung)."@de .
+ivhb:massEinheit dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung)."@de .
+ivhb:massBezug dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung)."@de .
+ivhb:flachdach skos:editorialNote "Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar."@de .
+ivhb:inKernzone skos:editorialNote "Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar."@de .
+ivhb:AndereGebaeudeseite skos:editorialNote "Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar."@de .
+ivhba:teilGewerbeanteil skos:editorialNote "Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar."@de .
+ivhba:zugangZu skos:editorialNote "Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar."@de .
+ivhba:raumOhneZugang skos:editorialNote "Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar."@de .
+ivhba:geschossGewerbeanteil skos:editorialNote "Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar."@de .
+ivhba:azGewerbeflaeche skos:editorialNote "Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar."@de .
+ivhba:fassadenHoeheSeite dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar."@de .

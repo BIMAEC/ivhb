@@ -1,0 +1,1335 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IVHB-Ontologie, Erweiterung Kanton Zürich</title>
+<style>
+body{font:16px/1.5 sans-serif;margin:0;color:#000;background:#fff}
+main{max-width:860px;margin:0 auto;padding:24px 20px 80px;overflow-wrap:anywhere}
+a{color:#034575}a:visited{color:#4a3b74}
+h1{font-size:2.2rem;line-height:1.2;color:#005a9c;margin:0 0 4px}
+h2{font-size:1.4rem;font-weight:400;color:#005a9c;margin:40px 0 12px;padding-top:8px;border-top:1px solid #ccc}
+h3{font-size:1.05rem;color:#005a9c;margin:0 0 6px}h3::before{content:"§ ";color:#667}
+.unter{font-size:1.25rem;color:#005a9c;margin:0 0 16px}
+dl.kopf dt{font-weight:700;margin-top:10px}dl.kopf dd{margin:0 0 0 2em}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.95em}
+nav{background:#f7f8f9;padding:12px 20px;font-size:.9rem}
+nav p{font-weight:700;color:#707070;text-transform:uppercase;margin:4px 0 10px}
+nav ol{list-style:none;margin:0;padding:0}nav li{margin:5px 0}nav li li{padding-left:2.2em;margin:2px 0}nav a{text-decoration:none;color:#000}nav a:hover{text-decoration:underline}
+@media(min-width:1200px){nav{position:fixed;top:0;bottom:0;left:0;width:260px;overflow-y:auto;border-right:1px solid #ddd}main{margin-left:300px;padding-left:40px}}
+section{background:#d6ece8;padding:12px 16px;margin:16px 0}
+section:target{outline:3px solid #005a9c}
+section>h3~h3{margin-top:20px}
+section p{margin:6px 0}
+section p>code:only-child::before{content:"IRI: ";font:700 1rem sans-serif}
+p.typ{font-weight:700}
+.kurz{margin:8px 0 16px}.kurz a{white-space:nowrap}
+.t{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:8px 0}
+th,td{border:1px solid #bbb;padding:5px 10px;text-align:left;vertical-align:top}
+section th,section td{border-color:#fff}
+section th{width:11em;overflow-wrap:normal}
+pre{overflow-x:auto;white-space:pre-wrap;background:#fff;padding:8px;font-size:.85em}
+svg{max-width:100%;height:auto}
+</style>
+</head>
+<body>
+<nav aria-label="Inhalt">
+<p>Inhalt</p>
+<ol>
+<li><a href="#abschnitt-1">1. Status</a></li>
+<li><a href="#abschnitt-2">2. Übersicht</a></li>
+<li><a href="#abschnitt-3">3. Klassen (7)</a></li>
+<li><a href="#abschnitt-4">4. Objekteigenschaften (3)</a></li>
+<li><a href="#abschnitt-5">5. Datentyp-Eigenschaften (14)</a></li>
+<li><a href="#abschnitt-6">6. Werte (40)</a></li>
+<li><a href="#abschnitt-7">7. Weitere Eigenschaften (7)</a></li>
+<li><a href="#abschnitt-8">8. Regeln und Formen (1)</a></li>
+<li><a href="#abschnitt-9">9. Weitere Begriffe (30)</a></li>
+<li><a href="#abschnitt-10">10. Angaben zur Datei (1)</a></li>
+<li><a href="#abschnitt-11">11. Lizenz</a></li>
+</ol>
+</nav>
+<main>
+<h1>IVHB-Ontologie, Erweiterung Kanton Zürich</h1>
+<p class="unter">Version 0.3, Stand 2026-12-10 · Nicht amtlich</p>
+<dl class="kopf">
+<dt>Autoren</dt><dd>Liane Keller (<a href="https://github.com/DPPIP3">@DPPIP3</a>) und David Müller (<a href="https://github.com/BIMAEC">@BIMAEC</a>), MSc VDC FHNW, HS 2026.</dd>
+<dt>Diese Version</dt><dd><a href="../../0.3/modul/ivhb-zh.html">https://w3id.org/ivhb/0.3/modul/ivhb-zh</a></dd>
+<dt>Neueste Version</dt><dd><a href="../../latest/modul/ivhb-zh.html">https://w3id.org/ivhb/modul/ivhb-zh</a></dd>
+<dt>Namensraum</dt><dd><code>https://w3id.org/ivhb#</code><br><code>https://w3id.org/ivhb/ableitung#</code></dd>
+<dt>Präfix</dt><dd><code>ivhb:</code>, <code>ivhba:</code></dd>
+<dt>Download</dt><dd><a href="ivhb-zh.ttl">Turtle</a> · <a href="ivhb-zh.jsonld">JSON-LD</a></dd>
+<dt>Weitere Seiten</dt><dd><a href="../../index.html">alle Module</a></dd>
+<dt>Lizenz</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a></dd>
+</dl>
+<h2 id="abschnitt-zusammenfassung">Zusammenfassung</h2>
+<p>IVHB-Ontologie, Erweiterung Kanton Zürich Teil der Ontologie in Schicht 3 Kanton.</p>
+<h2 id="abschnitt-1">1. Status</h2>
+<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 0.3, Stand 2026-12-10.</p>
+<p>Die Version 0.3 ist ein Zwischenstand. Begriffe können sich noch ändern.</p>
+<p>Status in der Ontologie: Vorschlag</p>
+<h2 id="abschnitt-2">2. Übersicht</h2>
+<p>Diese Seite führt 103 Begriffe.</p>
+<div class="t"><table><thead><tr><th>Art</th><th>Abschnitte</th></tr></thead><tbody>
+<tr><td>Klassen</td><td>7</td></tr>
+<tr><td>Objekteigenschaften</td><td>3</td></tr>
+<tr><td>Datentyp-Eigenschaften</td><td>14</td></tr>
+<tr><td>Werte</td><td>40</td></tr>
+<tr><td>Weitere Eigenschaften</td><td>7</td></tr>
+<tr><td>Regeln und Formen</td><td>1</td></tr>
+<tr><td>Weitere Begriffe</td><td>30</td></tr>
+<tr><td>Angaben zur Datei</td><td>1</td></tr>
+</tbody></table></div>
+<h2 id="abschnitt-3">3. Klassen (7)</h2>
+<p class="kurz"><strong>Klassen:</strong> <a href="#AndereGebaeudeseite">ivhb:AndereGebaeudeseite</a>, <a href="#Hauptwohnseite">ivhb:Hauptwohnseite</a>, <a href="#KantonaleAbweichung">ivhb:KantonaleAbweichung</a>, <a href="#Kernzone">ivhb:Kernzone</a>, <a href="#Sanitaerraum">ivhb:Sanitaerraum</a>, <a href="#Ueberbauungsart">ivhb:Ueberbauungsart</a>, <a href="#ZuercherMass">ivhb:ZuercherMass</a></p>
+<section id="AndereGebaeudeseite">
+<h3>3.1 ivhb:AndereGebaeudeseite ⊑ ivhb:Fassadenabschnitt</h3>
+<p><code>https://w3id.org/ivhb#AndereGebaeudeseite</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
+<p><em>anderer Fassadenabschnitt</em> – Fassadenabschnitt, an dem der kleine Grundabstand gilt.</p>
+<div class="t"><table><tbody>
+<tr><th>Oberklasse</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Fassadenabschnitt, an dem der kleine Grundabstand gilt.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar.</td></tr>
+</tbody></table></div>
+</section>
+<section id="Hauptwohnseite">
+<h3>3.2 ivhb:Hauptwohnseite ⊑ ivhb:Fassadenabschnitt</h3>
+<p><code>https://w3id.org/ivhb#Hauptwohnseite</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
+<p><em>Hauptwohnseite</em> – Fassadenabschnitt, an dem der grosse Grundabstand gilt; welche Seite es ist, bestimmt das Merkmal der Bau- und Zonenordnung.</p>
+<div class="t"><table><tbody>
+<tr><th>Oberklasse</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
+<tr><th>Fundstelle</th><td>BZO der Gemeinden (Begriff kommunal)</td></tr>
+<tr><th>rdfs:comment</th><td>Fassadenabschnitt, an dem der grosse Grundabstand gilt; welche Seite es ist, bestimmt das Merkmal der BZO (z. B. am stärksten nach Süden gerichtet). Je Gebäude genau eine (ivhb:GenauEineHauptwohnseite); sind mehrere Seiten gleich gut, gilt ivhb:hauptwohnseiteMehrdeutig.</td></tr>
+<tr><th>skos:editorialNote</th><td>Abgrenzung und Messweise sind eine eigene Festlegung.</td></tr>
+</tbody></table></div>
+</section>
+<section id="KantonaleAbweichung">
+<h3>3.3 ivhb:KantonaleAbweichung</h3>
+<p><code>https://w3id.org/ivhb#KantonaleAbweichung</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
+<p><em>Kantonale Abweichung</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Ein kantonaler Begriff, der anstelle eines harmonisierten IVHB-Regelungsgegenstands verwendet wird, ohne diesem zu widersprechen. Grundlage im Kanton Zürich: Beschluss des Interkantonalen Organs (IOHB) vom 15. Januar 2009 (Leitfaden ZH 2017 S. 45).</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung).</td></tr>
+</tbody></table></div>
+</section>
+<section id="Kernzone">
+<h3>3.4 ivhb:Kernzone ⊑ ivhb:Bauzone</h3>
+<p><code>https://w3id.org/ivhb#Kernzone</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
+<p><em>Kernzone</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Oberklasse</th><td><a href="../ivhb.html#Bauzone">ivhb:Bauzone</a></td></tr>
+<tr><th>Fundstelle</th><td>§ 50 PBG</td></tr>
+<tr><th>rdfs:comment</th><td>Angabe der Zonendatei (aus der BZO). Nur für die lichte Höhe, § 304 Abs. 2 und 3 PBG.</td></tr>
+</tbody></table></div>
+</section>
+<section id="Sanitaerraum">
+<h3>3.5 ivhb:Sanitaerraum ⊑ sia416:Flaechenart</h3>
+<p><code>https://w3id.org/ivhb#Sanitaerraum</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
+<p><em>Sanitärraum</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Oberklasse</th><td><a href="../sia416.html#Flaechenart">sia416:Flaechenart</a></td></tr>
+<tr><th>Fundstelle</th><td>SIA d0165, NNF 7.1; Richtlinie Flächennachweis, Baudirektion Kanton Zürich, HBA-IMA, V1.1 vom 28.8.2025, S. 5</td></tr>
+<tr><th>sia416:teilVon</th><td><a href="../sia416.html#Nebennutzflaeche">sia416:Nebennutzflaeche</a></td></tr>
+<tr><th>rdfs:comment</th><td>Bad, Dusche, WC ausserhalb einer Wohnung: Teil der NNF (7.1); für die Zürcher AZ trotzdem anrechenbar (§ 255 Abs. 2 PBG). Ein Sanitärraum in der Wohnung ist Hauptnutzfläche (HNF 1.1) und wird als HNF klassiert.</td></tr>
+</tbody></table></div>
+</section>
+<section id="Ueberbauungsart">
+<h3>3.6 ivhb:Ueberbauungsart</h3>
+<p><code>https://w3id.org/ivhb#Ueberbauungsart</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
+<p><em>Überbauungsart</em> – Offene oder geschlossene Überbauung einer Zone (§ 286 PBG), festgelegt in der Bau- und Zonenordnung.</p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>§ 286 PBG; § 31 ABV</td></tr>
+<tr><th>rdfs:comment</th><td>Offene oder geschlossene Überbauung einer Zone (§ 286 PBG). Die BZO legt sie je Zone fest (ivhb:ueberbauungsart).</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZuercherMass">
+<h3>3.7 ivhb:ZuercherMass</h3>
+<p><code>https://w3id.org/ivhb#ZuercherMass</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
+<p><em>Zürcher Mass</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Ein Zahlenwert, den das Zürcher Recht (PBG, ABV) für ein «zulässiges Mass» der IVHB festlegt. Referenz und Dokumentation, kein Grenzwert der Prüfung: geprüft wird gegen die Grenzwerte (ivhb:Grenzwert) des Kantons und der Gemeinden.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung).</td></tr>
+</tbody></table></div>
+</section>
+<h2 id="abschnitt-4">4. Objekteigenschaften (3)</h2>
+<p class="kurz"><strong>Objekteigenschaften:</strong> <a href="#ueberbauungsart">ivhb:ueberbauungsart</a>, <a href="#raumOhneZugang">ivhba:raumOhneZugang</a>, <a href="#zugangZu">ivhba:zugangZu</a></p>
+<section id="ueberbauungsart">
+<h3>4.1 ivhb:ueberbauungsart</h3>
+<p><code>https://w3id.org/ivhb#ueberbauungsart</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
+<p><em>Überbauungsart</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Domain</th><td><a href="../ivhb.html#Bauzone">ivhb:Bauzone</a></td></tr>
+<tr><th>Range</th><td><a href="../ivhb.html#Ueberbauungsart">ivhb:Ueberbauungsart</a></td></tr>
+<tr><th>Fundstelle</th><td>§ 286 PBG</td></tr>
+<tr><th>rdfs:comment</th><td>Was die BZO für die Zone festlegt (Bau- und Zonenordnung). Fehlt die Angabe, gilt ivhb:OffeneUeberbauung (§ 286 Abs. 1 PBG).</td></tr>
+</tbody></table></div>
+</section>
+<section id="raumOhneZugang">
+<h3>4.2 ivhba:raumOhneZugang</h3>
+<p><code>https://w3id.org/ivhb/ableitung#raumOhneZugang</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
+<p><em>Raum ohne Zugang</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="https://w3id.org/bot#Space">bot:Space</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>skos:editorialNote</th><td>Umsetzung: Ermitteln_RaumOhneZugang, Urteil_NichtPruefbarGruende.<br>Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar.</td></tr>
+<tr><th>rdfs:comment</th><td>Anrechenbare Verkehrsfläche ohne Gewerbeanteil: ohne Nutzungsangabe und ohne Tür zu einem HNF-Raum, oder ihre erreichbaren HNF-Räume haben keine Fläche, am Gebäude und am Grundstück. Dient der Begründung, warum ein Mass nicht prüfbar ist.</td></tr>
+</tbody></table></div>
+</section>
+<section id="zugangZu">
+<h3>4.3 ivhba:zugangZu</h3>
+<p><code>https://w3id.org/ivhb/ableitung#zugangZu</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
+<p><em>Zugang zu</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Domain</th><td><a href="https://w3id.org/bot#Space">bot:Space</a></td></tr>
+<tr><th>Range</th><td><a href="https://w3id.org/bot#Space">bot:Space</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>skos:editorialNote</th><td>Umsetzung: Ermitteln_Zugang.<br>Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar.</td></tr>
+<tr><th>rdfs:comment</th><td>Von einer Verkehrsfläche (VF) durch eine Tür in einen HNF-Raum, oder, wenn sie keine Tür zu einem HNF-Raum hat, in jeden Raum dahinter.</td></tr>
+</tbody></table></div>
+</section>
+<h2 id="abschnitt-5">5. Datentyp-Eigenschaften (14)</h2>
+<p class="kurz"><strong>Datentyp-Eigenschaften:</strong> <a href="#ausnuetzungsziffer">ivhb:ausnuetzungsziffer</a>, <a href="#azGeschossflaeche">ivhb:azGeschossflaeche</a>, <a href="#azGeschossflaecheAngerechnet">ivhb:azGeschossflaecheAngerechnet</a>, <a href="#flachdach">ivhb:flachdach</a>, <a href="#gegenueberHauptwohnseite">ivhb:gegenueberHauptwohnseite</a>, <a href="#geschlossenUeberbaut">ivhb:geschlossenUeberbaut</a>, <a href="#gewerbeanteilGeschossflaeche">ivhb:gewerbeanteilGeschossflaeche</a>, <a href="#gewerbeanteilZulaessig">ivhb:gewerbeanteilZulaessig</a>, <a href="#inKernzone">ivhb:inKernzone</a>, <a href="#istHauptwohnraum">ivhb:istHauptwohnraum</a>, <a href="#zuHochFuerKleinbaute">ivhb:zuHochFuerKleinbaute</a>, <a href="#azGewerbeflaeche">ivhba:azGewerbeflaeche</a>, <a href="#geschossGewerbeanteil">ivhba:geschossGewerbeanteil</a>, <a href="#teilGewerbeanteil">ivhba:teilGewerbeanteil</a></p>
+<section id="ausnuetzungsziffer">
+<h3>5.1 ivhb:ausnuetzungsziffer</h3>
+<p><code>https://w3id.org/ivhb#ausnuetzungsziffer</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a>, <a href="../ivhb.html#KantonaleAbweichung">ivhb:KantonaleAbweichung</a>, <a href="../ivhb.html#Pruefgroesse">ivhb:Pruefgroesse</a></p>
+<p><em>Ausnützungsziffer</em> – Verhältnis der anrechenbaren Geschossflächen zur anrechenbaren Grundstücksfläche nach § 255 PBG; der Kanton Zürich wendet sie an Stelle der Geschossflächenziffer an.</p>
+<div class="t"><table><tbody>
+<tr><th>Domain</th><td><a href="../ivhb.html#Grundstueck">ivhb:Grundstueck</a></td></tr>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
+<tr><th>Fundstelle</th><td>Kanton Zürich, § 255 PBG (Ausnützungsziffer); Nichtübernahme der Geschossflächenziffer: Beschluss des Interkantonalen Organs (IOHB) vom 15. Januar 2009, Konkordatskantone sind von der Übernahme der GFZ befreit (Leitfaden Harmonisierung der Baubegriffe, Baudirektion ZH, 1. März 2017, S. 45)</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>qudt:hasUnit</th><td><a href="http://qudt.org/vocab/unit/UNITLESS">unit:UNITLESS</a></td></tr>
+<tr><th>skos:altLabel</th><td>AZ</td></tr>
+<tr><th>ivhb:kantonaleAbweichungVon</th><td><a href="../ivhb.html#geschossflaechenziffer">ivhb:geschossflaechenziffer</a></td></tr>
+<tr><th>skos:closeMatch</th><td><a href="../ivhb.html#geschossflaechenziffer">ivhb:geschossflaechenziffer</a></td></tr>
+<tr><th>rdfs:comment</th><td>Der Kanton Zürich übernimmt 29 der 30 IVHB-Begriffe, nicht die Geschossflächenziffer; es gilt die Ausnützungsziffer. Sie ist nur ähnlich (skos:closeMatch): angerechnet werden Räume für Wohnen, Arbeiten und dauernden Aufenthalt, in Dach-, Attika- und Untergeschossen nur über der Normalgeschossfläche.</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+<tr><th>ivhb:herleitungsart</th><td>Verhältnis (Zähler: Summe der AZ-anrechenbaren Geschossflächen aller Geschosse)</td></tr>
+<tr><th>ivhb:gemessenAn</th><td><a href="../ivhb.html#Grundstueck">ivhb:Grundstueck</a></td></tr>
+<tr><th>ivhb:zaehler</th><td><a href="../ivhb.html#azGeschossflaeche">ivhb:azGeschossflaeche</a></td></tr>
+<tr><th>ivhb:nenner</th><td><a href="../ivhb.html#anrechenbareGrundstuecksflaeche">ivhb:anrechenbareGrundstuecksflaeche</a></td></tr>
+<tr><th>ivhba:benoetigt</th><td><a href="../ivhb.html#azGeschossflaeche">ivhb:azGeschossflaeche</a><br><a href="../ivhb.html#azGeschossflaecheAngerechnet">ivhb:azGeschossflaecheAngerechnet</a><br><a href="../ivhb.html#anrechenbareGrundstuecksflaeche">ivhb:anrechenbareGrundstuecksflaeche</a></td></tr>
+<tr><th>ivhba:ableitung</th><td>[ rdf:type <a href="../ableitung.html#Ableitung">ivhba:Ableitung</a> ; ivhba:stufe 2 ; ivhba:verfahren <a href="../ableitung.html#Berechnung">ivhba:Berechnung</a> ; ivhba:vorbedingung <a href="../ableitung.html#DQ_GrundstuecksflaecheAusAV">ivhba:DQ_GrundstuecksflaecheAusAV</a> ; ivhba:regel [ rdf:type <a href="http://www.w3.org/ns/shacl#SPARQLRule">sh:SPARQLRule</a> ; sh:construct <details><summary>CONSTRUCT { $this ivhb:ausnuetzungsziffer ?az } WHERE {
+        { SELECT $this ( …</summary><pre>
+      CONSTRUCT { $this ivhb:ausnuetzungsziffer ?az } WHERE {
+        { SELECT $this (SUM(?f) AS ?s) WHERE { ?b ivhb:stehtAuf $this ; bot:hasStorey ?st . ?st ivhb:azGeschossflaeche ?f } GROUP BY $this }
+        $this ivhb:anrechenbareGrundstuecksflaeche ?g . BIND(?s / ?g AS ?az) }</pre></details> ] ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="azGeschossflaeche">
+<h3>5.2 ivhb:azGeschossflaeche</h3>
+<p><code>https://w3id.org/ivhb#azGeschossflaeche</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>AZ-anrechenbare Geschossfläche</em> – Geschossfläche eines Geschosses, die für die Ausnützungsziffer zählt, bevor § 255 Abs. 3 PBG angewendet wird: Räume für Wohnen, Arbeiten oder dauernden Aufenthalt samt zugehörigen Erschliessungsflächen, Sanitärräumen und inneren Trennwänden.</p>
+<div class="t"><table><tbody>
+<tr><th>Domain</th><td><a href="https://w3id.org/bot#Storey">bot:Storey</a></td></tr>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
+<tr><th>Fundstelle</th><td>PBG ZH § 255 Abs. 2 bis 4</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>Messgrösse</td></tr>
+<tr><th>qudt:hasUnit</th><td><a href="http://qudt.org/vocab/unit/M2">unit:M2</a></td></tr>
+<tr><th>rdfs:comment</th><td>Anrechenbare Geschossfläche eines Geschosses vor § 255 Abs. 3 PBG: Räume für Wohnen, Arbeiten oder dauernden Aufenthalt mit den zugehörigen Erschliessungsflächen und Sanitärräumen samt inneren Trennwänden. Was nach Abs. 3 angerechnet wird, steht in ivhb:azGeschossflaecheAngerechnet.</td></tr>
+<tr><th>ivhb:herleitungsart</th><td>Summe (nur anrechenbare Flächen)</td></tr>
+<tr><th>ivhb:gemessenAn</th><td><a href="https://w3id.org/bot#Storey">bot:Storey</a></td></tr>
+<tr><th>ivhb:angerechnet</th><td><a href="../sia416.html#Hauptnutzflaeche">sia416:Hauptnutzflaeche</a><br><a href="../ivhb.html#Sanitaerraum">ivhb:Sanitaerraum</a><br><a href="../sia416.html#Verkehrsflaeche">sia416:Verkehrsflaeche</a><br><a href="../ivhb.html#Innenwand">ivhb:Innenwand</a></td></tr>
+<tr><th>ivhb:nichtAngerechnet</th><td><a href="../sia416.html#Nebennutzflaeche">sia416:Nebennutzflaeche</a><br><a href="../sia416.html#Funktionsflaeche">sia416:Funktionsflaeche</a><br><a href="../ivhb.html#Aussenwand">ivhb:Aussenwand</a></td></tr>
+<tr><th>ivhba:benoetigt</th><td><a href="../ableitung.html#raumflaeche">ivhba:raumflaeche</a><br><a href="../ableitung.html#azAnrechenbar">ivhba:azAnrechenbar</a><br><a href="../ivhb.html#wandGrundflaeche">ivhb:wandGrundflaeche</a><br><a href="../ivhb.html#istAussenwand">ivhb:istAussenwand</a><br><a href="../ableitung.html#wandBegrenztRaum">ivhba:wandBegrenztRaum</a><br><a href="../ableitung.html#flaecheInnerhalbAussenwaende">ivhba:flaecheInnerhalbAussenwaende</a></td></tr>
+<tr><th>ivhba:ableitung</th><td>[ rdf:type <a href="../ableitung.html#Ableitung">ivhba:Ableitung</a> ; ivhba:stufe 2 ; ivhba:verfahren <a href="../ableitung.html#Berechnung">ivhba:Berechnung</a> ; ivhba:regel <a href="../ableitung.html#azGeschossflaeche_Regel">ivhba:azGeschossflaeche_Regel</a> ]</td></tr>
+<tr><th>ivhba:hinweis</th><td>[ rdfs:label Raum-Wand-Grenzen fehlen im Geschoss: alle Innenwände zählen <small>@de</small> ; ivhba:elemente <details><summary>SELECT ?e WHERE { $this a bot:Storey . BIND($this AS ?e)
+      FILTER NOT EXISTS …</summary><pre>SELECT ?e WHERE { $this a bot:Storey . BIND($this AS ?e)
+      FILTER NOT EXISTS { $this bot:containsElement ?x . ?x ivhba:wandBegrenztRaum ?y } }</pre></details> ]</td></tr>
+<tr><th>ivhba:aufloesung</th><td>0.001</td></tr>
+<tr><th>ivhba:geo3d</th><td><a href="../ableitung.html#azGeschossflaecheRezept">ivhba:azGeschossflaecheRezept</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="azGeschossflaecheAngerechnet">
+<h3>5.3 ivhb:azGeschossflaecheAngerechnet</h3>
+<p><code>https://w3id.org/ivhb#azGeschossflaecheAngerechnet</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>an die AZ angerechnete Geschossfläche (nach § 255 Abs. 3)</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Domain</th><td><a href="https://w3id.org/bot#Storey">bot:Storey</a></td></tr>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
+<tr><th>Fundstelle</th><td>PBG ZH § 255 Abs. 3</td></tr>
+<tr><th>qudt:hasUnit</th><td><a href="http://qudt.org/vocab/unit/M2">unit:M2</a></td></tr>
+<tr><th>skos:editorialNote</th><td>Umsetzung: Rechnen_AZ_Geschossflaeche.</td></tr>
+<tr><th>rdfs:comment</th><td>Angerechnete Fläche je Geschoss: in Vollgeschossen die ganze ivhb:azGeschossflaeche, in Dach-, Attika- und Untergeschossen nur den Teil über der Normalgeschossfläche; ein Untergeschoss mit anrechenbaren Räumen ganz (ABV § 9). Ohne zulässige AZ oder Vollgeschosszahl die ganze Fläche.</td></tr>
+<tr><th>ivhba:benoetigt</th><td><a href="../ivhb.html#azGeschossflaeche">ivhb:azGeschossflaeche</a><br><a href="../ivhb.html#Dachgeschoss">ivhb:Dachgeschoss</a><br><a href="../ivhb.html#Attikageschoss">ivhb:Attikageschoss</a><br><a href="../ivhb.html#Untergeschoss">ivhb:Untergeschoss</a><br><a href="../ableitung.html#azAnrechenbar">ivhba:azAnrechenbar</a><br><a href="../ivhb.html#anrechenbareGrundstuecksflaeche">ivhb:anrechenbareGrundstuecksflaeche</a></td></tr>
+<tr><th>ivhb:bezugMass</th><td><a href="../ivhb.html#ausnuetzungsziffer">ivhb:ausnuetzungsziffer</a><br><a href="../ivhb.html#vollgeschossZahl">ivhb:vollgeschossZahl</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="flachdach">
+<h3>5.4 ivhb:flachdach</h3>
+<p><code>https://w3id.org/ivhb#flachdach</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>hat Flachdach</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Domain</th><td><a href="https://w3id.org/bot#Building">bot:Building</a></td></tr>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Wahr, wenn ivhb:schraegdach am Gebäude gemessen falsch ist.</td></tr>
+<tr><th>skos:editorialNote</th><td>Auslegung, nicht amtlich bestätigt: Masse eines Schrägdachs gelten nicht bei einem Flachdach.<br>Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar.</td></tr>
+</tbody></table></div>
+</section>
+<section id="gegenueberHauptwohnseite">
+<h3>5.5 ivhb:gegenueberHauptwohnseite</h3>
+<p><code>https://w3id.org/ivhb#gegenueberHauptwohnseite</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>liegt gegenüber der Hauptwohnseite</em> – Seite eines Gebäudes, die der Hauptwohnseite gegenüberliegt: ihre Richtung weicht höchstens um den Winkel, bis zu dem Seiten bei der Mehrlänge als gleich gerichtet gelten, von der Gegenrichtung der Hauptwohnseite ab.</p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: macht Vorschriften wie BZO Embrach Art. 47 Abs. 2 prüfbar («Gebäudeseite, welche gegenüber dem grossen Grundabstand liegt»); das Recht nennt keinen Winkel.</td></tr>
+</tbody></table></div>
+</section>
+<section id="geschlossenUeberbaut">
+<h3>5.6 ivhb:geschlossenUeberbaut</h3>
+<p><code>https://w3id.org/ivhb#geschlossenUeberbaut</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>Seite geschlossen überbaut (auf die Grenze gestellt oder zusammengebaut)</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Domain</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
+<tr><th>Fundstelle</th><td>§ 31 Abs. 2 ABV</td></tr>
+<tr><th>rdfs:comment</th><td>Gilt in Zonen mit geschlossener Überbauung, wenn der Grenz- oder Gebäudeabstand der Seite höchstens ZH_MP_Grenzbau_Toleranz beträgt. Grenz- und Gebäudeabstände dieser Seite tragen die Bedingung «nicht geschlossen überbaut».</td></tr>
+</tbody></table></div>
+</section>
+<section id="gewerbeanteilGeschossflaeche">
+<h3>5.7 ivhb:gewerbeanteilGeschossflaeche</h3>
+<p><code>https://w3id.org/ivhb#gewerbeanteilGeschossflaeche</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a>, <a href="../ivhb.html#Pruefgroesse">ivhb:Pruefgroesse</a></p>
+<p><em>Gewerbeanteil an der anrechenbaren Geschossfläche</em> – Auf Gewerbe entfallender Teil der angerechneten Geschossfläche eines Gebäudes, geteilt durch diese Fläche.</p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
+<tr><th>Fundstelle</th><td>BZO der Gemeinden; § 255 PBG</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>qudt:hasUnit</th><td><a href="http://qudt.org/vocab/unit/UNITLESS">unit:UNITLESS</a></td></tr>
+<tr><th>ivhb:gemessenAn</th><td><a href="https://w3id.org/bot#Building">bot:Building</a></td></tr>
+<tr><th>skos:editorialNote</th><td>Umsetzung: Rechnen_AZ_GewerbeanteilGebaeude.</td></tr>
+<tr><th>rdfs:comment</th><td>Auf Gewerbe entfallender Teil der angerechneten Geschossfläche des Gebäudes geteilt durch diese Fläche. Elgg Art. 48 und 49.</td></tr>
+<tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftWahr">ivhb:EigenschaftWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#hatHauptnutzflaeche">ivhb:hatHauptnutzflaeche</a> ]</td></tr>
+<tr><th>ivhba:brauchtNutzungsangabe</th><td>true</td></tr>
+<tr><th>ivhba:benoetigt</th><td><a href="../ivhb.html#azGeschossflaeche">ivhb:azGeschossflaeche</a><br><a href="../ivhb.html#istAussenwand">ivhb:istAussenwand</a><br><a href="../ivhb.html#wandGrundflaeche">ivhb:wandGrundflaeche</a><br><a href="../ableitung.html#wandBegrenztRaum">ivhba:wandBegrenztRaum</a><br><a href="../ableitung.html#tuerBegrenztRaum">ivhba:tuerBegrenztRaum</a><br><a href="../ivhb.html#azGeschossflaecheAngerechnet">ivhb:azGeschossflaecheAngerechnet</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="gewerbeanteilZulaessig">
+<h3>5.8 ivhb:gewerbeanteilZulaessig</h3>
+<p><code>https://w3id.org/ivhb#gewerbeanteilZulaessig</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a>, <a href="../ivhb.html#Pruefgroesse">ivhb:Pruefgroesse</a></p>
+<p><em>Gewerbeanteil an der zulässigen anrechenbaren Geschossfläche</em> – Auf Gewerbe entfallende angerechnete Geschossfläche aller Gebäude eines Grundstücks, geteilt durch die zulässige Ausnützungsziffer mal die anrechenbare Grundstücksfläche.</p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
+<tr><th>Fundstelle</th><td>BZO der Gemeinden; § 255 PBG</td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>qudt:hasUnit</th><td><a href="http://qudt.org/vocab/unit/UNITLESS">unit:UNITLESS</a></td></tr>
+<tr><th>ivhb:gemessenAn</th><td><a href="../ivhb.html#Grundstueck">ivhb:Grundstueck</a></td></tr>
+<tr><th>skos:editorialNote</th><td>Umsetzung: Rechnen_AZ_GewerbeanteilZulaessig.<br>Auslegung, nicht amtlich bestätigt: je Grundstück, weil die zulässige Fläche am Grundstück hängt.</td></tr>
+<tr><th>rdfs:comment</th><td>Auf Gewerbe entfallende angerechnete Geschossfläche aller Gebäude des Grundstücks geteilt durch zulässige Ausnützungsziffer × anrechenbare Grundstücksfläche. Richterswil Art. 6 Abs. 1.</td></tr>
+<tr><th>ivhba:brauchtNutzungsangabe</th><td>true</td></tr>
+<tr><th>ivhba:benoetigt</th><td><a href="../ivhb.html#gewerbeanteilGeschossflaeche">ivhb:gewerbeanteilGeschossflaeche</a><br><a href="../ableitung.html#tuerBegrenztRaum">ivhba:tuerBegrenztRaum</a><br><a href="../ivhb.html#anrechenbareGrundstuecksflaeche">ivhb:anrechenbareGrundstuecksflaeche</a><br><a href="../ivhb.html#istKleinbaute">ivhb:istKleinbaute</a></td></tr>
+<tr><th>ivhb:bezugMass</th><td><a href="../ivhb.html#ausnuetzungsziffer">ivhb:ausnuetzungsziffer</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="inKernzone">
+<h3>5.9 ivhb:inKernzone</h3>
+<p><code>https://w3id.org/ivhb#inKernzone</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>in Kernzone</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Domain</th><td><a href="../ivhb.html#Grundstueck">ivhb:Grundstueck</a></td></tr>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Wahr, wenn die massgebende Zone des Grundstücks eine ivhb:Kernzone ist. Bedingung der lichten Höhe 2,3 m (§ 304 Abs. 2 PBG).</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar.</td></tr>
+</tbody></table></div>
+</section>
+<section id="istHauptwohnraum">
+<h3>5.10 ivhb:istHauptwohnraum</h3>
+<p><code>https://w3id.org/ivhb#istHauptwohnraum</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>ist Hauptwohnraum</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Domain</th><td><a href="https://w3id.org/bot#Space">bot:Space</a></td></tr>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
+<tr><th>Fundstelle</th><td>BZO der Gemeinden</td></tr>
+<tr><th>rdfs:comment</th><td>Folgt aus den Einstufungsregeln des Kantons; eine Zone kann sie ersetzen.</td></tr>
+<tr><th>skos:editorialNote</th><td>Abgrenzung und Messweise sind eine eigene Festlegung.</td></tr>
+</tbody></table></div>
+</section>
+<section id="zuHochFuerKleinbaute">
+<h3>5.11 ivhb:zuHochFuerKleinbaute</h3>
+<p><code>https://w3id.org/ivhb#zuHochFuerKleinbaute</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>zu hoch für eine Kleinbaute</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Domain</th><td><a href="https://w3id.org/bot#Building">bot:Building</a></td></tr>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
+<tr><th>Fundstelle</th><td>§ 2a Abs. 1 und 2 ABV</td></tr>
+<tr><th>rdfs:comment</th><td>Wahr, wenn das Gebäude alle Masse einer Kleinbaute oder Anbaute erfüllt ausser der Gesamthöhe (§ 2a ABV).</td></tr>
+</tbody></table></div>
+</section>
+<section id="azGewerbeflaeche">
+<h3>5.12 ivhba:azGewerbeflaeche</h3>
+<p><code>https://w3id.org/ivhb/ableitung#azGewerbeflaeche</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>angerechnete Geschossfläche Gewerbe</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Domain</th><td><a href="https://w3id.org/bot#Building">bot:Building</a></td></tr>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>qudt:hasUnit</th><td><a href="http://qudt.org/vocab/unit/M2">unit:M2</a></td></tr>
+<tr><th>skos:editorialNote</th><td>Umsetzung: Rechnen_AZ_GewerbeanteilGebaeude.<br>Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar.</td></tr>
+<tr><th>rdfs:comment</th><td>Auf Gewerbe entfallender Teil der angerechneten Geschossfläche des Gebäudes.</td></tr>
+</tbody></table></div>
+</section>
+<section id="geschossGewerbeanteil">
+<h3>5.13 ivhba:geschossGewerbeanteil</h3>
+<p><code>https://w3id.org/ivhb/ableitung#geschossGewerbeanteil</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>Gewerbeanteil des Geschosses</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Domain</th><td><a href="https://w3id.org/bot#Storey">bot:Storey</a></td></tr>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#double">xsd:double</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>skos:editorialNote</th><td>Umsetzung: Ermitteln_GewerbeanteilGeschoss, Ermitteln_WohnGewerbeanteil, Rechnen_AZ_GewerbeanteilGebaeude.<br>Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar.</td></tr>
+<tr><th>rdfs:comment</th><td>0 bis 1: Gewerbeanteil der anrechenbaren Räume und ihrer Innenwände im Geschoss; Grundlage für den Wohn- und Gewerbeanteil und für den Gewerbeanteil der Geschossfläche des Gebäudes.</td></tr>
+</tbody></table></div>
+</section>
+<section id="teilGewerbeanteil">
+<h3>5.14 ivhba:teilGewerbeanteil</h3>
+<p><code>https://w3id.org/ivhb/ableitung#teilGewerbeanteil</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>Gewerbeanteil des Teils</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#double">xsd:double</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>skos:editorialNote</th><td>Umsetzung: Ermitteln_GewerbeanteilRaum, Ermitteln_GewerbeanteilWand.<br>Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar.</td></tr>
+<tr><th>rdfs:comment</th><td>0 bis 1: welcher Teil der Fläche eines anrechenbaren Raums oder einer Innenwand zum Gewerbe zählt, der Rest zum Wohnen.</td></tr>
+</tbody></table></div>
+</section>
+<h2 id="abschnitt-6">6. Werte (40)</h2>
+<p class="kurz"><strong>Werte:</strong> <a href="#GeschlosseneUeberbauung">ivhb:GeschlosseneUeberbauung</a>, <a href="#MA_Fensterflaeche">ivhb:MA_Fensterflaeche</a>, <a href="#OffeneUeberbauung">ivhb:OffeneUeberbauung</a>, <a href="#ZH_AttikaZuschlag">ivhb:ZH_AttikaZuschlag</a>, <a href="#ZH_BruestungZuschlag">ivhb:ZH_BruestungZuschlag</a>, <a href="#ZH_Dachaufbauten_Anteil">ivhb:ZH_Dachaufbauten_Anteil</a>, <a href="#ZH_Dachneigung_Max">ivhb:ZH_Dachneigung_Max</a>, <a href="#ZH_Dachneigung_Min">ivhb:ZH_Dachneigung_Min</a>, <a href="#ZH_Fassadenhoehe_Flachdach_Messweise">ivhb:ZH_Fassadenhoehe_Flachdach_Messweise</a>, <a href="#ZH_FlachdachAufbauten_Anteil">ivhb:ZH_FlachdachAufbauten_Anteil</a>, <a href="#ZH_GiebelZuschlag">ivhb:ZH_GiebelZuschlag</a>, <a href="#ZH_GrosserGrundabstand">ivhb:ZH_GrosserGrundabstand</a>, <a href="#ZH_HWS_BesonnteSeite">ivhb:ZH_HWS_BesonnteSeite</a>, <a href="#ZH_HWS_FensterHauptwohnraeume">ivhb:ZH_HWS_FensterHauptwohnraeume</a>, <a href="#ZH_HWS_FreiWaehlbar">ivhb:ZH_HWS_FreiWaehlbar</a>, <a href="#ZH_HWS_Hauptwohnseite">ivhb:ZH_HWS_Hauptwohnseite</a>, <a href="#ZH_HWS_LaengereSeite">ivhb:ZH_HWS_LaengereSeite</a>, <a href="#ZH_Hauptwohnseite_Messweise">ivhb:ZH_Hauptwohnseite_Messweise</a>, <a href="#ZH_KleinbautenGrenzabstand">ivhb:ZH_KleinbautenGrenzabstand</a>, <a href="#ZH_KleinerGrundabstand">ivhb:ZH_KleinerGrundabstand</a>, <a href="#ZH_MP_Bruestung_Rueckversatz">ivhb:ZH_MP_Bruestung_Rueckversatz</a>, <a href="#ZH_MP_Fassadenlaenge_Gleich">ivhb:ZH_MP_Fassadenlaenge_Gleich</a>, <a href="#ZH_MP_Fensterflaeche_Gleich">ivhb:ZH_MP_Fensterflaeche_Gleich</a>, <a href="#ZH_MP_Geschosshoehe_Gleich">ivhb:ZH_MP_Geschosshoehe_Gleich</a>, <a href="#ZH_MP_Grenzbau_Toleranz">ivhb:ZH_MP_Grenzbau_Toleranz</a>, <a href="#ZH_MP_Mehrlaenge_Winkel">ivhb:ZH_MP_Mehrlaenge_Winkel</a>, <a href="#ZH_MP_UnbedeutendRueckspringend_Anteil">ivhb:ZH_MP_UnbedeutendRueckspringend_Anteil</a>, <a href="#ZH_MP_UnbedeutendRueckspringend_Tiefe">ivhb:ZH_MP_UnbedeutendRueckspringend_Tiefe</a>, <a href="#ZH_Mehrhoehe">ivhb:ZH_Mehrhoehe</a>, <a href="#ZH_MehrlaengeGross">ivhb:ZH_MehrlaengeGross</a>, <a href="#ZH_MehrlaengeKlein">ivhb:ZH_MehrlaengeKlein</a>, <a href="#ZH_Mindestausnuetzung">ivhb:ZH_Mindestausnuetzung</a>, <a href="#ZH_Mindestbaumasse">ivhb:ZH_Mindestbaumasse</a>, <a href="#ZH_OffenerGebaeudeteil_Umgrenzung">ivhb:ZH_OffenerGebaeudeteil_Umgrenzung</a>, <a href="#ZH_Zusammenrechnen_Gebaeudelaenge">ivhb:ZH_Zusammenrechnen_Gebaeudelaenge</a>, <a href="#ZH_Zusammenrechnen_Mehrlaenge">ivhb:ZH_Zusammenrechnen_Mehrlaenge</a>, <a href="#MP_Nutzung_Gewerbe">ivhba:MP_Nutzung_Gewerbe</a>, <a href="#MP_Nutzung_Wohnen">ivhba:MP_Nutzung_Wohnen</a>, <a href="#azGeschossflaecheRezept">ivhba:azGeschossflaecheRezept</a>, <a href="#fassadenHoeheSeiteRezept">ivhba:fassadenHoeheSeiteRezept</a></p>
+<section id="GeschlosseneUeberbauung">
+<h3>6.1 ivhb:GeschlosseneUeberbauung</h3>
+<p><code>https://w3id.org/ivhb#GeschlosseneUeberbauung</code></p>
+<p class="typ">a <a href="../ivhb.html#Ueberbauungsart">ivhb:Ueberbauungsart</a></p>
+<p><em>geschlossene Überbauung (erlaubt oder vorgeschrieben)</em> – Überbauungsart, bei der Gebäude zusammengebaut oder auf die Grenze gestellt werden dürfen oder müssen; an solchen Seiten gelten keine Grenz- und Gebäudeabstände (§ 286 Abs. 2 PBG).</p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>§ 286 Abs. 2 PBG; § 31 Abs. 2 ABV</td></tr>
+<tr><th>rdfs:comment</th><td>Gebäude dürfen oder müssen zusammengebaut oder auf die Grenze gestellt werden; an solchen Seiten gelten keine Grenz- und Gebäudeabstände.</td></tr>
+</tbody></table></div>
+</section>
+<section id="MA_Fensterflaeche">
+<h3>6.2 ivhb:MA_Fensterflaeche</h3>
+<p><code>https://w3id.org/ivhb#MA_Fensterflaeche</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
+<p><em>grösste Fensterfläche der Hauptwohnräume</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+</tbody></table></div>
+</section>
+<section id="OffeneUeberbauung">
+<h3>6.3 ivhb:OffeneUeberbauung</h3>
+<p><code>https://w3id.org/ivhb#OffeneUeberbauung</code></p>
+<p class="typ">a <a href="../ivhb.html#Ueberbauungsart">ivhb:Ueberbauungsart</a></p>
+<p><em>offene Überbauung</em> – Überbauungsart, bei der alle Grenz- und Gebäudeabstände gelten; sie gilt, wo nichts anderes bestimmt ist (§ 286 Abs. 1 PBG).</p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>§ 286 Abs. 1 PBG</td></tr>
+<tr><th>rdfs:comment</th><td>Gilt, wo nichts anderes bestimmt ist; alle Grenz- und Gebäudeabstände gelten.</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_AttikaZuschlag">
+<h3>6.4 ivhb:ZH_AttikaZuschlag</h3>
+<p><code>https://w3id.org/ivhb#ZH_AttikaZuschlag</code></p>
+<p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
+<p><em>Attikazuschlag zur Fassadenhöhe</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>§ 280 Abs. 2 PBG; Leitfaden S. 24</td></tr>
+<tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#fassadenHoehe">ivhb:fassadenHoehe</a></td></tr>
+<tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftWahr">ivhb:EigenschaftWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#attikaFassadenbuendig">ivhb:attikaFassadenbuendig</a> ]<br>[ ivhb:art <a href="../ivhb.html#MassUeberSchwelle">ivhb:MassUeberSchwelle</a> ; ivhb:mass <a href="../ivhb.html#attikageschossZahl">ivhb:attikageschossZahl</a> ; ivhb:schwelle 0 ]</td></tr>
+<tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_280_Abs2">erl:PBG_280_Abs2</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_BruestungZuschlag">
+<h3>6.5 ivhb:ZH_BruestungZuschlag</h3>
+<p><code>https://w3id.org/ivhb#ZH_BruestungZuschlag</code></p>
+<p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
+<p><em>Brüstungszuschlag zur Fassadenhöhe</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>§ 278 Abs. 2 PBG; BZO der Gemeinden</td></tr>
+<tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#fassadenHoehe">ivhb:fassadenHoehe</a></td></tr>
+<tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftWahr">ivhb:EigenschaftWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#bruestungInFassadenflucht">ivhb:bruestungInFassadenflucht</a> ]</td></tr>
+<tr><th>rdfs:comment</th><td>Ohne Wert: die Zone setzt ihn. Nur an Seiten von Gebäuden mit Flachdach (ivhb:bruestungInFassadenflucht); weitere Bedingungen (z. B. mit Attikageschoss, nur traufseitig) nennt die Zone nach ihrer BZO. «Offen oder verglast» und «an dieser Stelle» werden nicht unterschieden.</td></tr>
+<tr><th>skos:editorialNote</th><td>Auslegung, nicht amtlich bestätigt: Attika-Bedingung nach dem Wortlaut der jeweiligen BZO in der Zone, nicht in der Vorlage.</td></tr>
+<tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_278_Abs2">erl:PBG_278_Abs2</a></td></tr>
+<tr><th>ivhb:begruendung</th><td>BZO der Gemeinde: die Stelle steht am Grenzwert der Zone</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_Dachaufbauten_Anteil">
+<h3>6.6 ivhb:ZH_Dachaufbauten_Anteil</h3>
+<p><code>https://w3id.org/ivhb#ZH_Dachaufbauten_Anteil</code></p>
+<p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
+<p><em>Dachaufbauten höchstens (Anteil der Fassadenlänge)</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>BZO der Gemeinden (Dachgestaltung)</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+<tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#dachaufbautenAnteil">ivhb:dachaufbautenAnteil</a></td></tr>
+<tr><th>ivhb:begruendung</th><td>BZO der Gemeinden (Dachgestaltung)</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_Dachneigung_Max">
+<h3>6.7 ivhb:ZH_Dachneigung_Max</h3>
+<p><code>https://w3id.org/ivhb#ZH_Dachneigung_Max</code></p>
+<p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
+<p><em>Dachneigung höchstens</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>BZO der Gemeinden (Dachgestaltung)</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+<tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#dachNeigung">ivhb:dachNeigung</a></td></tr>
+<tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftWahr">ivhb:EigenschaftWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#schraegdach">ivhb:schraegdach</a> ]<br>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#istKleinbaute">ivhb:istKleinbaute</a> ; rdfs:label nur Hauptgebäude <small>@de</small> ]</td></tr>
+<tr><th>ivhb:begruendung</th><td>BZO der Gemeinden (Dachgestaltung)</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_Dachneigung_Min">
+<h3>6.8 ivhb:ZH_Dachneigung_Min</h3>
+<p><code>https://w3id.org/ivhb#ZH_Dachneigung_Min</code></p>
+<p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
+<p><em>Dachneigung mindestens</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>BZO der Gemeinden (Dachgestaltung)</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Mindestens">ivhb:Mindestens</a></td></tr>
+<tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#dachNeigung">ivhb:dachNeigung</a></td></tr>
+<tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftWahr">ivhb:EigenschaftWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#schraegdach">ivhb:schraegdach</a> ]<br>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#istKleinbaute">ivhb:istKleinbaute</a> ; rdfs:label nur Hauptgebäude <small>@de</small> ]</td></tr>
+<tr><th>ivhb:begruendung</th><td>BZO der Gemeinden (Dachgestaltung)</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_Fassadenhoehe_Flachdach_Messweise">
+<h3>6.9 ivhb:ZH_Fassadenhoehe_Flachdach_Messweise</h3>
+<p><code>https://w3id.org/ivhb#ZH_Fassadenhoehe_Flachdach_Messweise</code></p>
+<p class="typ">a <a href="../ivhb.html#Messweise">ivhb:Messweise</a></p>
+<p><em>Fassadenhöhe bei Flachdachbauten: bis zum Höheren von Oberkante Dachkonstruktion und Oberkante Brüstung bzw. Geländer, wenn diese weniger als 1 m hinter der Fassadenflucht steht</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>§ 278 Abs. 2 PBG; Leitfaden ZH 2017 S. 23 und 25</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_FlachdachAufbauten_Anteil">
+<h3>6.10 ivhb:ZH_FlachdachAufbauten_Anteil</h3>
+<p><code>https://w3id.org/ivhb#ZH_FlachdachAufbauten_Anteil</code></p>
+<p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
+<p><em>Dachaufbauten bei Flachdach höchstens (Anteil der Fassadenlänge)</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>BZO der Gemeinden (Attikageschosse)</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+<tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#flachdachAufbautenAnteil">ivhb:flachdachAufbautenAnteil</a></td></tr>
+<tr><th>ivhb:begruendung</th><td>BZO der Gemeinden (Attikageschosse)</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_GiebelZuschlag">
+<h3>6.11 ivhb:ZH_GiebelZuschlag</h3>
+<p><code>https://w3id.org/ivhb#ZH_GiebelZuschlag</code></p>
+<p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
+<p><em>Giebelzuschlag zur Fassadenhöhe</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>§ 280 Abs. 1 PBG; Leitfaden S. 23</td></tr>
+<tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#fassadenHoehe">ivhb:fassadenHoehe</a></td></tr>
+<tr><th>ivhb:betragsart</th><td><a href="../ivhb.html#AnteilUeberSchwelle">ivhb:AnteilUeberSchwelle</a></td></tr>
+<tr><th>ivhb:mass</th><td><a href="../ivhb.html#fassadenLaenge">ivhb:fassadenLaenge</a></td></tr>
+<tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftWahr">ivhb:EigenschaftWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#giebelseite">ivhb:giebelseite</a> ]</td></tr>
+<tr><th>rdfs:comment</th><td>Höhe aus 45° Dachneigung = halbe Giebelbreite (Anteil 0.5 der Fassadenlänge der Giebelseite). Den Höchstwert nennt der Kanton (7 m) oder die BZO.</td></tr>
+<tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_280_Abs1">erl:PBG_280_Abs1</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_GrosserGrundabstand">
+<h3>6.12 ivhb:ZH_GrosserGrundabstand</h3>
+<p><code>https://w3id.org/ivhb#ZH_GrosserGrundabstand</code></p>
+<p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
+<p><em>grosser Grundabstand</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>BZO der Gemeinden; § 260 PBG</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Mindestens">ivhb:Mindestens</a></td></tr>
+<tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#grenzAbstand">ivhb:grenzAbstand</a></td></tr>
+<tr><th>ivhb:istAus</th><td><a href="../ableitung.html#grenzAbstandLotrecht">ivhba:grenzAbstandLotrecht</a></td></tr>
+<tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftWahr">ivhb:EigenschaftWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#istHauptwohnseite">ivhb:istHauptwohnseite</a> ]</td></tr>
+<tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_260">erl:PBG_260</a></td></tr>
+<tr><th>ivhb:begruendung</th><td>BZO der Gemeinde: die Stelle steht am Grenzwert der Zone</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_HWS_BesonnteSeite">
+<h3>6.13 ivhb:ZH_HWS_BesonnteSeite</h3>
+<p><code>https://w3id.org/ivhb#ZH_HWS_BesonnteSeite</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
+<p><em>besonnte Seite (Sonnenstand nicht ausgewertet)</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>BZO der Gemeinden</td></tr>
+<tr><th>ivhb:kennung</th><td>besonnte_seite</td></tr>
+<tr><th>ivhb:merkmalArt</th><td><a href="../ivhb.html#MA_NurHinweis">ivhb:MA_NurHinweis</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_HWS_FensterHauptwohnraeume">
+<h3>6.14 ivhb:ZH_HWS_FensterHauptwohnraeume</h3>
+<p><code>https://w3id.org/ivhb#ZH_HWS_FensterHauptwohnraeume</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
+<p><em>Fenster der Hauptwohnräume</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>BZO Elgg Art. 63 Abs. 4</td></tr>
+<tr><th>ivhb:kennung</th><td>fenster_hauptwohnraeume</td></tr>
+<tr><th>ivhb:merkmalArt</th><td><a href="../ivhb.html#MA_Fensterflaeche">ivhb:MA_Fensterflaeche</a></td></tr>
+<tr><th>rdfs:comment</th><td>Die Seite mit der grössten Fensterfläche der Hauptwohnräume ; ohne Fenster an Hauptwohnräumen nicht bestimmbar.</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_HWS_FreiWaehlbar">
+<h3>6.15 ivhb:ZH_HWS_FreiWaehlbar</h3>
+<p><code>https://w3id.org/ivhb#ZH_HWS_FreiWaehlbar</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
+<p><em>frei wählbar</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>BZO der Gemeinden</td></tr>
+<tr><th>ivhb:kennung</th><td>frei_waehlbar</td></tr>
+<tr><th>ivhb:merkmalArt</th><td><a href="../ivhb.html#MA_FreiWaehlbar">ivhb:MA_FreiWaehlbar</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_HWS_Hauptwohnseite">
+<h3>6.16 ivhb:ZH_HWS_Hauptwohnseite</h3>
+<p><code>https://w3id.org/ivhb#ZH_HWS_Hauptwohnseite</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
+<p><em>Hauptwohnseite ohne Merkmal</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>ivhb:kennung</th><td>hauptwohnseite</td></tr>
+<tr><th>ivhb:merkmalArt</th><td><a href="../ivhb.html#MA_NichtAusModell">ivhb:MA_NichtAusModell</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_HWS_LaengereSeite">
+<h3>6.17 ivhb:ZH_HWS_LaengereSeite</h3>
+<p><code>https://w3id.org/ivhb#ZH_HWS_LaengereSeite</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
+<p><em>längere Seite</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>BZO der Gemeinden</td></tr>
+<tr><th>ivhb:kennung</th><td>laengere_seite</td></tr>
+<tr><th>ivhb:merkmalArt</th><td><a href="../ivhb.html#MA_LaengereSeite">ivhb:MA_LaengereSeite</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_Hauptwohnseite_Messweise">
+<h3>6.18 ivhb:ZH_Hauptwohnseite_Messweise</h3>
+<p><code>https://w3id.org/ivhb#ZH_Hauptwohnseite_Messweise</code></p>
+<p class="typ">a <a href="../ivhb.html#Messweise">ivhb:Messweise</a></p>
+<p><em>Hauptwohnseite: Wahl der Seite nach dem Merkmal der BZO</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>BZO der Gemeinden</td></tr>
+<tr><th>rdfs:comment</th><td>Die Zone nennt das Merkmal (z. B. sued, laengere_seite, fenster_hauptwohnraeume) und, falls geregelt, wer im Zweifel entscheidet. Bei einer Himmelsrichtung gilt die Seite mit dem kleinsten Winkel zu ihr, bis 1° mehr gleich gut; mehrere gleich gute Seiten verletzen «genau eine Hauptwohnseite».</td></tr>
+<tr><th>skos:editorialNote</th><td>Abgrenzung und Messweise sind eine eigene Festlegung.</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_KleinbautenGrenzabstand">
+<h3>6.19 ivhb:ZH_KleinbautenGrenzabstand</h3>
+<p><code>https://w3id.org/ivhb#ZH_KleinbautenGrenzabstand</code></p>
+<p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
+<p><em>Grenzabstand für Kleinbauten und Anbauten</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>BZO der Gemeinden</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Mindestens">ivhb:Mindestens</a></td></tr>
+<tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#grenzAbstand">ivhb:grenzAbstand</a></td></tr>
+<tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftWahr">ivhb:EigenschaftWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#istKleinbaute">ivhb:istKleinbaute</a> ]</td></tr>
+<tr><th>ivhb:vorrangVor</th><td><a href="../ivhb.html#ZH_KleinerGrundabstand">ivhb:ZH_KleinerGrundabstand</a><br><a href="../ivhb.html#ZH_GrosserGrundabstand">ivhb:ZH_GrosserGrundabstand</a></td></tr>
+<tr><th>rdfs:comment</th><td>Nur mit einem Wert der BZO. Ohne diesen Wert gibt es keinen eigenen Kleinbautenabstand: es gilt der ordentliche Grundabstand der Zone, nicht der Kanton.</td></tr>
+<tr><th>ivhb:begruendung</th><td>BZO der Gemeinde: die Stelle steht am Grenzwert der Zone</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_KleinerGrundabstand">
+<h3>6.20 ivhb:ZH_KleinerGrundabstand</h3>
+<p><code>https://w3id.org/ivhb#ZH_KleinerGrundabstand</code></p>
+<p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
+<p><em>kleiner Grundabstand</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>BZO der Gemeinden; § 260 PBG</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Mindestens">ivhb:Mindestens</a></td></tr>
+<tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#grenzAbstand">ivhb:grenzAbstand</a></td></tr>
+<tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#istHauptwohnseite">ivhb:istHauptwohnseite</a> ]</td></tr>
+<tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_260">erl:PBG_260</a></td></tr>
+<tr><th>ivhb:begruendung</th><td>BZO der Gemeinde: die Stelle steht am Grenzwert der Zone</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_MP_Bruestung_Rueckversatz">
+<h3>6.21 ivhb:ZH_MP_Bruestung_Rueckversatz</h3>
+<p><code>https://w3id.org/ivhb#ZH_MP_Bruestung_Rueckversatz</code></p>
+<p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
+<p><em>Fassadenhöhe bei Flachdach: Brüstung oder Geländer zählt, wenn weniger als dieser Abstand hinter der Fassadenflucht (m)</em></p>
+<div class="t"><table><tbody>
+<tr><th>ivhb:fuerMessweise</th><td><a href="../ivhb.html#ZH_Fassadenhoehe_Flachdach_Messweise">ivhb:ZH_Fassadenhoehe_Flachdach_Messweise</a></td></tr>
+<tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
+<tr><th>ivhb:wert</th><td>1.0</td></tr>
+<tr><th>ivhb:fundstelle</th><td>§ 278 Abs. 2 PBG; Leitfaden ZH 2017 S. 23 und 25</td></tr>
+<tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_278_Abs2">erl:PBG_278_Abs2</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_MP_Fassadenlaenge_Gleich">
+<h3>6.22 ivhb:ZH_MP_Fassadenlaenge_Gleich</h3>
+<p><code>https://w3id.org/ivhb#ZH_MP_Fassadenlaenge_Gleich</code></p>
+<p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
+<p><em>Hauptwohnseite: Seiten gelten als gleich lang, wenn sie höchstens so viel voneinander abweichen (m)</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>ivhb:fuerMessweise</th><td><a href="../ivhb.html#ZH_Hauptwohnseite_Messweise">ivhb:ZH_Hauptwohnseite_Messweise</a></td></tr>
+<tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
+<tr><th>ivhb:wert</th><td>0.001</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Toleranz für Fugen und Rundung im Modell, damit Teile, die sich im Bau berühren, auch in der Messung zusammengehören; das Recht nennt keinen Wert.</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_MP_Fensterflaeche_Gleich">
+<h3>6.23 ivhb:ZH_MP_Fensterflaeche_Gleich</h3>
+<p><code>https://w3id.org/ivhb#ZH_MP_Fensterflaeche_Gleich</code></p>
+<p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
+<p><em>Hauptwohnseite: Fensterflächen gelten als gleich gross, wenn sie höchstens so viel voneinander abweichen (m²)</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>ivhb:fuerMessweise</th><td><a href="../ivhb.html#ZH_Hauptwohnseite_Messweise">ivhb:ZH_Hauptwohnseite_Messweise</a></td></tr>
+<tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
+<tr><th>ivhb:wert</th><td>0.0001</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Toleranz für Fugen und Rundung im Modell, damit Teile, die sich im Bau berühren, auch in der Messung zusammengehören; das Recht nennt keinen Wert.</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_MP_Geschosshoehe_Gleich">
+<h3>6.24 ivhb:ZH_MP_Geschosshoehe_Gleich</h3>
+<p><code>https://w3id.org/ivhb#ZH_MP_Geschosshoehe_Gleich</code></p>
+<p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
+<p><em>Dachgeschoss: ein Geschoss liegt über einem Dachgeschoss, wenn es um mehr als diesen Wert höher liegt (m)</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
+<tr><th>ivhb:wert</th><td>0.01</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Toleranz für Fugen und Rundung im Modell, damit Teile, die sich im Bau berühren, auch in der Messung zusammengehören; das Recht nennt keinen Wert.</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_MP_Grenzbau_Toleranz">
+<h3>6.25 ivhb:ZH_MP_Grenzbau_Toleranz</h3>
+<p><code>https://w3id.org/ivhb#ZH_MP_Grenzbau_Toleranz</code></p>
+<p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
+<p><em>Grenzbau: Seite gilt als auf die Grenze gestellt bis zu diesem Grenzabstand (m)</em></p>
+<div class="t"><table><tbody>
+<tr><th>ivhb:fuerMessweise</th><td><a href="../ivhb.html#Grenzabstand_Messweise">ivhb:Grenzabstand_Messweise</a></td></tr>
+<tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
+<tr><th>ivhb:wert</th><td>0.10</td></tr>
+<tr><th>ivhb:fundstelle</th><td>Eigene Festlegung: Messgenauigkeit, kein Rechtswert</td></tr>
+<tr><th>ivhb:begruendung</th><td>Eigene Festlegung: Messgenauigkeit, kein Rechtswert</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_MP_Mehrlaenge_Winkel">
+<h3>6.26 ivhb:ZH_MP_Mehrlaenge_Winkel</h3>
+<p><code>https://w3id.org/ivhb#ZH_MP_Mehrlaenge_Winkel</code></p>
+<p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
+<p><em>Mehrlänge: Seiten gelten als gleich gerichtet bis zu diesem Unterschied der Azimute (Grad)</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>ivhb:fuerMessweise</th><td><a href="../ivhb.html#Mehrlaenge_Messweise">ivhb:Mehrlaenge_Messweise</a></td></tr>
+<tr><th>ivhb:wert</th><td>45.0</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Schwelle, mit der die Prüfung ein Bauteil oder eine Seite einem Begriff zuordnet, den das Recht nur in Worten fasst; das Recht nennt keinen Wert.<br>Auslegung, nicht amtlich bestätigt: Winkel ohne Rechtsbeleg.</td></tr>
+<tr><th>rdfs:comment</th><td>Ohne ivhb:inZone: gilt in allen Zonen.</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_MP_UnbedeutendRueckspringend_Anteil">
+<h3>6.27 ivhb:ZH_MP_UnbedeutendRueckspringend_Anteil</h3>
+<p><code>https://w3id.org/ivhb#ZH_MP_UnbedeutendRueckspringend_Anteil</code></p>
+<p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
+<p><em>unbedeutend rückspringend: höchstens dieser Anteil des zugehörigen Fassadenabschnitts (ein Fünftel)</em></p>
+<div class="t"><table><tbody>
+<tr><th>ivhb:fuerMessweise</th><td><a href="../ivhb.html#Fassadenflucht_Messweise">ivhb:Fassadenflucht_Messweise</a></td></tr>
+<tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
+<tr><th>ivhb:wert</th><td>0.2</td></tr>
+<tr><th>ivhb:fundstelle</th><td>§ 6d Abs. 2 ABV; Leitfaden 2017 S. 19</td></tr>
+<tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#ABV_6d_Abs2">erl:ABV_6d_Abs2</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_MP_UnbedeutendRueckspringend_Tiefe">
+<h3>6.28 ivhb:ZH_MP_UnbedeutendRueckspringend_Tiefe</h3>
+<p><code>https://w3id.org/ivhb#ZH_MP_UnbedeutendRueckspringend_Tiefe</code></p>
+<p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
+<p><em>unbedeutend rückspringend: höchstens so weit zurückversetzt (m)</em></p>
+<div class="t"><table><tbody>
+<tr><th>ivhb:fuerMessweise</th><td><a href="../ivhb.html#Fassadenflucht_Messweise">ivhb:Fassadenflucht_Messweise</a></td></tr>
+<tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
+<tr><th>ivhb:wert</th><td>1.5</td></tr>
+<tr><th>ivhb:fundstelle</th><td>§ 6d Abs. 2 ABV; Leitfaden 2017 S. 19</td></tr>
+<tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#ABV_6d_Abs2">erl:ABV_6d_Abs2</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_Mehrhoehe">
+<h3>6.29 ivhb:ZH_Mehrhoehe</h3>
+<p><code>https://w3id.org/ivhb#ZH_Mehrhoehe</code></p>
+<p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
+<p><em>Mehrhöhenzuschlag zum Grundabstand</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>§ 270 Abs. 2 PBG; § 21 Abs. 2 ABV; BZO der Gemeinden</td></tr>
+<tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#grenzAbstand">ivhb:grenzAbstand</a></td></tr>
+<tr><th>ivhb:reihenfolge</th><td>2</td></tr>
+<tr><th>rdfs:comment</th><td>Ohne Werte: die Zone setzt Betragsart und Zahlen, falls ihre BZO einen Mehrhöhenzuschlag kennt. Sonst gilt der Kanton: ivhb:ZH_Mehrhoehe_Kanton (§ 270 Abs. 2 PBG, Fassadenhöhe der Seite über 12 m, höchstens auf 16,5 m).</td></tr>
+<tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_270_Abs2">erl:PBG_270_Abs2</a>, <a href="../erlasse.html#ABV_21_Abs2">erl:ABV_21_Abs2</a></td></tr>
+<tr><th>ivhb:begruendung</th><td>BZO der Gemeinde: die Stelle steht am Grenzwert der Zone</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_MehrlaengeGross">
+<h3>6.30 ivhb:ZH_MehrlaengeGross</h3>
+<p><code>https://w3id.org/ivhb#ZH_MehrlaengeGross</code></p>
+<p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
+<p><em>Mehrlängenzuschlag zum grossen Grundabstand</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>§§ 21–25 ABV; BZO der Gemeinden</td></tr>
+<tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#grenzAbstand">ivhb:grenzAbstand</a></td></tr>
+<tr><th>ivhb:betragsart</th><td><a href="../ivhb.html#AnteilUeberSchwelle">ivhb:AnteilUeberSchwelle</a></td></tr>
+<tr><th>ivhb:mass</th><td><a href="../ivhb.html#fassadenLaenge">ivhb:fassadenLaenge</a></td></tr>
+<tr><th>ivhb:reihenfolge</th><td>1</td></tr>
+<tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftWahr">ivhb:EigenschaftWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#istHauptwohnseite">ivhb:istHauptwohnseite</a> ]</td></tr>
+<tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#istKleinbaute">ivhb:istKleinbaute</a> ; dct:source § 25 ABV <small>@de</small> ]</td></tr>
+<tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#ABV_21-25">erl:ABV_21-25</a>, <a href="../erlasse.html#ABV_25">erl:ABV_25</a></td></tr>
+<tr><th>ivhb:begruendung</th><td>BZO der Gemeinde: die Stelle steht am Grenzwert der Zone</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_MehrlaengeKlein">
+<h3>6.31 ivhb:ZH_MehrlaengeKlein</h3>
+<p><code>https://w3id.org/ivhb#ZH_MehrlaengeKlein</code></p>
+<p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
+<p><em>Mehrlängenzuschlag zum kleinen Grundabstand</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>§§ 21–25 ABV; BZO der Gemeinden</td></tr>
+<tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#grenzAbstand">ivhb:grenzAbstand</a></td></tr>
+<tr><th>ivhb:betragsart</th><td><a href="../ivhb.html#AnteilUeberSchwelle">ivhb:AnteilUeberSchwelle</a></td></tr>
+<tr><th>ivhb:mass</th><td><a href="../ivhb.html#fassadenLaenge">ivhb:fassadenLaenge</a></td></tr>
+<tr><th>ivhb:reihenfolge</th><td>1</td></tr>
+<tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#istHauptwohnseite">ivhb:istHauptwohnseite</a> ]</td></tr>
+<tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#istKleinbaute">ivhb:istKleinbaute</a> ; dct:source § 25 ABV <small>@de</small> ]</td></tr>
+<tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#ABV_21-25">erl:ABV_21-25</a>, <a href="../erlasse.html#ABV_25">erl:ABV_25</a></td></tr>
+<tr><th>ivhb:begruendung</th><td>BZO der Gemeinde: die Stelle steht am Grenzwert der Zone</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_Mindestausnuetzung">
+<h3>6.32 ivhb:ZH_Mindestausnuetzung</h3>
+<p><code>https://w3id.org/ivhb#ZH_Mindestausnuetzung</code></p>
+<p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
+<p><em>Mindestausnützung (Ausnützungsziffer)</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>§ 49 Abs. 2 lit. a PBG</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Mindestens">ivhb:Mindestens</a></td></tr>
+<tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#ausnuetzungsziffer">ivhb:ausnuetzungsziffer</a></td></tr>
+<tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_49_Abs2_lita">erl:PBG_49_Abs2_lita</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_Mindestbaumasse">
+<h3>6.33 ivhb:ZH_Mindestbaumasse</h3>
+<p><code>https://w3id.org/ivhb#ZH_Mindestbaumasse</code></p>
+<p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
+<p><em>Mindestausnützung (Baumassenziffer, Mindestdichte)</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>§ 49 Abs. 2 lit. a PBG</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Mindestens">ivhb:Mindestens</a></td></tr>
+<tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#baumassenziffer">ivhb:baumassenziffer</a></td></tr>
+<tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_49_Abs2_lita">erl:PBG_49_Abs2_lita</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_OffenerGebaeudeteil_Umgrenzung">
+<h3>6.34 ivhb:ZH_OffenerGebaeudeteil_Umgrenzung</h3>
+<p><code>https://w3id.org/ivhb#ZH_OffenerGebaeudeteil_Umgrenzung</code></p>
+<p class="typ">a <a href="../ivhb.html#ZuercherMass">ivhb:ZuercherMass</a></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>§ 258 Abs. 3 PBG; Leitfaden S. 40</td></tr>
+<tr><th>ivhb:massBegriff</th><td><a href="../ivhb.html#baumassenziffer">ivhb:baumassenziffer</a></td></tr>
+<tr><th>ivhb:massArt</th><td>min</td></tr>
+<tr><th>ivhb:massWert</th><td>0.5</td></tr>
+<tr><th>ivhb:massEinheit</th><td>Anteil</td></tr>
+<tr><th>ivhb:massBezug</th><td>Anteil des Umrisses, der durch Abschlüsse (Wände) umgrenzt sein muss; offene Gebäudeteile, die weniger als zur Hälfte umgrenzt sind, werden nicht angerechnet (bisher: Witterungsbereich bis zur halben Raumhöhe)</td></tr>
+<tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_Zusammenrechnen_Gebaeudelaenge">
+<h3>6.35 ivhb:ZH_Zusammenrechnen_Gebaeudelaenge</h3>
+<p><code>https://w3id.org/ivhb#ZH_Zusammenrechnen_Gebaeudelaenge</code></p>
+<p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
+<p><em>Gebäudelänge: Hauptgebäude unter dem Abstand der Zone zusammenrechnen</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>BZO der Gemeinden (z. B. Herrliberg Art. 37, Oberengstringen Art. 51, Neftenbach Art. 13)</td></tr>
+<tr><th>ivhb:fuerMessweise</th><td><a href="../ivhb.html#Gebaeudelaenge_Messweise">ivhb:Gebaeudelaenge_Messweise</a></td></tr>
+<tr><th>rdfs:comment</th><td>Die Zone setzt die Schwelle (ivhb:wert, m). Die Länge des Partners mindert die Grenze der Gebäudelänge (Summe der Längen ≤ Höchstmass); ist der Partner ein Gebäude der amtlichen Vermessung, ist seine Länge unbekannt, ein Hinweis meldet es, und geprüft wird die eigene Länge allein.</td></tr>
+<tr><th>skos:editorialNote</th><td>Ersetzt ivhb:ZH_MP_Gebaeudelaenge_Zusammenrechnen (Punkte 18 und 19).</td></tr>
+<tr><th>ivhb:begruendung</th><td>BZO der Gemeinden (z. B. Herrliberg Art. 37, Oberengstringen Art. 51, Neftenbach Art. 13)</td></tr>
+</tbody></table></div>
+</section>
+<section id="ZH_Zusammenrechnen_Mehrlaenge">
+<h3>6.36 ivhb:ZH_Zusammenrechnen_Mehrlaenge</h3>
+<p><code>https://w3id.org/ivhb#ZH_Zusammenrechnen_Mehrlaenge</code></p>
+<p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
+<p><em>Mehrlänge: Fassadenlängen von Hauptgebäuden unter dem Abstand der Zone zusammenrechnen</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>BZO der Gemeinden (z. B. Oberweningen 9.2.4, Richterswil Art. 5 Abs. 2, Embrach Art. 47 Abs. 4)</td></tr>
+<tr><th>ivhb:fuerMessweise</th><td><a href="../ivhb.html#Mehrlaenge_Messweise">ivhb:Mehrlaenge_Messweise</a></td></tr>
+<tr><th>rdfs:comment</th><td>Die Zone setzt die Schwelle (ivhb:wert, m). An einer Seite mit Mehrlängenzuschlag zählt die Fassadenlänge gleich gerichteter Seiten des Partners dazu (Winkel höchstens ivhb:ZH_MP_Mehrlaenge_Winkel); bei einem Partner der amtlichen Vermessung meldet es ein Hinweis.</td></tr>
+<tr><th>ivhb:begruendung</th><td>BZO der Gemeinden (z. B. Oberweningen 9.2.4, Richterswil Art. 5 Abs. 2, Embrach Art. 47 Abs. 4)</td></tr>
+</tbody></table></div>
+</section>
+<section id="MP_Nutzung_Gewerbe">
+<h3>6.37 ivhba:MP_Nutzung_Gewerbe</h3>
+<p><code>https://w3id.org/ivhb/ableitung#MP_Nutzung_Gewerbe</code></p>
+<p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
+<p><em>Nutzungsangabe Gewerbe (OccupancyType)</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>ivhb:parameter</th><td>GEWERBE</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Wert der IFC-Angabe OccupancyType, an dem die Prüfung die Nutzung eines Raums erkennt; die Werte legt die Modellvorgabe (IDS) fest.<br>Auslegung, nicht amtlich bestätigt: Wertname offen.</td></tr>
+</tbody></table></div>
+</section>
+<section id="MP_Nutzung_Wohnen">
+<h3>6.38 ivhba:MP_Nutzung_Wohnen</h3>
+<p><code>https://w3id.org/ivhb/ableitung#MP_Nutzung_Wohnen</code></p>
+<p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
+<p><em>Nutzungsangabe Wohnen (OccupancyType)</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>ivhb:parameter</th><td>WOHNEN</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Wert der IFC-Angabe OccupancyType, an dem die Prüfung die Nutzung eines Raums erkennt; die Werte legt die Modellvorgabe (IDS) fest.<br>Auslegung, nicht amtlich bestätigt: Wertname offen.</td></tr>
+</tbody></table></div>
+</section>
+<section id="azGeschossflaecheRezept">
+<h3>6.39 ivhba:azGeschossflaecheRezept</h3>
+<p><code>https://w3id.org/ivhb/ableitung#azGeschossflaecheRezept</code></p>
+<p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
+<div class="t"><table><tbody>
+<tr><th>ivhba:verfahren</th><td><a href="../ableitung.html#Geo3dAbfrage">ivhba:Geo3dAbfrage</a></td></tr>
+<tr><th>ivhba:regel</th><td><a href="../ableitung.html#azGeschossflaeche_Regel">ivhba:azGeschossflaeche_Regel</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="fassadenHoeheSeiteRezept">
+<h3>6.40 ivhba:fassadenHoeheSeiteRezept</h3>
+<p><code>https://w3id.org/ivhb/ableitung#fassadenHoeheSeiteRezept</code></p>
+<p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
+<div class="t"><table><tbody>
+<tr><th>ivhba:verfahren</th><td><a href="../ableitung.html#Geo3dAbfrage">ivhba:Geo3dAbfrage</a></td></tr>
+<tr><th>ivhba:regel</th><td>[ sh:construct <details><summary>CONSTRUCT { ?s a ivhb:Fassadenabschnitt ; geo3d:fassadenHoeheRoh ?hs ; ivhb:fass …</summary><pre>
+CONSTRUCT { ?s a ivhb:Fassadenabschnitt ; geo3d:fassadenHoeheRoh ?hs ; ivhb:fassadenHoehe ?h1mm ; ivhba:fassadenHoeheMesslinie ?linie ; ivhb:fassadenLaenge ?len ; ivhb:azimut ?az . } WHERE {
+  ?k a geo3d:Baukoerper ; geo3d:umriss ?u ; geo3d:seite ?s . ?s ivhb:giebelseite ?gs ; geo3d:oberkante ?ok ; geo:asWKT ?sw ; geo3d:laenge ?len .
+  ?ter a ivhba:Terrainquelle ; geo:hasGeometry/geo:asWKT ?tw .
+  ivhba:MP_Fassadenlinie_Probe ivhb:wert ?probe .
+  ivhb:fassadenHoehe ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)
+  OPTIONAL { SELECT ?s (MAX(?hb0) AS ?hb) WHERE {
+      ?e ivhb:absturzsicherungAn ?s ; ivhb:rueckversatz ?rv ; ivhb:oberkanteUeberFassadenlinie ?hb0 .
+      ivhb:ZH_MP_Bruestung_Rueckversatz ivhb:wert ?rvmax . FILTER(?rv &lt; ?rvmax) } GROUP BY ?s }
+  BIND(geo3d:aufTerrain(?sw, ?tw, ?probe) AS ?fl)
+  BIND(geo3d:maxUeberLinie(?ok, ?fl) AS ?hs0)
+  FILTER(BOUND(?hs0))
+  BIND(IF(BOUND(?hb) &amp;&amp; ?hb &gt; ?hs0 &amp;&amp; NOT EXISTS { ?k ivhb:schraegdach true }, ?hb, ?hs0) AS ?hs)
+  BIND(ROUND(?hs * ?je) / ?je AS ?h1mm)
+  BIND(geo3d:azimut(?sw, ?u) AS ?az)
+  BIND(IF(?hs = ?hs0, geo3d:lotlinie(?ok, ?fl), ?nichts) AS ?linie)   # nicht, wo die Absturzsicherung gilt
+}</pre></details> ]</td></tr>
+</tbody></table></div>
+</section>
+<h2 id="abschnitt-7">7. Weitere Eigenschaften (7)</h2>
+<p class="kurz"><strong>Weitere Eigenschaften:</strong> <a href="#kantonaleAbweichungVon">ivhb:kantonaleAbweichungVon</a>, <a href="#massArt">ivhb:massArt</a>, <a href="#massBegriff">ivhb:massBegriff</a>, <a href="#massBezug">ivhb:massBezug</a>, <a href="#massEinheit">ivhb:massEinheit</a>, <a href="#massWert">ivhb:massWert</a>, <a href="#fassadenHoeheSeite">ivhba:fassadenHoeheSeite</a></p>
+<section id="kantonaleAbweichungVon">
+<h3>7.1 ivhb:kantonaleAbweichungVon</h3>
+<p><code>https://w3id.org/ivhb#kantonaleAbweichungVon</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
+<p><em>kantonale Abweichung von</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Verknüpft einen kantonalen Begriff (ivhb:KantonaleAbweichung) mit dem IVHB-Regelungsgegenstand, den er im betreffenden Kanton ersetzt.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung).</td></tr>
+</tbody></table></div>
+</section>
+<section id="massArt">
+<h3>7.2 ivhb:massArt</h3>
+<p><code>https://w3id.org/ivhb#massArt</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
+<p><em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>max (Höchstmass), min (Mindestmass), Anteil max (Höchstanteil), Zuschlag (Erhöhung eines anderen Masses).</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung).</td></tr>
+</tbody></table></div>
+</section>
+<section id="massBegriff">
+<h3>7.3 ivhb:massBegriff</h3>
+<p><code>https://w3id.org/ivhb#massBegriff</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
+<p><em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Der IVHB-Begriff, zu dem das Mass gehört.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung).</td></tr>
+</tbody></table></div>
+</section>
+<section id="massBezug">
+<h3>7.4 ivhb:massBezug</h3>
+<p><code>https://w3id.org/ivhb#massBezug</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
+<p><em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Wofür oder worauf sich der Wert bezieht (Messweise, Bezugsgrösse).</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung).</td></tr>
+</tbody></table></div>
+</section>
+<section id="massEinheit">
+<h3>7.5 ivhb:massEinheit</h3>
+<p><code>https://w3id.org/ivhb#massEinheit</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
+<p><em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>m, m2 oder Anteil (0 bis 1, bezogen auf ivhb:massBezug).</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung).</td></tr>
+</tbody></table></div>
+</section>
+<section id="massWert">
+<h3>7.6 ivhb:massWert</h3>
+<p><code>https://w3id.org/ivhb#massWert</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
+<p><em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Zahlenwert in der Einheit ivhb:massEinheit.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung).</td></tr>
+</tbody></table></div>
+</section>
+<section id="fassadenHoeheSeite">
+<h3>7.7 ivhba:fassadenHoeheSeite</h3>
+<p><code>https://w3id.org/ivhb/ableitung#fassadenHoeheSeite</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
+<p><em>Fassadenhöhe je Fassadenabschnitt (Regelknoten)</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>ivhba:benoetigt</th><td><a href="../ivhb.html#giebelseite">ivhb:giebelseite</a><br><a href="../ivhb.html#MassgebendesTerrain">ivhb:MassgebendesTerrain</a><br><a href="../ivhb.html#absturzsicherungAn">ivhb:absturzsicherungAn</a><br><a href="../ivhb.html#dachNeigung">ivhb:dachNeigung</a></td></tr>
+<tr><th>ivhba:geo3d</th><td><a href="../ableitung.html#fassadenHoeheSeiteRezept">ivhba:fassadenHoeheSeiteRezept</a></td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar.</td></tr>
+</tbody></table></div>
+</section>
+<h2 id="abschnitt-8">8. Regeln und Formen (1)</h2>
+<p class="kurz"><strong>Regeln und Formen:</strong> <a href="#azGeschossflaeche_Regel">ivhba:azGeschossflaeche_Regel</a></p>
+<section id="azGeschossflaeche_Regel">
+<h3>8.1 ivhba:azGeschossflaeche_Regel</h3>
+<p><code>https://w3id.org/ivhb/ableitung#azGeschossflaeche_Regel</code></p>
+<p class="typ">a <a href="http://www.w3.org/ns/shacl#SPARQLRule">sh:SPARQLRule</a></p>
+<div class="t"><table><tbody>
+<tr><th>sh:construct</th><td><details><summary>CONSTRUCT { $this ivhb:azGeschossflaeche ?s } WHERE {
+        $this a bot:Storey …</summary><pre>
+      CONSTRUCT { $this ivhb:azGeschossflaeche ?s } WHERE {
+        $this a bot:Storey .
+        # Hat ein anrechenbarer Raum keine Raumfläche (ohne Geometrie), ist die Fläche des Geschosses unbekannt, nicht kleiner
+        FILTER NOT EXISTS { $this bot:hasSpace ?rx . ?rx ivhba:azAnrechenbar true . FILTER NOT EXISTS { ?rx ivhba:raumflaeche ?fx } }
+        OPTIONAL { SELECT $this (SUM(?f) AS ?roh0) WHERE {
+            $this a bot:Storey .
+            { $this bot:hasSpace ?r . ?r ivhba:azAnrechenbar true ; ivhba:raumflaeche ?f }
+            UNION
+            { SELECT $this ?w (SAMPLE(?fw) AS ?f) WHERE {
+                $this bot:containsElement ?w . ?w a ivhba:Wand .
+                ?w ivhb:istAussenwand false ; ivhb:wandGrundflaeche ?fw .
+                { ?w ivhba:wandBegrenztRaum ?r2 . ?r2 ivhba:azAnrechenbar true }
+                UNION
+                { FILTER NOT EXISTS { $this bot:containsElement ?x . ?x ivhba:wandBegrenztRaum ?y } } } GROUP BY $this ?w }
+          } GROUP BY $this }
+        # Ohne anrechenbaren Raum und ohne Innenwand ist die Fläche 0 (nach SPARQL-Standard ergibt die leere
+        # Gruppe keine Zeile; rdflib lieferte 0, Oxigraph nichts)
+        BIND(COALESCE(?roh0, 0) AS ?roh)
+        OPTIONAL { $this ivhba:flaecheInnerhalbAussenwaende ?deckel }
+        BIND(IF(BOUND(?deckel) &amp;&amp; ?roh &gt; ?deckel, ?deckel, ?roh) AS ?s) }</pre></details></td></tr>
+</tbody></table></div>
+</section>
+<h2 id="abschnitt-9">9. Weitere Begriffe (30)</h2>
+<p class="kurz"><strong>Weitere Begriffe:</strong> <a href="#BF_BebaubarerBereich">ivhb:BF_BebaubarerBereich</a>, <a href="#anrechenbareGeschossflaeche">ivhb:anrechenbareGeschossflaeche</a>, <a href="#attikageschossZahl">ivhb:attikageschossZahl</a>, <a href="#baulinienUeberschreitung">ivhb:baulinienUeberschreitung</a>, <a href="#baumassenziffer">ivhb:baumassenziffer</a>, <a href="#dachNeigung">ivhb:dachNeigung</a>, <a href="#dachUndAttikageschossZahl">ivhb:dachUndAttikageschossZahl</a>, <a href="#dachaufbautenAnteil">ivhb:dachaufbautenAnteil</a>, <a href="#dachgeschossZahl">ivhb:dachgeschossZahl</a>, <a href="#fassadenHoehe">ivhb:fassadenHoehe</a>, <a href="#flachdachAufbautenAnteil">ivhb:flachdachAufbautenAnteil</a>, <a href="#gebaeudeAbstand">ivhb:gebaeudeAbstand</a>, <a href="#gebaeudeAbstandGebaeude">ivhb:gebaeudeAbstandGebaeude</a>, <a href="#gebaeudeAbstandKleinbaute">ivhb:gebaeudeAbstandKleinbaute</a>, <a href="#gebaeudeBreite">ivhb:gebaeudeBreite</a>, <a href="#gebaeudeLaenge">ivhb:gebaeudeLaenge</a>, <a href="#gesamtHoehe">ivhb:gesamtHoehe</a>, <a href="#gesamtLaenge">ivhb:gesamtLaenge</a>, <a href="#gewerbeanteil">ivhb:gewerbeanteil</a>, <a href="#grenzAbstand">ivhb:grenzAbstand</a>, <a href="#gruenflaechenziffer">ivhb:gruenflaechenziffer</a>, <a href="#kniestockHoehe">ivhb:kniestockHoehe</a>, <a href="#lichteHoehe">ivhb:lichteHoehe</a>, <a href="#lichteHoeheHalbeFlaeche">ivhb:lichteHoeheHalbeFlaeche</a>, <a href="#strassenAbstand">ivhb:strassenAbstand</a>, <a href="#ueberbauungsziffer">ivhb:ueberbauungsziffer</a>, <a href="#untergeschossZahl">ivhb:untergeschossZahl</a>, <a href="#vollgeschossZahl">ivhb:vollgeschossZahl</a>, <a href="#wohnanteil">ivhb:wohnanteil</a>, <a href="#Fassadenflucht_Rezept">ivhba:Fassadenflucht_Rezept</a></p>
+<section id="BF_BebaubarerBereich">
+<h3>9.1 ivhb:BF_BebaubarerBereich</h3>
+<p><code>https://w3id.org/ivhb#BF_BebaubarerBereich</code></p>
+<div class="t"><table><tbody>
+<tr><th>ivhba:abstandNachVorlage</th><td><a href="../ivhb.html#ZH_KleinerGrundabstand">ivhb:ZH_KleinerGrundabstand</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="anrechenbareGeschossflaeche">
+<h3>9.2 ivhb:anrechenbareGeschossflaeche</h3>
+<p><code>https://w3id.org/ivhb#anrechenbareGeschossflaeche</code></p>
+<div class="t"><table><tbody>
+<tr><th>ivhba:benoetigt</th><td><a href="../ivhb.html#azGeschossflaecheAngerechnet">ivhb:azGeschossflaecheAngerechnet</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="attikageschossZahl">
+<h3>9.3 ivhb:attikageschossZahl</h3>
+<p><code>https://w3id.org/ivhb#attikageschossZahl</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+<tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#istKleinbaute">ivhb:istKleinbaute</a> ; dct:source Eigene Festlegung <small>@de</small> ]<br>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#zuHochFuerKleinbaute">ivhb:zuHochFuerKleinbaute</a> ; dct:source Eigene Festlegung <small>@de</small> ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="baulinienUeberschreitung">
+<h3>9.4 ivhb:baulinienUeberschreitung</h3>
+<p><code>https://w3id.org/ivhb#baulinienUeberschreitung</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="baumassenziffer">
+<h3>9.5 ivhb:baumassenziffer</h3>
+<p><code>https://w3id.org/ivhb#baumassenziffer</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="dachNeigung">
+<h3>9.6 ivhb:dachNeigung</h3>
+<p><code>https://w3id.org/ivhb#dachNeigung</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Messgrösse</td></tr>
+<tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#flachdach">ivhb:flachdach</a> ; dct:source Eigene Festlegung <small>@de</small> ]</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="dachUndAttikageschossZahl">
+<h3>9.7 ivhb:dachUndAttikageschossZahl</h3>
+<p><code>https://w3id.org/ivhb#dachUndAttikageschossZahl</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+<tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#istKleinbaute">ivhb:istKleinbaute</a> ; dct:source Eigene Festlegung <small>@de</small> ]<br>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#zuHochFuerKleinbaute">ivhb:zuHochFuerKleinbaute</a> ; dct:source Eigene Festlegung <small>@de</small> ]</td></tr>
+<tr><th>ivhb:ersetzt</th><td><a href="../ivhb.html#dachgeschossZahl">ivhb:dachgeschossZahl</a><br><a href="../ivhb.html#attikageschossZahl">ivhb:attikageschossZahl</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="dachaufbautenAnteil">
+<h3>9.8 ivhb:dachaufbautenAnteil</h3>
+<p><code>https://w3id.org/ivhb#dachaufbautenAnteil</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#flachdach">ivhb:flachdach</a> ]</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="dachgeschossZahl">
+<h3>9.9 ivhb:dachgeschossZahl</h3>
+<p><code>https://w3id.org/ivhb#dachgeschossZahl</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+<tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#istKleinbaute">ivhb:istKleinbaute</a> ; dct:source Eigene Festlegung <small>@de</small> ]<br>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#zuHochFuerKleinbaute">ivhb:zuHochFuerKleinbaute</a> ; dct:source Eigene Festlegung <small>@de</small> ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="fassadenHoehe">
+<h3>9.10 ivhb:fassadenHoehe</h3>
+<p><code>https://w3id.org/ivhb#fassadenHoehe</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>skos:altLabel</th><td>Traufseitige Fassadenhöhe, Fassadenhöhe traufseitig, Fassadenhöhe (generelles Mass)</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+<tr><th>ivhba:aufloesung</th><td>0.001</td></tr>
+<tr><th>ivhba:benoetigt</th><td><a href="../ivhb.html#giebelseite">ivhb:giebelseite</a><br><a href="../ableitung.html#fassadenHoeheSeite">ivhba:fassadenHoeheSeite</a></td></tr>
+<tr><th>ivhba:geo3d</th><td><a href="../ableitung.html#fassadenHoeheRezept">ivhba:fassadenHoeheRezept</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="flachdachAufbautenAnteil">
+<h3>9.11 ivhb:flachdachAufbautenAnteil</h3>
+<p><code>https://w3id.org/ivhb#flachdachAufbautenAnteil</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+<tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#MassUeberSchwelle">ivhb:MassUeberSchwelle</a> ; ivhb:mass <a href="../ivhb.html#attikageschossZahl">ivhb:attikageschossZahl</a> ; ivhb:schwelle 0 ; rdfs:label nur mit Attikageschoss <small>@de</small> ; dct:source Neftenbach Art. 14 Abs. 2; Richterswil Art. 9 Abs. 2; § 275 Abs. 4 PBG <small>@de</small> ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="gebaeudeAbstand">
+<h3>9.12 ivhb:gebaeudeAbstand</h3>
+<p><code>https://w3id.org/ivhb#gebaeudeAbstand</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Messgrösse</td></tr>
+<tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#abstandsfrei">ivhb:abstandsfrei</a> ]<br>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#geschlossenUeberbaut">ivhb:geschlossenUeberbaut</a> ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="gebaeudeAbstandGebaeude">
+<h3>9.13 ivhb:gebaeudeAbstandGebaeude</h3>
+<p><code>https://w3id.org/ivhb#gebaeudeAbstandGebaeude</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#abstandsfrei">ivhb:abstandsfrei</a> ]<br>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#geschlossenUeberbaut">ivhb:geschlossenUeberbaut</a> ]</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Mindestens">ivhb:Mindestens</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="gebaeudeAbstandKleinbaute">
+<h3>9.14 ivhb:gebaeudeAbstandKleinbaute</h3>
+<p><code>https://w3id.org/ivhb#gebaeudeAbstandKleinbaute</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#abstandsfrei">ivhb:abstandsfrei</a> ]<br>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#geschlossenUeberbaut">ivhb:geschlossenUeberbaut</a> ]</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Mindestens">ivhb:Mindestens</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="gebaeudeBreite">
+<h3>9.15 ivhb:gebaeudeBreite</h3>
+<p><code>https://w3id.org/ivhb#gebaeudeBreite</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="gebaeudeLaenge">
+<h3>9.16 ivhb:gebaeudeLaenge</h3>
+<p><code>https://w3id.org/ivhb#gebaeudeLaenge</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+<tr><th>ivhb:nichtAngerechnet</th><td><a href="../ivhb.html#Kleinbaute">ivhb:Kleinbaute</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="gesamtHoehe">
+<h3>9.17 ivhb:gesamtHoehe</h3>
+<p><code>https://w3id.org/ivhb#gesamtHoehe</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>skos:altLabel</th><td>Gesamthöhe bis First, Gesamthöhe (GH), grösste Höhe</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="gesamtLaenge">
+<h3>9.18 ivhb:gesamtLaenge</h3>
+<p><code>https://w3id.org/ivhb#gesamtLaenge</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="gewerbeanteil">
+<h3>9.19 ivhb:gewerbeanteil</h3>
+<p><code>https://w3id.org/ivhb#gewerbeanteil</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhba:benoetigt</th><td><a href="../ivhb.html#azGeschossflaeche">ivhb:azGeschossflaeche</a><br><a href="../ivhb.html#istAussenwand">ivhb:istAussenwand</a><br><a href="../ivhb.html#wandGrundflaeche">ivhb:wandGrundflaeche</a><br><a href="../ableitung.html#wandBegrenztRaum">ivhba:wandBegrenztRaum</a><br><a href="../ableitung.html#tuerBegrenztRaum">ivhba:tuerBegrenztRaum</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="grenzAbstand">
+<h3>9.20 ivhb:grenzAbstand</h3>
+<p><code>https://w3id.org/ivhb#grenzAbstand</code></p>
+<div class="t"><table><tbody>
+<tr><th>Unterklassen</th><td><a href="../ableitung.html#grenzAbstandLotrecht">ivhba:grenzAbstandLotrecht</a></td></tr>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#abstandsfrei">ivhb:abstandsfrei</a> ]<br>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#geschlossenUeberbaut">ivhb:geschlossenUeberbaut</a> ]<br>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#baulinieVorSeite">ivhb:baulinieVorSeite</a> ; ivhb:nurFuerUrteil true ]</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Mindestens">ivhb:Mindestens</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="gruenflaechenziffer">
+<h3>9.21 ivhb:gruenflaechenziffer</h3>
+<p><code>https://w3id.org/ivhb#gruenflaechenziffer</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Mindestens">ivhb:Mindestens</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="kniestockHoehe">
+<h3>9.22 ivhb:kniestockHoehe</h3>
+<p><code>https://w3id.org/ivhb#kniestockHoehe</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Messgrösse</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+<tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#flachdach">ivhb:flachdach</a> ; dct:source Eigene Festlegung <small>@de</small> ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="lichteHoehe">
+<h3>9.23 ivhb:lichteHoehe</h3>
+<p><code>https://w3id.org/ivhb#lichteHoehe</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Mindestens">ivhb:Mindestens</a></td></tr>
+<tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#KontextNichtInKlasse">ivhb:KontextNichtInKlasse</a> ; ivhb:klasse <a href="../ivhb.html#Dachgeschoss">ivhb:Dachgeschoss</a> ]</td></tr>
+<tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#KontextInKlasse">ivhb:KontextInKlasse</a> ; ivhb:klasse <a href="../sia416.html#Hauptnutzflaeche">sia416:Hauptnutzflaeche</a> ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="lichteHoeheHalbeFlaeche">
+<h3>9.24 ivhb:lichteHoeheHalbeFlaeche</h3>
+<p><code>https://w3id.org/ivhb#lichteHoeheHalbeFlaeche</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Mindestens">ivhb:Mindestens</a></td></tr>
+<tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#KontextInKlasse">ivhb:KontextInKlasse</a> ; ivhb:klasse <a href="../ivhb.html#Dachgeschoss">ivhb:Dachgeschoss</a> ]<br>[ ivhb:art <a href="../ivhb.html#KontextInKlasse">ivhb:KontextInKlasse</a> ; ivhb:klasse <a href="../sia416.html#Hauptnutzflaeche">sia416:Hauptnutzflaeche</a> ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="strassenAbstand">
+<h3>9.25 ivhb:strassenAbstand</h3>
+<p><code>https://w3id.org/ivhb#strassenAbstand</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Mindestens">ivhb:Mindestens</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="ueberbauungsziffer">
+<h3>9.26 ivhb:ueberbauungsziffer</h3>
+<p><code>https://w3id.org/ivhb#ueberbauungsziffer</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="untergeschossZahl">
+<h3>9.27 ivhb:untergeschossZahl</h3>
+<p><code>https://w3id.org/ivhb#untergeschossZahl</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+<tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#istKleinbaute">ivhb:istKleinbaute</a> ; dct:source Eigene Festlegung <small>@de</small> ]<br>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#zuHochFuerKleinbaute">ivhb:zuHochFuerKleinbaute</a> ; dct:source Eigene Festlegung <small>@de</small> ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="vollgeschossZahl">
+<h3>9.28 ivhb:vollgeschossZahl</h3>
+<p><code>https://w3id.org/ivhb#vollgeschossZahl</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>skos:altLabel</th><td>Vollgeschosszahl, Geschosszahl, Vollgeschosse max.</td></tr>
+<tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
+<tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#istKleinbaute">ivhb:istKleinbaute</a> ; dct:source Eigene Festlegung <small>@de</small> ]<br>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#zuHochFuerKleinbaute">ivhb:zuHochFuerKleinbaute</a> ; dct:source Eigene Festlegung <small>@de</small> ]</td></tr>
+</tbody></table></div>
+</section>
+<section id="wohnanteil">
+<h3>9.29 ivhb:wohnanteil</h3>
+<p><code>https://w3id.org/ivhb#wohnanteil</code></p>
+<div class="t"><table><tbody>
+<tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
+<tr><th>ivhba:benoetigt</th><td><a href="../ivhb.html#azGeschossflaeche">ivhb:azGeschossflaeche</a><br><a href="../ivhb.html#istAussenwand">ivhb:istAussenwand</a><br><a href="../ivhb.html#wandGrundflaeche">ivhb:wandGrundflaeche</a><br><a href="../ableitung.html#wandBegrenztRaum">ivhba:wandBegrenztRaum</a><br><a href="../ableitung.html#tuerBegrenztRaum">ivhba:tuerBegrenztRaum</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="Fassadenflucht_Rezept">
+<h3>9.30 ivhba:Fassadenflucht_Rezept</h3>
+<p><code>https://w3id.org/ivhb/ableitung#Fassadenflucht_Rezept</code></p>
+<div class="t"><table><tbody>
+<tr><th>ivhba:ruecksprungTiefe</th><td><a href="../ivhb.html#ZH_MP_UnbedeutendRueckspringend_Tiefe">ivhb:ZH_MP_UnbedeutendRueckspringend_Tiefe</a></td></tr>
+<tr><th>ivhba:ruecksprungAnteil</th><td><a href="../ivhb.html#ZH_MP_UnbedeutendRueckspringend_Anteil">ivhb:ZH_MP_UnbedeutendRueckspringend_Anteil</a></td></tr>
+</tbody></table></div>
+</section>
+<h2 id="abschnitt-10">10. Angaben zur Datei (1)</h2>
+<p class="kurz"><strong>Angaben zur Datei:</strong> <a href="#zh">https://w3id.org/ivhb/zh</a></p>
+<section id="zh">
+<h3>10.1 https://w3id.org/ivhb/zh</h3>
+<p><code>https://w3id.org/ivhb/zh</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#Ontology">owl:Ontology</a></p>
+<p><em>IVHB-Ontologie, Erweiterung Kanton Zürich</em></p>
+<div class="t"><table><tbody>
+<tr><th>adms:status</th><td>Vorschlag</td></tr>
+<tr><th>dct:license</th><td><a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a></td></tr>
+<tr><th>dct:creator</th><td>Liane Keller, David Müller</td></tr>
+<tr><th>dct:bibliographicCitation</th><td>Masterarbeit MSc VDC, FHNW, HS 2026</td></tr>
+<tr><th>owl:versionIRI</th><td><a href="https://w3id.org/ivhb/0.3/zh">https://w3id.org/ivhb/0.3/zh</a></td></tr>
+<tr><th>owl:imports</th><td><a href="../geo3d.html#">geo3d:</a><br><a href="https://w3id.org/ivhb/messung">https://w3id.org/ivhb/messung</a><br><a href="https://w3id.org/ivhb/sia416">https://w3id.org/ivhb/sia416</a><br><a href="../ifcp.html#">ifcp:</a><br><a href="https://w3id.org/ivhb/erlasse">https://w3id.org/ivhb/erlasse</a><br><a href="https://w3id.org/ivhb/quellen">https://w3id.org/ivhb/quellen</a></td></tr>
+<tr><th>owl:versionInfo</th><td>0.3</td></tr>
+<tr><th>dct:issued</th><td>2026-12-09</td></tr>
+</tbody></table></div>
+</section>
+<h2 id="abschnitt-11">11. Lizenz</h2>
+<p>Die Ontologie steht unter <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a> (Namensnennung).</p>
+</main>
+</body>
+</html>
