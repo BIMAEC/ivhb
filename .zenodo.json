@@ -9,7 +9,7 @@
   "license": "cc-by-4.0",
   "access_right": "open",
   "language": "deu",
-  "version": "0.3",
+  "version": "1.0",
   "keywords": ["IVHB", "Baurecht", "Ontologie", "IFC", "BIM", "SHACL", "Kanton Zürich"],
   "related_identifiers": [
     { "relation": "isIdenticalTo", "identifier": "https://w3id.org/ivhb", "scheme": "url" },

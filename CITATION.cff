@@ -13,8 +13,8 @@ authors:
   - family-names: Müller
     given-names: David
     affiliation: "Fachhochschule Nordwestschweiz (FHNW), MSc VDC"
-version: "0.3"
-date-released: 2026-12-10
+version: "1.0"
+date-released: 2026-12-11
 license: CC-BY-4.0
 url: "https://w3id.org/ivhb"
 repository-code: "https://github.com/BIMAEC/ivhb"

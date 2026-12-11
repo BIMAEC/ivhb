@@ -1,0 +1,2190 @@
+[
+ {
+  "@id": "https://w3id.org/ivhb/zonen/Bassersdorf-W2L_1_5",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Ontology"
+  ],
+  "http://www.w3.org/ns/adms#status": [
+   {
+    "@value": "Vorschlag",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/license": [
+   {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "http://purl.org/dc/terms/creator": [
+   {
+    "@value": "Liane Keller"
+   },
+   {
+    "@value": "David Müller"
+   }
+  ],
+  "http://purl.org/dc/terms/bibliographicCitation": [
+   {
+    "@value": "Masterarbeit MSc VDC, FHNW, HS 2026",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#versionIRI": [
+   {
+    "@id": "https://w3id.org/ivhb/1.0/zonen/Bassersdorf-W2L_1_5"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#imports": [
+   {
+    "@id": "https://w3id.org/ivhb/modul/gemeinden"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5",
+  "@type": [
+   "https://w3id.org/ivhb#Bauzone"
+  ],
+  "https://w3id.org/ivhb#zonenCode": [
+   {
+    "@value": "W2L 1.5"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#gemeinde": [
+   {
+    "@value": "Bassersdorf"
+   }
+  ],
+  "https://w3id.org/ivhb#ueberbauungsart": [
+   {
+    "@id": "https://w3id.org/ivhb#GeschlosseneUeberbauung"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#fundstelle_ueberbauungsart": [
+   {
+    "@value": "BZO Bassersdorf, Art. 28"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#anmerkung_ueberbauungsart": [
+   {
+    "@value": "Gesamtlänge bis zur zonengemässen Gebäudelänge: als Grenzwert gesamtlaenge (Art. 28)."
+   }
+  ],
+  "https://w3id.org/ivhb#regelt": [
+   {
+    "@id": "https://w3id.org/ivhb#H23_HwsZweifel"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisFundstelle": [
+   {
+    "@id": "_:n3-243"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#nichtGeregelt": [
+   {
+    "@id": "_:n3-244"
+   },
+   {
+    "@id": "_:n3-248"
+   },
+   {
+    "@id": "_:n3-249"
+   },
+   {
+    "@id": "_:n3-250"
+   },
+   {
+    "@id": "_:n3-251"
+   },
+   {
+    "@id": "_:n3-252"
+   },
+   {
+    "@id": "_:n3-253"
+   },
+   {
+    "@id": "_:n3-254"
+   },
+   {
+    "@id": "_:n3-255"
+   },
+   {
+    "@id": "_:n3-256"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#nichtValidiert": [
+   {
+    "@id": "_:n3-245"
+   },
+   {
+    "@id": "_:n3-246"
+   },
+   {
+    "@id": "_:n3-247"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-243",
+  "https://w3id.org/ivhb#hinweisart": [
+   {
+    "@id": "https://w3id.org/ivhb#H23_HwsZweifel"
+   }
+  ],
+  "https://w3id.org/ivhb#artikel": [
+   {
+    "@value": "BZO Bassersdorf Art. 27 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "Durchsicht des Autors, 08.12.2026"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-244",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "gebaeudeabstand"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 26 (Grundmasse der Zone) ohne Gebäudeabstand"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#folge": [
+   {
+    "@value": "es gilt der Kanton (§ 271 PBG)"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-245",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "breite_max"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-246",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "laenge_kleinbauten"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-247",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "zusammenrechnen_gebaeudelaenge"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-248",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "zusammenrechnen_mehrlaenge"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "abgeleitet: Art. 63 keine Mehrlängenzuschläge"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-249",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "gesamthoehe"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Bassersdorf Art. 26 (Grundmasse der Zone) ohne Gesamthöhe"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-250",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "dachgeschosse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 26 Grundmasse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#folge": [
+   {
+    "@value": "geprüft wird nur die Zahl der Dach- und Attikageschosse zusammen (höchstens 1, Grenzwert dach_attika_geschosse)"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-251",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "attikageschosse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 26 Grundmasse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#folge": [
+   {
+    "@value": "geprüft wird nur die Zahl der Dach- und Attikageschosse zusammen (höchstens 1, Grenzwert dach_attika_geschosse)"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-252",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "kniestock"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "Kantonal geregelt: § 275 Abs. 2 PBG, Kniestockhöhe bis 1,5 m; die BZO regelt nichts Eigenes"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-253",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "raumhoehe"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO ohne eigene Vorgabe zur lichten Höhe; § 304 PBG"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#folge": [
+   {
+    "@value": "es gilt der Kanton: 2.4 m"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-254",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "ausnuetzung"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Bassersdorf Art. 26 (Grundmasse der Zone) ohne Ausnützungsziffer"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-255",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "ueberbauung"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Bassersdorf Art. 26 (Grundmasse der Zone) ohne Überbauungsziffer"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-256",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "strassenabstand"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Bassersdorf Art. 64 regelt nur unterirdische Bauten und Unterniveaubauten (2.0 m); für oberirdische Gebäude gilt § 265 Abs. 1 PBG"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__grenzabstand_klein",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_KleinerGrundabstand"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "5.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 26"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "grenzabstand_klein"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-11-26",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#bzoFassung": [
+   {
+    "@value": "BZO Bassersdorf, in Kraft seit 2023-12-21"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__grenzabstand_gross",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_GrosserGrundabstand"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "7.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 26"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "grenzabstand_gross"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-11-26",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#bzoFassung": [
+   {
+    "@value": "BZO Bassersdorf, in Kraft seit 2023-12-21"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__grenzabstand_kleinbaute",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_KleinbautenGrenzabstand"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "3.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 65 Abs. 2"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art65_Abs2"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "grenzabstand_kleinbaute"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-11-26",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#bzoFassung": [
+   {
+    "@value": "BZO Bassersdorf, in Kraft seit 2023-12-21"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__herabsetzung",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#grenzAbstand"
+   }
+  ],
+  "https://w3id.org/ivhb#betragsart": [
+   {
+    "@id": "https://w3id.org/ivhb#JeFehlendeEinheit"
+   }
+  ],
+  "https://w3id.org/ivhb#bezugMass": [
+   {
+    "@id": "https://w3id.org/ivhb#vollgeschossZahl"
+   }
+  ],
+  "https://w3id.org/ivhb#ausnahme": [
+   {
+    "@id": "_:n3-257"
+   }
+  ],
+  "https://w3id.org/ivhb#jeEinheit": [
+   {
+    "@value": "-1.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#grenzeNichtUnter": [
+   {
+    "@value": "3.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 62; Art. 62 (bis 3.5 m)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art62"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "grundabstand_herabsetzung"
+   },
+   {
+    "@value": "grundabstand_herabsetzung_grenze"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-257",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#istKleinbaute"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 65 Abs. 2 (Klein- und Anbauten haben einen eigenen Grundabstand von 3.5 m); Art. 62 nennt Kleinbauten nicht"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art65_Abs2"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art62"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__mehrlaenge_klein",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_MehrlaengeKlein"
+   }
+  ],
+  "https://w3id.org/ivhb#entfaellt": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 63: keine Mehrlängen- und Mehrhöhenzuschläge"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art63"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "mehrlaenge_klein_schwelle"
+   },
+   {
+    "@value": "mehrlaenge_klein_anteil"
+   },
+   {
+    "@value": "mehrlaenge_klein_hoechst"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__mehrlaenge_gross",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_MehrlaengeGross"
+   }
+  ],
+  "https://w3id.org/ivhb#entfaellt": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 63: keine Mehrlängen- und Mehrhöhenzuschläge"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art63"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "mehrlaenge_gross_schwelle"
+   },
+   {
+    "@value": "mehrlaenge_gross_anteil"
+   },
+   {
+    "@value": "mehrlaenge_gross_hoechst"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__mehrhoehe",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Mehrhoehe"
+   }
+  ],
+  "https://w3id.org/ivhb#entfaellt": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 63: keine Mehrlängen- und Mehrhöhenzuschläge"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art63"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "mehrhoehe"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-09",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__hws_seite",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMessweise": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Hauptwohnseite_Messweise"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Hauptwohnseite: Merkmal",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#parameter": [
+   {
+    "@value": "sued"
+   },
+   {
+    "@value": "west"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 27 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art27_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "hws_seite"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-11-26",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#bzoFassung": [
+   {
+    "@value": "BZO Bassersdorf, in Kraft seit 2023-12-21"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__hws_zweifel",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMessweise": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Hauptwohnseite_Messweise"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Hauptwohnseite: Entscheid im Zweifel",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#parameter": [
+   {
+    "@value": "behoerde"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 27 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art27_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "hws_zweifel"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-11-26",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#bzoFassung": [
+   {
+    "@value": "BZO Bassersdorf, in Kraft seit 2023-12-21"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__laenge_max",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gebaeudeLaenge"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "25.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 26"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "laenge_max"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__gesamtlaenge",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gesamtLaenge"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "25.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 28 (Gesamtlänge = zonengemässe Gebäudelänge, Art. 26)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art28"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "gesamtlaenge"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__fassadenhoehe",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#fassadenHoehe"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "7.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 26"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "fassadenhoehe"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__giebel_zuschlag",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_GiebelZuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb#hoechstwert": [
+   {
+    "@value": "5.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 26"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "giebel_zuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__attika_zuschlag",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_AttikaZuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "3.3",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 26"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "attika_zuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__bruestung_zuschlag",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_BruestungZuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-258"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "nur bei Flachdachbauten mit Attikageschoss («bei Flachdachbauten mit Attikageschoss … in der Fassadenflucht angeordnet»).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Offen: «offene oder verglaste Absturzsicherung» nicht unterschieden.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "1.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 26 Fussnote **"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26_Fn2"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "bruestung_zuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-258",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#attikageschossZahl"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "0",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__vollgeschosse",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#vollgeschossZahl"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "2.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 26"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "vollgeschosse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__dach_attika_geschosse",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#dachUndAttikageschossZahl"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "1.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 26"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "dach_attika_geschosse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__untergeschosse",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#untergeschossZahl"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "1.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 26"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "untergeschosse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__untergeschosse_hang",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#untergeschossZahl"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "2.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-259"
+   }
+  ],
+  "https://w3id.org/ivhb#vorrangVor": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__untergeschosse"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "BZO Bassersdorf Art. 69 Abs. 1: «In den Zonen W1/1.1, W2L/1.5, W2D/1.9 und W3/2.5 ist an Hanglagen gemäss Abs. 2 zusätzlich ein natürlich anfallendes Untergeschoss gestattet.» Hanglage nach Abs. 2: Gefälle über 15 % innerhalb des bebaubaren Bereiches (Messparameter hang_bezug).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Offen: «natürlich anfallend» nicht geprüft.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 69 Abs. 1 und 2"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art69_Abs1"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art69_Abs2"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "untergeschosse_hang"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-259",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#hangneigung"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "0.15",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__hang_bezug",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMessweise": [
+   {
+    "@id": "https://w3id.org/ivhb#Hangneigung_Messweise"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Hangneigung: Bezugsfläche",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#parameter": [
+   {
+    "@value": "bebaubarer_bereich"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "BZO Bassersdorf Art. 69 Abs. 2: «Als Hanglagen gelten Grundstücke mit einem durchschnittlichen Gefälle in Falllinie gemessen von mehr als 15% innerhalb des bebaubaren Bereiches.» Gemessen über die Parzelle ohne den kleinen Grundabstand und ohne die Seite jenseits der Verkehrsbaulinien.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 69 Abs. 2"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art69_Abs2"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "hang_bezug"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__baumasse",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#baumassenziffer"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "1.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#ausnahme": [
+   {
+    "@id": "_:n3-260"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 26"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "baumasse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-260",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#istKleinbaute"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "BZO Bassersdorf, Art. 65 Abs. 1: Klein- und Anbauten müssen an die Baumassenziffer nicht angerechnet werden; Kleinbauten zählen nicht zur Baumasse",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__gruenflaeche",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gruenflaechenziffer"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "0.3",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 26 (Validierung Bassersdorf)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "gruenflaeche"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__baumasse_mindest",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Mindestbaumasse"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Mindestdichte: bei neuen Bauten mindestens 80 % der zulässigen Baumasse (Art. 59 Abs. 1 mit Art. 26: 0.8 × 1.5 = 1.2), wo es die örtlichen Verhältnisse zulassen. Abs. 2 (Nachweis) nicht abgebildet.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Offen: Nur Neubauten: die Modelle gelten als Neubau, ohne eigenen Begriff; «örtliche Verhältnisse» nicht geprüft.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "1.2",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 59 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art59_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "baumasse_mindest"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__strassenabstand_unterirdisch",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#strassenAbstand"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-261"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "ohne Baulinie 2.0 m für unterirdische Bauten (Zone vor Kanton: vor § 265 Abs. 1 PBG). Nicht abgebildet: bei unbedeutenden Strassen kann die Gemeindebehörde kleinere Abstände gewähren.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "2.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 64 (PDF S. 43)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art64"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "strassenabstand_unterirdisch"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-261",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#KontextInKlasse"
+   }
+  ],
+  "https://w3id.org/ivhb#klasse": [
+   {
+    "@id": "https://w3id.org/ivhb#UnterirdischeBaute"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__strassenabstand_unterniveau",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#strassenAbstand"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-262"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "ohne Baulinie 2.0 m für Unterniveaubauten (Zone vor Kanton: vor § 265 Abs. 1 PBG). Nicht abgebildet: bei unbedeutenden Strassen kann die Gemeindebehörde kleinere Abstände gewähren.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "2.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Bassersdorf, Art. 64 (PDF S. 43)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art64"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "strassenabstand_unterniveau"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-262",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#KontextInKlasse"
+   }
+  ],
+  "https://w3id.org/ivhb#klasse": [
+   {
+    "@id": "https://w3id.org/ivhb#Unterniveaubaute"
+   }
+  ]
+ }
+]

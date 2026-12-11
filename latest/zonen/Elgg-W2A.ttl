@@ -1,0 +1,237 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix ivhb: <https://w3id.org/ivhb#> .
+@prefix rd: <https://w3id.org/ivhb/regeldatei#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/ivhb/zonen/Elgg-W2A> a owl:Ontology ;
+  adms:status "Vorschlag"@de ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dct:creator "Liane Keller" , "David Müller" ;
+  dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0/zonen/Elgg-W2A> ;
+  owl:imports <https://w3id.org/ivhb/modul/gemeinden> .
+
+# Regeldatei der Zone Elgg W2A.
+# Jeder Wert und jeder Zustand trägt einen Prüfstand (rd:pruefstand): entwurf = gegen den BZO-Text gelesen, nicht fachlich bestätigt; durchgesehen = fachlich bestätigt (rd:geprueftAm).
+
+rd:Zone_Elgg_W2A a ivhb:Bauzone ;
+  ivhb:zonenCode "W2A" ;
+  rd:gemeinde "Elgg" ;
+  ivhb:regelt ivhb:H04_Wohnanteil ;
+  ivhb:hinweisFundstelle [ ivhb:hinweisart ivhb:H04_Wohnanteil ; ivhb:artikel "BZO Elgg Art. 48" ; rd:quelle "BZO Elgg Art. 48" ] ;
+  ivhb:ueberbauungsart ivhb:GeschlosseneUeberbauung ;
+  rd:fundstelle_ueberbauungsart "BZO Elgg, Art. 64" ;
+  rd:anmerkung_ueberbauungsart "Nur wenn angebaut an ein bestehendes Gebäude oder gleichzeitig erstellt, und die Gebäudelänge nicht überschritten: Bedingungen nicht abgebildet." ;
+  ivhb:regelt ivhb:H03_Nutzweise ;
+  ivhb:hinweisFundstelle [ ivhb:hinweisart ivhb:H03_Nutzweise ; ivhb:artikel "BZO Elgg Art. 48" ; ivhb:randtitel "Nutzweise, Wohnzonen W1, W2A, W2B" ; rd:quelle "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 3 von 3 Läufen" ] ;
+  rd:nichtGeregelt [ rd:punkt "grundabstand_herabsetzung" ; rd:quelle "BZO Elgg, Art. 47 Grundmasse" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "grundabstand_herabsetzung_grenze" ; rd:quelle "BZO Elgg, Art. 47 Grundmasse" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "gebaeudeabstand" ; rd:quelle "BZO ohne eigenen Gebäudeabstand für die Zone; § 271 PBG" ; rd:folge "es gilt der Kanton (§ 271 PBG)" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "mehrlaenge_klein_schwelle" ; rd:quelle "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Mehrlängenzuschlag für W2A" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "mehrlaenge_klein_anteil" ; rd:quelle "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Mehrlängenzuschlag für W2A" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "mehrlaenge_klein_hoechst" ; rd:quelle "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Mehrlängenzuschlag für W2A" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "mehrlaenge_gross_schwelle" ; rd:quelle "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Mehrlängenzuschlag für W2A" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "mehrlaenge_gross_anteil" ; rd:quelle "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Mehrlängenzuschlag für W2A" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "mehrlaenge_gross_hoechst" ; rd:quelle "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Mehrlängenzuschlag für W2A" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "hws_zweifel" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "breite_max" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "laenge_kleinbauten" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "zusammenrechnen_gebaeudelaenge" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "zusammenrechnen_mehrlaenge" ; rd:quelle "abgeleitet: kein Mehrlängenzuschlag (BZO Elgg Art. 47)" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "gesamthoehe" ; rd:quelle "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Gesamthöhe" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "giebel_zuschlag" ; rd:quelle "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Giebelzuschlag" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "attika_zuschlag" ; rd:quelle "BZO Elgg, Art. 47 Grundmasse" ; rd:folge "es gilt der Kanton: 3.3 m" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "bruestung_zuschlag" ; rd:quelle "BZO Elgg 2023 ohne Bestimmung zu Brüstung oder Absturzsicherung" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "dachgeschosse" ; rd:quelle "BZO Elgg, Art. 47 Grundmasse" ; rd:folge "geprüft wird nur die Zahl der Dach- und Attikageschosse zusammen (höchstens 1, Grenzwert dach_attika_geschosse)" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "attikageschosse" ; rd:quelle "BZO Elgg, Art. 47 Grundmasse" ; rd:folge "geprüft wird nur die Zahl der Dach- und Attikageschosse zusammen (höchstens 1, Grenzwert dach_attika_geschosse)" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "kniestock" ; rd:quelle "Kantonal geregelt: § 275 Abs. 2 PBG, Kniestockhöhe bis 1,5 m; die BZO regelt nichts Eigenes" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "raumhoehe" ; rd:quelle "BZO ohne eigene Vorgabe zur lichten Höhe; § 304 PBG" ; rd:folge "es gilt der Kanton: 2.4 m" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "baumasse" ; rd:quelle "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Baumassenziffer" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "ueberbauung" ; rd:quelle "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Überbauungsziffer" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "gruenflaeche" ; rd:quelle "BZO Elgg, Art. 47 Grundmasse" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] .
+
+rd:Zone_Elgg_W2A__grenzabstand_klein a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Elgg_W2A ;
+  ivhb:vorlage ivhb:ZH_KleinerGrundabstand ;
+  ivhb:wert "4.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Elgg, Art. 47" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art47> ;
+  rd:punkt "grenzabstand_klein" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Elgg_W2A__grenzabstand_gross a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Elgg_W2A ;
+  ivhb:vorlage ivhb:ZH_GrosserGrundabstand ;
+  ivhb:wert "8.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Elgg, Art. 47" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art47> ;
+  rd:punkt "grenzabstand_gross" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Elgg_W2A__grenzabstand_kleinbaute a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Elgg_W2A ;
+  ivhb:vorlage ivhb:ZH_KleinbautenGrenzabstand ;
+  ivhb:wert "3.5"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Elgg, Art. 63 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art63_Abs1> ;
+  rd:punkt "grenzabstand_kleinbaute" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Elgg_W2A__hws_seite a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Elgg_W2A ;
+  ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise ;
+  rdfs:label "Hauptwohnseite: Merkmal"@de ;
+  ivhb:parameter "fenster_hauptwohnraeume" ;
+  ivhb:fundstelle "BZO Elgg, Art. 63 Abs. 4" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art63_Abs4> ;
+  rd:punkt "hws_seite" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Elgg_W2A__laenge_max a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Elgg_W2A ;
+  ivhb:fuerMass ivhb:gebaeudeLaenge ;
+  ivhb:wert "30.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Elgg, Art. 47" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art47> ;
+  rd:punkt "laenge_max" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+# Gesamtlänge der geschlossenen Bauweise, geprüft an zusammengebauten Hauptgebäuden (ivhb:gesamtLaenge).
+#    Bedingungen der BZO (angebaut, gleichzeitig erstellt, Zustimmung des Nachbarn) sind nicht am Modell geprüft.
+rd:Zone_Elgg_W2A__gesamtlaenge a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Elgg_W2A ;
+  ivhb:fuerMass ivhb:gesamtLaenge ;
+  ivhb:wert "30.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Elgg, Art. 64 (geschlossene Bauweise, wenn die zulässige Gebäudelänge nach Art. 47 nicht überschritten wird)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art64> , <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art47> ;
+  rd:punkt "gesamtlaenge" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Elgg_W2A__fassadenhoehe a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Elgg_W2A ;
+  ivhb:fuerMass ivhb:fassadenHoehe ;
+  ivhb:wert "8.1"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Elgg, Art. 47" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art47> ;
+  rd:punkt "fassadenhoehe" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Elgg_W2A__vollgeschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Elgg_W2A ;
+  ivhb:fuerMass ivhb:vollgeschossZahl ;
+  ivhb:wert "2.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Elgg, Art. 47" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art47> ;
+  rd:punkt "vollgeschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Elgg_W2A__dach_attika_geschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Elgg_W2A ;
+  ivhb:fuerMass ivhb:dachUndAttikageschossZahl ;
+  ivhb:wert "1.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Elgg, Art. 47" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art47> ;
+  rd:punkt "dach_attika_geschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Elgg_W2A__untergeschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Elgg_W2A ;
+  ivhb:fuerMass ivhb:untergeschossZahl ;
+  ivhb:wert "1.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Elgg, Art. 47" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art47> ;
+  rd:punkt "untergeschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Elgg_W2A__ausnuetzung a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Elgg_W2A ;
+  ivhb:fuerMass ivhb:ausnuetzungsziffer ;
+  ivhb:wert "0.3"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Elgg, Art. 47" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art47> ;
+  rd:punkt "ausnuetzung" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Elgg_W2A__gewerbeanteil a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Elgg_W2A ;
+  ivhb:fuerMass ivhb:gewerbeanteilGeschossflaeche ;
+  ivhb:operator ivhb:Hoechstens ;
+  rdfs:comment "BZO Art. 48 (W1, W2A, W2B): in gemischt genutzten Gebäuden höchstens 1/3 der realisierten, anrechenbaren Geschossflächen (1/3 auf 5 Stellen aufgerundet, damit genau 1/3 erfüllt)."@de ;
+  skos:editorialNote "Offen: Der Text nennt Büros und nicht störende Dienstleistungsbetriebe, gemessen wird die Nutzung GEWERBE je Raum."@de ;
+  ivhb:wert "0.33334"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Elgg, Art. 48" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art48> ;
+  rd:punkt "gewerbeanteil" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Elgg_W2A__strassenabstand a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Elgg_W2A ;
+  ivhb:fuerMass ivhb:strassenAbstand ;
+  rdfs:comment "ohne Baulinie 6.0 m gegenüber Strassen und Plätzen, wie § 265 Abs. 1 PBG. Nicht abgebildet: 3.5 m gegenüber Wegen, 2.0 m für Gartenhäuser und Schöpfe. Unterirdische Bauten und Unterniveaubauten: eigene Grenzwerte strassenabstand_unterirdisch und strassenabstand_unterniveau."@de ;
+  ivhb:wert "6.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Elgg, Art. 62 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art62_Abs1> ;
+  rd:punkt "strassenabstand" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+# Strassenabstand unterirdischer Bauten und Unterniveaubauten ohne Baulinie. Die Klasse kommt aus der
+#    Einstufung über ivhb:terrainUeberragen (zuerich.ttl). Zwei Werte, weil die Bedingungen UND sind (ODER = zwei Datensätze). Fehlt das
+#    Strassengebiet in den Daten, meldet Urteil_NichtPruefbarGruende den Grund (kein Urteil).
+rd:Zone_Elgg_W2A__strassenabstand_unterirdisch a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Elgg_W2A ;
+  ivhb:fuerMass ivhb:strassenAbstand ;
+  ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse ivhb:UnterirdischeBaute ] ;
+  ivhb:vorrangVor rd:Zone_Elgg_W2A__strassenabstand ;
+  rdfs:comment "ohne Baulinie 3.5 m für unterirdische Bauten (vor dem Wert für oberirdische Gebäude). «unterirdische Bauten und Unterniveaubauten gemäss § 269 PBG, einen Abstand von 3.5 m»; gilt auch gegenüber Wegen."@de ;
+  ivhb:wert "3.5"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Elgg, Art. 62 Abs. 1 (PDF S. 30)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art62_Abs1> ;
+  rd:punkt "strassenabstand_unterirdisch" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Elgg_W2A__strassenabstand_unterniveau a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Elgg_W2A ;
+  ivhb:fuerMass ivhb:strassenAbstand ;
+  ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse ivhb:Unterniveaubaute ] ;
+  ivhb:vorrangVor rd:Zone_Elgg_W2A__strassenabstand ;
+  rdfs:comment "ohne Baulinie 3.5 m für Unterniveaubauten (vor dem Wert für oberirdische Gebäude). «unterirdische Bauten und Unterniveaubauten gemäss § 269 PBG, einen Abstand von 3.5 m»; gilt auch gegenüber Wegen."@de ;
+  ivhb:wert "3.5"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Elgg, Art. 62 Abs. 1 (PDF S. 30)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Elgg_Art62_Abs1> ;
+  rd:punkt "strassenabstand_unterniveau" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+

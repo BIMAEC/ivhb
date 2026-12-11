@@ -1,0 +1,37 @@
+# Begriffe der Namensräume https://w3id.org/ivhb/baukasten# aus anderen Modulen (erzeugt)
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix owl: <http://www.w3.org/2002/07/owl#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix dct: <http://purl.org/dc/terms/>.
+@prefix sh: <http://www.w3.org/ns/shacl#>.
+@prefix qudt: <http://qudt.org/schema/qudt/>.
+@prefix unit: <http://qudt.org/vocab/unit/>.
+@prefix bot: <https://w3id.org/bot#>.
+@prefix ivhb: <https://w3id.org/ivhb#>.
+@prefix ivhba: <https://w3id.org/ivhb/ableitung#>.
+@prefix bk: <https://w3id.org/ivhb/baukasten#>.
+@prefix sia416: <https://w3id.org/ivhb/sia416#>.
+@prefix geo3d: <https://w3id.org/ivhb/geo3d#>.
+@prefix ifcm: <https://w3id.org/ivhb/ifcm#>.
+@prefix ifcp: <https://w3id.org/ivhb/ifcp/>.
+@prefix bsddp: <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/>.
+@prefix ifc43: <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/>.
+@prefix erl: <https://w3id.org/ivhb/erlasse#>.
+@prefix adms: <http://www.w3.org/ns/adms#>.
+
+bk:FlaecheMitMindesthoehe a bk:Operation.
+bk:TerrainMinimum a bk:Operation.
+bk:HoechsteLinieOberseite a bk:Operation.
+bk:Grundrissprojektion a bk:Operation.
+bk:Operation a owl:Class;
+    rdfs:label "Basisoperation des Geometrie-Baukastens"@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
+bk:Dachprojektion a bk:Operation;
+    rdfs:label "Umrisse aus der Projektion getragener Netze"@de;
+    rdfs:comment "Umrisse aus der Projektion getragener Dachnetze ausserhalb der Fassadenflucht; sich schneidende Projektionen werden vereinigt, zu kleine Teile fallen weg."@de.
+bk:Fassadenflucht a bk:Operation;
+    rdfs:label "Fassadenflucht aus den Aussenwänden"@de;
+    rdfs:comment "Umriss der Aussenwände im Grundriss: offene Wandzüge zu Ringen verbunden, kleine Spalten geschlossen, vereinfacht; zu kleine Teile fallen weg."@de.

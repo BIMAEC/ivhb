@@ -1,0 +1,1912 @@
+[
+ {
+  "@id": "https://w3id.org/ivhb/zonen/Durnten-W_2_9",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Ontology"
+  ],
+  "http://www.w3.org/ns/adms#status": [
+   {
+    "@value": "Vorschlag",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/license": [
+   {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "http://purl.org/dc/terms/creator": [
+   {
+    "@value": "Liane Keller"
+   },
+   {
+    "@value": "David Müller"
+   }
+  ],
+  "http://purl.org/dc/terms/bibliographicCitation": [
+   {
+    "@value": "Masterarbeit MSc VDC, FHNW, HS 2026",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#versionIRI": [
+   {
+    "@id": "https://w3id.org/ivhb/1.0/zonen/Durnten-W_2_9"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#imports": [
+   {
+    "@id": "https://w3id.org/ivhb/modul/gemeinden"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9",
+  "@type": [
+   "https://w3id.org/ivhb#Bauzone"
+  ],
+  "https://w3id.org/ivhb#zonenCode": [
+   {
+    "@value": "W 2.9"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#gemeinde": [
+   {
+    "@value": "Dürnten"
+   }
+  ],
+  "https://w3id.org/ivhb#ueberbauungsart": [
+   {
+    "@id": "https://w3id.org/ivhb#GeschlosseneUeberbauung"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#fundstelle_ueberbauungsart": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.5 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#anmerkung_ueberbauungsart": [
+   {
+    "@value": "Nur wenn an ein bestehendes Gebäude angebaut wird oder der Nachbar schriftlich zustimmt: Bedingung nicht abgebildet. Gesamtlänge bis zur zonengemässen Gebäudelänge: als Grenzwert gesamtlaenge."
+   }
+  ],
+  "https://w3id.org/ivhb#regelt": [
+   {
+    "@id": "https://w3id.org/ivhb#H09_Arealueberbauung"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisFundstelle": [
+   {
+    "@id": "_:n3-263"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#nichtGeregelt": [
+   {
+    "@id": "_:n3-264"
+   },
+   {
+    "@id": "_:n3-265"
+   },
+   {
+    "@id": "_:n3-266"
+   },
+   {
+    "@id": "_:n3-271"
+   },
+   {
+    "@id": "_:n3-272"
+   },
+   {
+    "@id": "_:n3-273"
+   },
+   {
+    "@id": "_:n3-274"
+   },
+   {
+    "@id": "_:n3-275"
+   },
+   {
+    "@id": "_:n3-276"
+   },
+   {
+    "@id": "_:n3-277"
+   },
+   {
+    "@id": "_:n3-278"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#nichtValidiert": [
+   {
+    "@id": "_:n3-267"
+   },
+   {
+    "@id": "_:n3-268"
+   },
+   {
+    "@id": "_:n3-269"
+   },
+   {
+    "@id": "_:n3-270"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-263",
+  "https://w3id.org/ivhb#hinweisart": [
+   {
+    "@id": "https://w3id.org/ivhb#H09_Arealueberbauung"
+   }
+  ],
+  "https://w3id.org/ivhb#artikel": [
+   {
+    "@value": "BZO Dürnten 7.1"
+   }
+  ],
+  "https://w3id.org/ivhb#randtitel": [
+   {
+    "@value": "Arealüberbauungen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 3 von 3 Läufen"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-264",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "grundabstand_herabsetzung"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.1 Abs. 1 (Masstabelle Wohnzonen); BZO Dürnten, Ziffer 3.6 Abs. 3 (nur WG/2.3, WG/2.9, WG/3.2)"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-265",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "grundabstand_herabsetzung_grenze"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.1 Abs. 1 (Masstabelle Wohnzonen); BZO Dürnten, Ziffer 3.6 Abs. 3 (nur WG/2.3, WG/2.9, WG/3.2)"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-266",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "gebaeudeabstand"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Dürnten Ziffer 3.1 Abs. 1 (Masstabelle Wohnzonen) ohne Gebäudeabstand; Ziffer 2.3 Abs. 5 (weniger als 5 m gelten als ein Gebäude) gilt nur in der Kernzone"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#folge": [
+   {
+    "@value": "es gilt der Kanton (§ 271 PBG)"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-267",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "hws_zweifel"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-268",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "breite_max"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-269",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "laenge_kleinbauten"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-270",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "zusammenrechnen_gebaeudelaenge"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-271",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "gesamthoehe"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Dürnten Ziffer 3.1 Abs. 1 (Grundmasse der Zone) ohne Gesamthöhe"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-272",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "dachgeschosse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.1 Abs. 1 (Masstabelle Wohnzonen); BZO Dürnten, Ziffer 3.1 Abs. 2"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-273",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "attikageschosse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.1 Abs. 1 (Masstabelle Wohnzonen); BZO Dürnten, Ziffer 3.1 Abs. 2"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-274",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "kniestock"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "Kantonal geregelt: § 275 Abs. 2 PBG, Kniestockhöhe bis 1,5 m; die BZO regelt nichts Eigenes"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-275",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "raumhoehe"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO ohne eigene Vorgabe zur lichten Höhe; § 304 PBG"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#folge": [
+   {
+    "@value": "es gilt der Kanton: 2.4 m"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-276",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "ausnuetzung"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Dürnten Ziffer 3.1 Abs. 1 (Grundmasse der Zone) ohne Ausnützungsziffer"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-277",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "ueberbauung"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Dürnten Ziffer 3.1 Abs. 1 (Grundmasse der Zone) ohne Überbauungsziffer"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-278",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "strassenabstand"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Dürnten Ziffer 8.1 Abs. 3 regelt nur unterirdische Bauten und Unterniveaubauten (2.0 m); für oberirdische Gebäude gilt § 265 Abs. 1 PBG"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__grenzabstand_klein",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_KleinerGrundabstand"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "5.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.1 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "grenzabstand_klein"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__grenzabstand_gross",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_GrosserGrundabstand"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "10.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.1 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "grenzabstand_gross"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__grenzabstand_kleinbaute",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_KleinbautenGrenzabstand"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "3.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 8.1 Abs. 2"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z8.1_Abs2"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "grenzabstand_kleinbaute"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__mehrlaenge_klein",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_MehrlaengeKlein"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "25.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#anteil": [
+   {
+    "@value": "0.33333",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#hoechstwert": [
+   {
+    "@value": "3.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Ziffer 3.2 Abs. 1: «Bei einer Fassadenlänge von mehr als 25 m Länge ist der Grundabstand um einen Drittel der Mehrlänge, jedoch höchstens um 3 m zu erhöhen.» Der Drittel ist ein Zuschlagsanteil.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Rundung: 0.33333 ist so gerundet, dass ein Bau genau am gesetzlichen Drittel nie als verletzt gilt: Höchstwerte auf-, Zuschlagsanteile abrunden.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.2; Ziffer 3.2 (1/3)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.2"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "mehrlaenge_klein_schwelle"
+   },
+   {
+    "@value": "mehrlaenge_klein_anteil"
+   },
+   {
+    "@value": "mehrlaenge_klein_hoechst"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__mehrlaenge_gross",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_MehrlaengeGross"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "25.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#anteil": [
+   {
+    "@value": "0.33333",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#hoechstwert": [
+   {
+    "@value": "3.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Ziffer 3.2 Abs. 1: «Bei einer Fassadenlänge von mehr als 25 m Länge ist der Grundabstand um einen Drittel der Mehrlänge, jedoch höchstens um 3 m zu erhöhen.» Der Drittel ist ein Zuschlagsanteil.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Rundung: 0.33333 ist so gerundet, dass ein Bau genau am gesetzlichen Drittel nie als verletzt gilt: Höchstwerte auf-, Zuschlagsanteile abrunden.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.2 Abs. 1 («der Grundabstand», gilt für beide)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.2_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "«der Grundabstand», gilt für beide",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "mehrlaenge_gross_schwelle"
+   },
+   {
+    "@value": "mehrlaenge_gross_anteil"
+   },
+   {
+    "@value": "mehrlaenge_gross_hoechst"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__hws_seite",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMessweise": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Hauptwohnseite_Messweise"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Hauptwohnseite: Merkmal",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#parameter": [
+   {
+    "@value": "sued"
+   },
+   {
+    "@value": "west"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 8.1 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z8.1_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "hws_seite"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__laenge_max",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gebaeudeLaenge"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "35.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.1 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "laenge_max"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__gesamtlaenge",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gesamtLaenge"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "35.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.5 Abs. 1 (geschlossene Überbauung bis zur zonengemässen Gebäudelänge, Ziffer 3.1 Abs. 1)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.5_Abs1"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "gesamtlaenge"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__zusammenrechnen_mehrlaenge",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Zusammenrechnen_Mehrlaenge"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMessweise": [
+   {
+    "@id": "https://w3id.org/ivhb#Mehrlaenge_Messweise"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Mehrlänge: Gebäude mit kleinerem Abstand (m) zusammenrechnen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "7.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.2 (Mehrlänge)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.2"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "zusammenrechnen_mehrlaenge"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__fassadenhoehe",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#fassadenHoehe"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "10.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.1 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "fassadenhoehe"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__giebel_zuschlag",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_GiebelZuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb#hoechstwert": [
+   {
+    "@value": "7.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.1 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "giebel_zuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__attika_zuschlag",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_AttikaZuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "3.3",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.1 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "attika_zuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__bruestung_zuschlag",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_BruestungZuschlag"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "bei jedem Flachdachbau mit Brüstung oder Geländer in der Flucht, ohne Attika-Bedingung (Ziff. 3.1 Abs. 3).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Offen: «an dieser Stelle» (je Abschnitt der Seite) nicht unterschieden.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "1.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.1 Abs. 3"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs3"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "bruestung_zuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__vollgeschosse",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#vollgeschossZahl"
+   }
+  ],
+  "https://w3id.org/ivhb#entfaellt": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.1 Abs. 2"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs2"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "vollgeschosse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__dach_attika_geschosse",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#dachUndAttikageschossZahl"
+   }
+  ],
+  "https://w3id.org/ivhb#entfaellt": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.1 Abs. 2"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs2"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "dach_attika_geschosse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__untergeschosse",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#untergeschossZahl"
+   }
+  ],
+  "https://w3id.org/ivhb#entfaellt": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.1 Abs. 2"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs2"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "untergeschosse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__baumasse",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#baumassenziffer"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "2.9",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#ausnahme": [
+   {
+    "@id": "_:n3-279"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.1 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "baumasse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-279",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#istKleinbaute"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.1 Abs. 4: Klein- und Anbauten sind ohne Anrechnung an die zonengemässe Baumassenziffer auf allen Grundstücken erlaubt; Kleinbauten zählen nicht zur Baumasse",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__baumasse_mindest",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Mindestbaumasse"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Mindestdichte: bei neuen Bauten mindestens 80 % der zulässigen Baumasse (Ziffer 8.0 mit Ziffer 3.1 Abs. 1: 0.8 × 2.9 = 2.32), wo es die örtlichen Verhältnisse zulassen.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Zitat aus der Antwort des Baurechtsbots Atlas, gleich wie der Wortlaut der BZO.",
+    "@language": "de"
+   },
+   {
+    "@value": "Offen: Nur Neubauten: die Modelle gelten als Neubau, ohne eigenen Begriff; «örtliche Verhältnisse» nicht geprüft.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "2.32",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten Ziffer 8.0"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z8.0_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "baumasse_mindest"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__gruenflaeche",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gruenflaechenziffer"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "0.3",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 3.1 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "gruenflaeche"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__strassenabstand_unterirdisch",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#strassenAbstand"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-280"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "ohne Baulinie 2.0 m für unterirdische Bauten (Zone vor Kanton: vor § 265 Abs. 1 PBG).",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "2.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 8.1 Abs. 3 (PDF S. 18)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z8.1_Abs3"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "strassenabstand_unterirdisch"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-280",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#KontextInKlasse"
+   }
+  ],
+  "https://w3id.org/ivhb#klasse": [
+   {
+    "@id": "https://w3id.org/ivhb#UnterirdischeBaute"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__strassenabstand_unterniveau",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#strassenAbstand"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-281"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "ohne Baulinie 2.0 m für Unterniveaubauten (Zone vor Kanton: vor § 265 Abs. 1 PBG).",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "2.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Dürnten, Ziffer 8.1 Abs. 3 (PDF S. 18)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Duernten_Z8.1_Abs3"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "strassenabstand_unterniveau"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-281",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#KontextInKlasse"
+   }
+  ],
+  "https://w3id.org/ivhb#klasse": [
+   {
+    "@id": "https://w3id.org/ivhb#Unterniveaubaute"
+   }
+  ]
+ }
+]

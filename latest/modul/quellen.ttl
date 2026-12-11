@@ -16,13 +16,12 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix q: <https://w3id.org/ivhb/quelle/> .
 
-<https://w3id.org/ivhb/quellen> a owl:Ontology ;
+<https://w3id.org/ivhb/modul/quellen> a owl:Ontology ;
   adms:status "Vorschlag"@de ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   dct:creator "Liane Keller" , "David Müller" ;
   dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
-  owl:versionIRI <https://w3id.org/ivhb/0.3/quellen> ;
-  owl:imports <https://w3id.org/ivhb> ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0/modul/quellen> ;
   rdfs:label "Quellen der Geodaten und Dienste"@de .
 
 # >>> bSDD IFC 4.3 (erzeugt, nicht von Hand ändern)
@@ -34,12 +33,12 @@ q:bsdd-ifc43 a dcat:Dataset ;
   dct:issued "2026-11-30T17:03:40.769Z"^^xsd:dateTime ;
   dcat:distribution [ a dcat:Distribution ;
     dcat:accessURL <https://api.bsdd.buildingsmart.org/api/Class/v1> ;
-    dcat:downloadURL <bsdd-ifc43.ttl> ;
+    dcat:downloadURL <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3> ;
     dcat:mediaType "text/turtle" ;
-    spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "4191af687fb4334db0e9f3e89eb6b180e559ad735455d6f1ce5aef6fca5682ea" ] ] ;
+    spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "943aef15d1d1c4e78f7c9822eb4216096d18510770b367dc8f36ba4ca816d435" ] ] ;
   dcat:distribution [ a dcat:Distribution ;
     dcat:accessURL <https://api.bsdd.buildingsmart.org/api/Class/v1> ;
-    dcat:downloadURL <bsdd-ifc43-roh.json> ;
+    dcat:downloadURL <https://api.bsdd.buildingsmart.org/api/Class/v1> ;
     dcat:mediaType "application/json" ;
     spdx:checksum [ a spdx:Checksum ; spdx:algorithm spdx:checksumAlgorithm_sha256 ; spdx:checksumValue "b91f907812e1c16ff1f9e7bb7475a8f04af63da8be34b0510b905d0b9a7eda88" ] ] .
 # <<< bSDD IFC 4.3
@@ -140,7 +139,7 @@ q:swissalti3d a dcat:Dataset ;
   dct:title "swissALTI3D, Höhenmodell 0.5 m"@de ;
   dct:identifier "ch.swisstopo.swissalti3d" ;
   dct:publisher "Bundesamt für Landestopografie swisstopo" ; dct:spatial "Schweiz" ;
-  rdfs:comment "Terrain (TIN aus Kacheln 0.5 m, neueste Ausgabe je Kachel). Bezugssystem LV95 (EPSG 2056), Höhen LN02 (EPSG 5728), bevorzugt; Ausgaben in LHN95 (EPSG 5729) nur mit Hinweis (D22). Prüfsumme je Kachel: file:checksum des STAC-Assets im Protokoll."@de ;
+  rdfs:comment "Terrain (TIN aus Kacheln 0.5 m, neueste Ausgabe je Kachel). Bezugssystem LV95 (EPSG 2056), Höhen LN02 (EPSG 5728), bevorzugt; Ausgaben in LHN95 (EPSG 5729) nur mit Hinweis. Prüfsumme je Kachel: file:checksum des STAC-Assets im Protokoll."@de ;
   dcat:distribution [ a dcat:Distribution ; dcat:accessService q:dienst-swisstopo-stac ; dcat:mediaType "image/tiff; application=geotiff; profile=cloud-optimized" ] .
 
 # ÖREB-Kataster: im Kern nicht abgefragt.

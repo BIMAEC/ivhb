@@ -1,0 +1,2553 @@
+# Begriffe der Namensräume https://w3id.org/ivhb/regeldatei# aus anderen Modulen (erzeugt)
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix owl: <http://www.w3.org/2002/07/owl#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix dct: <http://purl.org/dc/terms/>.
+@prefix sh: <http://www.w3.org/ns/shacl#>.
+@prefix qudt: <http://qudt.org/schema/qudt/>.
+@prefix unit: <http://qudt.org/vocab/unit/>.
+@prefix bot: <https://w3id.org/bot#>.
+@prefix ivhb: <https://w3id.org/ivhb#>.
+@prefix ivhba: <https://w3id.org/ivhb/ableitung#>.
+@prefix bk: <https://w3id.org/ivhb/baukasten#>.
+@prefix sia416: <https://w3id.org/ivhb/sia416#>.
+@prefix geo3d: <https://w3id.org/ivhb/geo3d#>.
+@prefix ifcm: <https://w3id.org/ivhb/ifcm#>.
+@prefix ifcp: <https://w3id.org/ivhb/ifcp/>.
+@prefix bsddp: <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/>.
+@prefix ifc43: <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/>.
+@prefix erl: <https://w3id.org/ivhb/erlasse#>.
+@prefix adms: <http://www.w3.org/ns/adms#>.
+
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W3_50__gewerbeanteil> a ivhb:Grenzwert;
+    ivhb:fuerMass ivhb:gewerbeanteilZulaessig;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W3_50>;
+    ivhb:operator ivhb:Hoechstens;
+    ivhb:wert 0.66667;
+    ivhb:fundstelle "BZO Richterswil, Art. 6 Abs. 1"@de;
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art6_Abs1;
+    rdfs:comment "Höchstens 2/3 der zonengemäss zulässigen anrechenbaren Geschossfläche (2/3 auf 5 Stellen aufgerundet, damit genau 2/3 erfüllt)."@de;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W3__gewerbeanteil> a ivhb:Grenzwert;
+    ivhb:fuerMass ivhb:gewerbeanteilGeschossflaeche;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W3>;
+    ivhb:operator ivhb:Hoechstens;
+    ivhb:wert 0.25;
+    ivhb:fundstelle "BZO Elgg, Art. 49"@de;
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art49;
+    rdfs:comment "Höchstens 1/4 der realisierten anrechenbaren Geschossfläche. Der Text nennt Büros und nicht störende Dienstleistungsbetriebe, gemessen wird die Nutzung GEWERBE."@de;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2C__gewerbeanteil> a ivhb:Grenzwert;
+    ivhb:fuerMass ivhb:gewerbeanteilGeschossflaeche;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2C>;
+    ivhb:operator ivhb:Hoechstens;
+    ivhb:wert 0.25;
+    ivhb:fundstelle "BZO Elgg, Art. 49"@de;
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art49;
+    rdfs:comment "Höchstens 1/4 der realisierten anrechenbaren Geschossfläche. Der Text nennt Büros und nicht störende Dienstleistungsbetriebe, gemessen wird die Nutzung GEWERBE."@de;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2B__gewerbeanteil> a ivhb:Grenzwert;
+    ivhb:fuerMass ivhb:gewerbeanteilGeschossflaeche;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2B>;
+    ivhb:operator ivhb:Hoechstens;
+    ivhb:wert 0.33334;
+    ivhb:fundstelle "BZO Elgg, Art. 48"@de;
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art48;
+    rdfs:comment "Wie Elgg W1. Der Text nennt Büros und nicht störende Dienstleistungsbetriebe, gemessen wird die Nutzung GEWERBE."@de;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W1__gewerbeanteil> a ivhb:Grenzwert;
+    ivhb:fuerMass ivhb:gewerbeanteilGeschossflaeche;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W1>;
+    ivhb:operator ivhb:Hoechstens;
+    ivhb:wert 0.33334;
+    ivhb:fundstelle "BZO Elgg, Art. 48"@de;
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art48;
+    rdfs:comment "Höchstens 1/3 der realisierten anrechenbaren Geschossfläche in gemischt genutzten Gebäuden (1/3 auf 5 Stellen aufgerundet, damit genau 1/3 erfüllt). Der Text nennt Büros und nicht störende Dienstleistungsbetriebe, gemessen wird die Nutzung GEWERBE."@de;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_WG5__wohnanteil> a ivhb:Grenzwert;
+    ivhb:fuerMass ivhb:wohnanteil;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_WG5_5_0>;
+    ivhb:operator ivhb:Mindestens;
+    ivhb:wert 0.25;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 33 Abs. 2"@de;
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art33_Abs2;
+    rdfs:comment "Zone WG5/5.0: Wohnanteil mindestens 25 % der Gesamtnutzfläche (Art. 61: Summe ivhb:azGeschossflaeche vor § 255 Abs. 3)."@de;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_WG5__gewerbeanteil> a ivhb:Grenzwert;
+    ivhb:fuerMass ivhb:gewerbeanteil;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_WG5_5_0>;
+    ivhb:operator ivhb:Mindestens;
+    ivhb:wert 0.25;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 33 Abs. 2"@de;
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art33_Abs2;
+    rdfs:comment "Zone WG5/5.0: Gewerbeanteil mindestens 25 % der Gesamtnutzfläche (Art. 61: Summe ivhb:azGeschossflaeche vor § 255 Abs. 3)."@de;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_Z4__wohnanteil> a ivhb:Grenzwert;
+    ivhb:fuerMass ivhb:wohnanteil;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_Z4>;
+    ivhb:operator ivhb:Hoechstens;
+    ivhb:wert 0.66667;
+    ivhb:fundstelle "BZO Embrach, Art. 30 Abs. 2"@de;
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art30_Abs2;
+    rdfs:comment "Zentrumszone Z4: Wohnanteil höchstens 2/3 der zu Wohn- und Arbeitszwecken anrechenbaren Gesamtnutzfläche des Gebäudes (2/3 auf 5 Stellen aufgerundet, damit genau 2/3 erfüllt). «Gesamtnutzfläche» in der BZO nicht definiert, gerechnet als Summe ivhb:azGeschossflaeche wie Bassersdorf."@de;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W3_50> a ivhb:Bauzone.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_Z4> a ivhb:Bauzone.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W3> a ivhb:Bauzone.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2C> a ivhb:Bauzone.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2B> a ivhb:Bauzone.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W1> a ivhb:Bauzone.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_WG5_5_0> a ivhb:Bauzone.
+<https://w3id.org/ivhb/regeldatei#anmerkung_ueberbauungsart> a owl:AnnotationProperty;
+    rdfs:label "Anmerkung zur Überbauungsart"@de;
+    rdfs:comment "Hinweis zur Regelung der offenen oder geschlossenen Überbauung."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#fundstelle_ueberbauungsart> a owl:AnnotationProperty;
+    rdfs:label "Fundstelle der Überbauungsart"@de;
+    rdfs:comment "Artikel der Bau- und Zonenordnung zur offenen oder geschlossenen Überbauung."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#anmerkung> a owl:AnnotationProperty;
+    rdfs:label "Anmerkung"@de;
+    rdfs:comment "Hinweis zu einem Punkt, der nicht als Wert eingetragen ist."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#bzoFassung> a owl:AnnotationProperty;
+    rdfs:label "Fassung der BZO"@de;
+    rdfs:comment "Fassung der Bau- und Zonenordnung, gegen die die Zone gelesen ist."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#gemeinde> a owl:AnnotationProperty;
+    rdfs:label "Gemeinde"@de;
+    rdfs:comment "Name der Gemeinde der Zone."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#geprueftVon> a owl:AnnotationProperty;
+    rdfs:label "geprüft von"@de;
+    rdfs:comment "Wer den Wert durchgesehen hat."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#geprueftAm> a owl:AnnotationProperty;
+    rdfs:label "geprüft am"@de;
+    rdfs:comment "Datum der Durchsicht gegen die Bau- und Zonenordnung."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#pruefstand> a owl:AnnotationProperty;
+    rdfs:label "Prüfstand"@de;
+    rdfs:comment "Stand der Durchsicht eines Werts: entwurf, durchgesehen oder fiktiv (Testzone)."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#folge> a owl:AnnotationProperty;
+    rdfs:label "Folge"@de;
+    rdfs:comment "Was gilt, wenn die Zone den Punkt nicht regelt (z. B. der kantonale Wert)."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#quelle> a owl:AnnotationProperty;
+    rdfs:label "Quelle"@de;
+    rdfs:comment "Woher die Angabe stammt: Artikel der Bau- und Zonenordnung oder Begründung."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#punkt> a owl:AnnotationProperty;
+    rdfs:label "Punkt"@de;
+    rdfs:comment "Kennung des geregelten oder nicht geregelten Gegenstands (z. B. grenzabstand_klein)."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#nichtValidiert> a owl:AnnotationProperty;
+    rdfs:label "nicht validiert"@de;
+    rdfs:comment "Ein Punkt, dessen Wert nicht gegen den Wortlaut geprüft ist; ein leerer Knoten mit rd:punkt. An der Prüfgrösse trägt er kein Urteil (Ausblick); an einer Zone dient er nur der Dokumentation."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#nichtGeregelt> a owl:AnnotationProperty;
+    rdfs:label "nicht geregelt"@de;
+    rdfs:comment "Ein Punkt, den die Bau- und Zonenordnung der Zone nicht regelt; ein leerer Knoten mit rd:punkt und Quelle."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist."@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__strassenabstand_unterniveau> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:fuerMass ivhb:strassenAbstand;
+    ivhb:auswahl _:n3-262;
+    rdfs:comment "ohne Baulinie 2.0 m für Unterniveaubauten (Zone vor Kanton: vor § 265 Abs. 1 PBG). Nicht abgebildet: bei unbedeutenden Strassen kann die Gemeindebehörde kleinere Abstände gewähren."@de;
+    ivhb:wert 2.0;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 64 (PDF S. 43)";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art64;
+    <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand_unterniveau";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-262 ivhb:art ivhb:KontextInKlasse;
+    ivhb:klasse ivhb:Unterniveaubaute.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__strassenabstand_unterirdisch> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:fuerMass ivhb:strassenAbstand;
+    ivhb:auswahl _:n3-261;
+    rdfs:comment "ohne Baulinie 2.0 m für unterirdische Bauten (Zone vor Kanton: vor § 265 Abs. 1 PBG). Nicht abgebildet: bei unbedeutenden Strassen kann die Gemeindebehörde kleinere Abstände gewähren."@de;
+    ivhb:wert 2.0;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 64 (PDF S. 43)";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art64;
+    <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand_unterirdisch";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-261 ivhb:art ivhb:KontextInKlasse;
+    ivhb:klasse ivhb:UnterirdischeBaute.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__baumasse_mindest> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:vorlage ivhb:ZH_Mindestbaumasse;
+    rdfs:comment "Mindestdichte: bei neuen Bauten mindestens 80 % der zulässigen Baumasse (Art. 59 Abs. 1 mit Art. 26: 0.8 × 1.5 = 1.2), wo es die örtlichen Verhältnisse zulassen. Abs. 2 (Nachweis) nicht abgebildet."@de;
+    skos:editorialNote "Offen: Nur Neubauten: die Modelle gelten als Neubau, ohne eigenen Begriff; «örtliche Verhältnisse» nicht geprüft."@de;
+    ivhb:wert 1.2;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 59 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art59_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "baumasse_mindest";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__gruenflaeche> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:fuerMass ivhb:gruenflaechenziffer;
+    ivhb:wert 0.3;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 26 (Validierung Bassersdorf)";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art26;
+    <https://w3id.org/ivhb/regeldatei#punkt> "gruenflaeche";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__baumasse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:fuerMass ivhb:baumassenziffer;
+    ivhb:wert 1.5;
+    ivhb:ausnahme _:n3-260;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 26";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art26;
+    <https://w3id.org/ivhb/regeldatei#punkt> "baumasse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-260 ivhb:art ivhb:EigenschaftNichtWahr;
+    ivhb:eigenschaft ivhb:istKleinbaute;
+    rdfs:comment "BZO Bassersdorf, Art. 65 Abs. 1: Klein- und Anbauten müssen an die Baumassenziffer nicht angerechnet werden; Kleinbauten zählen nicht zur Baumasse"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__hang_bezug> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:fuerMessweise ivhb:Hangneigung_Messweise;
+    rdfs:label "Hangneigung: Bezugsfläche"@de;
+    ivhb:parameter "bebaubarer_bereich";
+    rdfs:comment "BZO Bassersdorf Art. 69 Abs. 2: «Als Hanglagen gelten Grundstücke mit einem durchschnittlichen Gefälle in Falllinie gemessen von mehr als 15% innerhalb des bebaubaren Bereiches.» Gemessen über die Parzelle ohne den kleinen Grundabstand und ohne die Seite jenseits der Verkehrsbaulinien."@de;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 69 Abs. 2";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art69_Abs2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "hang_bezug";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__untergeschosse_hang> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:fuerMass ivhb:untergeschossZahl;
+    ivhb:wert 2.0;
+    ivhb:auswahl _:n3-259;
+    ivhb:vorrangVor <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__untergeschosse>;
+    rdfs:comment "BZO Bassersdorf Art. 69 Abs. 1: «In den Zonen W1/1.1, W2L/1.5, W2D/1.9 und W3/2.5 ist an Hanglagen gemäss Abs. 2 zusätzlich ein natürlich anfallendes Untergeschoss gestattet.» Hanglage nach Abs. 2: Gefälle über 15 % innerhalb des bebaubaren Bereiches (Messparameter hang_bezug)."@de;
+    skos:editorialNote "Offen: «natürlich anfallend» nicht geprüft."@de;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 69 Abs. 1 und 2";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art69_Abs1, erl:BZO_Bassersdorf_Art69_Abs2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "untergeschosse_hang";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-259 ivhb:art ivhb:MassUeberSchwelle;
+    ivhb:mass ivhb:hangneigung;
+    ivhb:schwelle 0.15.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__untergeschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:fuerMass ivhb:untergeschossZahl;
+    ivhb:wert 1.0;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 26";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art26;
+    <https://w3id.org/ivhb/regeldatei#punkt> "untergeschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__dach_attika_geschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:fuerMass ivhb:dachUndAttikageschossZahl;
+    ivhb:wert 1.0;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 26";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art26;
+    <https://w3id.org/ivhb/regeldatei#punkt> "dach_attika_geschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__vollgeschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:fuerMass ivhb:vollgeschossZahl;
+    ivhb:wert 2.0;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 26";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art26;
+    <https://w3id.org/ivhb/regeldatei#punkt> "vollgeschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__bruestung_zuschlag> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:vorlage ivhb:ZH_BruestungZuschlag;
+    ivhb:auswahl _:n3-258;
+    rdfs:comment "nur bei Flachdachbauten mit Attikageschoss («bei Flachdachbauten mit Attikageschoss … in der Fassadenflucht angeordnet»)."@de;
+    skos:editorialNote "Offen: «offene oder verglaste Absturzsicherung» nicht unterschieden."@de;
+    ivhb:wert 1.0;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 26 Fussnote **";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art26_Fn2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "bruestung_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-258 ivhb:art ivhb:MassUeberSchwelle;
+    ivhb:mass ivhb:attikageschossZahl;
+    ivhb:schwelle 0.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__attika_zuschlag> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:vorlage ivhb:ZH_AttikaZuschlag;
+    ivhb:wert 3.3;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 26";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art26;
+    <https://w3id.org/ivhb/regeldatei#punkt> "attika_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__giebel_zuschlag> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:vorlage ivhb:ZH_GiebelZuschlag;
+    ivhb:hoechstwert 5.0;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 26";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art26;
+    <https://w3id.org/ivhb/regeldatei#punkt> "giebel_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__fassadenhoehe> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:fuerMass ivhb:fassadenHoehe;
+    ivhb:wert 7.5;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 26";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art26;
+    <https://w3id.org/ivhb/regeldatei#punkt> "fassadenhoehe";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__gesamtlaenge> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:fuerMass ivhb:gesamtLaenge;
+    ivhb:wert 25.0;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 28 (Gesamtlänge = zonengemässe Gebäudelänge, Art. 26)";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art28, erl:BZO_Bassersdorf_Art26;
+    <https://w3id.org/ivhb/regeldatei#punkt> "gesamtlaenge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__laenge_max> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:fuerMass ivhb:gebaeudeLaenge;
+    ivhb:wert 25.0;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 26";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art26;
+    <https://w3id.org/ivhb/regeldatei#punkt> "laenge_max";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__hws_zweifel> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise;
+    rdfs:label "Hauptwohnseite: Entscheid im Zweifel"@de;
+    ivhb:parameter "behoerde";
+    ivhb:fundstelle "BZO Bassersdorf, Art. 27 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art27_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "hws_zweifel";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-11-26"^^xsd:date;
+    <https://w3id.org/ivhb/regeldatei#bzoFassung> "BZO Bassersdorf, in Kraft seit 2023-12-21".
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__hws_seite> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise;
+    rdfs:label "Hauptwohnseite: Merkmal"@de;
+    ivhb:parameter "sued", "west";
+    ivhb:fundstelle "BZO Bassersdorf, Art. 27 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art27_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "hws_seite";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-11-26"^^xsd:date;
+    <https://w3id.org/ivhb/regeldatei#bzoFassung> "BZO Bassersdorf, in Kraft seit 2023-12-21".
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__mehrhoehe> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:vorlage ivhb:ZH_Mehrhoehe;
+    ivhb:entfaellt true;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 63: keine Mehrlängen- und Mehrhöhenzuschläge";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art63;
+    <https://w3id.org/ivhb/regeldatei#punkt> "mehrhoehe";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-09"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__mehrlaenge_gross> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:vorlage ivhb:ZH_MehrlaengeGross;
+    ivhb:entfaellt true;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 63: keine Mehrlängen- und Mehrhöhenzuschläge";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art63;
+    <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_gross_schwelle", "mehrlaenge_gross_anteil", "mehrlaenge_gross_hoechst";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__mehrlaenge_klein> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:vorlage ivhb:ZH_MehrlaengeKlein;
+    ivhb:entfaellt true;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 63: keine Mehrlängen- und Mehrhöhenzuschläge";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art63;
+    <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_klein_schwelle", "mehrlaenge_klein_anteil", "mehrlaenge_klein_hoechst";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__herabsetzung> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:fuerMass ivhb:grenzAbstand;
+    ivhb:betragsart ivhb:JeFehlendeEinheit;
+    ivhb:bezugMass ivhb:vollgeschossZahl;
+    ivhb:ausnahme _:n3-257;
+    ivhb:jeEinheit -1.0;
+    ivhb:grenzeNichtUnter 3.5;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 62; Art. 62 (bis 3.5 m)";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art62;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grundabstand_herabsetzung", "grundabstand_herabsetzung_grenze";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-257 ivhb:art ivhb:EigenschaftNichtWahr;
+    ivhb:eigenschaft ivhb:istKleinbaute;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 65 Abs. 2 (Klein- und Anbauten haben einen eigenen Grundabstand von 3.5 m); Art. 62 nennt Kleinbauten nicht";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art65_Abs2, erl:BZO_Bassersdorf_Art62.
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__grenzabstand_kleinbaute> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:vorlage ivhb:ZH_KleinbautenGrenzabstand;
+    ivhb:wert 3.5;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 65 Abs. 2";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art65_Abs2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_kleinbaute";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-11-26"^^xsd:date;
+    <https://w3id.org/ivhb/regeldatei#bzoFassung> "BZO Bassersdorf, in Kraft seit 2023-12-21".
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__grenzabstand_gross> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:vorlage ivhb:ZH_GrosserGrundabstand;
+    ivhb:wert 7.0;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 26";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art26;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_gross";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-11-26"^^xsd:date;
+    <https://w3id.org/ivhb/regeldatei#bzoFassung> "BZO Bassersdorf, in Kraft seit 2023-12-21".
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5__grenzabstand_klein> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5>;
+    ivhb:vorlage ivhb:ZH_KleinerGrundabstand;
+    ivhb:wert 5.0;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 26";
+    ivhb:rechtsgrundlage erl:BZO_Bassersdorf_Art26;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_klein";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-11-26"^^xsd:date;
+    <https://w3id.org/ivhb/regeldatei#bzoFassung> "BZO Bassersdorf, in Kraft seit 2023-12-21".
+<https://w3id.org/ivhb/regeldatei#Zone_Bassersdorf_W2L_1_5> a ivhb:Bauzone;
+    ivhb:zonenCode "W2L 1.5";
+    <https://w3id.org/ivhb/regeldatei#gemeinde> "Bassersdorf";
+    ivhb:ueberbauungsart ivhb:GeschlosseneUeberbauung;
+    <https://w3id.org/ivhb/regeldatei#fundstelle_ueberbauungsart> "BZO Bassersdorf, Art. 28";
+    <https://w3id.org/ivhb/regeldatei#anmerkung_ueberbauungsart> "Gesamtlänge bis zur zonengemässen Gebäudelänge: als Grenzwert gesamtlaenge (Art. 28).";
+    ivhb:regelt ivhb:H23_HwsZweifel;
+    ivhb:hinweisFundstelle _:n3-243;
+    <https://w3id.org/ivhb/regeldatei#nichtGeregelt> _:n3-244;
+    <https://w3id.org/ivhb/regeldatei#nichtValidiert> _:n3-245, _:n3-246, _:n3-247;
+    <https://w3id.org/ivhb/regeldatei#nichtGeregelt> _:n3-248, _:n3-249, _:n3-250, _:n3-251, _:n3-252, _:n3-253, _:n3-254, _:n3-255, _:n3-256.
+_:n3-256 <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Bassersdorf Art. 64 regelt nur unterirdische Bauten und Unterniveaubauten (2.0 m); für oberirdische Gebäude gilt § 265 Abs. 1 PBG";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-255 <https://w3id.org/ivhb/regeldatei#punkt> "ueberbauung";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Bassersdorf Art. 26 (Grundmasse der Zone) ohne Überbauungsziffer";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-254 <https://w3id.org/ivhb/regeldatei#punkt> "ausnuetzung";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Bassersdorf Art. 26 (Grundmasse der Zone) ohne Ausnützungsziffer";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-253 <https://w3id.org/ivhb/regeldatei#punkt> "raumhoehe";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO ohne eigene Vorgabe zur lichten Höhe; § 304 PBG";
+    <https://w3id.org/ivhb/regeldatei#folge> "es gilt der Kanton: 2.4 m";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-252 <https://w3id.org/ivhb/regeldatei#punkt> "kniestock";
+    <https://w3id.org/ivhb/regeldatei#quelle> "Kantonal geregelt: § 275 Abs. 2 PBG, Kniestockhöhe bis 1,5 m; die BZO regelt nichts Eigenes";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-251 <https://w3id.org/ivhb/regeldatei#punkt> "attikageschosse";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Bassersdorf, Art. 26 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#folge> "geprüft wird nur die Zahl der Dach- und Attikageschosse zusammen (höchstens 1, Grenzwert dach_attika_geschosse)";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-250 <https://w3id.org/ivhb/regeldatei#punkt> "dachgeschosse";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Bassersdorf, Art. 26 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#folge> "geprüft wird nur die Zahl der Dach- und Attikageschosse zusammen (höchstens 1, Grenzwert dach_attika_geschosse)";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-249 <https://w3id.org/ivhb/regeldatei#punkt> "gesamthoehe";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Bassersdorf Art. 26 (Grundmasse der Zone) ohne Gesamthöhe";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-248 <https://w3id.org/ivhb/regeldatei#punkt> "zusammenrechnen_mehrlaenge";
+    <https://w3id.org/ivhb/regeldatei#quelle> "abgeleitet: Art. 63 keine Mehrlängenzuschläge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-247 <https://w3id.org/ivhb/regeldatei#punkt> "zusammenrechnen_gebaeudelaenge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-246 <https://w3id.org/ivhb/regeldatei#punkt> "laenge_kleinbauten";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-245 <https://w3id.org/ivhb/regeldatei#punkt> "breite_max";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-244 <https://w3id.org/ivhb/regeldatei#punkt> "gebaeudeabstand";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Bassersdorf, Art. 26 (Grundmasse der Zone) ohne Gebäudeabstand";
+    <https://w3id.org/ivhb/regeldatei#folge> "es gilt der Kanton (§ 271 PBG)";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-243 ivhb:hinweisart ivhb:H23_HwsZweifel;
+    ivhb:artikel "BZO Bassersdorf Art. 27 Abs. 1";
+    <https://w3id.org/ivhb/regeldatei#quelle> "Durchsicht des Autors, 08.12.2026".
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__strassenabstand_unterniveau> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:fuerMass ivhb:strassenAbstand;
+    ivhb:auswahl _:n3-281;
+    rdfs:comment "ohne Baulinie 2.0 m für Unterniveaubauten (Zone vor Kanton: vor § 265 Abs. 1 PBG)."@de;
+    ivhb:wert 2.0;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 8.1 Abs. 3 (PDF S. 18)";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z8.1_Abs3;
+    <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand_unterniveau";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-281 ivhb:art ivhb:KontextInKlasse;
+    ivhb:klasse ivhb:Unterniveaubaute.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__strassenabstand_unterirdisch> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:fuerMass ivhb:strassenAbstand;
+    ivhb:auswahl _:n3-280;
+    rdfs:comment "ohne Baulinie 2.0 m für unterirdische Bauten (Zone vor Kanton: vor § 265 Abs. 1 PBG)."@de;
+    ivhb:wert 2.0;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 8.1 Abs. 3 (PDF S. 18)";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z8.1_Abs3;
+    <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand_unterirdisch";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-280 ivhb:art ivhb:KontextInKlasse;
+    ivhb:klasse ivhb:UnterirdischeBaute.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__gruenflaeche> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:fuerMass ivhb:gruenflaechenziffer;
+    ivhb:wert 0.3;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z3.1_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "gruenflaeche";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__baumasse_mindest> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:vorlage ivhb:ZH_Mindestbaumasse;
+    rdfs:comment "Mindestdichte: bei neuen Bauten mindestens 80 % der zulässigen Baumasse (Ziffer 8.0 mit Ziffer 3.1 Abs. 1: 0.8 × 2.9 = 2.32), wo es die örtlichen Verhältnisse zulassen."@de;
+    skos:editorialNote "Zitat aus der Antwort des Baurechtsbots Atlas, gleich wie der Wortlaut der BZO."@de, "Offen: Nur Neubauten: die Modelle gelten als Neubau, ohne eigenen Begriff; «örtliche Verhältnisse» nicht geprüft."@de;
+    ivhb:wert 2.32;
+    ivhb:fundstelle "BZO Dürnten Ziffer 8.0";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z8.0_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "baumasse_mindest";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__baumasse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:fuerMass ivhb:baumassenziffer;
+    ivhb:wert 2.9;
+    ivhb:ausnahme _:n3-279;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z3.1_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "baumasse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-279 ivhb:art ivhb:EigenschaftNichtWahr;
+    ivhb:eigenschaft ivhb:istKleinbaute;
+    rdfs:comment "BZO Dürnten, Ziffer 3.1 Abs. 4: Klein- und Anbauten sind ohne Anrechnung an die zonengemässe Baumassenziffer auf allen Grundstücken erlaubt; Kleinbauten zählen nicht zur Baumasse"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__untergeschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:fuerMass ivhb:untergeschossZahl;
+    ivhb:entfaellt true;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 2";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z3.1_Abs2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "untergeschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__dach_attika_geschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:fuerMass ivhb:dachUndAttikageschossZahl;
+    ivhb:entfaellt true;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 2";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z3.1_Abs2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "dach_attika_geschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__vollgeschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:fuerMass ivhb:vollgeschossZahl;
+    ivhb:entfaellt true;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 2";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z3.1_Abs2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "vollgeschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__bruestung_zuschlag> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:vorlage ivhb:ZH_BruestungZuschlag;
+    rdfs:comment "bei jedem Flachdachbau mit Brüstung oder Geländer in der Flucht, ohne Attika-Bedingung (Ziff. 3.1 Abs. 3)."@de;
+    skos:editorialNote "Offen: «an dieser Stelle» (je Abschnitt der Seite) nicht unterschieden."@de;
+    ivhb:wert 1.0;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 3";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z3.1_Abs3;
+    <https://w3id.org/ivhb/regeldatei#punkt> "bruestung_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__attika_zuschlag> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:vorlage ivhb:ZH_AttikaZuschlag;
+    ivhb:wert 3.3;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z3.1_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "attika_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__giebel_zuschlag> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:vorlage ivhb:ZH_GiebelZuschlag;
+    ivhb:hoechstwert 7.0;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z3.1_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "giebel_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__fassadenhoehe> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:fuerMass ivhb:fassadenHoehe;
+    ivhb:wert 10.5;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z3.1_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "fassadenhoehe";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__zusammenrechnen_mehrlaenge> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:vorlage ivhb:ZH_Zusammenrechnen_Mehrlaenge;
+    ivhb:fuerMessweise ivhb:Mehrlaenge_Messweise;
+    rdfs:label "Mehrlänge: Gebäude mit kleinerem Abstand (m) zusammenrechnen"@de;
+    ivhb:wert 7.0;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 3.2 (Mehrlänge)";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z3.2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "zusammenrechnen_mehrlaenge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__gesamtlaenge> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:fuerMass ivhb:gesamtLaenge;
+    ivhb:wert 35.0;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 3.5 Abs. 1 (geschlossene Überbauung bis zur zonengemässen Gebäudelänge, Ziffer 3.1 Abs. 1)";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z3.5_Abs1, erl:BZO_Duernten_Z3.1_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "gesamtlaenge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__laenge_max> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:fuerMass ivhb:gebaeudeLaenge;
+    ivhb:wert 35.0;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z3.1_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "laenge_max";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__hws_seite> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise;
+    rdfs:label "Hauptwohnseite: Merkmal"@de;
+    ivhb:parameter "sued", "west";
+    ivhb:fundstelle "BZO Dürnten, Ziffer 8.1 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z8.1_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "hws_seite";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__mehrlaenge_gross> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:vorlage ivhb:ZH_MehrlaengeGross;
+    ivhb:schwelle 25.0;
+    ivhb:anteil 0.33333;
+    ivhb:hoechstwert 3.0;
+    rdfs:comment "Ziffer 3.2 Abs. 1: «Bei einer Fassadenlänge von mehr als 25 m Länge ist der Grundabstand um einen Drittel der Mehrlänge, jedoch höchstens um 3 m zu erhöhen.» Der Drittel ist ein Zuschlagsanteil."@de;
+    skos:editorialNote "Rundung: 0.33333 ist so gerundet, dass ein Bau genau am gesetzlichen Drittel nie als verletzt gilt: Höchstwerte auf-, Zuschlagsanteile abrunden."@de;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 3.2 Abs. 1 («der Grundabstand», gilt für beide)";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z3.2_Abs1;
+    ivhb:begruendung "«der Grundabstand», gilt für beide"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_gross_schwelle", "mehrlaenge_gross_anteil", "mehrlaenge_gross_hoechst";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__mehrlaenge_klein> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:vorlage ivhb:ZH_MehrlaengeKlein;
+    ivhb:schwelle 25.0;
+    ivhb:anteil 0.33333;
+    ivhb:hoechstwert 3.0;
+    rdfs:comment "Ziffer 3.2 Abs. 1: «Bei einer Fassadenlänge von mehr als 25 m Länge ist der Grundabstand um einen Drittel der Mehrlänge, jedoch höchstens um 3 m zu erhöhen.» Der Drittel ist ein Zuschlagsanteil."@de;
+    skos:editorialNote "Rundung: 0.33333 ist so gerundet, dass ein Bau genau am gesetzlichen Drittel nie als verletzt gilt: Höchstwerte auf-, Zuschlagsanteile abrunden."@de;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 3.2; Ziffer 3.2 (1/3)";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z3.2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_klein_schwelle", "mehrlaenge_klein_anteil", "mehrlaenge_klein_hoechst";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__grenzabstand_kleinbaute> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:vorlage ivhb:ZH_KleinbautenGrenzabstand;
+    ivhb:wert 3.5;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 8.1 Abs. 2";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z8.1_Abs2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_kleinbaute";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__grenzabstand_gross> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:vorlage ivhb:ZH_GrosserGrundabstand;
+    ivhb:wert 10.0;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z3.1_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_gross";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9__grenzabstand_klein> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9>;
+    ivhb:vorlage ivhb:ZH_KleinerGrundabstand;
+    ivhb:wert 5.0;
+    ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Duernten_Z3.1_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_klein";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Durnten_W_2_9> a ivhb:Bauzone;
+    ivhb:zonenCode "W 2.9";
+    <https://w3id.org/ivhb/regeldatei#gemeinde> "Dürnten";
+    ivhb:ueberbauungsart ivhb:GeschlosseneUeberbauung;
+    <https://w3id.org/ivhb/regeldatei#fundstelle_ueberbauungsart> "BZO Dürnten, Ziffer 3.5 Abs. 1";
+    <https://w3id.org/ivhb/regeldatei#anmerkung_ueberbauungsart> "Nur wenn an ein bestehendes Gebäude angebaut wird oder der Nachbar schriftlich zustimmt: Bedingung nicht abgebildet. Gesamtlänge bis zur zonengemässen Gebäudelänge: als Grenzwert gesamtlaenge.";
+    ivhb:regelt ivhb:H09_Arealueberbauung;
+    ivhb:hinweisFundstelle _:n3-263;
+    <https://w3id.org/ivhb/regeldatei#nichtGeregelt> _:n3-264, _:n3-265, _:n3-266;
+    <https://w3id.org/ivhb/regeldatei#nichtValidiert> _:n3-267, _:n3-268, _:n3-269, _:n3-270;
+    <https://w3id.org/ivhb/regeldatei#nichtGeregelt> _:n3-271, _:n3-272, _:n3-273, _:n3-274, _:n3-275, _:n3-276, _:n3-277, _:n3-278.
+_:n3-278 <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Dürnten Ziffer 8.1 Abs. 3 regelt nur unterirdische Bauten und Unterniveaubauten (2.0 m); für oberirdische Gebäude gilt § 265 Abs. 1 PBG";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-277 <https://w3id.org/ivhb/regeldatei#punkt> "ueberbauung";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Dürnten Ziffer 3.1 Abs. 1 (Grundmasse der Zone) ohne Überbauungsziffer";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-276 <https://w3id.org/ivhb/regeldatei#punkt> "ausnuetzung";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Dürnten Ziffer 3.1 Abs. 1 (Grundmasse der Zone) ohne Ausnützungsziffer";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-275 <https://w3id.org/ivhb/regeldatei#punkt> "raumhoehe";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO ohne eigene Vorgabe zur lichten Höhe; § 304 PBG";
+    <https://w3id.org/ivhb/regeldatei#folge> "es gilt der Kanton: 2.4 m";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-274 <https://w3id.org/ivhb/regeldatei#punkt> "kniestock";
+    <https://w3id.org/ivhb/regeldatei#quelle> "Kantonal geregelt: § 275 Abs. 2 PBG, Kniestockhöhe bis 1,5 m; die BZO regelt nichts Eigenes";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-273 <https://w3id.org/ivhb/regeldatei#punkt> "attikageschosse";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Dürnten, Ziffer 3.1 Abs. 1 (Masstabelle Wohnzonen); BZO Dürnten, Ziffer 3.1 Abs. 2";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-272 <https://w3id.org/ivhb/regeldatei#punkt> "dachgeschosse";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Dürnten, Ziffer 3.1 Abs. 1 (Masstabelle Wohnzonen); BZO Dürnten, Ziffer 3.1 Abs. 2";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-271 <https://w3id.org/ivhb/regeldatei#punkt> "gesamthoehe";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Dürnten Ziffer 3.1 Abs. 1 (Grundmasse der Zone) ohne Gesamthöhe";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-270 <https://w3id.org/ivhb/regeldatei#punkt> "zusammenrechnen_gebaeudelaenge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-269 <https://w3id.org/ivhb/regeldatei#punkt> "laenge_kleinbauten";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-268 <https://w3id.org/ivhb/regeldatei#punkt> "breite_max";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-267 <https://w3id.org/ivhb/regeldatei#punkt> "hws_zweifel";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-266 <https://w3id.org/ivhb/regeldatei#punkt> "gebaeudeabstand";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Dürnten Ziffer 3.1 Abs. 1 (Masstabelle Wohnzonen) ohne Gebäudeabstand; Ziffer 2.3 Abs. 5 (weniger als 5 m gelten als ein Gebäude) gilt nur in der Kernzone";
+    <https://w3id.org/ivhb/regeldatei#folge> "es gilt der Kanton (§ 271 PBG)";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-265 <https://w3id.org/ivhb/regeldatei#punkt> "grundabstand_herabsetzung_grenze";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Dürnten, Ziffer 3.1 Abs. 1 (Masstabelle Wohnzonen); BZO Dürnten, Ziffer 3.6 Abs. 3 (nur WG/2.3, WG/2.9, WG/3.2)";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-264 <https://w3id.org/ivhb/regeldatei#punkt> "grundabstand_herabsetzung";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Dürnten, Ziffer 3.1 Abs. 1 (Masstabelle Wohnzonen); BZO Dürnten, Ziffer 3.6 Abs. 3 (nur WG/2.3, WG/2.9, WG/3.2)";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-263 ivhb:hinweisart ivhb:H09_Arealueberbauung;
+    ivhb:artikel "BZO Dürnten 7.1";
+    ivhb:randtitel "Arealüberbauungen";
+    <https://w3id.org/ivhb/regeldatei#quelle> "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 3 von 3 Läufen".
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A__strassenabstand_unterniveau> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A>;
+    ivhb:fuerMass ivhb:strassenAbstand;
+    ivhb:auswahl _:n3-310;
+    ivhb:vorrangVor <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A__strassenabstand>;
+    rdfs:comment "ohne Baulinie 3.5 m für Unterniveaubauten (vor dem Wert für oberirdische Gebäude). «unterirdische Bauten und Unterniveaubauten gemäss § 269 PBG, einen Abstand von 3.5 m»; gilt auch gegenüber Wegen."@de;
+    ivhb:wert 3.5;
+    ivhb:fundstelle "BZO Elgg, Art. 62 Abs. 1 (PDF S. 30)";
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art62_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand_unterniveau";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-310 ivhb:art ivhb:KontextInKlasse;
+    ivhb:klasse ivhb:Unterniveaubaute.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A__strassenabstand_unterirdisch> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A>;
+    ivhb:fuerMass ivhb:strassenAbstand;
+    ivhb:auswahl _:n3-309;
+    ivhb:vorrangVor <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A__strassenabstand>;
+    rdfs:comment "ohne Baulinie 3.5 m für unterirdische Bauten (vor dem Wert für oberirdische Gebäude). «unterirdische Bauten und Unterniveaubauten gemäss § 269 PBG, einen Abstand von 3.5 m»; gilt auch gegenüber Wegen."@de;
+    ivhb:wert 3.5;
+    ivhb:fundstelle "BZO Elgg, Art. 62 Abs. 1 (PDF S. 30)";
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art62_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand_unterirdisch";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-309 ivhb:art ivhb:KontextInKlasse;
+    ivhb:klasse ivhb:UnterirdischeBaute.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A__strassenabstand> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A>;
+    ivhb:fuerMass ivhb:strassenAbstand;
+    rdfs:comment "ohne Baulinie 6.0 m gegenüber Strassen und Plätzen, wie § 265 Abs. 1 PBG. Nicht abgebildet: 3.5 m gegenüber Wegen, 2.0 m für Gartenhäuser und Schöpfe. Unterirdische Bauten und Unterniveaubauten: eigene Grenzwerte strassenabstand_unterirdisch und strassenabstand_unterniveau."@de;
+    ivhb:wert 6.0;
+    ivhb:fundstelle "BZO Elgg, Art. 62 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art62_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A__gewerbeanteil> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A>;
+    ivhb:fuerMass ivhb:gewerbeanteilGeschossflaeche;
+    ivhb:operator ivhb:Hoechstens;
+    rdfs:comment "BZO Art. 48 (W1, W2A, W2B): in gemischt genutzten Gebäuden höchstens 1/3 der realisierten, anrechenbaren Geschossflächen (1/3 auf 5 Stellen aufgerundet, damit genau 1/3 erfüllt)."@de;
+    skos:editorialNote "Offen: Der Text nennt Büros und nicht störende Dienstleistungsbetriebe, gemessen wird die Nutzung GEWERBE je Raum."@de;
+    ivhb:wert 0.33334;
+    ivhb:fundstelle "BZO Elgg, Art. 48";
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art48;
+    <https://w3id.org/ivhb/regeldatei#punkt> "gewerbeanteil";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A__ausnuetzung> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A>;
+    ivhb:fuerMass ivhb:ausnuetzungsziffer;
+    ivhb:wert 0.3;
+    ivhb:fundstelle "BZO Elgg, Art. 47";
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art47;
+    <https://w3id.org/ivhb/regeldatei#punkt> "ausnuetzung";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A__untergeschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A>;
+    ivhb:fuerMass ivhb:untergeschossZahl;
+    ivhb:wert 1.0;
+    ivhb:fundstelle "BZO Elgg, Art. 47";
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art47;
+    <https://w3id.org/ivhb/regeldatei#punkt> "untergeschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A__dach_attika_geschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A>;
+    ivhb:fuerMass ivhb:dachUndAttikageschossZahl;
+    ivhb:wert 1.0;
+    ivhb:fundstelle "BZO Elgg, Art. 47";
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art47;
+    <https://w3id.org/ivhb/regeldatei#punkt> "dach_attika_geschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A__vollgeschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A>;
+    ivhb:fuerMass ivhb:vollgeschossZahl;
+    ivhb:wert 2.0;
+    ivhb:fundstelle "BZO Elgg, Art. 47";
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art47;
+    <https://w3id.org/ivhb/regeldatei#punkt> "vollgeschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A__fassadenhoehe> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A>;
+    ivhb:fuerMass ivhb:fassadenHoehe;
+    ivhb:wert 8.1;
+    ivhb:fundstelle "BZO Elgg, Art. 47";
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art47;
+    <https://w3id.org/ivhb/regeldatei#punkt> "fassadenhoehe";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A__gesamtlaenge> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A>;
+    ivhb:fuerMass ivhb:gesamtLaenge;
+    ivhb:wert 30.0;
+    ivhb:fundstelle "BZO Elgg, Art. 64 (geschlossene Bauweise, wenn die zulässige Gebäudelänge nach Art. 47 nicht überschritten wird)";
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art64, erl:BZO_Elgg_Art47;
+    <https://w3id.org/ivhb/regeldatei#punkt> "gesamtlaenge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A__laenge_max> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A>;
+    ivhb:fuerMass ivhb:gebaeudeLaenge;
+    ivhb:wert 30.0;
+    ivhb:fundstelle "BZO Elgg, Art. 47";
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art47;
+    <https://w3id.org/ivhb/regeldatei#punkt> "laenge_max";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A__hws_seite> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A>;
+    ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise;
+    rdfs:label "Hauptwohnseite: Merkmal"@de;
+    ivhb:parameter "fenster_hauptwohnraeume";
+    ivhb:fundstelle "BZO Elgg, Art. 63 Abs. 4";
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art63_Abs4;
+    <https://w3id.org/ivhb/regeldatei#punkt> "hws_seite";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A__grenzabstand_kleinbaute> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A>;
+    ivhb:vorlage ivhb:ZH_KleinbautenGrenzabstand;
+    ivhb:wert 3.5;
+    ivhb:fundstelle "BZO Elgg, Art. 63 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art63_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_kleinbaute";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A__grenzabstand_gross> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A>;
+    ivhb:vorlage ivhb:ZH_GrosserGrundabstand;
+    ivhb:wert 8.0;
+    ivhb:fundstelle "BZO Elgg, Art. 47";
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art47;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_gross";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A__grenzabstand_klein> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A>;
+    ivhb:vorlage ivhb:ZH_KleinerGrundabstand;
+    ivhb:wert 4.0;
+    ivhb:fundstelle "BZO Elgg, Art. 47";
+    ivhb:rechtsgrundlage erl:BZO_Elgg_Art47;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_klein";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Elgg_W2A> a ivhb:Bauzone;
+    ivhb:zonenCode "W2A";
+    <https://w3id.org/ivhb/regeldatei#gemeinde> "Elgg";
+    ivhb:regelt ivhb:H04_Wohnanteil;
+    ivhb:hinweisFundstelle _:n3-282;
+    ivhb:ueberbauungsart ivhb:GeschlosseneUeberbauung;
+    <https://w3id.org/ivhb/regeldatei#fundstelle_ueberbauungsart> "BZO Elgg, Art. 64";
+    <https://w3id.org/ivhb/regeldatei#anmerkung_ueberbauungsart> "Nur wenn angebaut an ein bestehendes Gebäude oder gleichzeitig erstellt, und die Gebäudelänge nicht überschritten: Bedingungen nicht abgebildet.";
+    ivhb:regelt ivhb:H03_Nutzweise;
+    ivhb:hinweisFundstelle _:n3-283;
+    <https://w3id.org/ivhb/regeldatei#nichtGeregelt> _:n3-284, _:n3-285, _:n3-286, _:n3-287, _:n3-288, _:n3-289, _:n3-290, _:n3-291, _:n3-292;
+    <https://w3id.org/ivhb/regeldatei#nichtValidiert> _:n3-293, _:n3-294, _:n3-295, _:n3-296;
+    <https://w3id.org/ivhb/regeldatei#nichtGeregelt> _:n3-297, _:n3-298, _:n3-299, _:n3-300, _:n3-301, _:n3-302, _:n3-303, _:n3-304, _:n3-305, _:n3-306, _:n3-307, _:n3-308.
+_:n3-308 <https://w3id.org/ivhb/regeldatei#punkt> "gruenflaeche";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Elgg, Art. 47 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-307 <https://w3id.org/ivhb/regeldatei#punkt> "ueberbauung";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Überbauungsziffer";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-306 <https://w3id.org/ivhb/regeldatei#punkt> "baumasse";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Baumassenziffer";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-305 <https://w3id.org/ivhb/regeldatei#punkt> "raumhoehe";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO ohne eigene Vorgabe zur lichten Höhe; § 304 PBG";
+    <https://w3id.org/ivhb/regeldatei#folge> "es gilt der Kanton: 2.4 m";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-304 <https://w3id.org/ivhb/regeldatei#punkt> "kniestock";
+    <https://w3id.org/ivhb/regeldatei#quelle> "Kantonal geregelt: § 275 Abs. 2 PBG, Kniestockhöhe bis 1,5 m; die BZO regelt nichts Eigenes";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-303 <https://w3id.org/ivhb/regeldatei#punkt> "attikageschosse";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Elgg, Art. 47 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#folge> "geprüft wird nur die Zahl der Dach- und Attikageschosse zusammen (höchstens 1, Grenzwert dach_attika_geschosse)";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-302 <https://w3id.org/ivhb/regeldatei#punkt> "dachgeschosse";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Elgg, Art. 47 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#folge> "geprüft wird nur die Zahl der Dach- und Attikageschosse zusammen (höchstens 1, Grenzwert dach_attika_geschosse)";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-301 <https://w3id.org/ivhb/regeldatei#punkt> "bruestung_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Elgg 2023 ohne Bestimmung zu Brüstung oder Absturzsicherung";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-300 <https://w3id.org/ivhb/regeldatei#punkt> "attika_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Elgg, Art. 47 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#folge> "es gilt der Kanton: 3.3 m";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-299 <https://w3id.org/ivhb/regeldatei#punkt> "giebel_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Giebelzuschlag";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-298 <https://w3id.org/ivhb/regeldatei#punkt> "gesamthoehe";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Gesamthöhe";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-297 <https://w3id.org/ivhb/regeldatei#punkt> "zusammenrechnen_mehrlaenge";
+    <https://w3id.org/ivhb/regeldatei#quelle> "abgeleitet: kein Mehrlängenzuschlag (BZO Elgg Art. 47)";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-296 <https://w3id.org/ivhb/regeldatei#punkt> "zusammenrechnen_gebaeudelaenge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-295 <https://w3id.org/ivhb/regeldatei#punkt> "laenge_kleinbauten";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-294 <https://w3id.org/ivhb/regeldatei#punkt> "breite_max";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-293 <https://w3id.org/ivhb/regeldatei#punkt> "hws_zweifel";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-292 <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_gross_hoechst";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Mehrlängenzuschlag für W2A";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-291 <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_gross_anteil";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Mehrlängenzuschlag für W2A";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-290 <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_gross_schwelle";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Mehrlängenzuschlag für W2A";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-289 <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_klein_hoechst";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Mehrlängenzuschlag für W2A";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-288 <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_klein_anteil";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Mehrlängenzuschlag für W2A";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-287 <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_klein_schwelle";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Elgg Art. 47 (Grundmasse der Zone) ohne Mehrlängenzuschlag für W2A";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-286 <https://w3id.org/ivhb/regeldatei#punkt> "gebaeudeabstand";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO ohne eigenen Gebäudeabstand für die Zone; § 271 PBG";
+    <https://w3id.org/ivhb/regeldatei#folge> "es gilt der Kanton (§ 271 PBG)";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-285 <https://w3id.org/ivhb/regeldatei#punkt> "grundabstand_herabsetzung_grenze";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Elgg, Art. 47 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-284 <https://w3id.org/ivhb/regeldatei#punkt> "grundabstand_herabsetzung";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Elgg, Art. 47 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-283 ivhb:hinweisart ivhb:H03_Nutzweise;
+    ivhb:artikel "BZO Elgg Art. 48";
+    ivhb:randtitel "Nutzweise, Wohnzonen W1, W2A, W2B";
+    <https://w3id.org/ivhb/regeldatei#quelle> "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 3 von 3 Läufen".
+_:n3-282 ivhb:hinweisart ivhb:H04_Wohnanteil;
+    ivhb:artikel "BZO Elgg Art. 48";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Elgg Art. 48".
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__grenzabstand_kleinbaute_klein> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:vorlage ivhb:ZH_KleinbautenGrenzabstand;
+    ivhb:auswahl _:n3-334;
+    ivhb:vorrangVor <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__grenzabstand_kleinbaute>;
+    rdfs:comment "Grenzabstand von Kleinbauten und Anbauten 2.0 m, sofern die Fassadenlängen nicht mehr als 6.0 m betragen (Gebäudelänge ≤ 6.0 m). Nicht abgebildet: Fassadenlängen von Kleinbauten und Anbauten unter 4.0 m gegenseitigem Abstand zusammenrechnen (Hinweis H20)."@de;
+    skos:editorialNote "Auslegung, nicht amtlich bestätigt: «kann reduziert werden» als Recht des Bauherrn gelesen, nicht als Ermessen der Behörde."@de;
+    ivhb:wert 2.0;
+    ivhb:fundstelle "BZO Embrach, Art. 45 Abs. 2 (PDF S. 18)";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art45_Abs2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_kleinbaute_klein";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-334 ivhb:art ivhb:MassHoechstensSchwelle;
+    ivhb:mass ivhb:gebaeudeLaenge;
+    ivhb:schwelle 6.0.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__strassenabstand_unterniveau> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:fuerMass ivhb:strassenAbstand;
+    ivhb:auswahl _:n3-333;
+    rdfs:comment "ohne Baulinie 3.5 m für Unterniveaubauten (Zone vor Kanton: vor § 265 Abs. 1 PBG)."@de;
+    skos:editorialNote "Offen: Die BZO nennt nur kommunale Strassen; die Art der Strasse steht nicht in den Daten, der Wert gilt gegenüber jedem Strassengebiet."@de;
+    ivhb:wert 3.5;
+    ivhb:fundstelle "BZO Embrach, Art. 48 (PDF S. 18)";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art48;
+    <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand_unterniveau";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-333 ivhb:art ivhb:KontextInKlasse;
+    ivhb:klasse ivhb:Unterniveaubaute.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__strassenabstand_unterirdisch> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:fuerMass ivhb:strassenAbstand;
+    ivhb:auswahl _:n3-332;
+    rdfs:comment "ohne Baulinie 3.5 m für unterirdische Bauten (Zone vor Kanton: vor § 265 Abs. 1 PBG)."@de;
+    skos:editorialNote "Offen: Die BZO nennt nur kommunale Strassen; die Art der Strasse steht nicht in den Daten, der Wert gilt gegenüber jedem Strassengebiet."@de;
+    ivhb:wert 3.5;
+    ivhb:fundstelle "BZO Embrach, Art. 48 (PDF S. 18)";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art48;
+    <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand_unterirdisch";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-332 ivhb:art ivhb:KontextInKlasse;
+    ivhb:klasse ivhb:UnterirdischeBaute.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__gruenflaeche> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:fuerMass ivhb:gruenflaechenziffer;
+    ivhb:wert 0.4;
+    ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 1 (min. 40 %)";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art31_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "gruenflaeche";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__baumasse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:fuerMass ivhb:baumassenziffer;
+    ivhb:wert 2.8;
+    ivhb:ausnahme _:n3-331;
+    ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art31_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "baumasse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-331 ivhb:art ivhb:EigenschaftNichtWahr;
+    ivhb:eigenschaft ivhb:istKleinbaute;
+    rdfs:comment "BZO Embrach, Art. 45 Abs. 3: Kleinbauten und Anbauten gemäss ABV sind nicht an die Baumassenziffer anrechenbar; Kleinbauten zählen nicht zur Baumasse"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__untergeschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:fuerMass ivhb:untergeschossZahl;
+    ivhb:entfaellt true;
+    ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 2";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art31_Abs2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "untergeschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__dach_attika_geschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:fuerMass ivhb:dachUndAttikageschossZahl;
+    ivhb:entfaellt true;
+    ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 2";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art31_Abs2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "dach_attika_geschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__vollgeschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:fuerMass ivhb:vollgeschossZahl;
+    ivhb:entfaellt true;
+    ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 2";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art31_Abs2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "vollgeschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__bruestung_zuschlag> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:vorlage ivhb:ZH_BruestungZuschlag;
+    ivhb:auswahl _:n3-330;
+    rdfs:comment "nur mit Attikageschoss; die Fussnote hängt an der Zeile «Fassadenhöhe mit Attikageschoss». «Innerhalb von einem Meter ab Fassadenflucht» = Rückversatz unter 1 m wie § 278 Abs. 2 PBG."@de;
+    skos:editorialNote "Offen: «offen oder verglast», «an dieser Stelle» (je Abschnitt) und «max. 1.00 m … möglich» (hier immer 1.0) nicht unterschieden."@de;
+    ivhb:wert 1.0;
+    ivhb:fundstelle "BZO Embrach, Art. 31 Fussnote *";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art31_Fn1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "bruestung_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-330 ivhb:art ivhb:MassUeberSchwelle;
+    ivhb:mass ivhb:attikageschossZahl;
+    ivhb:schwelle 0.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__attika_zuschlag> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:vorlage ivhb:ZH_AttikaZuschlag;
+    ivhb:wert 3.3;
+    ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art31_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "attika_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__giebel_zuschlag> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:vorlage ivhb:ZH_GiebelZuschlag;
+    ivhb:hoechstwert 7.0;
+    ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art31_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "giebel_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__fassadenhoehe> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:fuerMass ivhb:fassadenHoehe;
+    ivhb:wert 10.5;
+    ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art31_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "fassadenhoehe";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__zusammenrechnen_mehrlaenge> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:vorlage ivhb:ZH_Zusammenrechnen_Mehrlaenge;
+    ivhb:fuerMessweise ivhb:Mehrlaenge_Messweise;
+    rdfs:label "Mehrlänge: Gebäude mit kleinerem Abstand (m) zusammenrechnen"@de;
+    ivhb:wert 7.0;
+    ivhb:fundstelle "BZO Embrach, Art. 47 Abs. 4 (Mehrlänge)";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art47_Abs4;
+    <https://w3id.org/ivhb/regeldatei#punkt> "zusammenrechnen_mehrlaenge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__gesamtlaenge> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:fuerMass ivhb:gesamtLaenge;
+    ivhb:wert 40.0;
+    ivhb:fundstelle "BZO Embrach, Art. 33 (Gesamtlänge = zonengemässe Gebäudelänge, Art. 31 Abs. 1)";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art33, erl:BZO_Embrach_Art31_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "gesamtlaenge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-09"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__laenge_max> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:fuerMass ivhb:gebaeudeLaenge;
+    ivhb:wert 40.0;
+    ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art31_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "laenge_max";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__hws_zweifel> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise;
+    rdfs:label "Hauptwohnseite: Entscheid im Zweifel"@de;
+    ivhb:parameter "behoerde";
+    ivhb:fundstelle "BZO Embrach, Art. 47 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art47_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "hws_zweifel";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__hws_seite> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise;
+    rdfs:label "Hauptwohnseite: Merkmal"@de;
+    ivhb:parameter "besonnte_seite", "laengere_seite";
+    ivhb:fundstelle "BZO Embrach, Art. 47 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art47_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "hws_seite";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__mehrlaenge_gross> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:vorlage ivhb:ZH_MehrlaengeGross;
+    ivhb:schwelle 20.0;
+    ivhb:anteil 0.2;
+    ivhb:hoechstwert 7.0;
+    ivhb:fundstelle "BZO Embrach, Art. 47 Abs. 3";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art47_Abs3;
+    <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_gross_schwelle", "mehrlaenge_gross_anteil", "mehrlaenge_gross_hoechst";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__mehrlaenge_klein> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:vorlage ivhb:ZH_MehrlaengeKlein;
+    ivhb:schwelle 12.0;
+    ivhb:anteil 0.2;
+    ivhb:hoechstwert 5.0;
+    ivhb:ausnahme _:n3-329;
+    ivhb:fundstelle "BZO Embrach, Art. 47 Abs. 2 (kleiner Grundabstand; kein Mehrlängenzuschlag auf der Seite gegenüber dem grossen Grundabstand)";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art47_Abs2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_klein_schwelle", "mehrlaenge_klein_anteil", "mehrlaenge_klein_hoechst";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-329 ivhb:art ivhb:EigenschaftNichtWahr;
+    ivhb:eigenschaft ivhb:gegenueberHauptwohnseite;
+    rdfs:comment "BZO Embrach, Art. 47 Abs. 2: «Für die Gebäudeseite, welche gegenüber dem grossen Grundabstand (Abs. 1) liegt, ist kein Mehrlängenzuschlag zu beachten.»"@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__grenzabstand_kleinbaute> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:vorlage ivhb:ZH_KleinbautenGrenzabstand;
+    ivhb:wert 3.5;
+    ivhb:fundstelle "BZO Embrach, Art. 45 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art45_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_kleinbaute";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__grenzabstand_gross> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:vorlage ivhb:ZH_GrosserGrundabstand;
+    ivhb:wert 14.0;
+    ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art31_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_gross";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__grenzabstand_klein> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3>;
+    ivhb:vorlage ivhb:ZH_KleinerGrundabstand;
+    ivhb:wert 5.0;
+    ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Embrach_Art31_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_klein";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3> a ivhb:Bauzone;
+    ivhb:zonenCode "W3";
+    <https://w3id.org/ivhb/regeldatei#gemeinde> "Embrach";
+    ivhb:ueberbauungsart ivhb:GeschlosseneUeberbauung;
+    <https://w3id.org/ivhb/regeldatei#fundstelle_ueberbauungsart> "BZO Embrach, Art. 33; Art. 11 Abs. 1";
+    <https://w3id.org/ivhb/regeldatei#anmerkung_ueberbauungsart> "Nur wenn an ein bestehendes Gebäude angebaut oder gleichzeitig gebaut wird (Art. 11 Abs. 1): Bedingung nicht abgebildet. Gesamtlänge bis zur zonengemässen Gebäudelänge: als Grenzwert gesamtlaenge (Art. 33).";
+    ivhb:regelt ivhb:H23_HwsZweifel;
+    ivhb:hinweisFundstelle _:n3-311;
+    ivhb:regelt ivhb:H03_Nutzweise;
+    ivhb:hinweisFundstelle _:n3-312;
+    ivhb:regelt ivhb:H09_Arealueberbauung, ivhb:H20_Messvorschriften;
+    ivhb:hinweisFundstelle _:n3-313, _:n3-314;
+    <https://w3id.org/ivhb/regeldatei#nichtGeregelt> _:n3-315, _:n3-316;
+    <https://w3id.org/ivhb/regeldatei#nichtValidiert> _:n3-317, _:n3-318, _:n3-319, _:n3-320;
+    <https://w3id.org/ivhb/regeldatei#nichtGeregelt> _:n3-321, _:n3-322, _:n3-323, _:n3-324, _:n3-325, _:n3-326, _:n3-327, _:n3-328.
+_:n3-328 <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Embrach Art. 48 regelt nur unterirdische Bauten und Unterniveaubauten (3.50 m); für oberirdische Gebäude gilt § 265 Abs. 1 PBG";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-327 <https://w3id.org/ivhb/regeldatei#punkt> "ueberbauung";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Embrach Art. 31 (Grundmasse der Zone) ohne Überbauungsziffer";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-326 <https://w3id.org/ivhb/regeldatei#punkt> "ausnuetzung";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Embrach Art. 31 (Grundmasse der Zone) ohne Ausnützungsziffer";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-325 <https://w3id.org/ivhb/regeldatei#punkt> "raumhoehe";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO ohne eigene Vorgabe zur lichten Höhe; § 304 PBG";
+    <https://w3id.org/ivhb/regeldatei#folge> "es gilt der Kanton: 2.4 m";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-324 <https://w3id.org/ivhb/regeldatei#punkt> "kniestock";
+    <https://w3id.org/ivhb/regeldatei#quelle> "Kantonal geregelt: § 275 Abs. 2 PBG, Kniestockhöhe bis 1,5 m; die BZO regelt nichts Eigenes";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-323 <https://w3id.org/ivhb/regeldatei#punkt> "attikageschosse";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Embrach, Art. 31 Abs. 1 und 2 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-322 <https://w3id.org/ivhb/regeldatei#punkt> "dachgeschosse";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Embrach, Art. 31 Abs. 1 und 2 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-321 <https://w3id.org/ivhb/regeldatei#punkt> "gesamthoehe";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Embrach Art. 31 (Grundmasse der Zone): Gesamthöhe nur für W4, nicht für W3";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-320 <https://w3id.org/ivhb/regeldatei#punkt> "zusammenrechnen_gebaeudelaenge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-319 <https://w3id.org/ivhb/regeldatei#punkt> "laenge_kleinbauten";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-318 <https://w3id.org/ivhb/regeldatei#punkt> "breite_max";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-317 <https://w3id.org/ivhb/regeldatei#punkt> "gebaeudeabstand";
+    <https://w3id.org/ivhb/regeldatei#quelle> "§ 271 PBG";
+    <https://w3id.org/ivhb/regeldatei#anmerkung> "Kein eigener Wert der BZO für W3 (Art. 11 mit 7.00 m gilt für die Kernzone); es gilt der Kanton (§ 271 PBG)";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-316 <https://w3id.org/ivhb/regeldatei#punkt> "grundabstand_herabsetzung_grenze";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Embrach, Art. 31 Abs. 1 und 2 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-315 <https://w3id.org/ivhb/regeldatei#punkt> "grundabstand_herabsetzung";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Embrach, Art. 31 Abs. 1 und 2 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-314 ivhb:hinweisart ivhb:H09_Arealueberbauung;
+    ivhb:artikel "BZO Embrach Art. 43";
+    ivhb:randtitel "Arealüberbauung";
+    <https://w3id.org/ivhb/regeldatei#quelle> "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 3 von 3 Läufen".
+_:n3-313 ivhb:hinweisart ivhb:H20_Messvorschriften;
+    ivhb:artikel "BZO Embrach Art. 45 Abs. 2";
+    ivhb:randtitel "Kleinbauten und Anbauten: Fassadenlängen unter 4.00 m Abstand zusammenrechnen";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Embrach Art. 45 Abs. 2".
+_:n3-312 ivhb:hinweisart ivhb:H03_Nutzweise;
+    ivhb:artikel "BZO Embrach Art. 34";
+    ivhb:randtitel "Nutzweise";
+    <https://w3id.org/ivhb/regeldatei#quelle> "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 3 von 3 Läufen".
+_:n3-311 ivhb:hinweisart ivhb:H23_HwsZweifel;
+    ivhb:artikel "BZO Embrach Art. 47 Abs. 1";
+    <https://w3id.org/ivhb/regeldatei#quelle> "Durchsicht des Autors, 08.12.2026".
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__strassenabstand_unterniveau> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:fuerMass ivhb:strassenAbstand;
+    ivhb:auswahl _:n3-352;
+    ivhb:vorrangVor <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__strassenabstand>;
+    rdfs:comment "ohne Baulinie 3.0 m für Unterniveaubauten (vor dem Wert für oberirdische Gebäude). «Unterirdische Bauten und Unterniveaubauten haben allgemein einen Abstand von 3.00 m einzuhalten.»"@de;
+    ivhb:wert 3.0;
+    ivhb:fundstelle "BZO Neftenbach, Art. 39 (PDF S. 14)";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art39;
+    <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand_unterniveau";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-352 ivhb:art ivhb:KontextInKlasse;
+    ivhb:klasse ivhb:Unterniveaubaute.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__strassenabstand_unterirdisch> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:fuerMass ivhb:strassenAbstand;
+    ivhb:auswahl _:n3-351;
+    ivhb:vorrangVor <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__strassenabstand>;
+    rdfs:comment "ohne Baulinie 3.0 m für unterirdische Bauten (vor dem Wert für oberirdische Gebäude). «Unterirdische Bauten und Unterniveaubauten haben allgemein einen Abstand von 3.00 m einzuhalten.»"@de;
+    ivhb:wert 3.0;
+    ivhb:fundstelle "BZO Neftenbach, Art. 39 (PDF S. 14)";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art39;
+    <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand_unterirdisch";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-351 ivhb:art ivhb:KontextInKlasse;
+    ivhb:klasse ivhb:UnterirdischeBaute.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__strassenabstand> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:fuerMass ivhb:strassenAbstand;
+    rdfs:comment "ohne Baulinie 6.00 m für oberirdische Gebäude, wie § 265 Abs. 1 PBG. Nicht abgebildet: 3.50 m gegenüber Wegen. Unterirdische Bauten und Unterniveaubauten: eigene Grenzwerte strassenabstand_unterirdisch und strassenabstand_unterniveau."@de;
+    ivhb:wert 6.0;
+    ivhb:fundstelle "BZO Neftenbach, Art. 39";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art39;
+    <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__dachaufbauten> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:vorlage ivhb:ZH_FlachdachAufbauten_Anteil;
+    ivhb:auswahl _:n3-350;
+    rdfs:comment "Art. 14 Abs. 2: bei Attikageschossen Dachaufbauten höchstens 1/3 der Fassadenlänge. Gilt bei Flachdach (Attikageschoss), gemessen als Dachaufbauten bei Flachdach; ohne Attikageschoss gilt der Kanton (1/2, § 292 lit. b PBG). Bei Schrägdach nennt Art. 14 keinen Anteil: Kanton 1/2."@de;
+    skos:editorialNote "Art. 14 Abs. 1 regelt bei Schrägdach nur, dass Dachaufbauten im ersten Dachgeschoss liegen."@de, "Wortlaut von Art. 14 Abs. 2 an der Gesetzesstelle."@de, "Rundung: höchstens 1/3 als 0.33334, auf 5 Stellen aufgerundet, damit genau 1/3 eingehalten ist."@de;
+    ivhb:wert 0.33334;
+    ivhb:fundstelle "BZO Neftenbach, Art. 14 Abs. 2";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art14_Abs2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "dachaufbauten";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-350 ivhb:art ivhb:MassUeberSchwelle;
+    ivhb:mass ivhb:attikageschossZahl;
+    ivhb:schwelle 0.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__ausnuetzung> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:fuerMass ivhb:ausnuetzungsziffer;
+    ivhb:wert 0.45;
+    ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art12_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "ausnuetzung";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__untergeschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:fuerMass ivhb:untergeschossZahl;
+    ivhb:wert 1.0;
+    ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art12_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "untergeschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__attikageschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:fuerMass ivhb:attikageschossZahl;
+    ivhb:wert 1.0;
+    rdfs:comment "Grundmasse WG2/45: Attikageschosse max. 1; Art. 14 Abs. 3: «Bei Bauten mit Flachdächern ist maximal ein Attikageschoss zulässig.»"@de;
+    ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1; Art. 14 Abs. 3";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art12_Abs1, erl:BZO_Neftenbach_Art14_Abs3;
+    <https://w3id.org/ivhb/regeldatei#punkt> "attikageschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-11"^^xsd:date;
+    skos:editorialNote "Offen: ein Dachgeschoss und ein Attikageschoss zugleich lässt die «oder»-Zeile offen; die Prüfung erlaubt es (zusammen 2, Attika 1)."@de.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__dach_attika_geschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:fuerMass ivhb:dachUndAttikageschossZahl;
+    ivhb:wert 2.0;
+    rdfs:comment "Grundmasse WG2/45: Dachgeschosse max. 2 oder Attikageschosse max. 1. Hier die Zahl der Dach- und Attikageschosse zusammen, höchstens 2."@de;
+    ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art12_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "dach_attika_geschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-11"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__vollgeschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:fuerMass ivhb:vollgeschossZahl;
+    ivhb:wert 2.0;
+    ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art12_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "vollgeschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__bruestung_zuschlag> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:vorlage ivhb:ZH_BruestungZuschlag;
+    ivhb:auswahl _:n3-348, _:n3-349;
+    rdfs:comment "nur mit Attikageschoss und nur traufseitig («darf die Fassadenhöhe (traufseitig) um 1 m erhöht werden»): nicht an Seiten mit ivhb:giebelseite."@de;
+    skos:editorialNote "Offen: Bei Flachdach setzt die Prüfung keine Giebelseite; dann gilt der Zuschlag an allen Seiten. «offen oder verglast» nicht unterschieden."@de;
+    ivhb:wert 1.0;
+    ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 2";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art12_Abs2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "bruestung_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-349 ivhb:art ivhb:EigenschaftNichtWahr;
+    ivhb:eigenschaft ivhb:giebelseite.
+_:n3-348 ivhb:art ivhb:MassUeberSchwelle;
+    ivhb:mass ivhb:attikageschossZahl;
+    ivhb:schwelle 0.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__attika_zuschlag> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:vorlage ivhb:ZH_AttikaZuschlag;
+    ivhb:wert 3.3;
+    ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art12_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "attika_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__giebel_zuschlag> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:vorlage ivhb:ZH_GiebelZuschlag;
+    ivhb:hoechstwert 7.0;
+    ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art12_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "giebel_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__fassadenhoehe> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:fuerMass ivhb:fassadenHoehe;
+    ivhb:wert 8.1;
+    ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art12_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "fassadenhoehe";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__zusammenrechnen_gebaeudelaenge> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:vorlage ivhb:ZH_Zusammenrechnen_Gebaeudelaenge;
+    ivhb:fuerMessweise ivhb:Gebaeudelaenge_Messweise;
+    rdfs:label "Gebäudelänge: Gebäude mit kleinerem Abstand (m) zusammenrechnen"@de;
+    ivhb:wert 6.0;
+    ivhb:fundstelle "BZO Neftenbach, Art. 13 (Gebäudelänge)";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art13;
+    <https://w3id.org/ivhb/regeldatei#punkt> "zusammenrechnen_gebaeudelaenge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__laenge_kleinbauten> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:fuerMessweise ivhb:Gebaeudelaenge_Messweise;
+    rdfs:label "Gebäudelänge: Kleinbauten"@de;
+    ivhb:parameter "zaehlen_nicht_mit";
+    ivhb:fundstelle "BZO Neftenbach, Art. 37 Abs. 2 (bis 50 m²); nicht_geregelt akzeptiert, kantonal zählen nicht";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art37_Abs2;
+    ivhb:begruendung "nicht_geregelt akzeptiert, kantonal zählen nicht"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "laenge_kleinbauten";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__laenge_max> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:fuerMass ivhb:gebaeudeLaenge;
+    ivhb:wert 40.0;
+    ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art12_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "laenge_max";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__hws_seite> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise;
+    rdfs:label "Hauptwohnseite: Merkmal"@de;
+    ivhb:parameter "hauptwohnseite";
+    ivhb:fundstelle "BZO Neftenbach, Art. 17";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art17;
+    <https://w3id.org/ivhb/regeldatei#punkt> "hws_seite";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__mehrlaenge_gross> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:vorlage ivhb:ZH_MehrlaengeGross;
+    ivhb:schwelle 16.0;
+    ivhb:anteil 0.25;
+    ivhb:hoechstwert 5.0;
+    ivhb:fundstelle "BZO Neftenbach, Art. 18 («der Grundabstand», gilt für beide)";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art18;
+    ivhb:begruendung "«der Grundabstand», gilt für beide"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_gross_schwelle", "mehrlaenge_gross_anteil", "mehrlaenge_gross_hoechst";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__mehrlaenge_klein> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:vorlage ivhb:ZH_MehrlaengeKlein;
+    ivhb:schwelle 16.0;
+    ivhb:anteil 0.25;
+    ivhb:hoechstwert 5.0;
+    ivhb:fundstelle "BZO Neftenbach, Art. 18; Art. 12 Abs. 1 / Art. 18";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art18, erl:BZO_Neftenbach_Art12_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_klein_schwelle", "mehrlaenge_klein_anteil", "mehrlaenge_klein_hoechst";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__grenzabstand_kleinbaute> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:vorlage ivhb:ZH_KleinbautenGrenzabstand;
+    ivhb:wert 3.5;
+    ivhb:fundstelle "BZO Neftenbach, Art. 37 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art37_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_kleinbaute";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__grenzabstand_gross> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:vorlage ivhb:ZH_GrosserGrundabstand;
+    ivhb:wert 8.0;
+    ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art12_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_gross";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__grenzabstand_klein> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45>;
+    ivhb:vorlage ivhb:ZH_KleinerGrundabstand;
+    ivhb:wert 5.0;
+    ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Neftenbach_Art12_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_klein";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45> a ivhb:Bauzone;
+    ivhb:zonenCode "WG2/45";
+    <https://w3id.org/ivhb/regeldatei#gemeinde> "Neftenbach";
+    ivhb:regelt ivhb:H10_Bautypen;
+    ivhb:hinweisFundstelle _:n3-335;
+    <https://w3id.org/ivhb/regeldatei#nichtGeregelt> _:n3-336, _:n3-337, _:n3-338;
+    <https://w3id.org/ivhb/regeldatei#nichtValidiert> _:n3-339, _:n3-340, _:n3-341;
+    <https://w3id.org/ivhb/regeldatei#nichtGeregelt> _:n3-342, _:n3-343, _:n3-344, _:n3-345, _:n3-346, _:n3-347.
+_:n3-347 <https://w3id.org/ivhb/regeldatei#punkt> "gruenflaeche";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Neftenbach, Art. 12 Abs. 1 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-346 <https://w3id.org/ivhb/regeldatei#punkt> "ueberbauung";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Neftenbach Art. 12 Abs. 1 (Grundmasse der Zone) ohne Überbauungsziffer";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-345 <https://w3id.org/ivhb/regeldatei#punkt> "baumasse";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Neftenbach Art. 12 Abs. 1 (Grundmasse der Zone) ohne Baumassenziffer";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-344 <https://w3id.org/ivhb/regeldatei#punkt> "raumhoehe";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO ohne eigene Vorgabe zur lichten Höhe; § 304 PBG";
+    <https://w3id.org/ivhb/regeldatei#folge> "es gilt der Kanton: 2.4 m";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-343 <https://w3id.org/ivhb/regeldatei#punkt> "kniestock";
+    <https://w3id.org/ivhb/regeldatei#quelle> "Kantonal geregelt: § 275 Abs. 2 PBG, Kniestockhöhe bis 1,5 m; die BZO regelt nichts Eigenes";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-342 <https://w3id.org/ivhb/regeldatei#punkt> "gesamthoehe";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Neftenbach Art. 12 Abs. 1 (Grundmasse der Zone) ohne Gesamthöhe";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-341 <https://w3id.org/ivhb/regeldatei#punkt> "zusammenrechnen_mehrlaenge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-340 <https://w3id.org/ivhb/regeldatei#punkt> "breite_max";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-339 <https://w3id.org/ivhb/regeldatei#punkt> "hws_zweifel";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-338 <https://w3id.org/ivhb/regeldatei#punkt> "gebaeudeabstand";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Neftenbach, Art. 12 Abs. 1 (Grundmasse der Zone) ohne Gebäudeabstand";
+    <https://w3id.org/ivhb/regeldatei#folge> "es gilt der Kanton (§ 271 PBG)";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-337 <https://w3id.org/ivhb/regeldatei#punkt> "grundabstand_herabsetzung_grenze";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Neftenbach, Art. 12 Abs. 1 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-336 <https://w3id.org/ivhb/regeldatei#punkt> "grundabstand_herabsetzung";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Neftenbach, Art. 12 Abs. 1 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-335 ivhb:hinweisart ivhb:H10_Bautypen;
+    ivhb:artikel "BZO Neftenbach Art. 15";
+    ivhb:randtitel "Terrassenhäuser";
+    <https://w3id.org/ivhb/regeldatei#quelle> "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 2 von 3 Läufen".
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__hangneigung_bezug> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:fuerMessweise ivhb:Hangneigung_Messweise;
+    rdfs:label "Hangneigung: Bezugsfläche"@de;
+    ivhb:parameter "grundstueck";
+    ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1 Fussnote 2 (PDF S. 5)";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art3_Fn2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "hangneigung_bezug";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__mehrhoehe_talseits> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:vorlage ivhb:ZH_Mehrhoehe;
+    ivhb:auswahl _:n3-382, _:n3-383;
+    ivhb:entfaellt true;
+    rdfs:comment "Talseits am Hang (Hangneigung des Grundstücks über 15 %) gilt kein Mehrhöhenzuschlag zum Grundabstand: «dabei ist kein Mehrhöhenzuschlag zu beachten»."@de;
+    ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1 Fussnote 2 (PDF S. 5)";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art3_Fn2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "mehrhoehe_talseits";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-09"^^xsd:date.
+_:n3-383 ivhb:art ivhb:EigenschaftWahr;
+    ivhb:eigenschaft ivhb:talseitig.
+_:n3-382 ivhb:art ivhb:MassUeberSchwelle;
+    ivhb:mass ivhb:hangneigung;
+    ivhb:schwelle 0.15.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__fassadenhoehe_talseits> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:fuerMass ivhb:fassadenHoehe;
+    ivhb:auswahl _:n3-380, _:n3-381;
+    ivhb:vorrangVor <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__fassadenhoehe>;
+    rdfs:comment "bei Hangneigung des Grundstücks über 15 % talseits 8.1 m statt 7.5 m (Grundmass); «dabei ist kein Mehrhöhenzuschlag zu beachten». Den Ausschluss bildet der Zuschlag «mehrhoehe_talseits» ab (entfällt)."@de;
+    skos:editorialNote "Offen: Die Hangneigung wird über das Grundstück gemessen; fehlt der Messwert (kein Terrain), ist die Bedingung nicht erfüllt, es gilt 7.5 m, und der Hinweis H20 meldet es."@de;
+    ivhb:wert 8.1;
+    ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1 Fussnote 2 (PDF S. 5)";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art3_Fn2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "fassadenhoehe_talseits";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-381 ivhb:art ivhb:EigenschaftWahr;
+    ivhb:eigenschaft ivhb:talseitig.
+_:n3-380 ivhb:art ivhb:MassUeberSchwelle;
+    ivhb:mass ivhb:hangneigung;
+    ivhb:schwelle 0.15.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__strassenabstand_anbauten> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:fuerMass ivhb:strassenAbstand;
+    ivhb:auswahl _:n3-379;
+    rdfs:comment "BZO Richterswil Art. 39 (PDF S. 22): «Der Strassenabstand von Anbauten und Kleinbauten im Sinne des PBG hat mindestens 3.5 m gegenüber kommunalen Strassen ohne Baulinien zu betragen.» Hier für Anbauten (Zone vor Kanton: vor § 265 Abs. 1 PBG). Grenze: die Art der Strasse (kommunal oder kantonal) steht nicht in den Daten; der Wert gilt gegenüber jeder Strasse ohne Baulinie. Nicht abgebildet: Vorbehalt von § 266 PBG bei Garagen."@de;
+    ivhb:wert 3.5;
+    ivhb:fundstelle "BZO Richterswil, Art. 39 (PDF S. 22)";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art39;
+    <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand_anbauten";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-11"^^xsd:date.
+_:n3-379 ivhb:art ivhb:KontextInKlasse;
+    ivhb:klasse ivhb:Anbaute.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__strassenabstand_kleinbauten> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:fuerMass ivhb:strassenAbstand;
+    ivhb:auswahl _:n3-378;
+    rdfs:comment "BZO Richterswil Art. 39 (PDF S. 22): «Der Strassenabstand von Anbauten und Kleinbauten im Sinne des PBG hat mindestens 3.5 m gegenüber kommunalen Strassen ohne Baulinien zu betragen.» Hier für Kleinbauten (Zone vor Kanton: vor § 265 Abs. 1 PBG). Grenze: die Art der Strasse (kommunal oder kantonal) steht nicht in den Daten; der Wert gilt gegenüber jeder Strasse ohne Baulinie. Nicht abgebildet: Vorbehalt von § 266 PBG bei Garagen."@de;
+    ivhb:wert 3.5;
+    ivhb:fundstelle "BZO Richterswil, Art. 39 (PDF S. 22)";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art39;
+    <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand_kleinbauten";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-11"^^xsd:date.
+_:n3-378 ivhb:art ivhb:KontextInKlasse;
+    ivhb:klasse ivhb:Kleinbaute.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__strassenabstand_unterniveau> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:fuerMass ivhb:strassenAbstand;
+    ivhb:auswahl _:n3-377;
+    rdfs:comment "ohne Baulinie 2.0 m für Unterniveaubauten (Zone vor Kanton: vor § 265 Abs. 1 PBG). Nicht abgebildet: Vorbehalt von Art. 18 Abs. 2 BZO."@de;
+    ivhb:wert 2.0;
+    ivhb:fundstelle "BZO Richterswil, Art. 37 (PDF S. 22)";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art37;
+    <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand_unterniveau";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-377 ivhb:art ivhb:KontextInKlasse;
+    ivhb:klasse ivhb:Unterniveaubaute.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__strassenabstand_unterirdisch> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:fuerMass ivhb:strassenAbstand;
+    ivhb:auswahl _:n3-376;
+    rdfs:comment "ohne Baulinie 2.0 m für unterirdische Bauten (Zone vor Kanton: vor § 265 Abs. 1 PBG). Nicht abgebildet: Vorbehalt von Art. 18 Abs. 2 BZO."@de;
+    ivhb:wert 2.0;
+    ivhb:fundstelle "BZO Richterswil, Art. 37 (PDF S. 22)";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art37;
+    <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand_unterirdisch";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-376 ivhb:art ivhb:KontextInKlasse;
+    ivhb:klasse ivhb:UnterirdischeBaute.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__gewerbeanteil> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:fuerMass ivhb:gewerbeanteilZulaessig;
+    ivhb:operator ivhb:Hoechstens;
+    rdfs:comment "BZO 2023 Art. 6 Abs. 1: in den Wohnzonen bis zu zwei Drittel der zonengemäss zulässigen anrechenbaren Geschossfläche (2/3 auf 5 Stellen aufgerundet, damit genau 2/3 erfüllt)."@de;
+    skos:editorialNote "Offen: Gemessen wird die Nutzung GEWERBE je Raum; je Grundstück."@de;
+    ivhb:wert 0.66667;
+    ivhb:fundstelle "BZO Richterswil, Art. 6 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art6_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "gewerbeanteil";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__flachdachaufbauten> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:vorlage ivhb:ZH_FlachdachAufbauten_Anteil;
+    ivhb:auswahl _:n3-375;
+    rdfs:comment "BZO 2023 Art. 9 Abs. 2: «Bei Attikageschossen dürfen Dachaufbauten das vorgeschriebene Mass der Rückversetzung auf maximal einem Drittel der betreffenden Fassadenlänge unterschreiten.» Geländer, Brüstungen, Dachvorsprünge und Sonnenschutz ausgenommen."@de;
+    skos:editorialNote "Offen: Abs. 3 (Hanglage über 15 %) nicht geprüft."@de, "Rundung: höchstens 1/3 als 0.33334, auf 5 Stellen aufgerundet, damit genau 1/3 eingehalten ist."@de;
+    ivhb:wert 0.33334;
+    ivhb:fundstelle "BZO Richterswil, Art. 9 Abs. 2";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art9_Abs2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "dachaufbauten";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-375 ivhb:art ivhb:MassUeberSchwelle;
+    ivhb:mass ivhb:attikageschossZahl;
+    ivhb:schwelle 0.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__dachaufbauten> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:vorlage ivhb:ZH_Dachaufbauten_Anteil;
+    rdfs:comment "BZO 2023 Art. 9 Abs. 1: «Bei Schrägdächern sind Dachaufbauten und Dacheinschnitte nur im 1. Dachgeschoss auf maximal einem Drittel der betreffenden Fassadenlänge zulässig.»"@de;
+    skos:editorialNote "Offen: Dacheinschnitte und «nur im 1. Dachgeschoss» nicht geprüft."@de, "Rundung: höchstens 1/3 als 0.33334, auf 5 Stellen aufgerundet, damit genau 1/3 eingehalten ist."@de;
+    ivhb:wert 0.33334;
+    ivhb:fundstelle "BZO Richterswil, Art. 9 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art9_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "dachaufbauten";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__ausnuetzung> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:fuerMass ivhb:ausnuetzungsziffer;
+    ivhb:wert 0.3;
+    ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art3_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "ausnuetzung";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__untergeschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:fuerMass ivhb:untergeschossZahl;
+    ivhb:wert 1.0;
+    ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art3_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "untergeschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__dach_attika_geschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:fuerMass ivhb:dachUndAttikageschossZahl;
+    ivhb:wert 1.0;
+    ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art3_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "dach_attika_geschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__vollgeschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:fuerMass ivhb:vollgeschossZahl;
+    ivhb:wert 2.0;
+    ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art3_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "vollgeschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__bruestung_zuschlag> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:vorlage ivhb:ZH_BruestungZuschlag;
+    rdfs:comment "bei jedem Flachdachbau mit nicht zurückversetzter Brüstung, ohne Attika-Bedingung (Art. 3, Zeile «Zuschlag für Flachdachbauten …»)."@de;
+    ivhb:wert 1.0;
+    ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art3_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "bruestung_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__attika_zuschlag> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:vorlage ivhb:ZH_AttikaZuschlag;
+    ivhb:wert 3.3;
+    ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art3_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "attika_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__giebel_zuschlag> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:vorlage ivhb:ZH_GiebelZuschlag;
+    ivhb:betragsart ivhb:BetragFest;
+    ivhb:wert 5.0;
+    rdfs:comment "«Zuschlag giebelseitig für Bauten mit Schrägdächern 5.0 m» ohne 45° und ohne «höchstens» gelesen als fester Betrag; die BZO bestimmt nach § 280 Abs. 1 PBG etwas anderes. Basis ist die geltende Fassadenhöhe der Seite (Grundmass, am Hang talseits 8.1 m)."@de;
+    skos:editorialNote "Offen: Nicht gesichert (Bauamt)."@de;
+    ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art3_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "giebel_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__fassadenhoehe> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:fuerMass ivhb:fassadenHoehe;
+    ivhb:wert 7.5;
+    ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art3_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "fassadenhoehe";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__zusammenrechnen_mehrlaenge> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:vorlage ivhb:ZH_Zusammenrechnen_Mehrlaenge;
+    ivhb:fuerMessweise ivhb:Mehrlaenge_Messweise;
+    rdfs:label "Mehrlänge: Gebäude mit kleinerem Abstand (m) zusammenrechnen"@de;
+    ivhb:wert 8.0;
+    ivhb:fundstelle "BZO Richterswil, Art. 5 Abs. 2 (Mehrlänge)";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art5_Abs2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "zusammenrechnen_mehrlaenge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__laenge_kleinbauten> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:fuerMessweise ivhb:Gebaeudelaenge_Messweise;
+    rdfs:label "Gebäudelänge: Kleinbauten"@de;
+    ivhb:parameter "zaehlen_nicht_mit";
+    ivhb:fundstelle "BZO Richterswil, Art. 4; nicht_geregelt akzeptiert, kantonal zählen nicht";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art4;
+    ivhb:begruendung "nicht_geregelt akzeptiert, kantonal zählen nicht"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "laenge_kleinbauten";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__gesamtlaenge> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:fuerMass ivhb:gesamtLaenge;
+    ivhb:wert 30.0;
+    ivhb:fundstelle "BZO Richterswil, Art. 8 Abs. 1 (Gesamtlänge höchstens die zulässige Gebäudelänge, Art. 3 Abs. 1)";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art8_Abs1, erl:BZO_Richterswil_Art3_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "gesamtlaenge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__laenge_max> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:fuerMass ivhb:gebaeudeLaenge;
+    ivhb:wert 30.0;
+    ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art3_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "laenge_max";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__hws_seite> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise;
+    rdfs:label "Hauptwohnseite: Merkmal"@de;
+    ivhb:parameter "frei_waehlbar";
+    ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 2";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art3_Abs2;
+    <https://w3id.org/ivhb/regeldatei#punkt> "hws_seite";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__mehrlaenge_klein> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:vorlage ivhb:ZH_MehrlaengeKlein;
+    ivhb:schwelle 20.0;
+    ivhb:anteil 0.5;
+    ivhb:grenzeNichtUeber 10.0;
+    ivhb:fundstelle "BZO Richterswil, Art. 5 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art5_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_klein_schwelle", "mehrlaenge_klein_anteil", "mehrlaenge_klein_hoechst";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__grenzabstand_gross> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:vorlage ivhb:ZH_GrosserGrundabstand;
+    ivhb:wert 8.0;
+    ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art3_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_gross";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30__grenzabstand_klein> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30>;
+    ivhb:vorlage ivhb:ZH_KleinerGrundabstand;
+    ivhb:wert 4.0;
+    ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1";
+    ivhb:rechtsgrundlage erl:BZO_Richterswil_Art3_Abs1;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_klein";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftVon> "Verfasser der Arbeit";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+<https://w3id.org/ivhb/regeldatei#Zone_Richterswil_W2_30> a ivhb:Bauzone;
+    ivhb:zonenCode "W2/30";
+    <https://w3id.org/ivhb/regeldatei#gemeinde> "Richterswil";
+    ivhb:ueberbauungsart ivhb:GeschlosseneUeberbauung;
+    <https://w3id.org/ivhb/regeldatei#fundstelle_ueberbauungsart> "BZO Richterswil, Art. 8 Abs. 1";
+    <https://w3id.org/ivhb/regeldatei#anmerkung_ueberbauungsart> "Gesamtlänge höchstens die zonengemässe Gebäudelänge: als Grenzwert gesamtlaenge (Art. 8 Abs. 1).";
+    ivhb:regelt ivhb:H11_Gestaltungsplan;
+    ivhb:hinweisFundstelle _:n3-353;
+    ivhb:regelt ivhb:H22_Baubereich, ivhb:H20_Messvorschriften;
+    ivhb:hinweisFundstelle _:n3-354, _:n3-355;
+    <https://w3id.org/ivhb/regeldatei#nichtGeregelt> _:n3-356, _:n3-357, _:n3-358, _:n3-359, _:n3-360, _:n3-361, _:n3-362;
+    <https://w3id.org/ivhb/regeldatei#nichtValidiert> _:n3-363, _:n3-364, _:n3-365;
+    <https://w3id.org/ivhb/regeldatei#nichtGeregelt> _:n3-366, _:n3-367, _:n3-368, _:n3-369, _:n3-370, _:n3-371, _:n3-372, _:n3-373, _:n3-374.
+_:n3-374 <https://w3id.org/ivhb/regeldatei#punkt> "strassenabstand";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Richterswil 2023 Art. 37 (unterirdische Bauten 2 m) und Art. 39 (Anbauten und Kleinbauten 3.5 m) regeln den Abstand oberirdischer Hauptgebäude nicht; es gilt § 265 Abs. 1 PBG";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-373 <https://w3id.org/ivhb/regeldatei#punkt> "gruenflaeche";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Richterswil, Art. 3 Abs. 1 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-372 <https://w3id.org/ivhb/regeldatei#punkt> "ueberbauung";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Richterswil Art. 3 Abs. 1 (Grundmasse der Zone) ohne Überbauungsziffer";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-371 <https://w3id.org/ivhb/regeldatei#punkt> "baumasse";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Richterswil Art. 3 Abs. 1 (Grundmasse der Zone) ohne Baumassenziffer";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-370 <https://w3id.org/ivhb/regeldatei#punkt> "raumhoehe";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO ohne eigene Vorgabe zur lichten Höhe; § 304 PBG";
+    <https://w3id.org/ivhb/regeldatei#folge> "es gilt der Kanton: 2.4 m";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-369 <https://w3id.org/ivhb/regeldatei#punkt> "kniestock";
+    <https://w3id.org/ivhb/regeldatei#quelle> "Kantonal geregelt: § 275 Abs. 2 PBG, Kniestockhöhe bis 1,5 m; die BZO regelt nichts Eigenes";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-368 <https://w3id.org/ivhb/regeldatei#punkt> "attikageschosse";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Richterswil, Art. 3 Abs. 1 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#folge> "geprüft wird nur die Zahl der Dach- und Attikageschosse zusammen (höchstens 1, Grenzwert dach_attika_geschosse)";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-367 <https://w3id.org/ivhb/regeldatei#punkt> "dachgeschosse";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Richterswil, Art. 3 Abs. 1 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#folge> "geprüft wird nur die Zahl der Dach- und Attikageschosse zusammen (höchstens 1, Grenzwert dach_attika_geschosse)";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-366 <https://w3id.org/ivhb/regeldatei#punkt> "gesamthoehe";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Richterswil Art. 3 Abs. 1 (Grundmasse der Zone) ohne Gesamthöhe";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-365 <https://w3id.org/ivhb/regeldatei#punkt> "zusammenrechnen_gebaeudelaenge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-364 <https://w3id.org/ivhb/regeldatei#punkt> "breite_max";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-363 <https://w3id.org/ivhb/regeldatei#punkt> "hws_zweifel";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-362 <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_gross_hoechst";
+    <https://w3id.org/ivhb/regeldatei#quelle> "Art. 5 Abs. 1: «der kleine Grundabstand» ausdrücklich; gross nicht geregelt";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-361 <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_gross_anteil";
+    <https://w3id.org/ivhb/regeldatei#quelle> "Art. 5 Abs. 1: «der kleine Grundabstand» ausdrücklich; gross nicht geregelt";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-360 <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_gross_schwelle";
+    <https://w3id.org/ivhb/regeldatei#quelle> "Art. 5 Abs. 1: «der kleine Grundabstand» ausdrücklich; gross nicht geregelt";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-359 <https://w3id.org/ivhb/regeldatei#punkt> "gebaeudeabstand";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Richterswil, Art. 3 Abs. 1 (Grundmasse der Zone) ohne Gebäudeabstand";
+    <https://w3id.org/ivhb/regeldatei#folge> "es gilt der Kanton (§ 271 PBG)";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-358 <https://w3id.org/ivhb/regeldatei#punkt> "grundabstand_herabsetzung_grenze";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Richterswil, Art. 3 Abs. 1 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-357 <https://w3id.org/ivhb/regeldatei#punkt> "grundabstand_herabsetzung";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Richterswil, Art. 3 Abs. 1 Grundmasse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-356 <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_kleinbaute";
+    <https://w3id.org/ivhb/regeldatei#quelle> "BZO Richterswil Art. 3 Abs. 1 (Grundmasse der Zone) ohne eigenen Abstand für Kleinbauten";
+    <https://w3id.org/ivhb/regeldatei#folge> "Kein eigener Kleinbautenabstand: für Kleinbauten gilt der ordentliche kleine Grundabstand der Zone, nicht der Kanton; Kleinbauten haben keine Hauptwohnseite. Das PBG (§ 270 Abs. 1) gilt nur, wenn die BZO gar keinen Grenzabstand nennt.";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
+_:n3-355 ivhb:hinweisart ivhb:H22_Baubereich;
+    ivhb:artikel "BZO Richterswil Art. 9a";
+    ivhb:randtitel "Sonderbauvorschriften für nachhaltige Siedlungserneuerung";
+    <https://w3id.org/ivhb/regeldatei#quelle> "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 2 von 3 Läufen, abgeleitet aus H11".
+_:n3-354 ivhb:hinweisart ivhb:H20_Messvorschriften;
+    ivhb:artikel "BZO Richterswil Art. 3 Abs. 1 Fussnote 2";
+    ivhb:randtitel "Hangneigung nicht gemessen; talseits 8.1 m nach Art. 3 Abs. 1 Fn. 2 nicht geprüft";
+    ivhb:mass ivhb:hangneigung;
+    <https://w3id.org/ivhb/regeldatei#quelle> "nur, wenn am Grundstück keine Hangneigung vorliegt (ivhb:mass, Regel Hinweis_ZoneOderKanton); gemessen über das Grundstück".
+_:n3-353 ivhb:hinweisart ivhb:H11_Gestaltungsplan;
+    ivhb:artikel "BZO Richterswil Art. 9a";
+    ivhb:randtitel "Sonderbauvorschriften für nachhaltige Siedlungserneuerung";
+    <https://w3id.org/ivhb/regeldatei#quelle> "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 2 von 3 Läufen".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__gewerbeanteil> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:fuerMass ivhb:gewerbeanteilGeschossflaeche;
+    ivhb:operator ivhb:Hoechstens;
+    ivhb:wert 0.33334;
+    rdfs:comment "Wie Elgg W2A (1/3)."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "gewerbeanteil";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__baumasse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:fuerMass ivhb:baumassenziffer;
+    ivhb:wert 1.3;
+    rdfs:comment "Baumassenziffer."@de;
+    skos:editorialNote "Testfälle T3.7, T3.8."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "baumasse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__ausnuetzung> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:fuerMass ivhb:ausnuetzungsziffer;
+    ivhb:wert 0.3;
+    rdfs:comment "Wie Elgg W2A, zum Vergleich."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "ausnuetzung";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__untergeschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:fuerMass ivhb:untergeschossZahl;
+    ivhb:wert 1.0;
+    skos:editorialNote "Testfall T1.10: 2/1 verletzt."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "untergeschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__dach_attika_geschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:fuerMass ivhb:dachUndAttikageschossZahl;
+    ivhb:wert 1.0;
+    skos:editorialNote "Testfälle T1.3, T2.1."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "dach_attika_geschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__vollgeschosse> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:fuerMass ivhb:vollgeschossZahl;
+    ivhb:wert 2.0;
+    rdfs:comment "Vollgeschosse."@de;
+    skos:editorialNote "Testfall T2.1."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "vollgeschosse";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__gesamthoehe> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:fuerMass ivhb:gesamtHoehe;
+    ivhb:wert 10.0;
+    rdfs:comment "Gesamthöhe mit Grenzwert."@de;
+    skos:editorialNote "Testfall T1.7."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "gesamthoehe";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__giebel_zuschlag> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:vorlage ivhb:ZH_GiebelZuschlag;
+    ivhb:hoechstwert 7.0;
+    rdfs:comment "Giebelzuschlag wie § 280 Abs. 1 PBG."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "giebel_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__attika_zuschlag> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:vorlage ivhb:ZH_AttikaZuschlag;
+    ivhb:wert 3.3;
+    rdfs:comment "Attikazuschlag 3.3 m wie § 280 Abs. 2 PBG."@de;
+    skos:editorialNote "Testfall T2.2."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "attika_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__fassadenhoehe> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:fuerMass ivhb:fassadenHoehe;
+    ivhb:wert 7.692;
+    skos:editorialNote "Testfälle: T2.6, eine Fassade von T2 genau so hoch (G); T2.2 mit Attikazuschlag."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "fassadenhoehe";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__zusammenrechnen_mehrlaenge> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:vorlage ivhb:ZH_Zusammenrechnen_Mehrlaenge;
+    ivhb:fuerMessweise ivhb:Mehrlaenge_Messweise;
+    rdfs:label "Mehrlänge: Gebäude mit kleinerem Abstand (m) zusammenrechnen"@de;
+    ivhb:wert 7.0;
+    rdfs:comment "Fassadenlängen für die Mehrlänge zusammen."@de;
+    skos:editorialNote "Testfall T3.4."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "zusammenrechnen_mehrlaenge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__zusammenrechnen_gebaeudelaenge> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:vorlage ivhb:ZH_Zusammenrechnen_Gebaeudelaenge;
+    ivhb:fuerMessweise ivhb:Gebaeudelaenge_Messweise;
+    rdfs:label "Gebäudelänge: Gebäude mit kleinerem Abstand (m) zusammenrechnen"@de;
+    ivhb:wert 6.0;
+    rdfs:comment "Zweites Hauptgebäude unter dem Abstand: Längen zusammen."@de;
+    skos:editorialNote "Testfall T3.4: zweites Hauptgebäude 5 m entfernt."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "zusammenrechnen_gebaeudelaenge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__gesamtlaenge> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:fuerMass ivhb:gesamtLaenge;
+    ivhb:wert 20.0;
+    rdfs:comment "Gesamtlänge der geschlossenen Bauweise."@de;
+    skos:editorialNote "Testfälle: T3G 15 m eingehalten, T3GL 22.5 m verletzt."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "gesamtlaenge";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__laenge_max> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:fuerMass ivhb:gebaeudeLaenge;
+    ivhb:wert 40.0;
+    skos:editorialNote "Testfall T3.5: 41 m verletzt, die übrigen Gebäude eingehalten."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "laenge_max";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__hws_seite> a ivhb:Messparameter;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise;
+    rdfs:label "Hauptwohnseite: Merkmal"@de;
+    ivhb:parameter "fenster_hauptwohnraeume";
+    skos:editorialNote "Testfall T4c."@de;
+    rdfs:comment "Hauptwohnseite nach den Fenstern der Hauptwohnräume; ohne OccupancyType nicht bestimmbar."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "hws_seite";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__mehrlaenge_gross> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:vorlage ivhb:ZH_MehrlaengeGross;
+    ivhb:schwelle 16.0;
+    ivhb:anteil 0.25;
+    ivhb:hoechstwert 5.0;
+    rdfs:comment "Wie der kleine Grundabstand."@de;
+    skos:editorialNote "Testfall T3.5."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_gross";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__mehrlaenge_klein> a ivhb:Zuschlag;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:vorlage ivhb:ZH_MehrlaengeKlein;
+    ivhb:schwelle 16.0;
+    ivhb:anteil 0.25;
+    ivhb:hoechstwert 5.0;
+    rdfs:comment "Mehrlängenzuschlag ab 16 m Fassadenlänge."@de;
+    skos:editorialNote "Testfall T3.5."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_klein";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__grenzabstand_kleinbaute> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:vorlage ivhb:ZH_KleinbautenGrenzabstand;
+    ivhb:wert 3.5;
+    rdfs:comment "Kantonaler Wert (§ 270 PBG)."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_kleinbaute";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__grenzabstand_gross> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:vorlage ivhb:ZH_GrosserGrundabstand;
+    ivhb:wert 8.0;
+    rdfs:comment "Grosser Grundabstand an der Hauptwohnseite."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_gross";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__grenzabstand_klein> a ivhb:Grenzwert;
+    ivhb:festgelegtIn ivhb:BauUndZonenordnung;
+    ivhb:inZone <https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ>;
+    ivhb:vorlage ivhb:ZH_KleinerGrundabstand;
+    ivhb:wert 4.0;
+    skos:editorialNote "Testfall T3.1: Seite genau 4.000 m von der Grenze (G)."@de;
+    ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de;
+    <https://w3id.org/ivhb/regeldatei#punkt> "grenzabstand_klein";
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "fiktiv".
+<https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ> a ivhb:Bauzone, ivhb:Kernzone;
+    ivhb:zonenCode "TZ";
+    <https://w3id.org/ivhb/regeldatei#gemeinde> "Testgemeinde (fiktiv)";
+    rdfs:label "FIKTIVE TESTZONE TZ (nur für Testmodelle)"@de;
+    rdfs:comment "Erfunden für die Testmodelle; kein geltendes Recht, nie für echte Parzellen."@de;
+    ivhb:ueberbauungsart ivhb:OffeneUeberbauung;
+    <https://w3id.org/ivhb/regeldatei#nichtGeregelt> _:n3-384.
+_:n3-384 <https://w3id.org/ivhb/regeldatei#punkt> "bruestung_zuschlag";
+    <https://w3id.org/ivhb/regeldatei#quelle> "fiktiv: kein Zuschlag, damit T2.3/T2.4 die Brüstung allein zeigen".

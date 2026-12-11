@@ -1,0 +1,242 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix ivhb: <https://w3id.org/ivhb#> .
+@prefix rd: <https://w3id.org/ivhb/regeldatei#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/ivhb/zonen/Testzone> a owl:Ontology ;
+  adms:status "Vorschlag"@de ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dct:creator "Liane Keller" , "David Müller" ;
+  dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0/zonen/Testzone> ;
+  owl:imports <https://w3id.org/ivhb/modul/gemeinden> .
+
+# ==== FIKTIVE TESTZONE =====================================================
+# Erfunden für die Testmodelle T1 bis T4. KEIN geltendes Recht, keine Gemeinde, nie für echte Parzellen.
+# Die Gemeinde «Testgemeinde (fiktiv)» gibt es nicht; darum findet der Live-Kontext diese Datei nie selbst. Gebraucht wird sie nur
+# ausdrücklich als Zonendatei der Prüfung.
+# Die Werte sind so gelegt, dass die offenen Fälle ein Urteil bekommen (eingehalten und verletzt); die Begründung je Wert steht
+# am Knoten (rdfs:comment). Als Kernzone markiert (lichte Höhe 2.30 m).
+
+rd:Zone_Testgemeinde_TZ a ivhb:Bauzone , ivhb:Kernzone ;
+  ivhb:zonenCode "TZ" ;
+  rd:gemeinde "Testgemeinde (fiktiv)" ;
+  rdfs:label "FIKTIVE TESTZONE TZ (nur für Testmodelle)"@de ;
+  rdfs:comment "Erfunden für die Testmodelle; kein geltendes Recht, nie für echte Parzellen."@de ;
+  ivhb:ueberbauungsart ivhb:OffeneUeberbauung ;
+  rd:nichtGeregelt [ rd:punkt "bruestung_zuschlag" ; rd:quelle "fiktiv: kein Zuschlag, damit T2.3/T2.4 die Brüstung allein zeigen" ] .
+
+rd:Zone_Testgemeinde_TZ__grenzabstand_klein a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:vorlage ivhb:ZH_KleinerGrundabstand ;
+  ivhb:wert "4.0"^^xsd:decimal ;
+  skos:editorialNote "Testfall T3.1: Seite genau 4.000 m von der Grenze (G)."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "grenzabstand_klein" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__grenzabstand_gross a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:vorlage ivhb:ZH_GrosserGrundabstand ;
+  ivhb:wert "8.0"^^xsd:decimal ;
+  rdfs:comment "Grosser Grundabstand an der Hauptwohnseite."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "grenzabstand_gross" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__grenzabstand_kleinbaute a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:vorlage ivhb:ZH_KleinbautenGrenzabstand ;
+  ivhb:wert "3.5"^^xsd:decimal ;
+  rdfs:comment "Kantonaler Wert (§ 270 PBG)."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "grenzabstand_kleinbaute" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__mehrlaenge_klein a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:vorlage ivhb:ZH_MehrlaengeKlein ;
+  ivhb:schwelle "16.0"^^xsd:decimal ;
+  ivhb:anteil "0.25"^^xsd:decimal ;
+  ivhb:hoechstwert "5.0"^^xsd:decimal ;
+  rdfs:comment "Mehrlängenzuschlag ab 16 m Fassadenlänge."@de ; skos:editorialNote "Testfall T3.5."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "mehrlaenge_klein" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__mehrlaenge_gross a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:vorlage ivhb:ZH_MehrlaengeGross ;
+  ivhb:schwelle "16.0"^^xsd:decimal ;
+  ivhb:anteil "0.25"^^xsd:decimal ;
+  ivhb:hoechstwert "5.0"^^xsd:decimal ;
+  rdfs:comment "Wie der kleine Grundabstand."@de ; skos:editorialNote "Testfall T3.5."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "mehrlaenge_gross" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__hws_seite a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise ;
+  rdfs:label "Hauptwohnseite: Merkmal"@de ;
+  ivhb:parameter "fenster_hauptwohnraeume" ;
+  skos:editorialNote "Testfall T4c."@de ; rdfs:comment "Hauptwohnseite nach den Fenstern der Hauptwohnräume; ohne OccupancyType nicht bestimmbar."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "hws_seite" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__laenge_max a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:fuerMass ivhb:gebaeudeLaenge ;
+  ivhb:wert "40.0"^^xsd:decimal ;
+  skos:editorialNote "Testfall T3.5: 41 m verletzt, die übrigen Gebäude eingehalten."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "laenge_max" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__gesamtlaenge a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:fuerMass ivhb:gesamtLaenge ;
+  ivhb:wert "20.0"^^xsd:decimal ;
+  rdfs:comment "Gesamtlänge der geschlossenen Bauweise."@de ; skos:editorialNote "Testfälle: T3G 15 m eingehalten, T3GL 22.5 m verletzt."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "gesamtlaenge" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__zusammenrechnen_gebaeudelaenge a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:vorlage ivhb:ZH_Zusammenrechnen_Gebaeudelaenge ;
+  ivhb:fuerMessweise ivhb:Gebaeudelaenge_Messweise ;
+  rdfs:label "Gebäudelänge: Gebäude mit kleinerem Abstand (m) zusammenrechnen"@de ;
+  ivhb:wert "6.0"^^xsd:decimal ;
+  rdfs:comment "Zweites Hauptgebäude unter dem Abstand: Längen zusammen."@de ; skos:editorialNote "Testfall T3.4: zweites Hauptgebäude 5 m entfernt."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "zusammenrechnen_gebaeudelaenge" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__zusammenrechnen_mehrlaenge a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:vorlage ivhb:ZH_Zusammenrechnen_Mehrlaenge ;
+  ivhb:fuerMessweise ivhb:Mehrlaenge_Messweise ;
+  rdfs:label "Mehrlänge: Gebäude mit kleinerem Abstand (m) zusammenrechnen"@de ;
+  ivhb:wert "7.0"^^xsd:decimal ;
+  rdfs:comment "Fassadenlängen für die Mehrlänge zusammen."@de ; skos:editorialNote "Testfall T3.4."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "zusammenrechnen_mehrlaenge" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__fassadenhoehe a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:fuerMass ivhb:fassadenHoehe ;
+  ivhb:wert "7.692"^^xsd:decimal ;
+  skos:editorialNote "Testfälle: T2.6, eine Fassade von T2 genau so hoch (G); T2.2 mit Attikazuschlag."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "fassadenhoehe" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__attika_zuschlag a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:vorlage ivhb:ZH_AttikaZuschlag ;
+  ivhb:wert "3.3"^^xsd:decimal ;
+  rdfs:comment "Attikazuschlag 3.3 m wie § 280 Abs. 2 PBG."@de ; skos:editorialNote "Testfall T2.2."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "attika_zuschlag" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__giebel_zuschlag a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:vorlage ivhb:ZH_GiebelZuschlag ;
+  ivhb:hoechstwert "7.0"^^xsd:decimal ;
+  rdfs:comment "Giebelzuschlag wie § 280 Abs. 1 PBG."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "giebel_zuschlag" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__gesamthoehe a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:fuerMass ivhb:gesamtHoehe ;
+  ivhb:wert "10.0"^^xsd:decimal ;
+  rdfs:comment "Gesamthöhe mit Grenzwert."@de ; skos:editorialNote "Testfall T1.7."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "gesamthoehe" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__vollgeschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:fuerMass ivhb:vollgeschossZahl ;
+  ivhb:wert "2.0"^^xsd:decimal ;
+  rdfs:comment "Vollgeschosse."@de ; skos:editorialNote "Testfall T2.1."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "vollgeschosse" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__dach_attika_geschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:fuerMass ivhb:dachUndAttikageschossZahl ;
+  ivhb:wert "1.0"^^xsd:decimal ;
+  skos:editorialNote "Testfälle T1.3, T2.1."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "dach_attika_geschosse" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__untergeschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:fuerMass ivhb:untergeschossZahl ;
+  ivhb:wert "1.0"^^xsd:decimal ;
+  skos:editorialNote "Testfall T1.10: 2/1 verletzt."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "untergeschosse" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__ausnuetzung a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:fuerMass ivhb:ausnuetzungsziffer ;
+  ivhb:wert "0.3"^^xsd:decimal ;
+  rdfs:comment "Wie Elgg W2A, zum Vergleich."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "ausnuetzung" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__baumasse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:fuerMass ivhb:baumassenziffer ;
+  ivhb:wert "1.3"^^xsd:decimal ;
+  rdfs:comment "Baumassenziffer."@de ; skos:editorialNote "Testfälle T3.7, T3.8."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "baumasse" ;
+  rd:pruefstand "fiktiv" .
+
+rd:Zone_Testgemeinde_TZ__gewerbeanteil a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Testgemeinde_TZ ;
+  ivhb:fuerMass ivhb:gewerbeanteilGeschossflaeche ;
+  ivhb:operator ivhb:Hoechstens ;
+  ivhb:wert "0.33334"^^xsd:decimal ;
+  rdfs:comment "Wie Elgg W2A (1/3)."@de ;
+  ivhb:begruendung "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen"@de ;
+  rd:punkt "gewerbeanteil" ;
+  rd:pruefstand "fiktiv" .
+

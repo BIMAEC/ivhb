@@ -1,0 +1,614 @@
+[
+ {
+  "@id": "https://w3id.org/ivhb/sia416#UnbearbeiteteUmgebungsflaeche",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Flaechenart"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Unbearbeitete Umgebungsfläche",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@value": "UUF",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/sia416#teilVon": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Umgebungsflaeche"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/sia416#BearbeiteteUmgebungsflaeche",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Flaechenart"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bearbeitete Umgebungsfläche",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@value": "BUF",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/sia416#teilVon": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Umgebungsflaeche"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/sia416#Umgebungsflaeche",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Flaechenart"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Umgebungsfläche",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@value": "UF",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/sia416#teilVon": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Grundstuecksflaeche"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/sia416#Gebaeudegrundflaeche",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Flaechenart"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Gebäudegrundfläche",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@value": "GGF",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/sia416#teilVon": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Grundstuecksflaeche"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/sia416#Grundstuecksflaeche",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Flaechenart"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Grundstücksfläche",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@value": "GSF",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/sia416#Nebennutzflaeche",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Flaechenart"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Nebennutzfläche",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@value": "NNF",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/sia416#teilVon": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Nutzflaeche"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Teil der Nutzfläche, der die Hauptnutzfläche ergänzt, etwa Sanitärräume, Garderoben, Abstellräume, Fahrzeugabstellflächen und Schutzräume (nach SIA d0165).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/sia416#Hauptnutzflaeche",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Flaechenart"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Hauptnutzfläche",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@value": "HNF",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/sia416#teilVon": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Nutzflaeche"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Teil der Nutzfläche, der dem Zweck des Gebäudes im engeren Sinn dient (im Wohnbau: Wohnen, Schlafen, Kochen).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/sia416#Funktionsflaeche",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Flaechenart"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Funktionsfläche",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@value": "FF",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/sia416#teilVon": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Nettogeschossflaeche"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Teil der Nettogeschossfläche für die Haustechnik: Heizung, Lüftung, Schächte.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/sia416#Verkehrsflaeche",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Flaechenart"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Verkehrsfläche",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@value": "VF",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/sia416#teilVon": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Nettogeschossflaeche"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Teil der Nettogeschossfläche für den Zugang zu den Räumen: Korridore ausserhalb der Wohnung, Treppen, Rampen, Lifte.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/sia416#Nutzflaeche",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Flaechenart"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Nutzfläche",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@value": "NF",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/sia416#teilVon": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Nettogeschossflaeche"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Teil der Nettogeschossfläche, der dem Zweck des Gebäudes im weiteren Sinn dient.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/sia416#KonstruktionsflaecheNichtTragend",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Flaechenart"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Konstruktionsfläche nicht tragend",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/sia416#teilVon": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Konstruktionsflaeche"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/sia416#KonstruktionsflaecheTragend",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Flaechenart"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Konstruktionsfläche tragend",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/sia416#teilVon": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Konstruktionsflaeche"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/sia416#Konstruktionsflaeche",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Flaechenart"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Konstruktionsfläche",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@value": "KF",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/sia416#teilVon": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Geschossflaeche"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Grundrissfläche der Wände, Stützen und anderen Bauteile.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/sia416#Nettogeschossflaeche",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Flaechenart"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Nettogeschossfläche",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@value": "NGF",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/sia416#teilVon": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Geschossflaeche"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Geschossfläche zwischen den Bauteilen, also ohne Konstruktionsfläche.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/sia416#Geschossflaeche",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+   {
+    "@id": "https://w3id.org/ivhb/sia416#Flaechenart"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Geschossfläche",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@value": "GF",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Umschlossene und überdeckte Grundrissfläche der zugänglichen Geschosse, mit den Konstruktionsflächen.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/sia416#Flaechenart",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Flächenart nach SIA 416",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/sia416#flaechenart",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Flächenart",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet ein Mass der Ontologie (etwa ivhb:hauptnutzflaeche) mit der Flächenart nach SIA 416, die es misst.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Die Norm kennt die Flächenarten, nicht die Masse der Ontologie; die Zuordnung ist darum eine eigene Festlegung.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Verbindet ein Mass mit der Flächenart nach SIA 416; die Norm nennt die Flächenarten, die Verbindung legt die Prüfung fest.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/sia416#teilVon",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Teil von",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Gliederung der Flächen nach SIA 416: die Fläche ist ein Teil der genannten Fläche. Die Teile einer Ebene überschneiden sich nicht und ergeben zusammen das Ganze. Die Summe der Masse (Werte) steht getrennt davon in ivhb:summeVon.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "SIA 416",
+    "@language": "de"
+   }
+  ]
+ }
+]

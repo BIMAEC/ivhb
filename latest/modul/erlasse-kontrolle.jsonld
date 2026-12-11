@@ -1,6 +1,6 @@
 [
  {
-  "@id": "https://w3id.org/ivhb/erlasse-kontrolle",
+  "@id": "https://w3id.org/ivhb/modul/erlasse-kontrolle",
   "@type": [
    "http://www.w3.org/2002/07/owl#Ontology"
   ],
@@ -31,23 +31,17 @@
   ],
   "http://www.w3.org/2002/07/owl#versionIRI": [
    {
-    "@id": "https://w3id.org/ivhb/0.3/erlasse-kontrolle"
+    "@id": "https://w3id.org/ivhb/1.0/modul/erlasse-kontrolle"
    }
   ],
   "http://www.w3.org/2002/07/owl#imports": [
    {
-    "@id": "https://w3id.org/ivhb/zh"
-   },
-   {
-    "@id": "https://w3id.org/ivhb/recht-zh"
-   },
-   {
-    "@id": "https://w3id.org/ivhb/recht-gemeinden"
+    "@id": "https://w3id.org/ivhb/modul/ivhb"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
-    "@value": "Kontrolle der Gesetzesstellen",
+    "@value": "Werkzeug: Kontrolle der Gesetzesstellen",
     "@language": "de"
    }
   ]
@@ -76,33 +70,33 @@
   ],
   "http://www.w3.org/ns/shacl#or": [
    {
-    "@id": "_:n3-209"
+    "@id": "_:n3-211"
    }
   ],
   "http://www.w3.org/ns/shacl#property": [
    {
-    "@id": "_:n3-213"
+    "@id": "_:n3-215"
    },
    {
-    "@id": "_:n3-214"
+    "@id": "_:n3-216"
    }
   ]
  },
  {
-  "@id": "_:n3-209",
+  "@id": "_:n3-211",
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
    {
-    "@id": "_:n3-210"
+    "@id": "_:n3-212"
    }
   ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
    {
-    "@id": "_:n3-211"
+    "@id": "_:n3-213"
    }
   ]
  },
  {
-  "@id": "_:n3-210",
+  "@id": "_:n3-212",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#rechtsgrundlage"
@@ -116,10 +110,10 @@
   ]
  },
  {
-  "@id": "_:n3-211",
+  "@id": "_:n3-213",
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
    {
-    "@id": "_:n3-212"
+    "@id": "_:n3-214"
    }
   ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
@@ -129,7 +123,7 @@
   ]
  },
  {
-  "@id": "_:n3-212",
+  "@id": "_:n3-214",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#begruendung"
@@ -143,7 +137,7 @@
   ]
  },
  {
-  "@id": "_:n3-213",
+  "@id": "_:n3-215",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#begruendung"
@@ -162,7 +156,7 @@
   ]
  },
  {
-  "@id": "_:n3-214",
+  "@id": "_:n3-216",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#rechtsgrundlage"
@@ -192,12 +186,6 @@
   ],
   "http://www.w3.org/ns/shacl#property": [
    {
-    "@id": "_:n3-215"
-   },
-   {
-    "@id": "_:n3-216"
-   },
-   {
     "@id": "_:n3-217"
    },
    {
@@ -205,16 +193,22 @@
    },
    {
     "@id": "_:n3-219"
+   },
+   {
+    "@id": "_:n3-220"
+   },
+   {
+    "@id": "_:n3-221"
    }
   ],
   "http://www.w3.org/ns/shacl#or": [
    {
-    "@id": "_:n3-220"
+    "@id": "_:n3-222"
    }
   ]
  },
  {
-  "@id": "_:n3-215",
+  "@id": "_:n3-217",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "http://www.w3.org/2000/01/rdf-schema#label"
@@ -234,7 +228,7 @@
   ]
  },
  {
-  "@id": "_:n3-216",
+  "@id": "_:n3-218",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "http://purl.org/dc/terms/isPartOf"
@@ -259,7 +253,7 @@
   ]
  },
  {
-  "@id": "_:n3-217",
+  "@id": "_:n3-219",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "http://purl.org/dc/terms/date"
@@ -278,7 +272,7 @@
   ]
  },
  {
-  "@id": "_:n3-218",
+  "@id": "_:n3-220",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#wortlaut"
@@ -297,7 +291,7 @@
   ]
  },
  {
-  "@id": "_:n3-219",
+  "@id": "_:n3-221",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#wortlautStand"
@@ -316,20 +310,20 @@
   ]
  },
  {
-  "@id": "_:n3-220",
+  "@id": "_:n3-222",
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
    {
-    "@id": "_:n3-221"
+    "@id": "_:n3-223"
    }
   ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
    {
-    "@id": "_:n3-222"
+    "@id": "_:n3-224"
    }
   ]
  },
  {
-  "@id": "_:n3-221",
+  "@id": "_:n3-223",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#wortlaut"
@@ -343,10 +337,10 @@
   ]
  },
  {
-  "@id": "_:n3-222",
+  "@id": "_:n3-224",
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
    {
-    "@id": "_:n3-223"
+    "@id": "_:n3-225"
    }
   ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
@@ -356,7 +350,7 @@
   ]
  },
  {
-  "@id": "_:n3-223",
+  "@id": "_:n3-225",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#wortlautStand"
@@ -376,12 +370,12 @@
   ],
   "http://www.w3.org/ns/shacl#property": [
    {
-    "@id": "_:n3-224"
+    "@id": "_:n3-226"
    }
   ]
  },
  {
-  "@id": "_:n3-224",
+  "@id": "_:n3-226",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "http://www.w3.org/2000/01/rdf-schema#label"

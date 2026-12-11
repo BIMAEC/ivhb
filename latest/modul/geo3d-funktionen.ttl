@@ -1,12 +1,36 @@
 @prefix adms: <http://www.w3.org/ns/adms#> .
-@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix owl:    <http://www.w3.org/2002/07/owl#> .
-@prefix dct:    <http://purl.org/dc/terms/> .
-@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
-@prefix geof:   <http://www.opengis.net/def/function/geosparql/> .
-@prefix geo3d:  <https://w3id.org/ivhb/geo3d#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix geo3d: <https://w3id.org/ivhb/geo3d#> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix geof: <http://www.opengis.net/def/function/geosparql/> .
 
+# Werkzeug: Beschreibung der geo3d-Funktionen
+# IVHB ist die Grundlage, Zürich die Erweiterung, dazu die Gemeinden und das Werkzeug ohne kantonalen Bezug.
+
+<https://w3id.org/ivhb/modul/geo3d-funktionen> a owl:Ontology ;
+  adms:status "Vorschlag"@de ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dct:creator "Liane Keller" , "David Müller" ;
+  dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
+  rdfs:comment "Vorschlag einer 3D-Erweiterung im Stil von GeoSPARQL: Bedeutung, Signatur und Sonderfälle jeder Funktion von geo3d, so dass sie ohne die offene Umsetzung nachgebaut werden kann."@de ;
+  skos:note "Gemeinsam für alle Funktionen: Koordinaten in m, Lage EPSG:2056 (LV95), Höhe LN02; WKT-Ergebnisse tragen die CRS-IRI von EPSG:2056. Grundriss heisst Projektion auf die xy-Ebene, lotrecht heisst in z-Richtung. Scheitert eine Funktion, bleibt das Ergebnis in der Abfrage ungebunden."@de ;
+  skos:note "Projektion eines TIN: Dreiecke auf die xy-Ebene legen, solche mit Fläche unter 1e-9 m² (bei Flächenmass 1e-8 m²) und Nadeln mit Höhe unter 1e-6 m weglassen, den Rest mit Raster 1e-6 m vereinigen. Ein Punkt trifft ein Dreieck bei baryzentrischen Koordinaten ab -1e-7; senkrechte Dreiecke treffen nie."@de ;
+  skos:note "Oberseite eines Netzes: die Dreiecke mit |n_z| ab 0.2 der Einheitsnormale, also Neigung bis etwa 78.5°."@de ;
+  rdfs:seeAlso <https://github.com/BIMAEC/IVHB-IFC-Checker> , <https://docs.ogc.org/is/22-047r1/22-047r1.html> ;
+  dct:source "Eigene Festlegung"@de ;
+  skos:editorialNote "Eigene Festlegung: GeoSPARQL 1.1 rechnet Topologie und Masse in 2D; Höhen über Terrain, Fassadenlinien und Volumen brauchen eigene Funktionen. Offene Umsetzung im Repo IVHB-IFC-Checker."@de ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0/modul/geo3d-funktionen> ;
+  owl:imports <https://w3id.org/ivhb/modul/geo3d> ;
+  rdfs:label "Werkzeug: Beschreibung der geo3d-Funktionen"@de .
+
+# ====================================================================================================
+# aus geo3d-funktionen.ttl
+# ====================================================================================================
 # ============================================================================
 # geo3d-funktionen: Beschreibung der Geometrie-Funktionen zum Nachbauen
 # Vorschlag einer 3D-Erweiterung im Stil von GeoSPARQL, kein Standard.
@@ -16,22 +40,6 @@
 # Funktion von GeoSPARQL 1.1; (c) eigene Funktion ohne Vorbild.
 # ============================================================================
 
-<https://w3id.org/ivhb/geo3d-funktionen> a owl:Ontology ;
-  adms:status "Vorschlag"@de ;
-  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dct:creator "Liane Keller" , "David Müller" ;
-  dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
-  owl:versionIRI <https://w3id.org/ivhb/0.3/geo3d-funktionen> ;
-  owl:imports <https://w3id.org/ivhb/geo3d#> ;
-  rdfs:label "IVHB: geo3d-funktionen, Beschreibung der 3D-Funktionen zum Nachbauen"@de ;
-  rdfs:comment "Vorschlag einer 3D-Erweiterung im Stil von GeoSPARQL: Bedeutung, Signatur und Sonderfälle jeder Funktion von geo3d, so dass sie ohne die offene Umsetzung nachgebaut werden kann."@de ;
-  skos:note "Gemeinsam für alle Funktionen: Koordinaten in m, Lage EPSG:2056 (LV95), Höhe LN02; WKT-Ergebnisse tragen die CRS-IRI von EPSG:2056. Grundriss heisst Projektion auf die xy-Ebene, lotrecht heisst in z-Richtung. Scheitert eine Funktion, bleibt das Ergebnis in der Abfrage ungebunden."@de ;
-  skos:note "Projektion eines TIN: Dreiecke auf die xy-Ebene legen, solche mit Fläche unter 1e-9 m² (bei Flächenmass 1e-8 m²) und Nadeln mit Höhe unter 1e-6 m weglassen, den Rest mit Raster 1e-6 m vereinigen. Ein Punkt trifft ein Dreieck bei baryzentrischen Koordinaten ab -1e-7; senkrechte Dreiecke treffen nie."@de ;
-  skos:note "Oberseite eines Netzes: die Dreiecke mit |n_z| ab 0.2 der Einheitsnormale, also Neigung bis etwa 78.5°."@de ;
-  rdfs:seeAlso <https://github.com/BIMAEC/IVHB-IFC-Checker> , <https://docs.ogc.org/is/22-047r1/22-047r1.html> ;
-  dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Eigene Festlegung: GeoSPARQL 1.1 rechnet Topologie und Masse in 2D; Höhen über Terrain, Fassadenlinien und Volumen brauchen eigene Funktionen. Offene Umsetzung im Repo IVHB-IFC-Checker."@de .
-
 # ---- Höhen und Punktmengen ----------------------------------------------------
 geo3d:maxZ rdfs:label "grösste Höhe"@de ;
   skos:definition "Grösster z-Wert aller Eckpunkte einer Geometrie; enthält sie TINs, zählen nur deren Ecken."@de ;
@@ -39,24 +47,28 @@ geo3d:maxZ rdfs:label "grösste Höhe"@de ;
   skos:note "Signatur: geo3d:maxZ(g: geo:wktLiteral TIN Z oder Punkte Z) → xsd:double, m ü. M."@de ;
   skos:note "Einordnung (a): gleich wie geof:maxZ."@de ;
   dct:source "GeoSPARQL 1.1 (OGC 22-047r1)"@de ; rdfs:seeAlso geof:maxZ .
+
 geo3d:minZ rdfs:label "kleinste Höhe"@de ;
   skos:definition "Kleinster z-Wert aller Eckpunkte einer Geometrie; enthält sie TINs, zählen nur deren Ecken."@de ;
   skos:scopeNote "Leere Eingabe ergibt plus unendlich."@de ;
   skos:note "Signatur: geo3d:minZ(g: geo:wktLiteral TIN Z oder Punkte Z) → xsd:double, m ü. M."@de ;
   skos:note "Einordnung (a): gleich wie geof:minZ."@de ;
   dct:source "GeoSPARQL 1.1 (OGC 22-047r1)"@de ; rdfs:seeAlso geof:minZ .
+
 geo3d:anzahl rdfs:label "Zahl der Koordinaten"@de ;
   skos:definition "Zahl der Punkte einer Punktmenge, gezählt als Koordinatentupel im Literal."@de ;
   skos:scopeNote "Leerer Text oder EMPTY ergibt 0."@de ;
   skos:note "Signatur: geo3d:anzahl(p: MULTIPOINT Z) → xsd:integer, Anzahl."@de ;
   skos:note "Einordnung (a): für eine Punktmenge gleich wie geof:numGeometries."@de ;
   dct:source "GeoSPARQL 1.1 (OGC 22-047r1)"@de ; rdfs:seeAlso geof:numGeometries .
+
 geo3d:punktzahl rdfs:label "Zahl der Punkte"@de ;
   skos:definition "Zahl der Punkte einer Punktmenge, je Punkt eine eigene Klammer."@de ;
   skos:scopeNote "Ein Text mit EMPTY ergibt 0. Ein Punkt ohne eigene Klammer wird nicht einzeln gezählt."@de ;
   skos:note "Signatur: geo3d:punktzahl(p: MULTIPOINT Z oder ZM) → xsd:double, Anzahl."@de ;
   skos:note "Einordnung (a): für eine Punktmenge gleich wie geof:numGeometries."@de ;
   dct:source "GeoSPARQL 1.1 (OGC 22-047r1)"@de ; rdfs:seeAlso geof:numGeometries .
+
 geo3d:maxM rdfs:label "grösster M-Wert"@de ;
   skos:definition "Grösster vierter Wert (M) aller Punkte; M trägt hier eine Länge, etwa einen Abstand zum Terrain."@de ;
   skos:scopeNote "Keine Punkte: ungebunden. Punkte ohne M ergeben keine Zahl."@de ;
@@ -64,6 +76,7 @@ geo3d:maxM rdfs:label "grösster M-Wert"@de ;
   skos:note "Einordnung (b): Gegenstück von geof:maxZ für die Messwerte M."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: GeoSPARQL 1.1 liest keine M-Werte; die Funktion überträgt geof:maxZ auf M."@de ;
   rdfs:seeAlso geof:maxZ .
+
 geo3d:minM rdfs:label "kleinster M-Wert"@de ;
   skos:definition "Kleinster vierter Wert (M) aller Punkte."@de ;
   skos:scopeNote "Keine Punkte: ungebunden. Punkte ohne M ergeben keine Zahl."@de ;
@@ -71,48 +84,56 @@ geo3d:minM rdfs:label "kleinster M-Wert"@de ;
   skos:note "Einordnung (b): Gegenstück von geof:minZ für die Messwerte M."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: GeoSPARQL 1.1 liest keine M-Werte; die Funktion überträgt geof:minZ auf M."@de ;
   rdfs:seeAlso geof:minZ .
+
 geo3d:mittelM rdfs:label "Mittel der M-Werte"@de ;
   skos:definition "Arithmetisches Mittel der vierten Werte (M) aller Punkte."@de ;
   skos:scopeNote "Keine Punkte: ungebunden. Punkte ohne M ergeben keine Zahl."@de ;
   skos:note "Signatur: geo3d:mittelM(p: MULTIPOINT ZM) → xsd:double, m."@de ;
   skos:note "Einordnung (c): eigene Funktion; GeoSPARQL 1.1 kennt keine Statistik über M."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: mittlere Ausragung über dem Terrain braucht ein Mittel über Probepunkte."@de .
+
 geo3d:quantilM rdfs:label "Höhe auf einem Anteil des Bodens"@de ;
   skos:definition "Grösste Höhe M, die auf mindestens dem Anteil q der Bodenpunkte erreicht wird: M absteigend ordnen, der k-te Wert mit k = max(1, ⌈q·n⌉), n = Zahl der Bodenpunkte; Boden ohne Decke gilt als nicht erreicht."@de ;
   skos:scopeNote "Weniger Messpunkte als k ergibt 0. Keine Bodenpunkte: ungebunden. ⌈q·n⌉ mit Abzug 1e-9 gegen Rundungsfehler."@de ;
   skos:note "Signatur: geo3d:quantilM(pd: MULTIPOINT ZM, pb: MULTIPOINT Z, q: xsd:double 0 bis 1) → xsd:double, m."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: lichte Höhe über einem Anteil der Raumfläche."@de .
+
 geo3d:anteilAb rdfs:label "Anteil ab einer Höhe"@de ;
   skos:definition "Zahl der Messpunkte mit M mindestens gleich der Grenze, geteilt durch die Zahl der Bodenpunkte; Boden ohne Decke gilt als nicht erreicht."@de ;
   skos:scopeNote "Keine Bodenpunkte: ungebunden. In keiner Messabfrage aufgerufen."@de ;
   skos:note "Signatur: geo3d:anteilAb(pd: MULTIPOINT ZM, pb: MULTIPOINT Z, grenze: xsd:double m) → xsd:double, Anteil 0 bis 1."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Anteil der Raumfläche mit einer lichten Höhe ab der Grenze."@de .
+
 geo3d:mitAbzug rdfs:label "Netz mit Abzug"@de ;
   skos:definition "Dasselbe Netz, an jeder Ecke der Abzug d als M-Wert angehängt; die Lage bleibt gleich."@de ;
   skos:scopeNote "Nur das erste TIN zählt; ohne TIN ungebunden. In keiner Messabfrage aufgerufen."@de ;
   skos:note "Signatur: geo3d:mitAbzug(t: TIN Z, d: xsd:double m) → TIN ZM."@de ;
   skos:note "Einordnung (c): eigene Funktion; GeoSPARQL 1.1 setzt keine M-Werte."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Abzug etwa für die Eindeckung, nur innerhalb einer Abfrage."@de .
+
 geo3d:ohneLeer rdfs:label "Punkte mit Höhe"@de ;
   skos:definition "Dieselben Punkte ohne jene, deren z fehlt."@de ;
   skos:scopeNote "Bleibt nichts, MULTIPOINT Z EMPTY."@de ;
   skos:note "Signatur: geo3d:ohneLeer(p: MULTIPOINT Z) → MULTIPOINT Z."@de ;
   skos:note "Einordnung (c): eigene Funktion; GeoSPARQL 1.1 kennt keine fehlenden Höhen."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Probepunkte ohne Treffer weglassen."@de .
+
 geo3d:ersetzeLeer rdfs:label "fehlende Höhen ersetzen"@de ;
   skos:definition "Punktweise die z von a; fehlt sie, die z von b am Punkt mit derselben Nummer. Die Lage kommt von a."@de ;
   skos:scopeNote "a leer ergibt MULTIPOINT Z EMPTY; b kürzer als a: ungebunden."@de ;
   skos:note "Signatur: geo3d:ersetzeLeer(a: MULTIPOINT Z, b: MULTIPOINT Z) → MULTIPOINT Z."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: zweite Quelle für Höhen, wo die erste keine hat."@de .
+
 geo3d:maxJePunkt rdfs:label "grössere Höhe je Punkt"@de ;
   skos:definition "Punktweise die grössere z von a und b an Punkten mit derselben Nummer; eine fehlende z zählt nicht, fehlen beide, fehlt sie im Ergebnis. Die Lage kommt von a."@de ;
   skos:scopeNote "a leer ergibt MULTIPOINT Z EMPTY; b kürzer als a: ungebunden."@de ;
   skos:note "Signatur: geo3d:maxJePunkt(a: MULTIPOINT Z, b: MULTIPOINT Z) → MULTIPOINT Z."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: höchste von zwei Oberseiten je Probepunkt."@de .
+
 geo3d:leerIn rdfs:label "Höhen im Polygon löschen"@de ;
   skos:definition "Dieselben Punkte; wer im Grundriss echt im Polygon liegt, verliert seine z. Punkte ausserhalb oder auf dem Rand bleiben."@de ;
   skos:scopeNote "Leerer Polygontext lässt alle Punkte unverändert. Keine Punkte ergibt MULTIPOINT Z EMPTY."@de ;
@@ -127,78 +148,91 @@ geo3d:minZUnter rdfs:label "tiefstes Terrain unter Punkten"@de ;
   skos:note "Signatur: geo3d:minZUnter(terrain: TIN Z, p: MULTIPOINT Z) → xsd:double, m ü. M."@de ;
   skos:note "Einordnung (c): eigene Funktion; GeoSPARQL 1.1 fragt kein Terrain ab."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Höhenbezug auf das massgebende Terrain, IVHB Anhang 1, Ziffer 1.1."@de .
+
 geo3d:maxUeber rdfs:label "grösste Höhe über Terrain"@de ;
   skos:definition "Grösste Differenz z des Punkts minus Terrainhöhe lotrecht darunter."@de ;
   skos:scopeNote "Liegt ein Punkt ausserhalb des Terrains: ungebunden. Als veraltet markiert, in keiner Messabfrage aufgerufen."@de ;
   skos:note "Signatur: geo3d:maxUeber(p: MULTIPOINT Z, terrain: TIN Z) → xsd:double, m."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Höhe über dem massgebenden Terrain lotrecht darunter."@de .
+
 geo3d:ueberEbene rdfs:label "Ausragung über Terrain"@de ;
   skos:definition "Je Punkt die Terrainhöhe h lotrecht darunter als z und den Wert max(0, z0 − h) als M, wobei z0 die gegebene Höhe ist."@de ;
   skos:scopeNote "Liegt ein Punkt ausserhalb des Terrains: ungebunden. Terrainsuche wie bei geo3d:minZUnter."@de ;
   skos:note "Signatur: geo3d:ueberEbene(p: MULTIPOINT, z0: xsd:double m ü. M., terrain: TIN Z) → MULTIPOINT ZM, M in m."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Ausragung eines Geschosses über das Terrain, IVHB Anhang 1, Ziffer 6.2."@de .
+
 geo3d:aufTerrain rdfs:label "Seite auf das Terrain gelegt"@de ;
   skos:definition "Die Strecke vom ersten zum letzten Punkt der Seite, auf das Terrain gelegt: Eckpunkte an beiden Enden, im Probeabstand und an jedem Schnitt mit einer Dreieckskante; z ist die Terrainhöhe (Fassadenlinie)."@de ;
   skos:scopeNote "Zwischenpunkte der Seite zählen nicht. Probenzahl max(2, ⌈L/a⌉ + 1), L auf mm gerundet. Kantenschnitte nur echt innen. Ein Punkt ausserhalb des Terrains: ungebunden."@de ;
   skos:note "Signatur: geo3d:aufTerrain(seite: LINESTRING, terrain: TIN Z, a: xsd:double m) → LINESTRING Z."@de ;
   skos:note "Einordnung (c): eigene Funktion; GeoSPARQL 1.1 legt keine Linie auf eine Fläche."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Fassadenlinie nach IVHB Anhang 1, Ziffer 3.2."@de .
+
 geo3d:maxUeberLinie rdfs:label "grösste Höhe über einer Linie"@de ;
   skos:definition "Jeder Punkt wird auf die Sehne der Linie projiziert; dort gilt die Höhe der Linie, linear über ihre abgewickelte Grundrisslänge. Ergebnis ist das Maximum von z des Punkts minus diese Höhe."@de ;
   skos:scopeNote "Vor dem Anfang und nach dem Ende gilt die Höhe des Endpunkts. Leere Punktmenge ergibt minus unendlich."@de ;
   skos:note "Signatur: geo3d:maxUeberLinie(p: MULTIPOINT Z, linie: LINESTRING Z) → xsd:double, m."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Fassadenhöhe über der Fassadenlinie, IVHB Anhang 1, Ziffer 5.2."@de .
+
 geo3d:lotlinie rdfs:label "Lotlinie zum höchsten Punkt"@de ;
   skos:definition "Lotrechte Strecke vom Fuss zum Punkt mit der grössten Höhe über dem Fuss. Der Fuss ist eine feste Höhe, die Höhe einer Linie wie bei geo3d:maxUeberLinie oder das Terrain lotrecht darunter."@de ;
   skos:scopeNote "Beim Terrain fallen Punkte ausserhalb weg; kein Punkt übrig: ungebunden. Gleichstand innerhalb 1e-6 m: kleinstes E, dann N."@de ;
   skos:note "Signatur: geo3d:lotlinie(p: MULTIPOINT Z, fuss: xsd:double m ü. M. oder LINESTRING Z oder TIN Z) → LINESTRING Z mit zwei Punkten."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: zeigt, wo eine Höhe gemessen wurde."@de .
+
 geo3d:lotrechtAuf rdfs:label "höchste Fläche lotrecht"@de ;
   skos:definition "Für jeden Punkt die höchste Stelle der Netze auf der Lotrechten durch ihn, als Punkt mit dieser z."@de ;
   skos:scopeNote "Punkte ohne Treffer fallen weg; senkrechte Dreiecke treffen nie. Text mit EMPTY ergibt leer."@de ;
   skos:note "Signatur: geo3d:lotrechtAuf(p: Punkte, netze: GEOMETRYCOLLECTION von TIN Z) → MULTIPOINT Z."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Höhe einer Dachfläche über einem Ort."@de .
+
 geo3d:lotrechtJePunkt rdfs:label "höchste Fläche lotrecht, je Punkt"@de ;
   skos:definition "Wie geo3d:lotrechtAuf, aber jeder Punkt bleibt; ohne Treffer fehlt seine z. Liegt ein Punkt höchstens den Kantenabstand neben einem Dreieck, gilt die fortgesetzte Ebene dieses Dreiecks."@de ;
   skos:scopeNote "Kantenabstand ohne Angabe 1e-6 m; 0 heisst nur echte Treffer. Es gilt der höchste Treffer."@de ;
   skos:note "Signatur: geo3d:lotrechtJePunkt(p: MULTIPOINT, netze: GEOMETRYCOLLECTION von TIN Z oder leer, kante: xsd:double m optional) → MULTIPOINT Z."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Probepunkte am Rand einer Fläche sicher treffen."@de .
+
 geo3d:trefferOben rdfs:label "Boden lotrecht"@de ;
   skos:definition "Für jeden Punkt der höchste lotrechte Treffer einer Oberseite mit z im Bereich von bis."@de ;
   skos:scopeNote "Punkte ohne Treffer fallen weg."@de ;
   skos:note "Signatur: geo3d:trefferOben(netze: GEOMETRYCOLLECTION von TIN Z, p: MULTIPOINT, von: xsd:double m, bis: xsd:double m) → MULTIPOINT Z."@de ;
   skos:note "Einordnung (c): eigene Funktion; lotrechter Strahltest."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Boden eines Raums für die lichte Höhe, IVHB Anhang 1, Ziffer 5.4."@de .
+
 geo3d:trefferDarueber rdfs:label "Decke lotrecht"@de ;
   skos:definition "Für jeden Punkt der tiefste lotrechte Treffer einer Oberseite über z des Punkts plus Spalt und höchstens bei bis; z ist der Treffer, M der Abstand zum Punkt."@de ;
   skos:scopeNote "Punkte ohne z oder ohne Treffer fallen weg. Vorauswahl über die Box mit ±1e-9 m."@de ;
   skos:note "Signatur: geo3d:trefferDarueber(netze: GEOMETRYCOLLECTION von TIN Z, p: MULTIPOINT Z, spalt: xsd:double m, bis: xsd:double m ü. M.) → MULTIPOINT ZM."@de ;
   skos:note "Einordnung (c): eigene Funktion; lotrechter Strahltest."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Decke über dem Boden für die lichte Höhe, IVHB Anhang 1, Ziffer 5.4."@de .
+
 geo3d:versetzeOberseite rdfs:label "Oberseite versetzt"@de ;
   skos:definition "Nur die Oberseiten der Netze, also die Dreiecke mit n_z ≥ 0.2 (Normale nach oben); jedes um d/|n_z| lotrecht gesenkt, so dass seine Ebene um d senkrecht zu ihr tiefer liegt."@de ;
   skos:scopeNote "Steile Flächen fallen weg. Nachbardreiecke mit verschiedener Neigung werden verschieden gesenkt; Kanten werden nicht neu verbunden. Leer ergibt TIN Z ()."@de ;
   skos:note "Signatur: geo3d:versetzeOberseite(netze: TIN Z oder GEOMETRYCOLLECTION von TIN Z, d: xsd:double m) → TIN Z."@de ;
   skos:note "Einordnung (c): eigene Funktion; geof:buffer wirkt nur in 2D und ohne Richtung."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Oberseite einer Dachfläche, wahlweise um eine Schicht gesenkt."@de .
+
 geo3d:hoechsteOberseite rdfs:label "höchste Linie der Oberseite, mit Abzug"@de ;
   skos:definition "Probepunkte auf der Linie der höchsten Oberseite der Netze, je um den M-Wert (Abzug) gesenkt."@de ;
   skos:scopeNote "Ohne offene Umsetzung und in keiner Messabfrage aufgerufen; Sonderfälle nicht festgelegt."@de ;
   skos:note "Signatur: geo3d:hoechsteOberseite(netze: GEOMETRYCOLLECTION von TIN ZM, a: xsd:double m) → MULTIPOINT Z."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Basisoperation der höchsten Linie der Oberseite mit Abzug für die Eindeckung."@de .
+
 geo3d:hoechsteLinie rdfs:label "Kandidaten für den höchsten Punkt"@de ;
   skos:definition "Punkte im Grundriss, an denen die Oberseite der Netze am höchsten sein kann: Punkte auf Kanten nahe der höchsten Ecke, ein Raster und Punkte entlang des Umrisses im Abstand a, alle Ecken; nur Punkte in einem Oberseitendreieck."@de ;
   skos:scopeNote "Kantentoleranz ohne Angabe 0.02 m: beide Kantenenden höchstens so weit unter der höchsten Ecke. Ohne solche Kante zählt die höchste Ecke. Doppelte Punkte einmal. Keine Oberseite ergibt leer."@de ;
   skos:note "Signatur: geo3d:hoechsteLinie(netze: GEOMETRYCOLLECTION von TIN Z, a: xsd:double m, kante: xsd:double m) → MULTIPOINT."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Probepunkte für die Gesamthöhe, IVHB Anhang 1, Ziffer 5.1."@de .
+
 geo3d:ueberDach rdfs:label "Wand über dem Dach"@de ;
   skos:definition "Wahr, wenn eine Ecke der Wand über der Höhe ab liegt und lotrecht kein Dach hat oder mehr als die Toleranz über der höchsten Dachstelle dort liegt."@de ;
   skos:scopeNote "Dachtext ohne TIN gilt als kein Dach. Alle Dreiecke des Dachs zählen, auch steile."@de ;
@@ -214,72 +248,84 @@ geo3d:grundriss rdfs:label "Grundriss"@de ;
   skos:note "Einordnung (b): Projektion in die xy-Ebene mit geof:aggUnion der Dreiecke; die Projektion selbst fehlt in GeoSPARQL 1.1."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Grundriss eines Körpers als Grundlage aller Flächen- und Abstandsmasse."@de ;
   rdfs:seeAlso geof:aggUnion .
+
 geo3d:flaeche2D rdfs:label "Fläche im Grundriss"@de ;
   skos:definition "Fläche im Grundriss: bei einem Netz die Fläche seiner Projektion, sonst die Summe der Polygonflächen ohne Löcher."@de ;
   skos:scopeNote "Nur das erste TIN. Polygone einer Sammlung werden nicht vereinigt, Überlappungen zählen doppelt. Linien und Punkte ergeben 0."@de ;
   skos:note "Signatur: geo3d:flaeche2D(g: TIN Z oder POLYGON oder MULTIPOLYGON) → xsd:double, m²."@de ;
   skos:note "Einordnung (a): gleich wie geof:area, angewendet auf den Grundriss."@de ;
   dct:source "GeoSPARQL 1.1 (OGC 22-047r1)"@de ; rdfs:seeAlso geof:area , geof:metricArea .
+
 geo3d:laenge2D rdfs:label "Länge im Grundriss"@de ;
   skos:definition "Summe der Grundrisslängen aller Linien und Polygonringe; bei Flächen der Umfang samt Löchern."@de ;
   skos:scopeNote "Punkte und Leeres ergeben 0."@de ;
   skos:note "Signatur: geo3d:laenge2D(g: geo:wktLiteral) → xsd:double, m."@de ;
   skos:note "Einordnung (a): gleich wie geof:length, für Flächen geof:perimeter, im Grundriss."@de ;
   dct:source "GeoSPARQL 1.1 (OGC 22-047r1)"@de ; rdfs:seeAlso geof:length , geof:perimeter , geof:metricLength , geof:metricPerimeter .
+
 geo3d:mitte2D rdfs:label "Mitte der Ecken"@de ;
   skos:definition "Arithmetisches Mittel der x- und y-Werte der verschiedenen Ecken des Netzes; nicht der Flächenschwerpunkt."@de ;
   skos:scopeNote "Nur das erste TIN; Ecken sind gleich bei gleichem x, y und z. Ohne TIN ungebunden."@de ;
   skos:note "Signatur: geo3d:mitte2D(t: TIN Z) → POINT."@de ;
   skos:note "Einordnung (c): eigene Funktion; ähnlich geof:centroid, aber über die Ecken."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: einfacher Ort eines Bauteils für die Lage im Grundriss."@de .
+
 geo3d:schwerpunkt2D rdfs:label "Schwerpunkt im Grundriss"@de ;
   skos:definition "Flächenschwerpunkt der Grundrissprojektion des Netzes."@de ;
   skos:scopeNote "Nur das erste TIN. Leere Projektion ergibt POINT EMPTY; ohne TIN ungebunden."@de ;
   skos:note "Signatur: geo3d:schwerpunkt2D(t: TIN Z) → POINT."@de ;
   skos:note "Einordnung (a): gleich wie geof:centroid, angewendet auf den Grundriss."@de ;
   dct:source "GeoSPARQL 1.1 (OGC 22-047r1)"@de ; rdfs:seeAlso geof:centroid .
+
 geo3d:enthaelt2D rdfs:label "enthält im Grundriss"@de ;
   skos:definition "Wahr, wenn b im Grundriss in a liegt; ein Punkt muss echt innen liegen, der Rand zählt nicht."@de ;
   skos:scopeNote "a ohne Fläche oder b leer: falsch. Fläche b ohne a bis 1e-12·max(1, Fläche b) gilt als innen; Linie mit Längentoleranz 1e-9·max(1, L)."@de ;
   skos:note "Signatur: geo3d:enthaelt2D(a: POLYGON oder MULTIPOLYGON, b: geo:wktLiteral) → xsd:boolean."@de ;
   skos:note "Einordnung (a): gleich wie geof:sfContains, im Grundriss."@de ;
   dct:source "GeoSPARQL 1.1 (OGC 22-047r1)"@de ; rdfs:seeAlso geof:sfContains .
+
 geo3d:anzahlTeile rdfs:label "Zahl der Teile"@de ;
   skos:definition "Zahl der obersten Teile einer Sammlung oder Multi-Geometrie; eine Einzelgeometrie hat 1."@de ;
   skos:scopeNote "Leer, auch eine Sammlung nur aus leeren Teilen, ergibt 0."@de ;
   skos:note "Signatur: geo3d:anzahlTeile(g: geo:wktLiteral) → xsd:integer."@de ;
   skos:note "Einordnung (a): gleich wie geof:numGeometries."@de ;
   dct:source "GeoSPARQL 1.1 (OGC 22-047r1)"@de ; rdfs:seeAlso geof:numGeometries .
+
 geo3d:teil rdfs:label "Teil Nummer i"@de ;
   skos:definition "Das i-te oberste Teil einer Sammlung oder Multi-Geometrie, gezählt ab 1."@de ;
   skos:scopeNote "i wird abgeschnitten. Ausserhalb des Bereichs: ungebunden. Eine Einzelgeometrie nur bei i = 1."@de ;
   skos:note "Signatur: geo3d:teil(s: geo:wktLiteral, i: xsd:integer) → geo:wktLiteral."@de ;
   skos:note "Einordnung (a): gleich wie geof:geometryN."@de ;
   dct:source "GeoSPARQL 1.1 (OGC 22-047r1)"@de ; rdfs:seeAlso geof:geometryN .
+
 geo3d:vereinige rdfs:label "Vereinigung im Grundriss"@de ;
   skos:definition "Vereinigung aller Teile einer Sammlung im Grundriss; Überlappungen zählen einmal, Linien in Flächen und Punkte auf Flächen oder Linien fallen weg."@de ;
   skos:scopeNote "Leere Sammlung ergibt GEOMETRYCOLLECTION EMPTY; leere Teile zählen nicht. z fällt weg. Linien rasten auf 1e-6 m ein."@de ;
   skos:note "Signatur: geo3d:vereinige(s: GEOMETRYCOLLECTION) → POLYGON, MULTIPOLYGON oder gemischte Geometrie."@de ;
   skos:note "Einordnung (a): gleich wie geof:aggUnion über die Teile, im Grundriss; Aufruf mit einer Sammlung."@de ;
   dct:source "GeoSPARQL 1.1 (OGC 22-047r1)"@de ; rdfs:seeAlso geof:aggUnion , geof:union .
+
 geo3d:differenz rdfs:label "Differenz im Grundriss"@de ;
   skos:definition "Fläche a ohne Fläche b im Grundriss."@de ;
   skos:scopeNote "Nur Flächenanteile zählen. a ohne Fläche ergibt POLYGON EMPTY; b ohne Fläche ergibt a vereinigt."@de ;
   skos:note "Signatur: geo3d:differenz(a: Fläche, b: Fläche) → POLYGON oder MULTIPOLYGON."@de ;
   skos:note "Einordnung (a): gleich wie geof:difference, im Grundriss und nur für Flächen."@de ;
   dct:source "GeoSPARQL 1.1 (OGC 22-047r1)"@de ; rdfs:seeAlso geof:difference .
+
 geo3d:schnitt rdfs:label "Schnitt im Grundriss"@de ;
   skos:definition "Schnittmenge von a und b im Grundriss: Fläche, sonst gemeinsamer Rand, sonst Berührpunkte; bei Linie und Fläche die Linienstücke innen oder auf dem Rand."@de ;
   skos:scopeNote "Splitter mit mittlerer Breite unter 1e-7 m fallen weg. Kein Schnitt ergibt POLYGON EMPTY, ohne Flächen LINESTRING EMPTY. Punkte als Eingabe ergeben leer."@de ;
   skos:note "Signatur: geo3d:schnitt(a: geo:wktLiteral, b: geo:wktLiteral) → geo:wktLiteral."@de ;
   skos:note "Einordnung (a): gleich wie geof:intersection, im Grundriss."@de ;
   dct:source "GeoSPARQL 1.1 (OGC 22-047r1)"@de ; rdfs:seeAlso geof:intersection .
+
 geo3d:puffer rdfs:label "Puffer im Grundriss"@de ;
   skos:definition "Puffer um d im Grundriss mit runden Ecken und Enden; bei d unter 0 wird die Fläche verkleinert."@de ;
   skos:scopeNote "16 Segmente je Viertelkreis, ein Punkt wird ein 64-Eck. Punkte näher als 1e-6 m werden zusammengelegt. Bei d = 0 bleibt die Vereinigung der Flächen. Leer ergibt POLYGON EMPTY."@de ;
   skos:note "Signatur: geo3d:puffer(g: geo:wktLiteral, d: xsd:double m) → POLYGON oder MULTIPOLYGON."@de ;
   skos:note "Einordnung (a): gleich wie geof:buffer, Einheit fest Meter."@de ;
   dct:source "GeoSPARQL 1.1 (OGC 22-047r1)"@de ; rdfs:seeAlso geof:buffer , geof:metricBuffer .
+
 geo3d:abstand2D rdfs:label "Abstand im Grundriss ab der Hülle"@de ;
   skos:definition "Abstand im Grundriss zwischen der konvexen Hülle der Ecken von a und der Geometrie b; 0, wenn sie sich schneiden oder berühren."@de ;
   skos:scopeNote "Auf 1e-6 m gerundet. a ohne Punkte: ungebunden. Bei konkavem a kleiner als der Abstand zu a selbst."@de ;
@@ -287,6 +333,7 @@ geo3d:abstand2D rdfs:label "Abstand im Grundriss ab der Hülle"@de ;
   skos:note "Einordnung (c): eigene Funktion, zusammengesetzt aus geof:convexHull und geof:distance."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Lage eines Bauteils zu einer Fläche ohne Einfluss seiner Einbuchtungen."@de ;
   rdfs:seeAlso geof:convexHull , geof:distance .
+
 geo3d:kuerzesteLinie rdfs:label "kürzeste Linie"@de ;
   skos:definition "Kürzeste Strecke im Grundriss von einem Punkt auf a zu einem Punkt auf b; ihre Länge ist der Abstand."@de ;
   skos:scopeNote "a oder b leer: ungebunden; liegt eine in der anderen, ebenso. Gleich nahe Paare innerhalb 1e-6 m: das Paar mit den kleinsten Koordinaten."@de ;
@@ -294,12 +341,14 @@ geo3d:kuerzesteLinie rdfs:label "kürzeste Linie"@de ;
   skos:note "Einordnung (c): eigene Funktion; geof:distance gibt nur die Länge."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Abstände nach IVHB Anhang 1, Ziffern 7.1 und 7.2, mit sichtbarer Messlinie."@de ;
   rdfs:seeAlso geof:distance .
+
 geo3d:maxAbstand rdfs:label "grösster Abstand der Ecken"@de ;
   skos:definition "Grösster Grundrissabstand einer Ecke von a zu b; eine Ecke in einer Fläche von b hat Abstand 0 (gerichteter Hausdorff-Abstand an den Ecken)."@de ;
   skos:scopeNote "a ohne Punkte oder b leer: ungebunden."@de ;
   skos:note "Signatur: geo3d:maxAbstand(a: geo:wktLiteral, b: geo:wktLiteral) → xsd:double, m."@de ;
   skos:note "Einordnung (c): eigene Funktion; GeoSPARQL 1.1 hat keinen Hausdorff-Abstand."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Tiefe eines Vorsprungs, IVHB Anhang 1, Ziffer 3.4."@de .
+
 geo3d:minRechteck rdfs:label "kleinstes Rechteck"@de ;
   skos:definition "Flächenkleinstes gedrehtes Rechteck um alle Ecken im Grundriss; eine Seite liegt auf einer Kante der konvexen Hülle."@de ;
   skos:scopeNote "Weniger als drei Punkte in allgemeiner Lage: ungebunden. Suche ab dem Hüllpunkt mit kleinstem y, dann x, im Uhrzeigersinn; Ecken als Geradenschnitte, auf etwa 0.3 mm."@de ;
@@ -307,42 +356,49 @@ geo3d:minRechteck rdfs:label "kleinstes Rechteck"@de ;
   skos:note "Einordnung (c): eigene Funktion; geof:envelope ist nur achsparallel."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: umschreibendes Rechteck für Gebäudelänge und -breite, IVHB Anhang 1, Ziffern 4.1 und 4.2."@de ;
   rdfs:seeAlso geof:envelope .
+
 geo3d:huellenPuffer rdfs:label "Hülle je Teil, gepuffert"@de ;
   skos:definition "Je Teil die konvexe Hülle seiner Ecken, um d rund gepuffert; alles vereinigt."@de ;
   skos:scopeNote "Eine Einzelgeometrie oder leere Eingabe ergibt POLYGON EMPTY. Puffer wie geo3d:puffer."@de ;
   skos:note "Signatur: geo3d:huellenPuffer(s: Sammlung oder Multi-Geometrie, d: xsd:double m) → POLYGON oder MULTIPOLYGON."@de ;
   skos:note "Einordnung (c): eigene Funktion, zusammengesetzt aus geof:convexHull, geof:buffer und geof:union."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: zusammengebaute Teile eines Gebäudes erkennen."@de .
+
 geo3d:teileIn rdfs:label "Teile in einer Fläche"@de ;
   skos:definition "Die Teile einer Sammlung, deren Fläche ganz in p liegt."@de ;
   skos:scopeNote "Ein Teil zählt bei Fläche über 0 und Rest ausserhalb unter 1e-9 m². Ohne Treffer GEOMETRYCOLLECTION EMPTY."@de ;
   skos:note "Signatur: geo3d:teileIn(s: GEOMETRYCOLLECTION oder MULTIPOLYGON, p: POLYGON) → GEOMETRYCOLLECTION."@de ;
   skos:note "Einordnung (c): eigene Funktion; Auswahl mit geof:sfWithin."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Teile eines Baukörpers in einem Bereich."@de .
+
 geo3d:nachFlaeche rdfs:label "nach Fläche geordnet"@de ;
   skos:definition "Dieselben Teile, nach Grundrissfläche absteigend geordnet; bei Gleichstand zuerst kleinstes E, dann kleinstes N aller Ecken."@de ;
   skos:scopeNote "Vergleich auf 6 Stellen gerundet, stabil. Teile ohne Polygon haben Fläche 0. Leer ergibt GEOMETRYCOLLECTION EMPTY."@de ;
   skos:note "Signatur: geo3d:nachFlaeche(s: GEOMETRYCOLLECTION) → GEOMETRYCOLLECTION."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: feste Reihenfolge der Baukörper, der grösste zuerst."@de .
+
 geo3d:teilNr rdfs:label "Nummer des getroffenen Teils"@de ;
   skos:definition "Nummer, ab 1, des ersten Teils einer Sammlung, dessen Fläche die Grundrissprojektion des Netzes schneidet oder berührt; 0, wenn keines."@de ;
   skos:scopeNote "Nur das erste TIN; Teile ohne Fläche treffen nie. Ohne TIN ungebunden."@de ;
   skos:note "Signatur: geo3d:teilNr(s: GEOMETRYCOLLECTION oder Multi-Geometrie, t: TIN Z) → ganze Zahl."@de ;
   skos:note "Einordnung (c): eigene Funktion, Suche mit geof:sfIntersects über geof:geometryN."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Bauteil einem Baukörper zuordnen."@de .
+
 geo3d:tinsUeber rdfs:label "Netze über einer Fläche"@de ;
   skos:definition "Die Netze einer Sammlung, deren Grundriss sich mit p mit Fläche schneidet."@de ;
   skos:scopeNote "Ein Netz zählt bei Schnittfläche über 1e-6 m². M-Werte fallen weg. Ohne Treffer GEOMETRYCOLLECTION EMPTY."@de ;
   skos:note "Signatur: geo3d:tinsUeber(netze: GEOMETRYCOLLECTION von TIN Z, p: POLYGON) → GEOMETRYCOLLECTION Z von TIN Z."@de ;
   skos:note "Einordnung (c): eigene Funktion; Auswahl ähnlich geof:sfOverlaps im Grundriss."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Dachflächen über einem Bereich."@de .
+
 geo3d:hauptdach rdfs:label "Hauptdach"@de ;
   skos:definition "Die Netze, deren Grundrissprojektion mindestens den Anteil mal Fläche des Umrisses deckt."@de ;
   skos:scopeNote "Die Projektion wird nicht mit dem Umriss geschnitten. M-Werte fallen weg. Ohne Treffer GEOMETRYCOLLECTION EMPTY."@de ;
   skos:note "Signatur: geo3d:hauptdach(dach: GEOMETRYCOLLECTION Z von TIN, umriss: POLYGON, anteil: xsd:double 0 bis 1) → GEOMETRYCOLLECTION Z von TIN."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Hauptdachfläche von Dachaufbauten trennen."@de .
+
 geo3d:getragen rdfs:label "getragen"@de ;
   skos:definition "Wahr, wenn ein Träger mit der Mitte seiner Ecken echt im um den Abstand gepufferten Grundriss des Netzes liegt und seine höchste z höchstens die Toleranz von der tiefsten z des Netzes abweicht."@de ;
   skos:scopeNote "Nur das erste TIN des Netzes. Leere Projektion ergibt falsch. Abweichung als Betrag."@de ;
@@ -357,120 +413,140 @@ geo3d:aussenRinge rdfs:label "Fassadenflucht"@de ;
   skos:note "Signatur: geo3d:aussenRinge(netze: GEOMETRYCOLLECTION von TIN Z, s: m, v: m, m: m², b: m) → GEOMETRYCOLLECTION von POLYGON."@de ;
   skos:note "Einordnung (c): eigene Funktion, zusammengesetzt aus Vereinigung, Puffer und Vereinfachung."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Fassadenflucht nach IVHB Anhang 1, Ziffer 3.1."@de .
+
 geo3d:innenRinge rdfs:label "Innenhöfe"@de ;
   skos:definition "Die Ringe aus derselben Berechnung wie geo3d:aussenRinge, die in einem anderen Ring liegen."@de ;
   skos:scopeNote "In einem anderen: Rest ausserhalb des um 0.01 m gepufferten anderen Rings unter 1e-9 m². Keine Ringe ergibt GEOMETRYCOLLECTION EMPTY."@de ;
   skos:note "Signatur: geo3d:innenRinge(wie geo3d:aussenRinge) → GEOMETRYCOLLECTION von POLYGON."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Fassadenflucht an Innenhöfen, IVHB Anhang 1, Ziffer 3.1."@de .
+
 geo3d:vereinigeSchneidende rdfs:label "Schneidende vereinigt"@de ;
   skos:definition "Grundrissprojektionen der Netze, die sich schneiden oder berühren, auch über andere hinweg, zu Gruppen zusammengefasst und je vereinigt; nur der äussere Ring."@de ;
   skos:scopeNote "Eine Gruppe fällt weg, wenn sie nicht genau ein Polygon ist oder unter der Mindestfläche liegt. Ring im Uhrzeigersinn ab kleinstem E, dann N. Ohne TIN GEOMETRYCOLLECTION EMPTY."@de ;
   skos:note "Signatur: geo3d:vereinigeSchneidende(netze: GEOMETRYCOLLECTION von TIN Z, m: xsd:double m²) → GEOMETRYCOLLECTION von POLYGON."@de ;
   skos:note "Einordnung (c): eigene Funktion; Gruppieren und geof:aggUnion je Gruppe."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Dachprojektion je Baukörper."@de .
+
 geo3d:ohneVorspruenge rdfs:label "ohne Vorsprünge"@de ;
   skos:definition "Der Umriss ohne rechteckige Vorsprünge, deren seitliche Kanten höchstens die Tiefe lang sind und deren Breite höchstens den Anteil der Seite ausmacht."@de ;
   skos:scopeNote "Nur Ringe ab acht Ecken. Seitliche Kanten gleich lang und rechtwinklig je auf 0.01. Der neue Ring muss einfach und kleiner sein. Löcher bleiben."@de ;
   skos:note "Signatur: geo3d:ohneVorspruenge(u: POLYGON oder MULTIPOLYGON, tiefe: m, anteil: 0 bis 1 optional) → POLYGON oder MULTIPOLYGON."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Fassadenflucht ohne vorspringende Gebäudeteile, IVHB Anhang 1, Ziffer 3.4."@de .
+
 geo3d:ohneRuecksprunge rdfs:label "ohne Rücksprünge"@de ;
   skos:definition "Der Umriss mit geschlossenen rechteckigen Rücksprüngen, nach denselben Regeln wie geo3d:ohneVorspruenge; die Fläche muss wachsen."@de ;
   skos:scopeNote "Toleranzen wie geo3d:ohneVorspruenge. Wird nichts geschlossen, kommt die Eingabe unverändert zurück."@de ;
   skos:note "Signatur: geo3d:ohneRuecksprunge(u: POLYGON oder MULTIPOLYGON, tiefe: m, anteil: 0 bis 1) → POLYGON oder MULTIPOLYGON."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Fassadenflucht über rückspringende Gebäudeteile, IVHB Anhang 1, Ziffer 3.5."@de .
+
 geo3d:buendigLaenge rdfs:label "bündige Länge"@de ;
   skos:definition "Länge des Teils der Seite, der höchstens die Toleranz vom Rand des Polygons entfernt liegt."@de ;
   skos:scopeNote "Alle Ringe zählen, auch Löcher. Ohne Polygon 0. In keiner Messabfrage aufgerufen."@de ;
   skos:note "Signatur: geo3d:buendigLaenge(seite: LINESTRING, u: POLYGON, tol: xsd:double m) → xsd:double, m."@de ;
   skos:note "Einordnung (c): eigene Funktion, zusammengesetzt aus geof:boundary, geof:buffer, geof:intersection und geof:length."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Länge einer Seite in der Fassadenflucht."@de .
+
 geo3d:seiten rdfs:label "Seiten"@de ;
   skos:definition "Die Kanten des äusseren Rings als einzelne Strecken, in der Reihenfolge des Rings."@de ;
   skos:scopeNote "Kanten bis 1e-6 m fallen weg. Löcher zählen nicht. Kein Polygon: ungebunden."@de ;
   skos:note "Signatur: geo3d:seiten(u: POLYGON) → MULTILINESTRING."@de ;
   skos:note "Einordnung (c): eigene Funktion; geof:boundary, aber in Strecken zerlegt."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Fassadenabschnitte je Seite."@de .
+
 geo3d:probenUmriss rdfs:label "Proben entlang des Umrisses"@de ;
   skos:definition "Je Kante des äusseren Rings n = max(1, ⌈L/a⌉) gleich verteilte Punkte bei j/n, j = 0 bis n − 1; die Ecken sind dabei."@de ;
   skos:scopeNote "Nur oberste Polygone, keine Löcher. Ohne Polygon MULTIPOINT Z EMPTY."@de ;
   skos:note "Signatur: geo3d:probenUmriss(s: POLYGON oder Sammlung, a: xsd:double m) → MULTIPOINT."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Probepunkte für die Ausragung über das Terrain."@de .
+
 geo3d:probenEntlang rdfs:label "Proben entlang einer Strecke"@de ;
   skos:definition "k gleich verteilte Punkte auf der Strecke vom ersten zum letzten Punkt, beide Enden eingeschlossen, k = max(2, ⌈L/a⌉ + 1)."@de ;
   skos:scopeNote "L vor der Division auf mm gerundet. Zwischenpunkte der Linie zählen nicht."@de ;
   skos:note "Signatur: geo3d:probenEntlang(linie: LINESTRING, a: xsd:double m) → MULTIPOINT."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Probepunkte entlang einer Fassade."@de .
+
 geo3d:nachInnen rdfs:label "nach innen verschoben"@de ;
   skos:definition "Jeder Punkt um d senkrecht zur Strecke vom ersten zum letzten Punkt der Linie verschoben: nach links, und wenn er dort nicht echt im Umriss liegt, nach rechts."@de ;
   skos:scopeNote "z fällt weg. Strecke der Länge 0 lässt die Punkte unverändert. Keine Punkte ergibt MULTIPOINT Z EMPTY."@de ;
   skos:note "Signatur: geo3d:nachInnen(p: MULTIPOINT, linie: LINESTRING, u: POLYGON, d: xsd:double m) → MULTIPOINT."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Probepunkte knapp innerhalb der Fassade."@de .
+
 geo3d:streifen rdfs:label "Streifen vor einer Seite"@de ;
   skos:definition "Rechteck auf der Strecke vom ersten zum letzten Punkt der Linie, um die Tiefe in Richtung der Normale verschoben, die aus der Fläche hinaus zeigt."@de ;
   skos:scopeNote "Richtung: zuerst die rechte Normale; liegt die Mitte plus 0.01 m in dieser Richtung echt in der Fläche, die linke. Azimut auf 6 Stellen gerundet."@de ;
   skos:note "Signatur: geo3d:streifen(linie: LINESTRING, f: POLYGON, tiefe: xsd:double m) → POLYGON."@de ;
   skos:note "Einordnung (c): eigene Funktion; gerichteter Puffer."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Bereich vor einer Fassade, für Abstände senkrecht zur Seite."@de .
+
 geo3d:eckband rdfs:label "Band vor einer Seite mit Ecken"@de ;
   skos:definition "Vereinigung des Streifens vor der Seite mit Kreissektoren an den Ecken des Umrisses, Radius gleich Tiefe, von der Normale der Seite bis zur Normale der Nachbarseite, wenn die Ecke aussen liegt."@de ;
   skos:scopeNote "Ecke heisst Umrissecke innerhalb 1e-6 m. Bogen in Stücken von etwa 5°. Nur äussere Ringe."@de ;
   skos:note "Signatur: geo3d:eckband(seite: LINESTRING, u: POLYGON, tiefe: xsd:double m) → POLYGON oder MULTIPOLYGON."@de ;
   skos:note "Einordnung (c): eigene Funktion; gerichteter Puffer."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Bereich des Grenz- und Gebäudeabstands vor einer Seite samt Ecken, IVHB Anhang 1, Ziffern 7.1 und 7.2."@de .
+
 geo3d:azimut rdfs:label "Azimut nach aussen"@de ;
   skos:definition "Richtung der Normale der Strecke vom ersten zum letzten Punkt der Linie, die aus der Fläche hinaus zeigt, in Grad im Uhrzeigersinn ab Norden."@de ;
   skos:scopeNote "Zuerst die rechte Normale; liegt ein Punkt 0.01 m daneben echt in der Fläche, die linke. Auf 6 Stellen gerundet. Länge 0 ergibt 0."@de ;
   skos:note "Signatur: geo3d:azimut(linie: LINESTRING, f: POLYGON oder MULTIPOLYGON) → xsd:double, Grad 0 bis 360."@de ;
   skos:note "Einordnung (c): eigene Funktion; GeoSPARQL 1.1 hat keine Richtungsfunktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Himmelsrichtung einer Fassade."@de .
+
 geo3d:laengsRichtung rdfs:label "Längsrichtung"@de ;
   skos:definition "Richtung der längeren Seite des kleinsten Rechtecks (geo3d:minRechteck), als Achse in Grad ab Norden."@de ;
   skos:scopeNote "Gleich lang: die erste Seite. Auf 6 Stellen gerundet, 180 wird 0. Entartete Hülle: ungebunden. In keiner Messabfrage aufgerufen."@de ;
   skos:note "Signatur: geo3d:laengsRichtung(f: geo:wktLiteral) → xsd:double, Grad 0 bis 180."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Längsachse eines Gebäudes."@de .
+
 geo3d:firstRichtung rdfs:label "Firstrichtung"@de ;
   skos:definition "Achse quer zum flächengewichteten Mittel der waagrechten Normalen der geneigten Dachdreiecke, gemittelt über den doppelten Winkel, in Grad ab Norden."@de ;
   skos:scopeNote "Nur Dreiecke mit Neigung von ab bis. Keine geneigte Fläche oder Eindeutigkeit unter der Schwelle, etwa beim Walmdach: ungebunden. Auf 6 Stellen gerundet. In keiner Messabfrage aufgerufen."@de ;
   skos:note "Signatur: geo3d:firstRichtung(dach: GEOMETRYCOLLECTION von TIN Z, ab: Grad, bis: Grad, eindeutig: 0 bis 1) → xsd:double, Grad 0 bis 180."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Firstrichtung eines geneigten Dachs."@de .
+
 geo3d:hoehenlinie rdfs:label "Richtung der Höhenlinien"@de ;
   skos:definition "Richtung quer zum Gefälle der Ebene, die nach kleinsten Quadraten durch die Terrainhöhen an Rasterpunkten im gepufferten Ort gelegt wird, als Achse in Grad ab Norden."@de ;
   skos:scopeNote "Raster ohne Angabe 1 m. Weniger als drei Punkte mit Terrain oder Gefälle unter dem Mindestgefälle: ungebunden. In keiner Messabfrage aufgerufen."@de ;
   skos:note "Signatur: geo3d:hoehenlinie(terrain: TIN Z, ort: geo:wktLiteral, puffer: m, gefaelle: m/m, raster: m optional) → xsd:double, Grad 0 bis 180."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Hangrichtung am Ort eines Gebäudes."@de .
+
 geo3d:winkel rdfs:label "Winkel zwischen Achsen"@de ;
   skos:definition "Kleinster Winkel zwischen zwei Achsen ohne Richtungssinn: d = |a − b| mod 180, Ergebnis min(d, 180 − d)."@de ;
   skos:scopeNote "Auf 6 Stellen gerundet. In keiner Messabfrage aufgerufen."@de ;
   skos:note "Signatur: geo3d:winkel(a: Grad, b: Grad) → xsd:double, Grad 0 bis 90."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Vergleich von First- und Hangrichtung."@de .
+
 geo3d:winkelZurNaechsten rdfs:label "Winkel zur nächsten Linie"@de ;
   skos:definition "Winkel wie geo3d:winkel zwischen der Richtung und der Achse des Linienabschnitts, der dem Ort im Grundriss am nächsten liegt."@de ;
   skos:scopeNote "Abschnitte unter 1e-6 m zählen nicht; Gleichstand: der erste. Flächen zählen über ihren Rand. Kein Abschnitt: ungebunden. In keiner Messabfrage aufgerufen."@de ;
   skos:note "Signatur: geo3d:winkelZurNaechsten(richtung: Grad, ort: geo:wktLiteral, linien: GEOMETRYCOLLECTION) → xsd:double, Grad 0 bis 90."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Stellung eines Gebäudes zur nächsten Strasse."@de .
+
 geo3d:traufRuecksprung rdfs:label "Rücksprung an der Traufe"@de ;
   skos:definition "Je Richtung quer zur Längsachse des kleinsten Rechtecks um den oberen Umriss: grösste Projektion der Ecken des unteren minus jene des oberen Umrisses; je Achse der kleinere Wert, über die Achsen das Maximum."@de ;
   skos:scopeNote "Nie unter 0. Ist die lange Seite kürzer als die kurze mal e, zählt auch die zweite Achse. Leer oder entartet: ungebunden."@de ;
   skos:note "Signatur: geo3d:traufRuecksprung(oben: geo:wktLiteral, unten: geo:wktLiteral, e: xsd:double) → xsd:double, m."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Rücksprung eines Attikageschosses, IVHB Anhang 1, Ziffer 6.4."@de .
+
 geo3d:projektionsLaenge rdfs:label "projizierte Länge"@de ;
   skos:definition "Länge der Vereinigung der Intervalle, die die Ecken jeder Fläche auf der Geraden durch den ersten und letzten Punkt der Linie belegen; Überlappungen zählen einmal."@de ;
   skos:scopeNote "Linie unter 1e-9 m ergibt 0. Flächen ohne Fläche fallen weg. Nicht auf die Strecke beschnitten."@de ;
   skos:note "Signatur: geo3d:projektionsLaenge(teile: Flächen, linie: LINESTRING) → xsd:double, m."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Breite von Dachaufbauten und Vorsprüngen entlang der Fassade, IVHB Anhang 1, Ziffer 3.3."@de .
+
 geo3d:baulinienAbstand rdfs:label "Abstand zur Baulinie, mit Vorzeichen"@de ;
   skos:definition "Kürzester Grundrissabstand der Geometrie zur Linie; liegt ein Teil links der gerichteten Linie, negativ die grösste Eindringtiefe."@de ;
   skos:scopeNote "Links heisst im einseitigen Puffer von 500 m. Nur die erste Linie zählt. Mit Umriss, der die Linie nicht berührt: nur der kürzeste Abstand. Stücke unter 1e-9 m fallen weg."@de ;
@@ -478,12 +554,14 @@ geo3d:baulinienAbstand rdfs:label "Abstand zur Baulinie, mit Vorzeichen"@de ;
   skos:note "Einordnung (c): eigene Funktion; vorzeichenbehafteter Abstand, verwandt mit geof:distance."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Abstand zur Baulinie, IVHB Anhang 1, Ziffer 7.3; die Strasse liegt links der Linie."@de ;
   rdfs:seeAlso geof:distance .
+
 geo3d:baulinienLinie rdfs:label "Messlinie zur Baulinie"@de ;
   skos:definition "Die Strecke, auf der geo3d:baulinienAbstand misst: ohne Eindringen die kürzeste Strecke zur Linie, sonst vom am weitesten eingedrungenen Punkt lotrecht zur Linie."@de ;
   skos:scopeNote "Wie geo3d:baulinienAbstand. Gleich tiefe Punkte innerhalb 1e-6 m: kleinstes E, dann N."@de ;
   skos:note "Signatur: geo3d:baulinienLinie(f: geo:wktLiteral, linie: LINESTRING, u: geo:wktLiteral optional) → LINESTRING."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: sichtbare Messlinie zur Baulinie, IVHB Anhang 1, Ziffer 7.3."@de .
+
 geo3d:anStrasse rdfs:label "Seite an der Strasse"@de ;
   skos:definition "Wahr, wenn mindestens drei von fünf Strahlen bei 10, 30, 50, 70 und 90 % der Seite nach aussen den Parzellenrand im Strassengebiet treffen oder bis dahin plus Spiel eine Verkehrsbaulinie erreichen."@de ;
   skos:scopeNote "Strahlen beginnen 0.01 m ausserhalb, reichen bis zur Tiefe; Strassengebiet um «angrenzend» gepuffert. Strahlen ohne Treffer fallen weg; keiner trifft: ungebunden."@de ;
@@ -498,6 +576,7 @@ geo3d:dachNeigung rdfs:label "Dachneigung"@de ;
   skos:note "Signatur: geo3d:dachNeigung(netze: GEOMETRYCOLLECTION von TIN Z, ab: Grad, bis: Grad) → xsd:double, Grad."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Neigung eines Dachs für Dachgeschoss und Dachaufbauten."@de .
+
 geo3d:geneigtAnteil rdfs:label "Anteil geneigt"@de ;
   skos:definition "3D-Fläche der Dreiecke mit Neigung von ab bis, geteilt durch diese Fläche plus die der flacheren Dreiecke; steilere zählen nicht."@de ;
   skos:scopeNote "Neigung wie geo3d:dachNeigung. Nenner 0: ungebunden."@de ;
@@ -513,30 +592,35 @@ geo3d:volumenUeber rdfs:label "Volumen über Terrain"@de ;
   skos:note "Einordnung (b): 3D-Gegenstück von geof:area."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: GeoSPARQL 1.1 kennt kein Volumen; Bauvolumen über dem Terrain für die Baumassenziffer, IVHB Anhang 1, Ziffer 8.3."@de ;
   rdfs:seeAlso geof:area , geof:metricArea .
+
 geo3d:volumenIn rdfs:label "Volumen über einer Fläche"@de ;
   skos:definition "Wie geo3d:volumenUeber, jede Zelle gewichtet mit ihrem Anteil in der Fläche f."@de ;
   skos:scopeNote "Anteil aus 10 × 10 Proben je Zelle, Rand zählt nicht. Kein Raster oder keine Fläche: 0. Mit Toleranz kommt der Körper zur Darstellung."@de ;
   skos:note "Signatur: geo3d:volumenIn(netze, terrain, zmin, zmax, nmax wie geo3d:volumenUeber, f: POLYGON oder MULTIPOLYGON, toleranz: m optional) → xsd:double, m³."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Bauvolumen über dem Gebäudeumriss, IVHB Anhang 1, Ziffer 8.3."@de .
+
 geo3d:ueberdeckteTeile rdfs:label "überdeckte Teile"@de ;
   skos:definition "Zusammenhängende Gruppen von Rasterzellen, in denen die Netze über dem Terrain liegen und die kein Abschluss berührt, je als Umriss der Zellen."@de ;
   skos:scopeNote "Zusammenhang über vier Nachbarn; Nummern zeilenweise. Raster wie geo3d:volumenUeber. Kein Raster oder kein Abschluss: GEOMETRYCOLLECTION EMPTY."@de ;
   skos:note "Signatur: geo3d:ueberdeckteTeile(netze, abschluesse: TINs, terrain: TIN Z, zmin, zmax, nmax) → GEOMETRYCOLLECTION von POLYGON."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: offene, überdeckte Gebäudeteile wie Vordächer und Lauben."@de .
+
 geo3d:umgrenzungsanteil rdfs:label "Anteil der Umgrenzung"@de ;
   skos:definition "Für ein überdecktes Teil: Zahl seiner Randkanten an einem Abschluss, geteilt durch die Zahl aller Randkanten."@de ;
   skos:scopeNote "Teil über einen inneren Punkt im Raster gesucht. Nicht gefunden oder ohne Randkanten: ungebunden."@de ;
   skos:note "Signatur: geo3d:umgrenzungsanteil(teil: POLYGON, netze, abschluesse, terrain, zmin, zmax, nmax) → xsd:double, Anteil 0 bis 1."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: wie weit ein überdeckter Teil umschlossen ist."@de .
+
 geo3d:volumenTeil rdfs:label "Volumen eines Teils"@de ;
   skos:definition "Summe von oben minus Terrain über die Zellen eines überdeckten Teils, mal Zellfläche."@de ;
   skos:scopeNote "Kein Raster oder Teil nicht gefunden: ungebunden."@de ;
   skos:note "Signatur: geo3d:volumenTeil(teil: POLYGON, netze, abschluesse, terrain, zmin, zmax, nmax) → xsd:double, m³."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Volumen eines überdeckten Teils für die Baumassenziffer."@de .
+
 geo3d:rasterIn rdfs:label "Raster im Boden"@de ;
   skos:definition "Rasterpunkte im Abstand des Schritts, versetzt um einen halben Schritt, echt innerhalb der grössten Fläche des projizierten Bodens, um den Randabstand nach innen gepuffert."@de ;
   skos:scopeNote "Wird der Puffer leer, gilt die Fläche ungepuffert. Kein Punkt innen: ein innerer Punkt der Fläche. Leere Projektion ergibt MULTIPOINT EMPTY."@de ;

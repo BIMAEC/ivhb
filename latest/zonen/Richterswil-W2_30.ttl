@@ -1,0 +1,381 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix ivhb: <https://w3id.org/ivhb#> .
+@prefix rd: <https://w3id.org/ivhb/regeldatei#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/ivhb/zonen/Richterswil-W2_30> a owl:Ontology ;
+  adms:status "Vorschlag"@de ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dct:creator "Liane Keller" , "David Müller" ;
+  dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0/zonen/Richterswil-W2_30> ;
+  owl:imports <https://w3id.org/ivhb/modul/gemeinden> .
+
+# Regeldatei der Zone Richterswil W2/30.
+# Jeder Wert und jeder Zustand trägt einen Prüfstand (rd:pruefstand): entwurf = gegen den BZO-Text gelesen, nicht fachlich bestätigt; durchgesehen = fachlich bestätigt (rd:geprueftAm).
+
+rd:Zone_Richterswil_W2_30 a ivhb:Bauzone ;
+  ivhb:zonenCode "W2/30" ;
+  rd:gemeinde "Richterswil" ;
+  ivhb:ueberbauungsart ivhb:GeschlosseneUeberbauung ;
+  rd:fundstelle_ueberbauungsart "BZO Richterswil, Art. 8 Abs. 1" ;
+  rd:anmerkung_ueberbauungsart "Gesamtlänge höchstens die zonengemässe Gebäudelänge: als Grenzwert gesamtlaenge (Art. 8 Abs. 1)." ;
+  ivhb:regelt ivhb:H11_Gestaltungsplan ;
+  ivhb:hinweisFundstelle [ ivhb:hinweisart ivhb:H11_Gestaltungsplan ; ivhb:artikel "BZO Richterswil Art. 9a" ; ivhb:randtitel "Sonderbauvorschriften für nachhaltige Siedlungserneuerung" ; rd:quelle "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 2 von 3 Läufen" ] ;
+  ivhb:regelt ivhb:H22_Baubereich ;
+  ivhb:regelt ivhb:H20_Messvorschriften ;
+  ivhb:hinweisFundstelle [ ivhb:hinweisart ivhb:H20_Messvorschriften ; ivhb:artikel "BZO Richterswil Art. 3 Abs. 1 Fussnote 2" ; ivhb:randtitel "Hangneigung nicht gemessen; talseits 8.1 m nach Art. 3 Abs. 1 Fn. 2 nicht geprüft" ; ivhb:mass ivhb:hangneigung ; rd:quelle "nur, wenn am Grundstück keine Hangneigung vorliegt (ivhb:mass, Regel Hinweis_ZoneOderKanton); gemessen über das Grundstück" ] ;
+  ivhb:hinweisFundstelle [ ivhb:hinweisart ivhb:H22_Baubereich ; ivhb:artikel "BZO Richterswil Art. 9a" ; ivhb:randtitel "Sonderbauvorschriften für nachhaltige Siedlungserneuerung" ; rd:quelle "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 2 von 3 Läufen, abgeleitet aus H11" ] ;
+  rd:nichtGeregelt [ rd:punkt "grenzabstand_kleinbaute" ; rd:quelle "BZO Richterswil Art. 3 Abs. 1 (Grundmasse der Zone) ohne eigenen Abstand für Kleinbauten" ; rd:folge "Kein eigener Kleinbautenabstand: für Kleinbauten gilt der ordentliche kleine Grundabstand der Zone, nicht der Kanton; Kleinbauten haben keine Hauptwohnseite. Das PBG (§ 270 Abs. 1) gilt nur, wenn die BZO gar keinen Grenzabstand nennt." ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "grundabstand_herabsetzung" ; rd:quelle "BZO Richterswil, Art. 3 Abs. 1 Grundmasse" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "grundabstand_herabsetzung_grenze" ; rd:quelle "BZO Richterswil, Art. 3 Abs. 1 Grundmasse" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "gebaeudeabstand" ; rd:quelle "BZO Richterswil, Art. 3 Abs. 1 (Grundmasse der Zone) ohne Gebäudeabstand" ; rd:folge "es gilt der Kanton (§ 271 PBG)" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "mehrlaenge_gross_schwelle" ; rd:quelle "Art. 5 Abs. 1: «der kleine Grundabstand» ausdrücklich; gross nicht geregelt" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "mehrlaenge_gross_anteil" ; rd:quelle "Art. 5 Abs. 1: «der kleine Grundabstand» ausdrücklich; gross nicht geregelt" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "mehrlaenge_gross_hoechst" ; rd:quelle "Art. 5 Abs. 1: «der kleine Grundabstand» ausdrücklich; gross nicht geregelt" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "hws_zweifel" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "breite_max" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "zusammenrechnen_gebaeudelaenge" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "gesamthoehe" ; rd:quelle "BZO Richterswil Art. 3 Abs. 1 (Grundmasse der Zone) ohne Gesamthöhe" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "dachgeschosse" ; rd:quelle "BZO Richterswil, Art. 3 Abs. 1 Grundmasse" ; rd:folge "geprüft wird nur die Zahl der Dach- und Attikageschosse zusammen (höchstens 1, Grenzwert dach_attika_geschosse)" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "attikageschosse" ; rd:quelle "BZO Richterswil, Art. 3 Abs. 1 Grundmasse" ; rd:folge "geprüft wird nur die Zahl der Dach- und Attikageschosse zusammen (höchstens 1, Grenzwert dach_attika_geschosse)" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "kniestock" ; rd:quelle "Kantonal geregelt: § 275 Abs. 2 PBG, Kniestockhöhe bis 1,5 m; die BZO regelt nichts Eigenes" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "raumhoehe" ; rd:quelle "BZO ohne eigene Vorgabe zur lichten Höhe; § 304 PBG" ; rd:folge "es gilt der Kanton: 2.4 m" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "baumasse" ; rd:quelle "BZO Richterswil Art. 3 Abs. 1 (Grundmasse der Zone) ohne Baumassenziffer" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "ueberbauung" ; rd:quelle "BZO Richterswil Art. 3 Abs. 1 (Grundmasse der Zone) ohne Überbauungsziffer" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "gruenflaeche" ; rd:quelle "BZO Richterswil, Art. 3 Abs. 1 Grundmasse" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "strassenabstand" ; rd:quelle "BZO Richterswil 2023 Art. 37 (unterirdische Bauten 2 m) und Art. 39 (Anbauten und Kleinbauten 3.5 m) regeln den Abstand oberirdischer Hauptgebäude nicht; es gilt § 265 Abs. 1 PBG" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] .
+
+rd:Zone_Richterswil_W2_30__grenzabstand_klein a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:vorlage ivhb:ZH_KleinerGrundabstand ;
+  ivhb:wert "4.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Abs1> ;
+  rd:punkt "grenzabstand_klein" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__grenzabstand_gross a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:vorlage ivhb:ZH_GrosserGrundabstand ;
+  ivhb:wert "8.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Abs1> ;
+  rd:punkt "grenzabstand_gross" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__mehrlaenge_klein a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:vorlage ivhb:ZH_MehrlaengeKlein ;
+  ivhb:schwelle "20.0"^^xsd:decimal ;
+  ivhb:anteil "0.5"^^xsd:decimal ;
+  ivhb:grenzeNichtUeber "10.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 5 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art5_Abs1> ;
+  rd:punkt "mehrlaenge_klein_schwelle" , "mehrlaenge_klein_anteil" , "mehrlaenge_klein_hoechst" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__hws_seite a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise ;
+  rdfs:label "Hauptwohnseite: Merkmal"@de ;
+  ivhb:parameter "frei_waehlbar" ;
+  ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 2" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Abs2> ;
+  rd:punkt "hws_seite" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__laenge_max a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:fuerMass ivhb:gebaeudeLaenge ;
+  ivhb:wert "30.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Abs1> ;
+  rd:punkt "laenge_max" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+# Gesamtlänge der geschlossenen Bauweise, geprüft an zusammengebauten Hauptgebäuden (ivhb:gesamtLaenge).
+#    Bedingungen der BZO (angebaut, gleichzeitig erstellt, Zustimmung des Nachbarn) sind nicht am Modell geprüft.
+rd:Zone_Richterswil_W2_30__gesamtlaenge a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:fuerMass ivhb:gesamtLaenge ;
+  ivhb:wert "30.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 8 Abs. 1 (Gesamtlänge höchstens die zulässige Gebäudelänge, Art. 3 Abs. 1)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art8_Abs1> , <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Abs1> ;
+  rd:punkt "gesamtlaenge" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__laenge_kleinbauten a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:fuerMessweise ivhb:Gebaeudelaenge_Messweise ;
+  rdfs:label "Gebäudelänge: Kleinbauten"@de ;
+  ivhb:parameter "zaehlen_nicht_mit" ;
+  ivhb:fundstelle "BZO Richterswil, Art. 4; nicht_geregelt akzeptiert, kantonal zählen nicht" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art4> ; ivhb:begruendung "nicht_geregelt akzeptiert, kantonal zählen nicht"@de ;
+  rd:punkt "laenge_kleinbauten" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__zusammenrechnen_mehrlaenge a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:vorlage ivhb:ZH_Zusammenrechnen_Mehrlaenge ;
+  ivhb:fuerMessweise ivhb:Mehrlaenge_Messweise ;
+  rdfs:label "Mehrlänge: Gebäude mit kleinerem Abstand (m) zusammenrechnen"@de ;
+  ivhb:wert "8.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 5 Abs. 2 (Mehrlänge)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art5_Abs2> ;
+  rd:punkt "zusammenrechnen_mehrlaenge" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__fassadenhoehe a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:fuerMass ivhb:fassadenHoehe ;
+  ivhb:wert "7.5"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Abs1> ;
+  rd:punkt "fassadenhoehe" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__giebel_zuschlag a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:vorlage ivhb:ZH_GiebelZuschlag ;
+  ivhb:betragsart ivhb:BetragFest ;
+  ivhb:wert "5.0"^^xsd:decimal ;
+  rdfs:comment "«Zuschlag giebelseitig für Bauten mit Schrägdächern 5.0 m» ohne 45° und ohne «höchstens» gelesen als fester Betrag; die BZO bestimmt nach § 280 Abs. 1 PBG etwas anderes. Basis ist die geltende Fassadenhöhe der Seite (Grundmass, am Hang talseits 8.1 m)."@de ;
+  skos:editorialNote "Offen: Nicht gesichert (Bauamt)."@de ;
+  ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Abs1> ;
+  rd:punkt "giebel_zuschlag" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__attika_zuschlag a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:vorlage ivhb:ZH_AttikaZuschlag ;
+  ivhb:wert "3.3"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Abs1> ;
+  rd:punkt "attika_zuschlag" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__bruestung_zuschlag a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:vorlage ivhb:ZH_BruestungZuschlag ;
+  rdfs:comment "bei jedem Flachdachbau mit nicht zurückversetzter Brüstung, ohne Attika-Bedingung (Art. 3, Zeile «Zuschlag für Flachdachbauten …»)."@de ;
+  ivhb:wert "1.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Abs1> ;
+  rd:punkt "bruestung_zuschlag" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__vollgeschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:fuerMass ivhb:vollgeschossZahl ;
+  ivhb:wert "2.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Abs1> ;
+  rd:punkt "vollgeschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__dach_attika_geschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:fuerMass ivhb:dachUndAttikageschossZahl ;
+  ivhb:wert "1.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Abs1> ;
+  rd:punkt "dach_attika_geschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__untergeschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:fuerMass ivhb:untergeschossZahl ;
+  ivhb:wert "1.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Abs1> ;
+  rd:punkt "untergeschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__ausnuetzung a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:fuerMass ivhb:ausnuetzungsziffer ;
+  ivhb:wert "0.3"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Abs1> ;
+  rd:punkt "ausnuetzung" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__dachaufbauten a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:vorlage ivhb:ZH_Dachaufbauten_Anteil ;
+  rdfs:comment "BZO 2023 Art. 9 Abs. 1: «Bei Schrägdächern sind Dachaufbauten und Dacheinschnitte nur im 1. Dachgeschoss auf maximal einem Drittel der betreffenden Fassadenlänge zulässig.»"@de ;
+  skos:editorialNote "Offen: Dacheinschnitte und «nur im 1. Dachgeschoss» nicht geprüft."@de ;
+  skos:editorialNote "Rundung: höchstens 1/3 als 0.33334, auf 5 Stellen aufgerundet, damit genau 1/3 eingehalten ist."@de ;
+  ivhb:wert "0.33334"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 9 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art9_Abs1> ;
+  rd:punkt "dachaufbauten" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__flachdachaufbauten a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:vorlage ivhb:ZH_FlachdachAufbauten_Anteil ;
+  ivhb:auswahl [ ivhb:art ivhb:MassUeberSchwelle ; ivhb:mass ivhb:attikageschossZahl ; ivhb:schwelle 0 ] ;
+  rdfs:comment "BZO 2023 Art. 9 Abs. 2: «Bei Attikageschossen dürfen Dachaufbauten das vorgeschriebene Mass der Rückversetzung auf maximal einem Drittel der betreffenden Fassadenlänge unterschreiten.» Geländer, Brüstungen, Dachvorsprünge und Sonnenschutz ausgenommen."@de ;
+  skos:editorialNote "Offen: Abs. 3 (Hanglage über 15 %) nicht geprüft."@de ;
+  skos:editorialNote "Rundung: höchstens 1/3 als 0.33334, auf 5 Stellen aufgerundet, damit genau 1/3 eingehalten ist."@de ;
+  ivhb:wert "0.33334"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 9 Abs. 2" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art9_Abs2> ;
+  rd:punkt "dachaufbauten" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__gewerbeanteil a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:fuerMass ivhb:gewerbeanteilZulaessig ;
+  ivhb:operator ivhb:Hoechstens ;
+  rdfs:comment "BZO 2023 Art. 6 Abs. 1: in den Wohnzonen bis zu zwei Drittel der zonengemäss zulässigen anrechenbaren Geschossfläche (2/3 auf 5 Stellen aufgerundet, damit genau 2/3 erfüllt)."@de ;
+  skos:editorialNote "Offen: Gemessen wird die Nutzung GEWERBE je Raum; je Grundstück."@de ;
+  ivhb:wert "0.66667"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 6 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art6_Abs1> ;
+  rd:punkt "gewerbeanteil" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+# Strassenabstand unterirdischer Bauten und Unterniveaubauten ohne Baulinie. Die Klasse kommt aus der
+#    Einstufung über ivhb:terrainUeberragen (zuerich.ttl). Zwei Werte, weil die Bedingungen UND sind (ODER = zwei Datensätze). Fehlt das
+#    Strassengebiet in den Daten, meldet Urteil_NichtPruefbarGruende den Grund (kein Urteil).
+rd:Zone_Richterswil_W2_30__strassenabstand_unterirdisch a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:fuerMass ivhb:strassenAbstand ;
+  ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse ivhb:UnterirdischeBaute ] ;
+  rdfs:comment "ohne Baulinie 2.0 m für unterirdische Bauten (Zone vor Kanton: vor § 265 Abs. 1 PBG). Nicht abgebildet: Vorbehalt von Art. 18 Abs. 2 BZO."@de ;
+  ivhb:wert "2.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 37 (PDF S. 22)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art37> ;
+  rd:punkt "strassenabstand_unterirdisch" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__strassenabstand_unterniveau a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:fuerMass ivhb:strassenAbstand ;
+  ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse ivhb:Unterniveaubaute ] ;
+  rdfs:comment "ohne Baulinie 2.0 m für Unterniveaubauten (Zone vor Kanton: vor § 265 Abs. 1 PBG). Nicht abgebildet: Vorbehalt von Art. 18 Abs. 2 BZO."@de ;
+  ivhb:wert "2.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 37 (PDF S. 22)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art37> ;
+  rd:punkt "strassenabstand_unterniveau" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+# Strassenabstand von Anbauten und Kleinbauten ohne Baulinie (Art. 39). Zwei Werte, weil die Bedingungen UND sind (ODER = zwei Datensätze).
+rd:Zone_Richterswil_W2_30__strassenabstand_kleinbauten a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:fuerMass ivhb:strassenAbstand ;
+  ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse ivhb:Kleinbaute ] ;
+  rdfs:comment "BZO Richterswil Art. 39 (PDF S. 22): «Der Strassenabstand von Anbauten und Kleinbauten im Sinne des PBG hat mindestens 3.5 m gegenüber kommunalen Strassen ohne Baulinien zu betragen.» Hier für Kleinbauten (Zone vor Kanton: vor § 265 Abs. 1 PBG). Grenze: die Art der Strasse (kommunal oder kantonal) steht nicht in den Daten; der Wert gilt gegenüber jeder Strasse ohne Baulinie. Nicht abgebildet: Vorbehalt von § 266 PBG bei Garagen."@de ;
+  ivhb:wert "3.5"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 39 (PDF S. 22)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art39> ;
+  rd:punkt "strassenabstand_kleinbauten" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-11"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__strassenabstand_anbauten a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:fuerMass ivhb:strassenAbstand ;
+  ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse ivhb:Anbaute ] ;
+  rdfs:comment "BZO Richterswil Art. 39 (PDF S. 22): «Der Strassenabstand von Anbauten und Kleinbauten im Sinne des PBG hat mindestens 3.5 m gegenüber kommunalen Strassen ohne Baulinien zu betragen.» Hier für Anbauten (Zone vor Kanton: vor § 265 Abs. 1 PBG). Grenze: die Art der Strasse (kommunal oder kantonal) steht nicht in den Daten; der Wert gilt gegenüber jeder Strasse ohne Baulinie. Nicht abgebildet: Vorbehalt von § 266 PBG bei Garagen."@de ;
+  ivhb:wert "3.5"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 39 (PDF S. 22)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art39> ;
+  rd:punkt "strassenabstand_anbauten" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-11"^^xsd:date .
+
+# talseitige Fassadenhöhe am Hang, wie Spielfall Z12. Hangneigung am Grundstück
+#    (Bezugsfläche «grundstueck», Fn. 2 «des Grundstücks»); talseitig über die Falllinie (Einstufen_Talseite, Grenzwinkel = Voreinstellung).
+rd:Zone_Richterswil_W2_30__fassadenhoehe_talseits a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:fuerMass ivhb:fassadenHoehe ;
+  ivhb:auswahl [ ivhb:art ivhb:MassUeberSchwelle ; ivhb:mass ivhb:hangneigung ; ivhb:schwelle "0.15"^^xsd:decimal ] , [ ivhb:art ivhb:EigenschaftWahr ; ivhb:eigenschaft ivhb:talseitig ] ;
+  ivhb:vorrangVor rd:Zone_Richterswil_W2_30__fassadenhoehe ;
+  rdfs:comment "bei Hangneigung des Grundstücks über 15 % talseits 8.1 m statt 7.5 m (Grundmass); «dabei ist kein Mehrhöhenzuschlag zu beachten». Den Ausschluss bildet der Zuschlag «mehrhoehe_talseits» ab (entfällt)."@de ;
+  skos:editorialNote "Offen: Die Hangneigung wird über das Grundstück gemessen; fehlt der Messwert (kein Terrain), ist die Bedingung nicht erfüllt, es gilt 7.5 m, und der Hinweis H20 meldet es."@de ;
+  ivhb:wert "8.1"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1 Fussnote 2 (PDF S. 5)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Fn2> ;
+  rd:punkt "fassadenhoehe_talseits" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__mehrhoehe_talseits a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:vorlage ivhb:ZH_Mehrhoehe ;
+  ivhb:auswahl [ ivhb:art ivhb:MassUeberSchwelle ; ivhb:mass ivhb:hangneigung ; ivhb:schwelle "0.15"^^xsd:decimal ] , [ ivhb:art ivhb:EigenschaftWahr ; ivhb:eigenschaft ivhb:talseitig ] ;
+  ivhb:entfaellt true ;
+  rdfs:comment "Talseits am Hang (Hangneigung des Grundstücks über 15 %) gilt kein Mehrhöhenzuschlag zum Grundabstand: «dabei ist kein Mehrhöhenzuschlag zu beachten»."@de ;
+  ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1 Fussnote 2 (PDF S. 5)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Fn2> ;
+  rd:punkt "mehrhoehe_talseits" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-09"^^xsd:date .
+
+rd:Zone_Richterswil_W2_30__hangneigung_bezug a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Richterswil_W2_30 ;
+  ivhb:fuerMessweise ivhb:Hangneigung_Messweise ;
+  rdfs:label "Hangneigung: Bezugsfläche"@de ;
+  ivhb:parameter "grundstueck" ;
+  ivhb:fundstelle "BZO Richterswil, Art. 3 Abs. 1 Fussnote 2 (PDF S. 5)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art3_Fn2> ;
+  rd:punkt "hangneigung_bezug" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+

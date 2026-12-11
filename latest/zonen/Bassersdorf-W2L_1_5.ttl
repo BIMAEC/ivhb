@@ -1,0 +1,352 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix ivhb: <https://w3id.org/ivhb#> .
+@prefix rd: <https://w3id.org/ivhb/regeldatei#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/ivhb/zonen/Bassersdorf-W2L_1_5> a owl:Ontology ;
+  adms:status "Vorschlag"@de ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dct:creator "Liane Keller" , "David Müller" ;
+  dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0/zonen/Bassersdorf-W2L_1_5> ;
+  owl:imports <https://w3id.org/ivhb/modul/gemeinden> .
+
+# Regeldatei der Zone Bassersdorf W2L 1.5.
+# Jeder Wert und jeder Zustand trägt einen Prüfstand (rd:pruefstand): entwurf = gegen den BZO-Text gelesen, nicht fachlich bestätigt; durchgesehen = fachlich bestätigt (rd:geprueftAm).
+
+# Art. 69 eingetragen (__untergeschosse_hang, __hang_bezug); die Hangneigung wird über den bebaubaren Bereich gemessen.
+rd:Zone_Bassersdorf_W2L_1_5 a ivhb:Bauzone ;
+  ivhb:zonenCode "W2L 1.5" ;
+  rd:gemeinde "Bassersdorf" ;
+  ivhb:ueberbauungsart ivhb:GeschlosseneUeberbauung ;
+  rd:fundstelle_ueberbauungsart "BZO Bassersdorf, Art. 28" ;
+  rd:anmerkung_ueberbauungsart "Gesamtlänge bis zur zonengemässen Gebäudelänge: als Grenzwert gesamtlaenge (Art. 28)." ;
+  ivhb:regelt ivhb:H23_HwsZweifel ;
+  ivhb:hinweisFundstelle [ ivhb:hinweisart ivhb:H23_HwsZweifel ; ivhb:artikel "BZO Bassersdorf Art. 27 Abs. 1" ; rd:quelle "Durchsicht des Autors, 08.12.2026" ] ;
+  rd:nichtGeregelt [ rd:punkt "gebaeudeabstand" ; rd:quelle "BZO Bassersdorf, Art. 26 (Grundmasse der Zone) ohne Gebäudeabstand" ; rd:folge "es gilt der Kanton (§ 271 PBG)" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "breite_max" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "laenge_kleinbauten" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "zusammenrechnen_gebaeudelaenge" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "zusammenrechnen_mehrlaenge" ; rd:quelle "abgeleitet: Art. 63 keine Mehrlängenzuschläge" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "gesamthoehe" ; rd:quelle "BZO Bassersdorf Art. 26 (Grundmasse der Zone) ohne Gesamthöhe" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "dachgeschosse" ; rd:quelle "BZO Bassersdorf, Art. 26 Grundmasse" ; rd:folge "geprüft wird nur die Zahl der Dach- und Attikageschosse zusammen (höchstens 1, Grenzwert dach_attika_geschosse)" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "attikageschosse" ; rd:quelle "BZO Bassersdorf, Art. 26 Grundmasse" ; rd:folge "geprüft wird nur die Zahl der Dach- und Attikageschosse zusammen (höchstens 1, Grenzwert dach_attika_geschosse)" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "kniestock" ; rd:quelle "Kantonal geregelt: § 275 Abs. 2 PBG, Kniestockhöhe bis 1,5 m; die BZO regelt nichts Eigenes" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "raumhoehe" ; rd:quelle "BZO ohne eigene Vorgabe zur lichten Höhe; § 304 PBG" ; rd:folge "es gilt der Kanton: 2.4 m" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "ausnuetzung" ; rd:quelle "BZO Bassersdorf Art. 26 (Grundmasse der Zone) ohne Ausnützungsziffer" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "ueberbauung" ; rd:quelle "BZO Bassersdorf Art. 26 (Grundmasse der Zone) ohne Überbauungsziffer" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "strassenabstand" ; rd:quelle "BZO Bassersdorf Art. 64 regelt nur unterirdische Bauten und Unterniveaubauten (2.0 m); für oberirdische Gebäude gilt § 265 Abs. 1 PBG" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] .
+
+rd:Zone_Bassersdorf_W2L_1_5__grenzabstand_klein a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:vorlage ivhb:ZH_KleinerGrundabstand ;
+  ivhb:wert "5.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 26" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26> ;
+  rd:punkt "grenzabstand_klein" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-11-26"^^xsd:date ;
+  rd:bzoFassung "BZO Bassersdorf, in Kraft seit 2023-12-21" .
+
+rd:Zone_Bassersdorf_W2L_1_5__grenzabstand_gross a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:vorlage ivhb:ZH_GrosserGrundabstand ;
+  ivhb:wert "7.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 26" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26> ;
+  rd:punkt "grenzabstand_gross" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-11-26"^^xsd:date ;
+  rd:bzoFassung "BZO Bassersdorf, in Kraft seit 2023-12-21" .
+
+rd:Zone_Bassersdorf_W2L_1_5__grenzabstand_kleinbaute a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:vorlage ivhb:ZH_KleinbautenGrenzabstand ;
+  ivhb:wert "3.5"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 65 Abs. 2" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art65_Abs2> ;
+  rd:punkt "grenzabstand_kleinbaute" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-11-26"^^xsd:date ;
+  rd:bzoFassung "BZO Bassersdorf, in Kraft seit 2023-12-21" .
+
+rd:Zone_Bassersdorf_W2L_1_5__herabsetzung a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:fuerMass ivhb:grenzAbstand ;
+  ivhb:betragsart ivhb:JeFehlendeEinheit ;
+  ivhb:bezugMass ivhb:vollgeschossZahl ;
+  ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:istKleinbaute ;
+    ivhb:fundstelle "BZO Bassersdorf, Art. 65 Abs. 2 (Klein- und Anbauten haben einen eigenen Grundabstand von 3.5 m); Art. 62 nennt Kleinbauten nicht" ;
+    ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art65_Abs2> , <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art62> ] ;
+  ivhb:jeEinheit "-1.0"^^xsd:decimal ;
+  ivhb:grenzeNichtUnter "3.5"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 62; Art. 62 (bis 3.5 m)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art62> ;
+  rd:punkt "grundabstand_herabsetzung" , "grundabstand_herabsetzung_grenze" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Bassersdorf_W2L_1_5__mehrlaenge_klein a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:vorlage ivhb:ZH_MehrlaengeKlein ;
+  ivhb:entfaellt true ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 63: keine Mehrlängen- und Mehrhöhenzuschläge" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art63> ;
+  rd:punkt "mehrlaenge_klein_schwelle" , "mehrlaenge_klein_anteil" , "mehrlaenge_klein_hoechst" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Bassersdorf_W2L_1_5__mehrlaenge_gross a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:vorlage ivhb:ZH_MehrlaengeGross ;
+  ivhb:entfaellt true ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 63: keine Mehrlängen- und Mehrhöhenzuschläge" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art63> ;
+  rd:punkt "mehrlaenge_gross_schwelle" , "mehrlaenge_gross_anteil" , "mehrlaenge_gross_hoechst" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Bassersdorf_W2L_1_5__mehrhoehe a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:vorlage ivhb:ZH_Mehrhoehe ;
+  ivhb:entfaellt true ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 63: keine Mehrlängen- und Mehrhöhenzuschläge" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art63> ;
+  rd:punkt "mehrhoehe" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-09"^^xsd:date .
+
+rd:Zone_Bassersdorf_W2L_1_5__hws_seite a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise ;
+  rdfs:label "Hauptwohnseite: Merkmal"@de ;
+  ivhb:parameter "sued" , "west" ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 27 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art27_Abs1> ;
+  rd:punkt "hws_seite" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-11-26"^^xsd:date ;
+  rd:bzoFassung "BZO Bassersdorf, in Kraft seit 2023-12-21" .
+
+rd:Zone_Bassersdorf_W2L_1_5__hws_zweifel a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise ;
+  rdfs:label "Hauptwohnseite: Entscheid im Zweifel"@de ;
+  ivhb:parameter "behoerde" ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 27 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art27_Abs1> ;
+  rd:punkt "hws_zweifel" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-11-26"^^xsd:date ;
+  rd:bzoFassung "BZO Bassersdorf, in Kraft seit 2023-12-21" .
+
+rd:Zone_Bassersdorf_W2L_1_5__laenge_max a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:fuerMass ivhb:gebaeudeLaenge ;
+  ivhb:wert "25.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 26" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26> ;
+  rd:punkt "laenge_max" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+# Gesamtlänge der geschlossenen Bauweise, geprüft an zusammengebauten Hauptgebäuden (ivhb:gesamtLaenge).
+#    Art. 28 nennt keine weiteren Bedingungen; die Voraussetzungen des Grenzbaus (§ 287 PBG) sind nicht am Modell geprüft.
+rd:Zone_Bassersdorf_W2L_1_5__gesamtlaenge a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:fuerMass ivhb:gesamtLaenge ;
+  ivhb:wert "25.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 28 (Gesamtlänge = zonengemässe Gebäudelänge, Art. 26)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art28> , <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26> ;
+  rd:punkt "gesamtlaenge" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Bassersdorf_W2L_1_5__fassadenhoehe a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:fuerMass ivhb:fassadenHoehe ;
+  ivhb:wert "7.5"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 26" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26> ;
+  rd:punkt "fassadenhoehe" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Bassersdorf_W2L_1_5__giebel_zuschlag a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:vorlage ivhb:ZH_GiebelZuschlag ;
+  ivhb:hoechstwert "5.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 26" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26> ;
+  rd:punkt "giebel_zuschlag" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Bassersdorf_W2L_1_5__attika_zuschlag a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:vorlage ivhb:ZH_AttikaZuschlag ;
+  ivhb:wert "3.3"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 26" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26> ;
+  rd:punkt "attika_zuschlag" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Bassersdorf_W2L_1_5__bruestung_zuschlag a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:vorlage ivhb:ZH_BruestungZuschlag ;
+  ivhb:auswahl [ ivhb:art ivhb:MassUeberSchwelle ; ivhb:mass ivhb:attikageschossZahl ; ivhb:schwelle 0 ] ;
+  rdfs:comment "nur bei Flachdachbauten mit Attikageschoss («bei Flachdachbauten mit Attikageschoss … in der Fassadenflucht angeordnet»)."@de ;
+  skos:editorialNote "Offen: «offene oder verglaste Absturzsicherung» nicht unterschieden."@de ;
+  ivhb:wert "1.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 26 Fussnote **" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26_Fn2> ;
+  rd:punkt "bruestung_zuschlag" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Bassersdorf_W2L_1_5__vollgeschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:fuerMass ivhb:vollgeschossZahl ;
+  ivhb:wert "2.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 26" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26> ;
+  rd:punkt "vollgeschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Bassersdorf_W2L_1_5__dach_attika_geschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:fuerMass ivhb:dachUndAttikageschossZahl ;
+  ivhb:wert "1.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 26" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26> ;
+  rd:punkt "dach_attika_geschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Bassersdorf_W2L_1_5__untergeschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:fuerMass ivhb:untergeschossZahl ;
+  ivhb:wert "1.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 26" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26> ;
+  rd:punkt "untergeschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Bassersdorf_W2L_1_5__untergeschosse_hang a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:fuerMass ivhb:untergeschossZahl ;
+  ivhb:wert "2.0"^^xsd:decimal ;
+  ivhb:auswahl [ ivhb:art ivhb:MassUeberSchwelle ; ivhb:mass ivhb:hangneigung ; ivhb:schwelle 0.15 ] ;
+  ivhb:vorrangVor rd:Zone_Bassersdorf_W2L_1_5__untergeschosse ;
+  rdfs:comment "BZO Bassersdorf Art. 69 Abs. 1: «In den Zonen W1/1.1, W2L/1.5, W2D/1.9 und W3/2.5 ist an Hanglagen gemäss Abs. 2 zusätzlich ein natürlich anfallendes Untergeschoss gestattet.» Hanglage nach Abs. 2: Gefälle über 15 % innerhalb des bebaubaren Bereiches (Messparameter hang_bezug)."@de ;
+  skos:editorialNote "Offen: «natürlich anfallend» nicht geprüft."@de ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 69 Abs. 1 und 2" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art69_Abs1> , <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art69_Abs2> ;
+  rd:punkt "untergeschosse_hang" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Bassersdorf_W2L_1_5__hang_bezug a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:fuerMessweise ivhb:Hangneigung_Messweise ;
+  rdfs:label "Hangneigung: Bezugsfläche"@de ;
+  ivhb:parameter "bebaubarer_bereich" ;
+  rdfs:comment "BZO Bassersdorf Art. 69 Abs. 2: «Als Hanglagen gelten Grundstücke mit einem durchschnittlichen Gefälle in Falllinie gemessen von mehr als 15% innerhalb des bebaubaren Bereiches.» Gemessen über die Parzelle ohne den kleinen Grundabstand und ohne die Seite jenseits der Verkehrsbaulinien."@de ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 69 Abs. 2" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art69_Abs2> ;
+  rd:punkt "hang_bezug" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Bassersdorf_W2L_1_5__baumasse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:fuerMass ivhb:baumassenziffer ;
+  ivhb:wert "1.5"^^xsd:decimal ;
+  ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:istKleinbaute ; rdfs:comment "BZO Bassersdorf, Art. 65 Abs. 1: Klein- und Anbauten müssen an die Baumassenziffer nicht angerechnet werden; Kleinbauten zählen nicht zur Baumasse"@de ] ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 26" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26> ;
+  rd:punkt "baumasse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Bassersdorf_W2L_1_5__gruenflaeche a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:fuerMass ivhb:gruenflaechenziffer ;
+  ivhb:wert "0.3"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 26 (Validierung Bassersdorf)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art26> ;
+  rd:punkt "gruenflaeche" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Bassersdorf_W2L_1_5__baumasse_mindest a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:vorlage ivhb:ZH_Mindestbaumasse ;
+  rdfs:comment "Mindestdichte: bei neuen Bauten mindestens 80 % der zulässigen Baumasse (Art. 59 Abs. 1 mit Art. 26: 0.8 × 1.5 = 1.2), wo es die örtlichen Verhältnisse zulassen. Abs. 2 (Nachweis) nicht abgebildet."@de ;
+  skos:editorialNote "Offen: Nur Neubauten: die Modelle gelten als Neubau, ohne eigenen Begriff; «örtliche Verhältnisse» nicht geprüft."@de ;
+  ivhb:wert "1.2"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 59 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art59_Abs1> ;
+  rd:punkt "baumasse_mindest" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+# Strassenabstand unterirdischer Bauten und Unterniveaubauten ohne Baulinie. Die Klasse kommt aus der
+#    Einstufung über ivhb:terrainUeberragen (zuerich.ttl). Zwei Werte, weil die Bedingungen UND sind (ODER = zwei Datensätze). Fehlt das
+#    Strassengebiet in den Daten, meldet Urteil_NichtPruefbarGruende den Grund (kein Urteil).
+rd:Zone_Bassersdorf_W2L_1_5__strassenabstand_unterirdisch a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:fuerMass ivhb:strassenAbstand ;
+  ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse ivhb:UnterirdischeBaute ] ;
+  rdfs:comment "ohne Baulinie 2.0 m für unterirdische Bauten (Zone vor Kanton: vor § 265 Abs. 1 PBG). Nicht abgebildet: bei unbedeutenden Strassen kann die Gemeindebehörde kleinere Abstände gewähren."@de ;
+  ivhb:wert "2.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 64 (PDF S. 43)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art64> ;
+  rd:punkt "strassenabstand_unterirdisch" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Bassersdorf_W2L_1_5__strassenabstand_unterniveau a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Bassersdorf_W2L_1_5 ;
+  ivhb:fuerMass ivhb:strassenAbstand ;
+  ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse ivhb:Unterniveaubaute ] ;
+  rdfs:comment "ohne Baulinie 2.0 m für Unterniveaubauten (Zone vor Kanton: vor § 265 Abs. 1 PBG). Nicht abgebildet: bei unbedeutenden Strassen kann die Gemeindebehörde kleinere Abstände gewähren."@de ;
+  ivhb:wert "2.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Bassersdorf, Art. 64 (PDF S. 43)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Bassersdorf_Art64> ;
+  rd:punkt "strassenabstand_unterniveau" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+

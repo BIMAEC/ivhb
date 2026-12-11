@@ -127,18 +127,18 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Terrain (TIN aus Kacheln 0.5 m, neueste Ausgabe je Kachel). Bezugssystem LV95 (EPSG 2056), Höhen LN02 (EPSG 5728), bevorzugt; Ausgaben in LHN95 (EPSG 5729) nur mit Hinweis (D22). Prüfsumme je Kachel: file:checksum des STAC-Assets im Protokoll.",
+    "@value": "Terrain (TIN aus Kacheln 0.5 m, neueste Ausgabe je Kachel). Bezugssystem LV95 (EPSG 2056), Höhen LN02 (EPSG 5728), bevorzugt; Ausgaben in LHN95 (EPSG 5729) nur mit Hinweis. Prüfsumme je Kachel: file:checksum des STAC-Assets im Protokoll.",
     "@language": "de"
    }
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-240"
+    "@id": "_:n3-242"
    }
   ]
  },
  {
-  "@id": "_:n3-240",
+  "@id": "_:n3-242",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -187,12 +187,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-239"
+    "@id": "_:n3-241"
    }
   ]
  },
  {
-  "@id": "_:n3-239",
+  "@id": "_:n3-241",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -235,12 +235,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-238"
+    "@id": "_:n3-240"
    }
   ]
  },
  {
-  "@id": "_:n3-238",
+  "@id": "_:n3-240",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -289,12 +289,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-237"
+    "@id": "_:n3-239"
    }
   ]
  },
  {
-  "@id": "_:n3-237",
+  "@id": "_:n3-239",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -343,12 +343,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-236"
+    "@id": "_:n3-238"
    }
   ]
  },
  {
-  "@id": "_:n3-236",
+  "@id": "_:n3-238",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -397,12 +397,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-235"
+    "@id": "_:n3-237"
    }
   ]
  },
  {
-  "@id": "_:n3-235",
+  "@id": "_:n3-237",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -451,12 +451,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-234"
+    "@id": "_:n3-236"
    }
   ]
  },
  {
-  "@id": "_:n3-234",
+  "@id": "_:n3-236",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -505,12 +505,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-233"
+    "@id": "_:n3-235"
    }
   ]
  },
  {
-  "@id": "_:n3-233",
+  "@id": "_:n3-235",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -559,12 +559,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-232"
+    "@id": "_:n3-234"
    }
   ]
  },
  {
-  "@id": "_:n3-232",
+  "@id": "_:n3-234",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -613,12 +613,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-231"
+    "@id": "_:n3-233"
    }
   ]
  },
  {
-  "@id": "_:n3-231",
+  "@id": "_:n3-233",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -667,12 +667,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-230"
+    "@id": "_:n3-232"
    }
   ]
  },
  {
-  "@id": "_:n3-230",
+  "@id": "_:n3-232",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -721,12 +721,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-229"
+    "@id": "_:n3-231"
    }
   ]
  },
  {
-  "@id": "_:n3-229",
+  "@id": "_:n3-231",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -888,16 +888,58 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-225"
+    "@id": "_:n3-227"
    },
    {
-    "@id": "_:n3-227"
+    "@id": "_:n3-229"
    }
   ],
   "http://purl.org/dc/terms/rights": [
    {
     "@value": "Lizenz der Quelle (buildingSMART International, bSDD) nicht belegt; die Weitergabe der lokalen Kopie ist nicht geklärt.",
     "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-229",
+  "@type": [
+   "http://www.w3.org/ns/dcat#Distribution"
+  ],
+  "http://www.w3.org/ns/dcat#accessURL": [
+   {
+    "@id": "https://api.bsdd.buildingsmart.org/api/Class/v1"
+   }
+  ],
+  "http://www.w3.org/ns/dcat#downloadURL": [
+   {
+    "@id": "https://api.bsdd.buildingsmart.org/api/Class/v1"
+   }
+  ],
+  "http://www.w3.org/ns/dcat#mediaType": [
+   {
+    "@value": "application/json"
+   }
+  ],
+  "http://spdx.org/rdf/terms#checksum": [
+   {
+    "@id": "_:n3-230"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-230",
+  "@type": [
+   "http://spdx.org/rdf/terms#Checksum"
+  ],
+  "http://spdx.org/rdf/terms#algorithm": [
+   {
+    "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+   }
+  ],
+  "http://spdx.org/rdf/terms#checksumValue": [
+   {
+    "@value": "b91f907812e1c16ff1f9e7bb7475a8f04af63da8be34b0510b905d0b9a7eda88"
    }
   ]
  },
@@ -913,12 +955,12 @@
   ],
   "http://www.w3.org/ns/dcat#downloadURL": [
    {
-    "@id": "https://w3id.org/ivhb/bsdd-ifc43-roh.json"
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3"
    }
   ],
   "http://www.w3.org/ns/dcat#mediaType": [
    {
-    "@value": "application/json"
+    "@value": "text/turtle"
    }
   ],
   "http://spdx.org/rdf/terms#checksum": [
@@ -939,49 +981,7 @@
   ],
   "http://spdx.org/rdf/terms#checksumValue": [
    {
-    "@value": "b91f907812e1c16ff1f9e7bb7475a8f04af63da8be34b0510b905d0b9a7eda88"
-   }
-  ]
- },
- {
-  "@id": "_:n3-225",
-  "@type": [
-   "http://www.w3.org/ns/dcat#Distribution"
-  ],
-  "http://www.w3.org/ns/dcat#accessURL": [
-   {
-    "@id": "https://api.bsdd.buildingsmart.org/api/Class/v1"
-   }
-  ],
-  "http://www.w3.org/ns/dcat#downloadURL": [
-   {
-    "@id": "https://w3id.org/ivhb/bsdd-ifc43.ttl"
-   }
-  ],
-  "http://www.w3.org/ns/dcat#mediaType": [
-   {
-    "@value": "text/turtle"
-   }
-  ],
-  "http://spdx.org/rdf/terms#checksum": [
-   {
-    "@id": "_:n3-226"
-   }
-  ]
- },
- {
-  "@id": "_:n3-226",
-  "@type": [
-   "http://spdx.org/rdf/terms#Checksum"
-  ],
-  "http://spdx.org/rdf/terms#algorithm": [
-   {
-    "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
-   }
-  ],
-  "http://spdx.org/rdf/terms#checksumValue": [
-   {
-    "@value": "4191af687fb4334db0e9f3e89eb6b180e559ad735455d6f1ce5aef6fca5682ea"
+    "@value": "943aef15d1d1c4e78f7c9822eb4216096d18510770b367dc8f36ba4ca816d435"
    }
   ]
  }

@@ -1,6 +1,6 @@
 [
  {
-  "@id": "https://w3id.org/ivhb/erkennung",
+  "@id": "https://w3id.org/ivhb/modul/erkennung",
   "@type": [
    "http://www.w3.org/2002/07/owl#Ontology"
   ],
@@ -31,26 +31,17 @@
   ],
   "http://www.w3.org/2002/07/owl#versionIRI": [
    {
-    "@id": "https://w3id.org/ivhb/0.3/erkennung"
+    "@id": "https://w3id.org/ivhb/1.0/modul/erkennung"
    }
   ],
   "http://www.w3.org/2002/07/owl#imports": [
    {
-    "@id": "https://w3id.org/ivhb/zh"
-   },
-   {
-    "@id": "https://w3id.org/ivhb/recht-zh"
-   },
-   {
-    "@id": "https://w3id.org/ivhb/recht-gemeinden"
-   },
-   {
-    "@id": "https://w3id.org/ivhb/regeln"
+    "@id": "https://w3id.org/ivhb/modul/ivhb"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
-    "@value": "Erkennung der Begriffe im IFC (IDS)",
+    "@value": "Werkzeug: Erkennung der Begriffe im IFC",
     "@language": "de"
    }
   ]
@@ -1048,19 +1039,15 @@
     "@language": "de"
    }
   ],
-  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Verbindet die IDS-Spezifikation mit ihrer Erkennungsregel.",
-    "@language": "de"
-   },
-   {
-    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
+    "@value": "Regel eines Knotens: an einer Messvorschrift oder einem Messverfahren die SHACL-AF-Regel (sh:SPARQLRule, Fokus = der geprüfte Knoten), an einer IDS-Spezifikation ihre Erkennungsregel.",
     "@language": "de"
    }
   ],
-  "http://www.w3.org/2000/01/rdf-schema#comment": [
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
-    "@value": "Erkennungsregel einer IDS-Spezifikation.",
+    "@value": "Begründung: Begriff der Erkennung: verbindet Angaben im IFC mit Begriffen der Ontologie und gibt die Anforderungen der IDS an. Kein Erlass regelt ihn.",
     "@language": "de"
    }
   ]
@@ -1198,7 +1185,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: normKlasse()"
+    "@value": "IFC-Klasse des Elements, in der Schreibweise der Ontologie vereinheitlicht.",
+    "@language": "de"
    }
   ]
  },
@@ -1284,7 +1272,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: merkmale()"
+    "@value": "Die Merkmale und Mengen des Elements und seines Typs, je Merkmal ein Wert.",
+    "@language": "de"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -1312,7 +1301,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: klassifikationen()"
+    "@value": "Die Klassifikationen des Elements, je System die Kennung, sonst der Name.",
+    "@language": "de"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -1557,7 +1547,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: normKlasse()"
+    "@value": "IFC-Klasse des Elements, in der Schreibweise der Ontologie vereinheitlicht.",
+    "@language": "de"
    }
   ]
  },
@@ -1643,7 +1634,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: merkmale()"
+    "@value": "Die Merkmale und Mengen des Elements und seines Typs, je Merkmal ein Wert.",
+    "@language": "de"
    }
   ]
  },
@@ -1665,7 +1657,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: klassifikationen()"
+    "@value": "Die Klassifikationen des Elements, je System die Kennung, sonst der Name.",
+    "@language": "de"
    }
   ]
  },
@@ -1742,7 +1735,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: welthoehe()"
+    "@value": "Höhe der Platzierung des Geschosses in Landeskoordinaten, mit Massstab und Höhe der Kartenumrechnung.",
+    "@language": "de"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -1866,7 +1860,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: normKlasse()"
+    "@value": "IFC-Klasse des Elements, in der Schreibweise der Ontologie vereinheitlicht.",
+    "@language": "de"
    }
   ]
  },
@@ -1952,7 +1947,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: merkmale()"
+    "@value": "Die Merkmale und Mengen des Elements und seines Typs, je Merkmal ein Wert.",
+    "@language": "de"
    }
   ]
  },
@@ -1974,7 +1970,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: klassifikationen()"
+    "@value": "Die Klassifikationen des Elements, je System die Kennung, sonst der Name.",
+    "@language": "de"
    }
   ]
  },
@@ -2064,7 +2061,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: aggregatOderContainer()"
+    "@value": "Das Geschoss, das den Raum enthält oder zu dem er gehört.",
+    "@language": "de"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -2214,17 +2212,9 @@
     "@value": "IFCLABEL"
    }
   ],
-  "https://w3id.org/ivhb/ableitung#werteAus": [
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#MP_Nutzung_Wohnen"
-   },
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#MP_Nutzung_Gewerbe"
-   }
-  ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-181"
+    "@id": "_:n3-186"
    }
   ],
   "https://w3id.org/ivhb/ableitung#enthaltenIn": [
@@ -2234,7 +2224,7 @@
   ]
  },
  {
-  "@id": "_:n3-181",
+  "@id": "_:n3-186",
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_SIA416"
@@ -2357,7 +2347,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: ifc43Klasse()"
+    "@value": "Die IFC-4.3-Klasse des Elements, mit dem vordefinierten Typ, wo es eine Unterklasse dafür gibt, und mit ihren Oberklassen.",
+    "@language": "de"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -2391,7 +2382,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: normKlasse()"
+    "@value": "IFC-Klasse des Elements, in der Schreibweise der Ontologie vereinheitlicht.",
+    "@language": "de"
    }
   ]
  },
@@ -2445,7 +2437,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: merkmale()"
+    "@value": "Die Merkmale und Mengen des Elements und seines Typs, je Merkmal ein Wert.",
+    "@language": "de"
    }
   ]
  },
@@ -2467,7 +2460,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: klassifikationen()"
+    "@value": "Die Klassifikationen des Elements, je System die Kennung, sonst der Name.",
+    "@language": "de"
    }
   ]
  },
@@ -2519,7 +2513,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: container()"
+    "@value": "Das Geschoss, das das Element enthält; bei Teilen, Füllungen und Öffnungen das Geschoss des Ganzen.",
+    "@language": "de"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -2679,7 +2674,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: oeffnungWand()"
+    "@value": "Die Wand, in deren Öffnung das Fenster oder die Tür sitzt.",
+    "@language": "de"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -2976,7 +2972,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: karte (Fakten.kartenumrechnung)"
+    "@value": "Die erste Kartenumrechnung des Modells, die nicht die Identität ist.",
+    "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#abbildung": [
@@ -3017,7 +3014,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: karte"
+    "@value": "Wert der Kartenumrechnung, mit der Lage und Höhe in Landeskoordinaten gerechnet werden.",
+    "@language": "de"
    }
   ]
  },
@@ -3038,7 +3036,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: karte"
+    "@value": "Wert der Kartenumrechnung, mit der Lage und Höhe in Landeskoordinaten gerechnet werden.",
+    "@language": "de"
    }
   ]
  },
@@ -3059,7 +3058,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: karte"
+    "@value": "Wert der Kartenumrechnung, mit der Lage und Höhe in Landeskoordinaten gerechnet werden.",
+    "@language": "de"
    }
   ]
  },
@@ -3080,7 +3080,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: karte"
+    "@value": "Wert der Kartenumrechnung, mit der Lage und Höhe in Landeskoordinaten gerechnet werden.",
+    "@language": "de"
    }
   ]
  },
@@ -3101,7 +3102,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: karte"
+    "@value": "Wert der Kartenumrechnung, mit der Lage und Höhe in Landeskoordinaten gerechnet werden.",
+    "@language": "de"
    }
   ]
  },
@@ -3122,7 +3124,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: karte"
+    "@value": "Wert der Kartenumrechnung, mit der Lage und Höhe in Landeskoordinaten gerechnet werden.",
+    "@language": "de"
    }
   ]
  },
@@ -3196,7 +3199,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "Viewer lib/geo/reproject.ts (fakten.ts liest es nicht)"
+    "@value": "Liest nur die Anzeige, um das Modell in Landeskoordinaten zu zeigen; die Prüfung liest es nicht.",
+    "@language": "de"
    }
   ]
  },
@@ -3222,7 +3226,8 @@
   ],
   "https://w3id.org/ivhb/ableitung#berechnetDurch": [
    {
-    "@value": "fakten.ts: hoehenbezug (Fakten.hoehenbezug, src/pruefen/hoehenbezug.ts)"
+    "@value": "Das Höhensystem des Modells; die Prüfung meldet, wenn es nicht LN02 ist.",
+    "@language": "de"
    }
   ]
  },
@@ -3284,9 +3289,6 @@
    },
    {
     "@id": "https://w3id.org/ivhb/ableitung#wandBegrenztRaumRezept"
-   },
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#azGeschossflaeche_Regel"
    }
   ]
  },
@@ -3428,11 +3430,6 @@
     "@language": "de"
    }
   ],
-  "http://purl.org/dc/terms/source": [
-   {
-    "@value": "PBG ZH § 255 Abs. 2"
-   }
-  ],
   "https://w3id.org/ivhb/ableitung#erkennt": [
    {
     "@id": "https://w3id.org/ivhb#Aussenwand"
@@ -3453,7 +3450,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-182"
+    "@id": "_:n3-187"
    }
   ],
   "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
@@ -3466,7 +3463,7 @@
   ]
  },
  {
-  "@id": "_:n3-182",
+  "@id": "_:n3-187",
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Wand_IsExternal"
@@ -3504,11 +3501,6 @@
     "@language": "de"
    }
   ],
-  "http://purl.org/dc/terms/source": [
-   {
-    "@value": "PBG ZH § 255 Abs. 2"
-   }
-  ],
   "https://w3id.org/ivhb/ableitung#erkennt": [
    {
     "@id": "https://w3id.org/ivhb#Innenwand"
@@ -3529,17 +3521,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-183"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
-   {
-    "@id": "https://w3id.org/ivhb#azGeschossflaeche"
+    "@id": "_:n3-188"
    }
   ]
  },
  {
-  "@id": "_:n3-183",
+  "@id": "_:n3-188",
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Wand_IsExternal"
@@ -3992,7 +3979,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-184"
+    "@id": "_:n3-189"
    }
   ],
   "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
@@ -4002,7 +3989,7 @@
   ]
  },
  {
-  "@id": "_:n3-184",
+  "@id": "_:n3-189",
   "https://w3id.org/ivhb/ableitung#klasse": [
    {
     "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlabROOF"
@@ -4098,12 +4085,6 @@
     "@language": "de"
    }
   ],
-  "http://purl.org/dc/terms/source": [
-   {
-    "@value": "§ 258 Abs. 3 PBG",
-    "@language": "de"
-   }
-  ],
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Die Auswahl der Bauteile ist eine eigene Festlegung.",
@@ -4159,12 +4140,6 @@
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
     "@value": "Fenster mit Öffnung in der Wand und Grösse; bestimmt die Hauptwohnseite nach Fenstern.",
-    "@language": "de"
-   }
-  ],
-  "http://purl.org/dc/terms/source": [
-   {
-    "@value": "BZO der Gemeinden (Hauptwohnseite)",
     "@language": "de"
    }
   ],
@@ -4306,7 +4281,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-185"
+    "@id": "_:n3-190"
    }
   ],
   "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
@@ -4319,7 +4294,7 @@
   ]
  },
  {
-  "@id": "_:n3-185",
+  "@id": "_:n3-190",
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_PredefinedType"
@@ -4421,57 +4396,6 @@
   ]
  },
  {
-  "@id": "https://w3id.org/ivhb/ableitung#erk_EnergiesparenderGebaeudeteil",
-  "@type": [
-   "https://w3id.org/ivhb/ableitung#Erkennung"
-  ],
-  "http://www.w3.org/2000/01/rdf-schema#label": [
-   {
-    "@value": "Energiesparender Gebäudeteil",
-    "@language": "de"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#gruppe": [
-   {
-    "@value": "A"
-   }
-  ],
-  "http://purl.org/dc/terms/source": [
-   {
-    "@value": "§ 10 lit. c, § 11, § 13 Abs. 2 ABV"
-   }
-  ],
-  "http://www.w3.org/2000/01/rdf-schema#comment": [
-   {
-    "@value": "Raum, dessen Name einen energiesparenden Gebäudeteil nennt (ivhb:namenshinweis).",
-    "@language": "de"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#erkennt": [
-   {
-    "@id": "https://w3id.org/ivhb#EnergiesparenderGebaeudeteil"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#klasse": [
-   {
-    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSpace"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#abbildung": [
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_Name"
-   },
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_LongName"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
-   {
-    "@id": "https://w3id.org/ivhb#Einstufen_EnergiesparenderTeil"
-   }
-  ]
- },
- {
   "@id": "https://w3id.org/ivhb/ableitung#ids_01",
   "@type": [
    "https://w3id.org/ivhb/ableitung#IdsSpezifikation"
@@ -4518,18 +4442,18 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-186"
+    "@id": "_:n3-191"
    },
    {
-    "@id": "_:n3-187"
+    "@id": "_:n3-192"
    },
    {
-    "@id": "_:n3-188"
+    "@id": "_:n3-193"
    }
   ]
  },
  {
-  "@id": "_:n3-186",
+  "@id": "_:n3-191",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4549,7 +4473,7 @@
   ]
  },
  {
-  "@id": "_:n3-187",
+  "@id": "_:n3-192",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "2",
@@ -4569,7 +4493,7 @@
   ]
  },
  {
-  "@id": "_:n3-188",
+  "@id": "_:n3-193",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "3",
@@ -4635,12 +4559,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-189"
+    "@id": "_:n3-194"
    }
   ]
  },
  {
-  "@id": "_:n3-189",
+  "@id": "_:n3-194",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4706,12 +4630,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-190"
+    "@id": "_:n3-195"
    }
   ]
  },
  {
-  "@id": "_:n3-190",
+  "@id": "_:n3-195",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4777,15 +4701,15 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-191"
+    "@id": "_:n3-196"
    },
    {
-    "@id": "_:n3-192"
+    "@id": "_:n3-197"
    }
   ]
  },
  {
-  "@id": "_:n3-191",
+  "@id": "_:n3-196",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4805,7 +4729,7 @@
   ]
  },
  {
-  "@id": "_:n3-192",
+  "@id": "_:n3-197",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "2",
@@ -4871,18 +4795,18 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-193"
+    "@id": "_:n3-198"
    },
    {
-    "@id": "_:n3-194"
+    "@id": "_:n3-199"
    },
    {
-    "@id": "_:n3-195"
+    "@id": "_:n3-200"
    }
   ]
  },
  {
-  "@id": "_:n3-193",
+  "@id": "_:n3-198",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4902,7 +4826,7 @@
   ]
  },
  {
-  "@id": "_:n3-194",
+  "@id": "_:n3-199",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "2",
@@ -4916,7 +4840,7 @@
   ]
  },
  {
-  "@id": "_:n3-195",
+  "@id": "_:n3-200",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "3",
@@ -4976,12 +4900,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-196"
+    "@id": "_:n3-201"
    }
   ]
  },
  {
-  "@id": "_:n3-196",
+  "@id": "_:n3-201",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -5047,12 +4971,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-197"
+    "@id": "_:n3-202"
    }
   ]
  },
  {
-  "@id": "_:n3-197",
+  "@id": "_:n3-202",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -5118,12 +5042,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-198"
+    "@id": "_:n3-203"
    }
   ]
  },
  {
-  "@id": "_:n3-198",
+  "@id": "_:n3-203",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -5189,12 +5113,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-199"
+    "@id": "_:n3-204"
    }
   ]
  },
  {
-  "@id": "_:n3-199",
+  "@id": "_:n3-204",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -5260,21 +5184,21 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-200"
+    "@id": "_:n3-205"
    },
    {
-    "@id": "_:n3-201"
+    "@id": "_:n3-206"
    },
    {
-    "@id": "_:n3-202"
+    "@id": "_:n3-207"
    },
    {
-    "@id": "_:n3-203"
+    "@id": "_:n3-208"
    }
   ]
  },
  {
-  "@id": "_:n3-200",
+  "@id": "_:n3-205",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -5294,7 +5218,7 @@
   ]
  },
  {
-  "@id": "_:n3-201",
+  "@id": "_:n3-206",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "2",
@@ -5314,7 +5238,7 @@
   ]
  },
  {
-  "@id": "_:n3-202",
+  "@id": "_:n3-207",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "3",
@@ -5334,7 +5258,7 @@
   ]
  },
  {
-  "@id": "_:n3-203",
+  "@id": "_:n3-208",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "4",
@@ -5400,12 +5324,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-204"
+    "@id": "_:n3-209"
    }
   ]
  },
  {
-  "@id": "_:n3-204",
+  "@id": "_:n3-209",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",

@@ -36,9 +36,9 @@
     dct:identifier "ch.swisstopo.swissalti3d";
     dct:publisher "Bundesamt für Landestopografie swisstopo";
     dct:spatial "Schweiz";
-    rdfs:comment "Terrain (TIN aus Kacheln 0.5 m, neueste Ausgabe je Kachel). Bezugssystem LV95 (EPSG 2056), Höhen LN02 (EPSG 5728), bevorzugt; Ausgaben in LHN95 (EPSG 5729) nur mit Hinweis (D22). Prüfsumme je Kachel: file:checksum des STAC-Assets im Protokoll."@de;
-    <http://www.w3.org/ns/dcat#distribution> _:n3-240.
-_:n3-240 a <http://www.w3.org/ns/dcat#Distribution>;
+    rdfs:comment "Terrain (TIN aus Kacheln 0.5 m, neueste Ausgabe je Kachel). Bezugssystem LV95 (EPSG 2056), Höhen LN02 (EPSG 5728), bevorzugt; Ausgaben in LHN95 (EPSG 5729) nur mit Hinweis. Prüfsumme je Kachel: file:checksum des STAC-Assets im Protokoll."@de;
+    <http://www.w3.org/ns/dcat#distribution> _:n3-242.
+_:n3-242 a <http://www.w3.org/ns/dcat#Distribution>;
     <http://www.w3.org/ns/dcat#accessService> <https://w3id.org/ivhb/quelle/dienst-swisstopo-stac>;
     <http://www.w3.org/ns/dcat#mediaType> "image/tiff; application=geotiff; profile=cloud-optimized".
 <https://w3id.org/ivhb/quelle/giszh-ogd-0156> a <http://www.w3.org/ns/dcat#Dataset>;
@@ -47,8 +47,8 @@ _:n3-240 a <http://www.w3.org/ns/dcat#Distribution>;
     dct:publisher "Kanton Zürich";
     dct:spatial "Kanton Zürich";
     rdfs:comment "Zone der Parzelle (grösster Anteil). Inhalt des ÖREB-Themas Nutzungsplanung (Grundnutzung)."@de;
-    <http://www.w3.org/ns/dcat#distribution> _:n3-239.
-_:n3-239 a <http://www.w3.org/ns/dcat#Distribution>;
+    <http://www.w3.org/ns/dcat#distribution> _:n3-241.
+_:n3-241 a <http://www.w3.org/ns/dcat#Distribution>;
     <http://www.w3.org/ns/dcat#accessService> <https://w3id.org/ivhb/quelle/dienst-giszh-wfs>;
     <http://www.w3.org/ns/dcat#mediaType> "application/json".
 <https://w3id.org/ivhb/quelle/giszh-ogd-0150> a <http://www.w3.org/ns/dcat#Dataset>;
@@ -56,8 +56,8 @@ _:n3-239 a <http://www.w3.org/ns/dcat#Distribution>;
     dct:identifier "ms:ogd-0150_arv_basis_abstandslinie_waldgrenze_l";
     dct:publisher "Kanton Zürich";
     dct:spatial "Kanton Zürich";
-    <http://www.w3.org/ns/dcat#distribution> _:n3-238.
-_:n3-238 a <http://www.w3.org/ns/dcat#Distribution>;
+    <http://www.w3.org/ns/dcat#distribution> _:n3-240.
+_:n3-240 a <http://www.w3.org/ns/dcat#Distribution>;
     <http://www.w3.org/ns/dcat#accessService> <https://w3id.org/ivhb/quelle/dienst-giszh-wfs>;
     <http://www.w3.org/ns/dcat#mediaType> "application/json".
 <https://w3id.org/ivhb/quelle/giszh-ogd-0153> a <http://www.w3.org/ns/dcat#Dataset>;
@@ -66,8 +66,8 @@ _:n3-238 a <http://www.w3.org/ns/dcat#Distribution>;
     dct:publisher "Kanton Zürich";
     dct:spatial "Kanton Zürich";
     rdfs:comment "Gewässerabstandslinien, rechtsstatus inKraft."@de;
-    <http://www.w3.org/ns/dcat#distribution> _:n3-237.
-_:n3-237 a <http://www.w3.org/ns/dcat#Distribution>;
+    <http://www.w3.org/ns/dcat#distribution> _:n3-239.
+_:n3-239 a <http://www.w3.org/ns/dcat#Distribution>;
     <http://www.w3.org/ns/dcat#accessService> <https://w3id.org/ivhb/quelle/dienst-giszh-wfs>;
     <http://www.w3.org/ns/dcat#mediaType> "application/json".
 <https://w3id.org/ivhb/quelle/giszh-ogd-0152> a <http://www.w3.org/ns/dcat#Dataset>;
@@ -76,8 +76,8 @@ _:n3-237 a <http://www.w3.org/ns/dcat#Distribution>;
     dct:publisher "Kanton Zürich";
     dct:spatial "Kanton Zürich";
     rdfs:comment "Waldabstandslinien, rechtsstatus inKraft."@de;
-    <http://www.w3.org/ns/dcat#distribution> _:n3-236.
-_:n3-236 a <http://www.w3.org/ns/dcat#Distribution>;
+    <http://www.w3.org/ns/dcat#distribution> _:n3-238.
+_:n3-238 a <http://www.w3.org/ns/dcat#Distribution>;
     <http://www.w3.org/ns/dcat#accessService> <https://w3id.org/ivhb/quelle/dienst-giszh-wfs>;
     <http://www.w3.org/ns/dcat#mediaType> "application/json".
 <https://w3id.org/ivhb/quelle/giszh-ogd-0158> a <http://www.w3.org/ns/dcat#Dataset>;
@@ -86,8 +86,8 @@ _:n3-236 a <http://www.w3.org/ns/dcat#Distribution>;
     dct:publisher "Kanton Zürich";
     dct:spatial "Kanton Zürich";
     rdfs:comment "Verkehrsbaulinien (typ_txt Baulinie.Verkehr). Datenstand publiziertab; Rechtsdokument im Feld dokument (ÖREB-Dokumente). Inhalt des ÖREB-Themas Baulinien."@de;
-    <http://www.w3.org/ns/dcat#distribution> _:n3-235.
-_:n3-235 a <http://www.w3.org/ns/dcat#Distribution>;
+    <http://www.w3.org/ns/dcat#distribution> _:n3-237.
+_:n3-237 a <http://www.w3.org/ns/dcat#Distribution>;
     <http://www.w3.org/ns/dcat#accessService> <https://w3id.org/ivhb/quelle/dienst-giszh-wfs>;
     <http://www.w3.org/ns/dcat#mediaType> "application/json".
 <https://w3id.org/ivhb/quelle/giszh-ogd-0476> a <http://www.w3.org/ns/dcat#Dataset>;
@@ -96,8 +96,8 @@ _:n3-235 a <http://www.w3.org/ns/dcat#Distribution>;
     dct:publisher "Kanton Zürich";
     dct:spatial "Kanton Zürich";
     rdfs:comment "Nur die Namen des Strassengebiets (rdfs:label)."@de;
-    <http://www.w3.org/ns/dcat#distribution> _:n3-234.
-_:n3-234 a <http://www.w3.org/ns/dcat#Distribution>;
+    <http://www.w3.org/ns/dcat#distribution> _:n3-236.
+_:n3-236 a <http://www.w3.org/ns/dcat#Distribution>;
     <http://www.w3.org/ns/dcat#accessService> <https://w3id.org/ivhb/quelle/dienst-giszh-wfs>;
     <http://www.w3.org/ns/dcat#mediaType> "application/json".
 <https://w3id.org/ivhb/quelle/giszh-ogd-0401> a <http://www.w3.org/ns/dcat#Dataset>;
@@ -106,8 +106,8 @@ _:n3-234 a <http://www.w3.org/ns/dcat#Distribution>;
     dct:publisher "Kanton Zürich";
     dct:spatial "Kanton Zürich";
     rdfs:comment "Bodenflächen und Nachbargebäude (Art Gebäude); Kennung EGID (gwr_egid) bei Gebäuden mit GWR-Eintrag, Datenstand bearbeitungsdatum."@de;
-    <http://www.w3.org/ns/dcat#distribution> _:n3-233.
-_:n3-233 a <http://www.w3.org/ns/dcat#Distribution>;
+    <http://www.w3.org/ns/dcat#distribution> _:n3-235.
+_:n3-235 a <http://www.w3.org/ns/dcat#Distribution>;
     <http://www.w3.org/ns/dcat#accessService> <https://w3id.org/ivhb/quelle/dienst-giszh-wfs>;
     <http://www.w3.org/ns/dcat#mediaType> "application/json".
 <https://w3id.org/ivhb/quelle/giszh-ogd-0404> a <http://www.w3.org/ns/dcat#Dataset>;
@@ -116,8 +116,8 @@ _:n3-233 a <http://www.w3.org/ns/dcat#Distribution>;
     dct:publisher "Kanton Zürich";
     dct:spatial "Kanton Zürich";
     rdfs:comment "Eigene Liegenschaft (Kasten ± 60 m) und Strassengebiet; Kennung EGRID (egris_egrid), Datenstand bearbeitungsdatum."@de;
-    <http://www.w3.org/ns/dcat#distribution> _:n3-232.
-_:n3-232 a <http://www.w3.org/ns/dcat#Distribution>;
+    <http://www.w3.org/ns/dcat#distribution> _:n3-234.
+_:n3-234 a <http://www.w3.org/ns/dcat#Distribution>;
     <http://www.w3.org/ns/dcat#accessService> <https://w3id.org/ivhb/quelle/dienst-giszh-wfs>;
     <http://www.w3.org/ns/dcat#mediaType> "application/json".
 <https://w3id.org/ivhb/quelle/geoadmin-strassenverzeichnis> a <http://www.w3.org/ns/dcat#Dataset>;
@@ -126,8 +126,8 @@ _:n3-232 a <http://www.w3.org/ns/dcat#Distribution>;
     dct:publisher "Bundesamt für Landestopografie swisstopo";
     dct:spatial "Schweiz";
     rdfs:comment "Nur die Kennung ESID (str_esid) je Name und Gemeinde für den Verweis <https://geo.ld.admin.ch/location/street/<ESID>> (dct:relation am Strassengebiet); keine Geometrie, keine Werte."@de;
-    <http://www.w3.org/ns/dcat#distribution> _:n3-231.
-_:n3-231 a <http://www.w3.org/ns/dcat#Distribution>;
+    <http://www.w3.org/ns/dcat#distribution> _:n3-233.
+_:n3-233 a <http://www.w3.org/ns/dcat#Distribution>;
     <http://www.w3.org/ns/dcat#accessService> <https://w3id.org/ivhb/quelle/dienst-geoadmin-identify>;
     <http://www.w3.org/ns/dcat#mediaType> "application/json".
 <https://w3id.org/ivhb/quelle/geoadmin-gebaeudeadressen> a <http://www.w3.org/ns/dcat#Dataset>;
@@ -136,8 +136,8 @@ _:n3-231 a <http://www.w3.org/ns/dcat#Distribution>;
     dct:publisher "Bundesamt für Landestopografie swisstopo";
     dct:spatial "Schweiz";
     rdfs:comment "Nur die Kennungen EGAID (adr_egaid) je EGID (bdg_egid) für den Verweis <https://geo.ld.admin.ch/location/address/<EGAID>> (schema:address am AV-Gebäude); keine Geometrie, keine Werte."@de;
-    <http://www.w3.org/ns/dcat#distribution> _:n3-230.
-_:n3-230 a <http://www.w3.org/ns/dcat#Distribution>;
+    <http://www.w3.org/ns/dcat#distribution> _:n3-232.
+_:n3-232 a <http://www.w3.org/ns/dcat#Distribution>;
     <http://www.w3.org/ns/dcat#accessService> <https://w3id.org/ivhb/quelle/dienst-geoadmin-identify>;
     <http://www.w3.org/ns/dcat#mediaType> "application/json".
 <https://w3id.org/ivhb/quelle/geoadmin-cadastralwebmap> a <http://www.w3.org/ns/dcat#Dataset>;
@@ -146,8 +146,8 @@ _:n3-230 a <http://www.w3.org/ns/dcat#Distribution>;
     dct:publisher "Kantone, über swisstopo";
     dct:spatial "Schweiz";
     rdfs:comment "Parzelle am Anker und angrenzende Parzellen; feste Kennung EGRID (egris_egrid). Kein Datenstand je Objekt in der Antwort: Stand = Abrufzeit im Protokoll."@de;
-    <http://www.w3.org/ns/dcat#distribution> _:n3-229.
-_:n3-229 a <http://www.w3.org/ns/dcat#Distribution>;
+    <http://www.w3.org/ns/dcat#distribution> _:n3-231.
+_:n3-231 a <http://www.w3.org/ns/dcat#Distribution>;
     <http://www.w3.org/ns/dcat#accessService> <https://w3id.org/ivhb/quelle/dienst-geoadmin-identify>;
     <http://www.w3.org/ns/dcat#mediaType> "application/geo+json".
 <https://w3id.org/ivhb/quelle/dienst-swisstopo-stac> a <http://www.w3.org/ns/dcat#DataService>;
@@ -172,21 +172,21 @@ _:n3-229 a <http://www.w3.org/ns/dcat#Distribution>;
     dct:source <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3>;
     dct:hasVersion "4.3";
     dct:issued "2026-11-30T17:03:40.769Z"^^xsd:dateTime;
-    <http://www.w3.org/ns/dcat#distribution> _:n3-225, _:n3-227;
+    <http://www.w3.org/ns/dcat#distribution> _:n3-227, _:n3-229;
     dct:rights "Lizenz der Quelle (buildingSMART International, bSDD) nicht belegt; die Weitergabe der lokalen Kopie ist nicht geklärt."@de.
+_:n3-229 a <http://www.w3.org/ns/dcat#Distribution>;
+    <http://www.w3.org/ns/dcat#accessURL> <https://api.bsdd.buildingsmart.org/api/Class/v1>;
+    <http://www.w3.org/ns/dcat#downloadURL> <https://api.bsdd.buildingsmart.org/api/Class/v1>;
+    <http://www.w3.org/ns/dcat#mediaType> "application/json";
+    <http://spdx.org/rdf/terms#checksum> _:n3-230.
+_:n3-230 a <http://spdx.org/rdf/terms#Checksum>;
+    <http://spdx.org/rdf/terms#algorithm> <http://spdx.org/rdf/terms#checksumAlgorithm_sha256>;
+    <http://spdx.org/rdf/terms#checksumValue> "b91f907812e1c16ff1f9e7bb7475a8f04af63da8be34b0510b905d0b9a7eda88".
 _:n3-227 a <http://www.w3.org/ns/dcat#Distribution>;
     <http://www.w3.org/ns/dcat#accessURL> <https://api.bsdd.buildingsmart.org/api/Class/v1>;
-    <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/ivhb/bsdd-ifc43-roh.json>;
-    <http://www.w3.org/ns/dcat#mediaType> "application/json";
+    <http://www.w3.org/ns/dcat#downloadURL> <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3>;
+    <http://www.w3.org/ns/dcat#mediaType> "text/turtle";
     <http://spdx.org/rdf/terms#checksum> _:n3-228.
 _:n3-228 a <http://spdx.org/rdf/terms#Checksum>;
     <http://spdx.org/rdf/terms#algorithm> <http://spdx.org/rdf/terms#checksumAlgorithm_sha256>;
-    <http://spdx.org/rdf/terms#checksumValue> "b91f907812e1c16ff1f9e7bb7475a8f04af63da8be34b0510b905d0b9a7eda88".
-_:n3-225 a <http://www.w3.org/ns/dcat#Distribution>;
-    <http://www.w3.org/ns/dcat#accessURL> <https://api.bsdd.buildingsmart.org/api/Class/v1>;
-    <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/ivhb/bsdd-ifc43.ttl>;
-    <http://www.w3.org/ns/dcat#mediaType> "text/turtle";
-    <http://spdx.org/rdf/terms#checksum> _:n3-226.
-_:n3-226 a <http://spdx.org/rdf/terms#Checksum>;
-    <http://spdx.org/rdf/terms#algorithm> <http://spdx.org/rdf/terms#checksumAlgorithm_sha256>;
-    <http://spdx.org/rdf/terms#checksumValue> "4191af687fb4334db0e9f3e89eb6b180e559ad735455d6f1ce5aef6fca5682ea".
+    <http://spdx.org/rdf/terms#checksumValue> "943aef15d1d1c4e78f7c9822eb4216096d18510770b367dc8f36ba4ca816d435".

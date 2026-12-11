@@ -1,0 +1,397 @@
+[
+ {
+  "@id": "https://w3id.org/ivhb/modul/erlasse-kontrolle",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Ontology"
+  ],
+  "http://www.w3.org/ns/adms#status": [
+   {
+    "@value": "Vorschlag",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/license": [
+   {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "http://purl.org/dc/terms/creator": [
+   {
+    "@value": "Liane Keller"
+   },
+   {
+    "@value": "David Müller"
+   }
+  ],
+  "http://purl.org/dc/terms/bibliographicCitation": [
+   {
+    "@value": "Masterarbeit MSc VDC, FHNW, HS 2026",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#versionIRI": [
+   {
+    "@id": "https://w3id.org/ivhb/1.0/modul/erlasse-kontrolle"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#imports": [
+   {
+    "@id": "https://w3id.org/ivhb/modul/ivhb"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Werkzeug: Kontrolle der Gesetzesstellen",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#RechtsgrundlageForm",
+  "@type": [
+   "http://www.w3.org/ns/shacl#NodeShape"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Jeder Grenzwert, Zuschlag und jede Vorlage zeigt auf mindestens eine Gesetzesstelle oder trägt eine Begründung (höchstens eine).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#targetClass": [
+   {
+    "@id": "https://w3id.org/ivhb#Grenzwert"
+   },
+   {
+    "@id": "https://w3id.org/ivhb#Zuschlag"
+   },
+   {
+    "@id": "https://w3id.org/ivhb#Vorlage"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#or": [
+   {
+    "@id": "_:n3-211"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#property": [
+   {
+    "@id": "_:n3-215"
+   },
+   {
+    "@id": "_:n3-216"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-211",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
+   {
+    "@id": "_:n3-212"
+   }
+  ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
+   {
+    "@id": "_:n3-213"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-212",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "https://w3id.org/ivhb#rechtsgrundlage"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#minCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-213",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
+   {
+    "@id": "_:n3-214"
+   }
+  ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
+   {
+    "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-214",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "https://w3id.org/ivhb#begruendung"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#minCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-215",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "https://w3id.org/ivhb#begruendung"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#maxCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#datatype": [
+   {
+    "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-216",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "https://w3id.org/ivhb#rechtsgrundlage"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#class": [
+   {
+    "@id": "https://w3id.org/ivhb#Gesetzesstelle"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#GesetzesstelleForm",
+  "@type": [
+   "http://www.w3.org/ns/shacl#NodeShape"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Jede Gesetzesstelle hat eine Bezeichnung und gehört zu genau einem Erlass mit Bezeichnung; ein Wortlaut steht nur mit seinem Stand.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#targetClass": [
+   {
+    "@id": "https://w3id.org/ivhb#Gesetzesstelle"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#property": [
+   {
+    "@id": "_:n3-217"
+   },
+   {
+    "@id": "_:n3-218"
+   },
+   {
+    "@id": "_:n3-219"
+   },
+   {
+    "@id": "_:n3-220"
+   },
+   {
+    "@id": "_:n3-221"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#or": [
+   {
+    "@id": "_:n3-222"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-217",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#minCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#maxCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-218",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "http://purl.org/dc/terms/isPartOf"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#minCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#maxCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#node": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#ErlassForm"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-219",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "http://purl.org/dc/terms/date"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#maxCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#datatype": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-220",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "https://w3id.org/ivhb#wortlaut"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#maxCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#datatype": [
+   {
+    "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-221",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "https://w3id.org/ivhb#wortlautStand"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#maxCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#datatype": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-222",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
+   {
+    "@id": "_:n3-223"
+   }
+  ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
+   {
+    "@id": "_:n3-224"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-223",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "https://w3id.org/ivhb#wortlaut"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#maxCount": [
+   {
+    "@value": "0",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-224",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
+   {
+    "@id": "_:n3-225"
+   }
+  ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
+   {
+    "@id": "http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-225",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "https://w3id.org/ivhb#wortlautStand"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#minCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#ErlassForm",
+  "@type": [
+   "http://www.w3.org/ns/shacl#NodeShape"
+  ],
+  "http://www.w3.org/ns/shacl#property": [
+   {
+    "@id": "_:n3-226"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-226",
+  "http://www.w3.org/ns/shacl#path": [
+   {
+    "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#minCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#maxCount": [
+   {
+    "@value": "1",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ]
+ }
+]

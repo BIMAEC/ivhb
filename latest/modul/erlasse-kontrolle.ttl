@@ -1,21 +1,29 @@
 @prefix adms: <http://www.w3.org/ns/adms#> .
-@prefix owl:  <http://www.w3.org/2002/07/owl#> .
-@prefix ivhb: <https://w3id.org/ivhb#> .
-@prefix erl: <https://w3id.org/ivhb/erlasse#> .
-@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix dct: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ivhb: <https://w3id.org/ivhb#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix erl: <https://w3id.org/ivhb/erlasse#> .
 
-<https://w3id.org/ivhb/erlasse-kontrolle> a owl:Ontology ;
+# Werkzeug: Kontrolle der Gesetzesstellen
+# IVHB ist die Grundlage, Zürich die Erweiterung, dazu die Gemeinden und das Werkzeug ohne kantonalen Bezug.
+
+<https://w3id.org/ivhb/modul/erlasse-kontrolle> a owl:Ontology ;
   adms:status "Vorschlag"@de ;
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   dct:creator "Liane Keller" , "David Müller" ;
-  dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
-  owl:versionIRI <https://w3id.org/ivhb/0.3/erlasse-kontrolle> ;
-  owl:imports <https://w3id.org/ivhb/zh> , <https://w3id.org/ivhb/recht-zh> , <https://w3id.org/ivhb/recht-gemeinden> ;
-  rdfs:label "Kontrolle der Gesetzesstellen"@de .
+  dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ; ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0/modul/erlasse-kontrolle> ;
+  owl:imports <https://w3id.org/ivhb/modul/ivhb> ;
+  rdfs:label "Werkzeug: Kontrolle der Gesetzesstellen"@de .
+
+# ====================================================================================================
+# aus erlasse-kontrolle.ttl
+# ====================================================================================================
 
 # ---- Kontrolle der Rechtsgrundlagen ----
 erl:RechtsgrundlageForm a sh:NodeShape ;

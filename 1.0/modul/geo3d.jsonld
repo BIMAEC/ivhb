@@ -1,0 +1,3114 @@
+[
+ {
+  "@id": "https://w3id.org/ivhb/modul/geo3d",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Ontology"
+  ],
+  "http://www.w3.org/ns/adms#status": [
+   {
+    "@value": "Vorschlag",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/license": [
+   {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "http://purl.org/dc/terms/creator": [
+   {
+    "@value": "Liane Keller"
+   },
+   {
+    "@value": "David Müller"
+   }
+  ],
+  "http://purl.org/dc/terms/bibliographicCitation": [
+   {
+    "@value": "Masterarbeit MSc VDC, FHNW, HS 2026",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#versionIRI": [
+   {
+    "@id": "https://w3id.org/ivhb/1.0/modul/geo3d"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#imports": [
+   {
+    "@id": "https://w3id.org/ivhb/modul/ivhb"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Werkzeug: 3D-Geometrie als Funktionen und Baukörper",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#Funktion",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "SPARQL-Funktion von geo3d",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Funktion zur Geometrie, die eine Abfrage als geo3d:<name>(…) aufruft; die Argumente sind Geometrien (geo:wktLiteral, EPSG:2056) oder Zahlen.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#eingang",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Eingang",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#ergebnis",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Ergebnis",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#setztUm",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "setzt die Basisoperation um",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Die Basisoperation des Geometrie-Baukastens (bk:), die eine Funktion umsetzt.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#maxZ",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TIN Z oder MULTIPOINT Z"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "höchste z (xsd:double)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: höchste Höhe einer Geometrie. Einheit: m ü. M. (LN02). Entspricht geof:maxZ aus GeoSPARQL 1.1.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#minZ",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TIN Z oder MULTIPOINT Z"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "tiefste z (xsd:double)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: tiefste Höhe einer Geometrie. Einheit: m ü. M. (LN02).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#anzahl",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "MULTIPOINT Z"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Zahl der Punkte"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Zahl der Punkte einer Punktmenge; eine leere Menge hat 0. Einheit: Anzahl.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#mitAbzug",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TIN Z, Abzug d (m)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "TIN ZM, M = d"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: ein Netz mit einem Abzug je Punkt (M-Wert), etwa für die Eindeckung; der Abzug gilt nur in der Abfrage und wird nicht gespeichert. Einheit: m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#hoechsteOberseite",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "GEOMETRYCOLLECTION von TIN ZM, Abstand (m)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT Z auf der Linie der höchsten Oberseite, um M gesenkt"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#setztUm": [
+   {
+    "@id": "https://w3id.org/ivhb/baukasten#HoechsteLinieOberseite"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Punkte auf der Linie der höchsten Oberseite, um den Abzug (M) gesenkt. Einheit: Koordinaten in m (EPSG:2056, LN02).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#minZUnter",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Terrain TIN Z, Punkte MULTIPOINT Z"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "tiefste Terrainhöhe lotrecht unter den Punkten"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#setztUm": [
+   {
+    "@id": "https://w3id.org/ivhb/baukasten#TerrainMinimum"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: tiefste Terrainhöhe lotrecht unter den Punkten. Einheit: m ü. M. (LN02).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#mitte2D",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TIN Z"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "POINT, Mittel der Eckpunkte im Grundriss"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Mittel der verschiedenen Eckpunkte im Grundriss. Einheit: Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#enthaelt2D",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "POLYGON, POINT"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Wahrheitswert"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: ob ein Punkt im Polygon liegt, im Grundriss (wie geof:sfContains). Einheit: Wahrheitswert.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#aufTerrain",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Seite LINESTRING, Terrain TIN Z, Probeabstand (m)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "LINESTRING Z: die Seite auf das Terrain gelegt (Fassadenlinie, IVHB Anhang 1, Ziffer 3.2); Eckpunkte an den Enden, an den Kanten des TIN und im Probeabstand"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Fassadenlinie, die Seite auf das Terrain gelegt. Einheit: Koordinaten in m (EPSG:2056, LN02); Probeabstand in m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#maxUeberLinie",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punkte MULTIPOINT Z, Linie LINESTRING Z"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "grösste Höhe der Punkte über der Linie lotrecht darunter (Höhe der Linie linear zwischen ihren Eckpunkten)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: grösste Höhe der Punkte über der Fassadenlinie lotrecht darunter (Fassadenhöhe). Einheit: m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#aussenRinge",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TINs (GEOMETRYCOLLECTION), schliessen, vereinfachen, Mindestfläche, Berührung (offene Wandzüge bis dahin zum Ring verbinden; 0 = nicht)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "äussere Ringe der Vereinigung im Grundriss (GEOMETRYCOLLECTION, bk:Fassadenflucht)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Fassadenflucht, die äusseren Ringe der vereinigten Grundrisse. Einheit: Abstände in m, Mindestfläche in m²; Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#innenRinge",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "wie geo3d:aussenRinge"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Ringe, die in einem anderen liegen"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Ringe der Fassadenflucht, die in einem anderen liegen (Innenhöfe). Einheit: wie geo3d:aussenRinge.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#volumenUeber",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TINs (GEOMETRYCOLLECTION), Terrain TIN Z, zmin, zmax (m), nmax"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Volumen über dem Terrain (m³): je Zelle höchste Stelle an der Zellmitte − Terrain dort, wo positiv, mal Zellfläche (Mittelpunktregel)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Volumen über dem Terrain, aus einem Höhenraster (Baumassenziffer). Einheit: m³; Zellweite in m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#volumenIn",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "wie geo3d:volumenUeber, dazu eine Fläche (POLYGON oder MULTIPOLYGON)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Volumen über dem Terrain (m³) nur über der Fläche: je Zelle (höchste Stelle − Terrain, wo positiv) mal Zellfläche mal Anteil der Zelle in der Fläche (10 × 10 Proben je Zelle, strikt innen)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Bauvolumen über dem Terrain, nur über einer Fläche (Baumassenziffer: offene Teile bis an die Fassadenflucht). Einheit: m³.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#ueberdeckteTeile",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TINs, Abschlüsse (TINs), Terrain, zmin, zmax, nmax"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Teile über dem Terrain, die kein Abschluss berührt, je zusammenhängend über 4 Nachbarn (Sammlung von Polygonen; leer ohne Abschlüsse)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Teile über dem Terrain, die kein Abschluss berührt (offene Gebäudeteile, Baumassenziffer). Einheit: Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#umgrenzungsanteil",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Teil (Polygon aus geo3d:ueberdeckteTeile), dann wie geo3d:ueberdeckteTeile"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Anteil der Randkanten des Teils an einem Abschluss (Rand = Abschluss, Terrain daneben oder Rasterrand)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Anteil der Randkanten eines offenen Teils, die an einem Abschluss liegen. Einheit: Anteil 0 bis 1.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#volumenTeil",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "wie geo3d:umgrenzungsanteil"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Volumen des Teils über dem Terrain (m³)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Volumen eines Teils über dem Terrain. Einheit: m³.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#anzahlTeile",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Geometrie"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Zahl der Teile (leer: 0)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Zahl der Teile einer Geometrie; leer hat 0. Einheit: Anzahl.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#teil",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Sammlung, Nummer ab 1"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "das Teil mit dieser Nummer"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: ein Teil einer Sammlung nach seiner Nummer (ab 1). Einheit: ohne.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#puffer",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Geometrie, Abstand (m)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Puffer im Grundriss (runde Ecken)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Puffer im Grundriss mit runden Ecken. Einheit: Abstand in m; Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#teileIn",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Sammlung, Polygon"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "die Teile, die ganz im Polygon liegen"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: die Teile einer Sammlung, die ganz im Polygon liegen. Einheit: ohne (Auswahl).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#huellenPuffer",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Sammlung, Abstand (m)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Vereinigung der konvexen Hüllen der Teile, je gepuffert (leer: POLYGON EMPTY)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Vereinigung der gepufferten konvexen Hüllen der Teile. Einheit: Abstand in m; Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#seiten",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Polygon"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Seiten des äusseren Rings in seiner Reihenfolge (MULTILINESTRING)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Seiten des äusseren Rings in ihrer Reihenfolge. Einheit: Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#laenge2D",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Geometrie"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Länge (m)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Länge einer Geometrie im Grundriss. Einheit: m. Nicht zu verwechseln mit der Eigenschaft geo3d:laenge (Länge der Seite).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#probenUmriss",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Polygone, Abstand (m)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT: Punkte entlang der äusseren Ringe, je Kante gleichmässig, höchstens im Abstand, Ecken eingeschlossen"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Probepunkte entlang der äusseren Ringe, Ecken eingeschlossen. Einheit: Abstand in m; Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#ueberEbene",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punkte, Höhe der Ebene (m), Terrain TIN Z"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT ZM: je Punkt das Terrain darunter (Z) und wie weit die Ebene darüber liegt (M, nie unter 0)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: je Punkt die Terrainhöhe und wie weit eine Ebene darüber liegt. Einheit: Höhe in m ü. M. (LN02), Abstand in m (nie unter 0).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#traufRuecksprung",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Umriss oben, Umriss unten, Schwelle eindeutige Längsachse"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Rücksprung der Traufseiten (lange Seiten des kleinsten Rechtecks um oben) gegenüber unten, das Kleinere der beiden Seiten, nie unter 0"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Rücksprung der Traufseiten oben gegenüber unten (§ 275 Abs. 4 PBG). Einheit: m, nie unter 0.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#dachNeigung",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TINs (GEOMETRYCOLLECTION), Neigung ab (Grad), Neigung bis (Grad)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Mittlere Neigung (Grad) der geneigten Dreiecke, nach Fläche gewichtet (Auslegung, nicht amtlich bestätigt)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: mittlere Neigung der geneigten Dachflächen, nach Fläche gewichtet; ohne geneigte Fläche kein Wert. Einheit: Grad.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#geneigtAnteil",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TINs (GEOMETRYCOLLECTION), Neigung ab (Grad), Neigung bis (Grad)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Anteil der geneigten an der ganzen Fläche der Dreiecke; steilere als «bis» zählen nicht"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Anteil der geneigten an der ganzen Dachfläche. Einheit: Anteil 0 bis 1; Neigungsgrenzen in Grad.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#grundriss",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TINs (GEOMETRYCOLLECTION)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "vereinigte Grundrissprojektion mit Löchern"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: vereinigte Grundrissprojektion mit Löchern. Einheit: Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#differenz",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Geometrie a, Geometrie b"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "a ohne b im Grundriss"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Geometrie a ohne Geometrie b, im Grundriss. Einheit: Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#ohneVorspruenge",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Umriss (Polygon), Tiefe (m), Anteil (Hälfte des Abschnitts)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Umriss ohne rechteckige Vorsprünge (Erker) bis zu dieser Tiefe; tiefere bleiben (§ 6 Abs. 2 und § 6c Abs. 1 ABV)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Umriss ohne rechteckige Vorsprünge (Erker) bis zu einer Tiefe (§ 6 Abs. 2, § 6c Abs. 1 ABV). Einheit: Tiefe in m, Anteil 0 bis 1; Koordinaten in m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#buendigLaenge",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Seite (Linie), Umriss (Polygon), Toleranz (m)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Länge der Seite höchstens Toleranz vom Rand des Umrisses (Attika fassadenbündig, § 280 Abs. 2 PBG)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Länge der Seite, die höchstens die Toleranz vom Rand des Umrisses liegt (Attika fassadenbündig, § 280 Abs. 2 PBG). Einheit: m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#ohneRuecksprunge",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Umriss (Polygon), Tiefe (m), Anteil des Fassadenabschnitts"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Umriss mit geschlossenen rechteckigen Rücksprüngen (Nischen) bis zu dieser Tiefe und diesem Anteil; tiefere oder breitere bleiben (§ 6d Abs. 2 ABV)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Umriss mit geschlossenen unbedeutenden Rücksprüngen (§ 6d Abs. 2 ABV). Einheit: Tiefe in m, Anteil 0 bis 1; Koordinaten in m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#baulinienAbstand",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Fläche oder Linie (Seite, Teil), Verkehrsbaulinie (Linie, Strasse links), Umriss (optional: negativ nur, wenn er die Linie schneidet)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Kürzester Abstand zur Linie; liegt ein Teil links der Linie (Strassenseite), negativ der grösste Abstand dieses Teils zur Linie (Eindringtiefe; Auslegung, nicht amtlich bestätigt)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Abstand zur Verkehrsbaulinie; ragt ein Teil über die Linie, negativ als Eindringtiefe. Einheit: m im Grundriss.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#projektionsLaenge",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Teile (Polygone), Linie"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Länge der Vereinigung der Projektionen der Teile auf die Gerade der Linie (§ 6c Abs. 1 und 2 ABV: übereinander einmal, versetzt nebeneinander)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Länge der vereinigten Projektionen der Teile auf eine Gerade (§ 6c Abs. 1 und 2 ABV). Einheit: m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#maxAbstand",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Geometrie a, Geometrie b"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "grösster Abstand eines Eckpunkts von a zu b im Grundriss (Tiefe eines Vorsprungs über die Fassadenflucht)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: grösster Abstand eines Eckpunkts von a zu b, etwa die Tiefe eines Vorsprungs. Einheit: m im Grundriss.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#tinsUeber",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TINs (GEOMETRYCOLLECTION), Polygon"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "die TINs, deren Grundriss das Polygon mit Fläche schneidet"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: die Netze, deren Grundriss das Polygon mit Fläche schneidet. Einheit: ohne (Auswahl).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#mittelM",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "MULTIPOINT ZM"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Mittel der M-Werte"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Mittel der M-Werte gleich verteilter Proben, also Fläche über der Linie durch ihre Länge (§ 29 ABV). Einheit: m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#streifen",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Linie, Fläche, Tiefe (m)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Rechteck auf der Aussenseite der Linie (aus der Fläche hinaus), so breit wie die Linie, so tief wie angegeben"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Bereich lotrecht vor einer Seite bis zu einer Tiefe. Einheit: Tiefe in m; Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#schnitt",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Geometrie, Geometrie"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Schnittmenge beider, projiziert in den Grundriss"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Schnittmenge zweier Geometrien im Grundriss. Einheit: Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#vereinige",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Sammlung"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Vereinigung aller Teile, projiziert in den Grundriss (POLYGON oder MULTIPOLYGON)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Vereinigung aller Teile im Grundriss, Überlappungen einmal gezählt. Einheit: Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#minRechteck",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Geometrie"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "flächenkleinstes Rechteck um die Projektion in den Grundriss (POLYGON; eine Seite liegt auf einer Kante der konvexen Hülle)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: flächenkleinstes umschliessendes Rechteck im Grundriss. Einheit: Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#schwerpunkt2D",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TIN Z"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Schwerpunkt der Projektion in den Grundriss (POINT)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Schwerpunkt der Grundrissprojektion eines Netzes. Einheit: Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#getragen",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TIN Z, Träger (GEOMETRYCOLLECTION von TIN Z), Abstand (m), Toleranz (m)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "wahr, wenn ein Träger mit Mittelpunkt in der Projektion + Abstand oben höchstens Toleranz von der Unterseite des TIN endet"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: ob ein Netz von einem Träger getragen wird. Einheit: Wahrheitswert; Abstand und Toleranz in m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#vereinigeSchneidende",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TINs, Mindestfläche"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Projektionen, die sich (auch über andere) schneiden, vereinigt, unabhängig von der Reihenfolge; einfache Polygone ab Mindestfläche"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Projektionen, die sich schneiden, vereinigt, unabhängig von der Reihenfolge. Einheit: Mindestfläche in m²; Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#azimut",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Linie (Seite), Fläche (Umriss)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Richtung der Normale der Linie, die aus der Fläche hinaus zeigt: Grad im Uhrzeigersinn ab Norden (0 bis 360)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Richtung der nach aussen zeigenden Normale einer Seite. Einheit: Grad im Uhrzeigersinn ab Norden, 0 bis 360.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#fassadenHoeheRoh",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#double"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Fassadenhöhe der Seite, ungerundet (der Wert je Gebäude rundet das Maximum einmal)",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#nachFlaeche",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Sammlung"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "dieselben Teile nach Fläche absteigend, bei gleicher Fläche nach kleinstem e, dann n (stabile Nummern)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: die Teile nach Fläche absteigend geordnet, mit stabiler Nummer. Einheit: ohne (Reihenfolge).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#teilNr",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Sammlung, TIN Z"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Nummer des ersten Teils, das die Projektion schneidet (sonst 0)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Nummer des ersten Teils, das die Projektion des Netzes schneidet; keines: 0. Einheit: Nummer ab 1.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#abstand2D",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Geometrie a (z. B. TIN Z), Geometrie b"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Abstand (xsd:double), 0 wenn sie sich schneiden"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: waagrechter Abstand zwischen a und b im Grundriss, etwa der Rückversatz der Absturzsicherung hinter der Fassadenflucht. Einheit: m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#kuerzesteLinie",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Geometrie a, Geometrie b"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "LINESTRING: Punkt auf a, Punkt auf b; liegt eine Geometrie in der anderen, Fehler (kein Wert)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: die kürzeste Linie von a nach b im Grundriss; ihre Länge ist der Abstand (geof:distance). Einheit: Koordinaten in m (LV95).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#baulinienLinie",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Fläche oder Linie (Seite, Teil), Abstandslinie (Strasse links), Umriss (optional, wie geo3d:baulinienAbstand)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "LINESTRING: Punkt auf der Fläche, Punkt auf der Abstandslinie; keine Linie: Fehler (kein Wert)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: die Linie, auf der geo3d:baulinienAbstand misst; ihre Länge ist der Betrag dieses Abstands. Einheit: Koordinaten in m (LV95).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#lotlinie",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punkte MULTIPOINT Z, Fuss (Höhe in m ü. M., Fassadenlinie LINESTRING Z oder Terrain TIN Z)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "LINESTRING Z: Fuss, Punkt (lotrecht übereinander)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: die lotrechte Linie vom Fuss (Höhe, Fassadenlinie oder Terrain) zum massgebenden Punkt einer Höhe. Einheit: m (LV95, LN02).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#anStrasse",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Seite (LINESTRING), Umriss, Parzelle, Tiefe, angrenzend, Spiel, Strassengebiete (Sammlung), Verkehrsbaulinien (Sammlung)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "xsd:boolean; ohne Treffer Fehler (kein Wert)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: ob eine Seite an die Strasse grenzt und nicht an eine Nachbarparzelle: von fünf Prüfpunkten bei 10, 30, 50, 70 und 90 % der Seite treffen lotrecht mindestens drei das Strassengebiet (höchstens «angrenzend» entfernt) oder eine Verkehrsbaulinie. Einheit: Wahrheitswert; Abstände in m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#eckband",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Linie (Seite), Fläche (Umriss), Tiefe"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "POLYGON oder MULTIPOLYGON"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Bereich, in dem eine Seite den kleinen Grenzabstand misst: der Streifen vor ihr und an aussen liegenden Ecken ein Kreissektor. Einheit: Tiefe in m; Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#ersetzeLeer",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punkte a (MULTIPOINT Z), Punkte b (MULTIPOINT Z, gleiche Reihenfolge)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT Z mit der Lage von a"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: punktweise die Höhe von a, wo sie fehlt die Höhe von b. Einheit: Koordinaten in m (EPSG:2056, LN02).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#flaeche2D",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TIN Z oder Polygon"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Fläche (xsd:double)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Fläche der Grundrissprojektion (wie geof:area). Einheit: m².",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#hauptdach",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Dachelemente (GEOMETRYCOLLECTION Z von TINs), Umriss, Anteil"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "GEOMETRYCOLLECTION Z (leer: GEOMETRYCOLLECTION EMPTY)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: das Hauptdach, also die Dachelemente, die mindestens einen Anteil der Umrissfläche decken, ohne die Dächer der Dachaufbauten. Einheit: Anteil 0 bis 1.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#hoechsteLinie",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Sammlung von TIN Z, Abstand, Kantentoleranz (m)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT im Grundriss (leer: MULTIPOINT EMPTY)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Probepunkte auf der Linie der höchsten Kanten der Oberseite (First). Einheit: Abstand in m; Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#leerIn",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punkte (MULTIPOINT Z), Polygon (darf leer sein)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT Z, gleiche Punkte"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: die Höhe der Punkte im Polygon auf leer gesetzt; Punkte ausserhalb bleiben. Einheit: Koordinaten in m (EPSG:2056, LN02).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#lotrechtAuf",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punkte, Fläche (Sammlung von TIN Z)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT Z (leer: MULTIPOINT Z EMPTY)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: je Punkt die höchste Stelle einer Fläche lotrecht darüber oder darunter; Punkte ohne Fläche fallen weg. Einheit: m (EPSG:2056, LN02).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#lotrechtJePunkt",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punkte, Fläche (Sammlung von TIN Z, Oberseite), Kante in m (ivhba:MP_Lotrecht_Kante, Vorgabe 1e-6)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT Z, gleiche Punkte"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: wie geo3d:lotrechtAuf, aber Punkte ohne Fläche bleiben mit leerer Höhe. Einheit: m (EPSG:2056, LN02).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#maxJePunkt",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punkte a (MULTIPOINT Z), Punkte b (MULTIPOINT Z, gleiche Reihenfolge)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT Z mit der Lage von a"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: punktweise die grössere Höhe von a und b; eine fehlende zählt nicht. Einheit: Koordinaten in m (EPSG:2056, LN02).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#maxM",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punktmenge mit M (MULTIPOINT ZM)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "grösster M-Wert (xsd:double)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: grösster M-Wert der Punkte. Einheit: Einheit der M-Werte (m).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#minM",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punktmenge mit M (MULTIPOINT ZM)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "kleinster M-Wert (xsd:double)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: kleinster M-Wert der Punkte. Einheit: Einheit der M-Werte (m).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#nachInnen",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punkte, Linie, Umriss (Polygon), Abstand d"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Punkte senkrecht zu einer Linie um einen Abstand in den Umriss hinein verschoben. Einheit: Abstand in m; Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#ohneLeer",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punkte (MULTIPOINT Z)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT Z"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: die Punkte ohne Höhe weggelassen. Einheit: Koordinaten in m (EPSG:2056, LN02).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#probenEntlang",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Linie, Abstand"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Punkte entlang einer Linie bis zu einem Abstand, beide Enden eingeschlossen. Einheit: Abstand in m; Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#punktzahl",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punktmenge"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Zahl der Punkte (xsd:double; EMPTY: 0)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Zahl der Punkte einer Punktmenge, auch mit M-Werten. Einheit: Anzahl.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#quantilM",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Messpunkte mit lichter Höhe (MULTIPOINT ZM, M = Höhe), Bodenpunkte, Anteil q"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Höhe (xsd:double); ohne Bodenpunkt Fehler"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: grösste lichte Höhe, die auf mindestens einem Anteil der Bodenfläche erreicht wird; Boden ohne Decke zählt als nicht erreicht. Gegenstück zu geo3d:anteilAb. Einheit: m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#rasterIn",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TIN Z (Boden), Schritt, Randabstand"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT im Grundriss"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Rasterpunkte in der grössten Fläche eines Bodens, vom Rand nach innen versetzt. Einheit: Schritt und Randabstand in m; Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#trefferDarueber",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Flächen (Sammlung von TIN Z), Punkte (MULTIPOINT Z), Spalt, z bis"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT ZM (leer: MULTIPOINT ZM EMPTY), Z = Treffer, M = Abstand zum Punkt"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: je Punkt die Decke darüber, als tiefste nicht steile Fläche oberhalb eines Spalts, mit dem Abstand als M (lichte Höhe). Einheit: m (LN02).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#trefferOben",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Flächen (Sammlung von TIN Z), Punkte, z von, z bis"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT Z (leer: MULTIPOINT Z EMPTY)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: je Punkt der Boden, als höchste nicht steile Fläche zwischen zwei Höhen (lichte Höhe). Einheit: m ü. M. (LN02).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#ueberDach",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Wand (TIN Z), Hauptdach (TIN Z oder leer), Höhe ab, Toleranz"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "xsd:boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: ob eine Wand das Hauptdach durchstösst (Dachaufbau). Einheit: Wahrheitswert; Höhe in m ü. M. (LN02), Toleranz in m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#versetzeOberseite",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TIN Z, Abstand d"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "TIN Z (Stirnflächen fallen weg)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: die Oberseite eines Netzes senkrecht zu ihren Flächen nach unten versetzt (Abzug der Eindeckung). Einheit: Abstand in m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#Baukoerper",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Baukörper",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Teil eines Gebäudes mit eigener Fassadenflucht aus den Aussenwänden; als Aussenwand gilt ein Element mit IsExternal.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#nr",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Nummer des Baukörpers oder der Seite",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#umriss",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#Baukoerper"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.opengis.net/ont/geosparql#wktLiteral"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Fassadenflucht (POLYGON)",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#zone",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#Baukoerper"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.opengis.net/ont/geosparql#wktLiteral"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Umriss + 3 m",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Bereich, in dem Dach- und Wandelemente zum Baukörper gehören.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#zoneBoden",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#Baukoerper"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.opengis.net/ont/geosparql#wktLiteral"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Umriss + 0.5 m",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Bereich, in dem Geschossböden zum Baukörper zählen (Kniestock).",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#zurueck",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#Baukoerper"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.opengis.net/ont/geosparql#wktLiteral"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "zurückversetzte Ringe (Attika)",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#seite",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#ObjectProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#Baukoerper"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Seite der Fassadenflucht",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Seite der Fassadenflucht; ihre Lage steht in geo:asWKT (LINESTRING).",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#laenge",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#double"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Länge der Seite (m)",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#zusammengebautMit",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#ObjectProperty",
+   "http://www.w3.org/2002/07/owl#SymmetricProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#Baukoerper"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#Baukoerper"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "zusammengebaut mit",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Zwei Baukörper mit Hauptnutzfläche oder grösser, bei denen eine Seite des einen an einer Seite des andern anliegt (§ 31 Abs. 2 ABV «einseitig oder mehrseitig»). Eine Ecke allein genügt nicht.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#umrissQuelle",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#Baukoerper"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Herkunft des Umrisses («Dachprojektion»; ohne = Fassadenflucht)",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#dachElement",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#ObjectProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#Baukoerper"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "eigenes Dachelement eines Baukörpers aus der Dachprojektion",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#vorsprungTeil",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb#Fassadenabschnitt"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.opengis.net/ont/geosparql#wktLiteral"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Teile vor der Seite ausserhalb der Fassadenflucht, die zum Gebäude zählen: tiefer als ivhba:MP_Vorsprung_Tiefe alle (Platten, Dach), breiter als ivhba:MP_Vorsprung_Anteil der Seite die Platten (lotrecht vor der Seite; Regel ivhba:vorsprungRezept)",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#wandzone",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#Baukoerper"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.opengis.net/ont/geosparql#wktLiteral"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Umriss + ivhba:MP_Nebenbau_Wandzone (Krone)",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#dach",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#ObjectProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#Baukoerper"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Dachelement, das zum Baukörper zählt",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Dachelement, das zum Baukörper zählt.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#kroneWand",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#ObjectProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#Baukoerper"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Aussenwand, deren Krone beim Baukörper zählt",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Aussenwand, deren Krone beim Baukörper zählt.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#oberkante",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.opengis.net/ont/geosparql#wktLiteral"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Oberkante der Dachkonstruktion entlang der Seite (MULTIPOINT Z)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Oberkante der Dachkonstruktion entlang einer Seite, nur an Seiten, die für die Höhe zählen.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#bodenTreffer",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.opengis.net/ont/geosparql#wktLiteral"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bodentreffer je Rasterpunkt eines Raums (MULTIPOINT Z)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Höhe des Bodens je Rasterpunkt eines Raums, für die lichte Höhe.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#deckeTreffer",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.opengis.net/ont/geosparql#wktLiteral"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Deckentreffer über den Bodentreffern (MULTIPOINT ZM, M = Abstand)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Höhe der Decke über den Bodentreffern, mit dem Abstand als M-Wert (lichte Höhe).",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#nebenbauWand",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Aussenwand, die ein Dach ausserhalb des ersten Wandumrisses trägt (Wand eines Anbaus, nicht in der Fassadenflucht)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wahr für eine Aussenwand eines Anbaus, die ein Dach ausserhalb des ersten Wandumrisses trägt.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#nebenbauKandidat",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Dachelement ausserhalb der Fassadenflucht, Projektion berührt die Flucht nicht (oder Dach einer Anbauwand)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wahr für ein Dachelement ausserhalb der Fassadenflucht, dessen Projektion die Flucht nicht berührt, oder für das Dach einer Anbauwand.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#aussen",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.opengis.net/ont/geosparql#wktLiteral"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "äussere Ringe der Fassadenflucht (GEOMETRYCOLLECTION)",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#innen",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.opengis.net/ont/geosparql#wktLiteral"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "innere Ringe der Fassadenflucht (GEOMETRYCOLLECTION)",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#dachLbFalsch",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#Baukoerper"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Zahl der gezählten Dachelemente ohne LoadBearing = wahr (Hinweis)",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/baukasten#Fassadenflucht",
+  "@type": [
+   "https://w3id.org/ivhb/baukasten#Operation"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Fassadenflucht aus den Aussenwänden",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Umriss der Aussenwände im Grundriss: offene Wandzüge zu Ringen verbunden, kleine Spalten geschlossen, vereinfacht; zu kleine Teile fallen weg.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/baukasten#Dachprojektion",
+  "@type": [
+   "https://w3id.org/ivhb/baukasten#Operation"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Umrisse aus der Projektion getragener Netze",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Umrisse aus der Projektion getragener Dachnetze ausserhalb der Fassadenflucht; sich schneidende Projektionen werden vereinigt, zu kleine Teile fallen weg.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#schliessen",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Spalten schliessen bis (m)",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#vereinfachen",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Toleranz der Vereinfachung (m)",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#mindestflaeche",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "kleinste Fläche eines Baukörpers (m²)",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#beruehrung",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "sich berührende offene Wandzüge verbinden bis (m)",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#ruecksprungTiefe",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "unbedeutende Rücksprünge schliessen bis zur Tiefe (m)",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#ruecksprungAnteil",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "unbedeutende Rücksprünge schliessen bis zum Anteil des Fassadenabschnitts",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#anteilAb",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Messpunkte mit lichter Höhe (MULTIPOINT ZM, M = Höhe), Bodenpunkte, Grenze"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Anteil 0 bis 1 (xsd:double); ohne Bodenpunkt Fehler"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Anteil der Bodenfläche, deren lichte Höhe mindestens eine Grenze erreicht; Boden ohne Decke zählt als nicht erreicht. Gegenstück zu geo3d:quantilM. Einheit: Anteil 0 bis 1; Grenze in m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#firstRichtung",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TINs (GEOMETRYCOLLECTION, Dachflächen), Neigung ab (Grad), Neigung bis (Grad), Eindeutigkeit (0 bis 1)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Richtung des Firsts als Achse, Grad ab Norden im Uhrzeigersinn, 0 bis 180; uneindeutig oder ohne geneigte Fläche Fehler"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Firstrichtung quer zur mittleren Fallrichtung der geneigten Dachflächen, als Achse; ohne eindeutige Richtung (etwa Walmdach) kein Wert. Einheit: Grad ab Norden, 0 bis 180.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#laengsRichtung",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Fläche (Umriss)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Richtung der Längsachse, Grad ab Norden, 0 bis 180"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Richtung der langen Seite des flächenkleinsten umschliessenden Rechtecks (wie ivhb:gebaeudeLaenge), als Achse. Einheit: Grad ab Norden, 0 bis 180.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#winkel",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "zwei Achsen (Grad)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Winkel zwischen den Achsen, Grad, 0 bis 90"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: kleinster Winkel zwischen zwei Achsen (Richtungen ohne Sinn). Einheit: Grad, 0 bis 90.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#hoehenlinie",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Terrain TIN Z, Ort (Umriss), Puffer (m), Mindestgefälle (m/m), Raster (m)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Richtung der Höhenlinie als Achse, Grad ab Norden, 0 bis 180; flacher als das Mindestgefälle Fehler"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Richtung der Höhenlinie des Terrains im Umriss samt Puffer, als Achse (etwa «parallel zum Hang», BZO Dürnten Ziffer 3.3 Abs. 4); zu flach: kein Wert. Einheit: Grad.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#winkelZurNaechsten",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Richtung (Grad), Ort (Umriss), Linien (Sammlung; Flächen über ihren Rand)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Winkel zwischen der Richtung und dem nächsten Linienabschnitt, Grad, 0 bis 90; ohne Abschnitt Fehler"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Winkel zwischen einer Richtung und dem nächstgelegenen Abschnitt von Linien wie Parzellengrenze, Baulinie oder Strasse. Einheit: Grad, 0 bis 90.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#maxUeber",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "http://www.w3.org/2002/07/owl#deprecated": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punkte MULTIPOINT Z, Terrain TIN Z"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "grösste Höhe der Punkte über dem Terrain lotrecht darunter"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: grösste Höhe der Punkte über dem Terrain lotrecht darunter. Veraltet; massgebend ist die Höhe über der Fassadenlinie (geo3d:maxUeberLinie). Einheit: m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcm#schicht",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#ObjectProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "hat Schicht",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet ein Element mit einer seiner Materialschichten.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcm#vonOben",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Rang von oben",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Rang der Schicht von oben, nach der Richtung des Schichtaufbaus (DirectionSense von IfcMaterialLayerSetUsage).",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcm#vonUnten",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Rang von unten",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcm#name",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#string"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Name von Schicht und Material",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Name von Schicht und Material.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ifcm#dicke",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Dicke (m)",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ }
+]

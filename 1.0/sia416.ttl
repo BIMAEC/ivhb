@@ -1,0 +1,129 @@
+# Begriffe der Namensräume https://w3id.org/ivhb/sia416# aus anderen Modulen (erzeugt)
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix owl: <http://www.w3.org/2002/07/owl#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix dct: <http://purl.org/dc/terms/>.
+@prefix sh: <http://www.w3.org/ns/shacl#>.
+@prefix qudt: <http://qudt.org/schema/qudt/>.
+@prefix unit: <http://qudt.org/vocab/unit/>.
+@prefix bot: <https://w3id.org/bot#>.
+@prefix ivhb: <https://w3id.org/ivhb#>.
+@prefix ivhba: <https://w3id.org/ivhb/ableitung#>.
+@prefix bk: <https://w3id.org/ivhb/baukasten#>.
+@prefix sia416: <https://w3id.org/ivhb/sia416#>.
+@prefix geo3d: <https://w3id.org/ivhb/geo3d#>.
+@prefix ifcm: <https://w3id.org/ivhb/ifcm#>.
+@prefix ifcp: <https://w3id.org/ivhb/ifcp/>.
+@prefix bsddp: <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/>.
+@prefix ifc43: <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/>.
+@prefix erl: <https://w3id.org/ivhb/erlasse#>.
+@prefix adms: <http://www.w3.org/ns/adms#>.
+
+sia416:UnbearbeiteteUmgebungsflaeche a owl:Class;
+    rdfs:subClassOf sia416:Flaechenart;
+    rdfs:label "Unbearbeitete Umgebungsfläche"@de;
+    skos:altLabel "UUF"@de;
+    dct:source "SIA 416"@de;
+    sia416:teilVon sia416:Umgebungsflaeche.
+sia416:BearbeiteteUmgebungsflaeche a owl:Class;
+    rdfs:subClassOf sia416:Flaechenart;
+    rdfs:label "Bearbeitete Umgebungsfläche"@de;
+    skos:altLabel "BUF"@de;
+    dct:source "SIA 416"@de;
+    sia416:teilVon sia416:Umgebungsflaeche.
+sia416:Umgebungsflaeche a owl:Class;
+    rdfs:subClassOf sia416:Flaechenart;
+    rdfs:label "Umgebungsfläche"@de;
+    skos:altLabel "UF"@de;
+    dct:source "SIA 416"@de;
+    sia416:teilVon sia416:Grundstuecksflaeche.
+sia416:Gebaeudegrundflaeche a owl:Class;
+    rdfs:subClassOf sia416:Flaechenart;
+    rdfs:label "Gebäudegrundfläche"@de;
+    skos:altLabel "GGF"@de;
+    dct:source "SIA 416"@de;
+    sia416:teilVon sia416:Grundstuecksflaeche.
+sia416:Grundstuecksflaeche a owl:Class;
+    rdfs:subClassOf sia416:Flaechenart;
+    rdfs:label "Grundstücksfläche"@de;
+    skos:altLabel "GSF"@de;
+    dct:source "SIA 416"@de.
+sia416:Nebennutzflaeche a owl:Class;
+    rdfs:subClassOf sia416:Flaechenart;
+    rdfs:label "Nebennutzfläche"@de;
+    skos:altLabel "NNF"@de;
+    dct:source "SIA 416"@de;
+    sia416:teilVon sia416:Nutzflaeche;
+    rdfs:comment "Teil der Nutzfläche, der die Hauptnutzfläche ergänzt, etwa Sanitärräume, Garderoben, Abstellräume, Fahrzeugabstellflächen und Schutzräume (nach SIA d0165)."@de.
+sia416:Hauptnutzflaeche a owl:Class;
+    rdfs:subClassOf sia416:Flaechenart;
+    rdfs:label "Hauptnutzfläche"@de;
+    skos:altLabel "HNF"@de;
+    dct:source "SIA 416"@de;
+    sia416:teilVon sia416:Nutzflaeche;
+    rdfs:comment "Teil der Nutzfläche, der dem Zweck des Gebäudes im engeren Sinn dient (im Wohnbau: Wohnen, Schlafen, Kochen)."@de.
+sia416:Funktionsflaeche a owl:Class;
+    rdfs:subClassOf sia416:Flaechenart;
+    rdfs:label "Funktionsfläche"@de;
+    skos:altLabel "FF"@de;
+    dct:source "SIA 416"@de;
+    sia416:teilVon sia416:Nettogeschossflaeche;
+    rdfs:comment "Teil der Nettogeschossfläche für die Haustechnik: Heizung, Lüftung, Schächte."@de.
+sia416:Verkehrsflaeche a owl:Class;
+    rdfs:subClassOf sia416:Flaechenart;
+    rdfs:label "Verkehrsfläche"@de;
+    skos:altLabel "VF"@de;
+    dct:source "SIA 416"@de;
+    sia416:teilVon sia416:Nettogeschossflaeche;
+    rdfs:comment "Teil der Nettogeschossfläche für den Zugang zu den Räumen: Korridore ausserhalb der Wohnung, Treppen, Rampen, Lifte."@de.
+sia416:Nutzflaeche a owl:Class;
+    rdfs:subClassOf sia416:Flaechenart;
+    rdfs:label "Nutzfläche"@de;
+    skos:altLabel "NF"@de;
+    dct:source "SIA 416"@de;
+    sia416:teilVon sia416:Nettogeschossflaeche;
+    rdfs:comment "Teil der Nettogeschossfläche, der dem Zweck des Gebäudes im weiteren Sinn dient."@de.
+sia416:KonstruktionsflaecheNichtTragend a owl:Class;
+    rdfs:subClassOf sia416:Flaechenart;
+    rdfs:label "Konstruktionsfläche nicht tragend"@de;
+    dct:source "SIA 416"@de;
+    sia416:teilVon sia416:Konstruktionsflaeche.
+sia416:KonstruktionsflaecheTragend a owl:Class;
+    rdfs:subClassOf sia416:Flaechenart;
+    rdfs:label "Konstruktionsfläche tragend"@de;
+    dct:source "SIA 416"@de;
+    sia416:teilVon sia416:Konstruktionsflaeche.
+sia416:Konstruktionsflaeche a owl:Class;
+    rdfs:subClassOf sia416:Flaechenart;
+    rdfs:label "Konstruktionsfläche"@de;
+    skos:altLabel "KF"@de;
+    dct:source "SIA 416"@de;
+    sia416:teilVon sia416:Geschossflaeche;
+    rdfs:comment "Grundrissfläche der Wände, Stützen und anderen Bauteile."@de.
+sia416:Nettogeschossflaeche a owl:Class;
+    rdfs:subClassOf sia416:Flaechenart;
+    rdfs:label "Nettogeschossfläche"@de;
+    skos:altLabel "NGF"@de;
+    dct:source "SIA 416"@de;
+    sia416:teilVon sia416:Geschossflaeche;
+    rdfs:comment "Geschossfläche zwischen den Bauteilen, also ohne Konstruktionsfläche."@de.
+sia416:Geschossflaeche a owl:Class;
+    rdfs:subClassOf sia416:Flaechenart;
+    rdfs:label "Geschossfläche"@de;
+    skos:altLabel "GF"@de;
+    dct:source "SIA 416"@de;
+    rdfs:comment "Umschlossene und überdeckte Grundrissfläche der zugänglichen Geschosse, mit den Konstruktionsflächen."@de.
+sia416:Flaechenart a owl:Class;
+    rdfs:label "Flächenart nach SIA 416"@de;
+    dct:source "SIA 416"@de.
+sia416:flaechenart a owl:AnnotationProperty;
+    rdfs:label "Flächenart"@de;
+    rdfs:comment "Verbindet ein Mass der Ontologie (etwa ivhb:hauptnutzflaeche) mit der Flächenart nach SIA 416, die es misst."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Die Norm kennt die Flächenarten, nicht die Masse der Ontologie; die Zuordnung ist darum eine eigene Festlegung."@de, "Begründung: Verbindet ein Mass mit der Flächenart nach SIA 416; die Norm nennt die Flächenarten, die Verbindung legt die Prüfung fest."@de.
+sia416:teilVon a owl:AnnotationProperty;
+    rdfs:label "Teil von"@de;
+    rdfs:comment "Gliederung der Flächen nach SIA 416: die Fläche ist ein Teil der genannten Fläche. Die Teile einer Ebene überschneiden sich nicht und ergeben zusammen das Ganze. Die Summe der Masse (Werte) steht getrennt davon in ivhb:summeVon."@de;
+    dct:source "SIA 416"@de.

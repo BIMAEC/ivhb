@@ -1,6 +1,6 @@
 [
  {
-  "@id": "https://w3id.org/ivhb/geo3d#",
+  "@id": "https://w3id.org/ivhb/modul/geo3d",
   "@type": [
    "http://www.w3.org/2002/07/owl#Ontology"
   ],
@@ -31,20 +31,17 @@
   ],
   "http://www.w3.org/2002/07/owl#versionIRI": [
    {
-    "@id": "https://w3id.org/ivhb/0.3/geo3d"
+    "@id": "https://w3id.org/ivhb/1.0/modul/geo3d"
    }
   ],
   "http://www.w3.org/2002/07/owl#imports": [
    {
-    "@id": "https://w3id.org/ivhb"
-   },
-   {
-    "@id": "https://w3id.org/ivhb/messung"
+    "@id": "https://w3id.org/ivhb/modul/ivhb"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
-    "@value": "IVHB: geo3d, Funktionen und Baukörper für 3D-Höhen",
+    "@value": "Werkzeug: 3D-Geometrie als Funktionen und Baukörper",
     "@language": "de"
    }
   ]
@@ -2952,48 +2949,6 @@
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
     "@value": "Misst: grösste Höhe der Punkte über dem Terrain lotrecht darunter. Veraltet; massgebend ist die Höhe über der Fassadenlinie (geo3d:maxUeberLinie). Einheit: m.",
-    "@language": "de"
-   }
-  ]
- },
- {
-  "@id": "https://w3id.org/ivhb/ifcm#",
-  "@type": [
-   "http://www.w3.org/2002/07/owl#Ontology"
-  ],
-  "http://www.w3.org/ns/adms#status": [
-   {
-    "@value": "Vorschlag",
-    "@language": "de"
-   }
-  ],
-  "http://purl.org/dc/terms/license": [
-   {
-    "@id": "https://creativecommons.org/licenses/by/4.0/"
-   }
-  ],
-  "http://purl.org/dc/terms/creator": [
-   {
-    "@value": "Liane Keller"
-   },
-   {
-    "@value": "David Müller"
-   }
-  ],
-  "http://purl.org/dc/terms/bibliographicCitation": [
-   {
-    "@value": "Masterarbeit MSc VDC, FHNW, HS 2026",
-    "@language": "de"
-   }
-  ],
-  "http://www.w3.org/2002/07/owl#versionIRI": [
-   {
-    "@id": "https://w3id.org/ivhb/0.3/ifcm"
-   }
-  ],
-  "http://www.w3.org/2000/01/rdf-schema#label": [
-   {
-    "@value": "IVHB: Materialschichten aus dem IFC",
     "@language": "de"
    }
   ]

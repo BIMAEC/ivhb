@@ -1,0 +1,311 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix ivhb: <https://w3id.org/ivhb#> .
+@prefix rd: <https://w3id.org/ivhb/regeldatei#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/ivhb/zonen/Neftenbach-WG2_45> a owl:Ontology ;
+  adms:status "Vorschlag"@de ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dct:creator "Liane Keller" , "David Müller" ;
+  dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0/zonen/Neftenbach-WG2_45> ;
+  owl:imports <https://w3id.org/ivhb/modul/gemeinden> .
+
+# Regeldatei der Zone Neftenbach WG2/45.
+# Jeder Wert und jeder Zustand trägt einen Prüfstand (rd:pruefstand): entwurf = gegen den BZO-Text gelesen, nicht fachlich bestätigt; durchgesehen = fachlich bestätigt (rd:geprueftAm).
+
+rd:Zone_Neftenbach_WG2_45 a ivhb:Bauzone ;
+  ivhb:zonenCode "WG2/45" ;
+  rd:gemeinde "Neftenbach" ;
+  ivhb:regelt ivhb:H10_Bautypen ;
+  ivhb:hinweisFundstelle [ ivhb:hinweisart ivhb:H10_Bautypen ; ivhb:artikel "BZO Neftenbach Art. 15" ; ivhb:randtitel "Terrassenhäuser" ; rd:quelle "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 2 von 3 Läufen" ] ;
+  rd:nichtGeregelt [ rd:punkt "grundabstand_herabsetzung" ; rd:quelle "BZO Neftenbach, Art. 12 Abs. 1 Grundmasse" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "grundabstand_herabsetzung_grenze" ; rd:quelle "BZO Neftenbach, Art. 12 Abs. 1 Grundmasse" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "gebaeudeabstand" ; rd:quelle "BZO Neftenbach, Art. 12 Abs. 1 (Grundmasse der Zone) ohne Gebäudeabstand" ; rd:folge "es gilt der Kanton (§ 271 PBG)" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "hws_zweifel" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "breite_max" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "zusammenrechnen_mehrlaenge" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "gesamthoehe" ; rd:quelle "BZO Neftenbach Art. 12 Abs. 1 (Grundmasse der Zone) ohne Gesamthöhe" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "kniestock" ; rd:quelle "Kantonal geregelt: § 275 Abs. 2 PBG, Kniestockhöhe bis 1,5 m; die BZO regelt nichts Eigenes" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "raumhoehe" ; rd:quelle "BZO ohne eigene Vorgabe zur lichten Höhe; § 304 PBG" ; rd:folge "es gilt der Kanton: 2.4 m" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "baumasse" ; rd:quelle "BZO Neftenbach Art. 12 Abs. 1 (Grundmasse der Zone) ohne Baumassenziffer" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "ueberbauung" ; rd:quelle "BZO Neftenbach Art. 12 Abs. 1 (Grundmasse der Zone) ohne Überbauungsziffer" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "gruenflaeche" ; rd:quelle "BZO Neftenbach, Art. 12 Abs. 1 Grundmasse" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] .
+
+rd:Zone_Neftenbach_WG2_45__grenzabstand_klein a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:vorlage ivhb:ZH_KleinerGrundabstand ;
+  ivhb:wert "5.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art12_Abs1> ;
+  rd:punkt "grenzabstand_klein" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Neftenbach_WG2_45__grenzabstand_gross a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:vorlage ivhb:ZH_GrosserGrundabstand ;
+  ivhb:wert "8.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art12_Abs1> ;
+  rd:punkt "grenzabstand_gross" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Neftenbach_WG2_45__grenzabstand_kleinbaute a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:vorlage ivhb:ZH_KleinbautenGrenzabstand ;
+  ivhb:wert "3.5"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 37 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art37_Abs1> ;
+  rd:punkt "grenzabstand_kleinbaute" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Neftenbach_WG2_45__mehrlaenge_klein a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:vorlage ivhb:ZH_MehrlaengeKlein ;
+  ivhb:schwelle "16.0"^^xsd:decimal ;
+  ivhb:anteil "0.25"^^xsd:decimal ;
+  ivhb:hoechstwert "5.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 18; Art. 12 Abs. 1 / Art. 18" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art18> , <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art12_Abs1> ;
+  rd:punkt "mehrlaenge_klein_schwelle" , "mehrlaenge_klein_anteil" , "mehrlaenge_klein_hoechst" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Neftenbach_WG2_45__mehrlaenge_gross a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:vorlage ivhb:ZH_MehrlaengeGross ;
+  ivhb:schwelle "16.0"^^xsd:decimal ;
+  ivhb:anteil "0.25"^^xsd:decimal ;
+  ivhb:hoechstwert "5.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 18 («der Grundabstand», gilt für beide)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art18> ; ivhb:begruendung "«der Grundabstand», gilt für beide"@de ;
+  rd:punkt "mehrlaenge_gross_schwelle" , "mehrlaenge_gross_anteil" , "mehrlaenge_gross_hoechst" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Neftenbach_WG2_45__hws_seite a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise ;
+  rdfs:label "Hauptwohnseite: Merkmal"@de ;
+  ivhb:parameter "hauptwohnseite" ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 17" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art17> ;
+  rd:punkt "hws_seite" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Neftenbach_WG2_45__laenge_max a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:fuerMass ivhb:gebaeudeLaenge ;
+  ivhb:wert "40.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art12_Abs1> ;
+  rd:punkt "laenge_max" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Neftenbach_WG2_45__laenge_kleinbauten a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:fuerMessweise ivhb:Gebaeudelaenge_Messweise ;
+  rdfs:label "Gebäudelänge: Kleinbauten"@de ;
+  ivhb:parameter "zaehlen_nicht_mit" ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 37 Abs. 2 (bis 50 m²); nicht_geregelt akzeptiert, kantonal zählen nicht" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art37_Abs2> ; ivhb:begruendung "nicht_geregelt akzeptiert, kantonal zählen nicht"@de ;
+  rd:punkt "laenge_kleinbauten" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Neftenbach_WG2_45__zusammenrechnen_gebaeudelaenge a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:vorlage ivhb:ZH_Zusammenrechnen_Gebaeudelaenge ;
+  ivhb:fuerMessweise ivhb:Gebaeudelaenge_Messweise ;
+  rdfs:label "Gebäudelänge: Gebäude mit kleinerem Abstand (m) zusammenrechnen"@de ;
+  ivhb:wert "6.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 13 (Gebäudelänge)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art13> ;
+  rd:punkt "zusammenrechnen_gebaeudelaenge" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Neftenbach_WG2_45__fassadenhoehe a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:fuerMass ivhb:fassadenHoehe ;
+  ivhb:wert "8.1"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art12_Abs1> ;
+  rd:punkt "fassadenhoehe" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Neftenbach_WG2_45__giebel_zuschlag a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:vorlage ivhb:ZH_GiebelZuschlag ;
+  ivhb:hoechstwert "7.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art12_Abs1> ;
+  rd:punkt "giebel_zuschlag" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Neftenbach_WG2_45__attika_zuschlag a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:vorlage ivhb:ZH_AttikaZuschlag ;
+  ivhb:wert "3.3"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art12_Abs1> ;
+  rd:punkt "attika_zuschlag" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Neftenbach_WG2_45__bruestung_zuschlag a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:vorlage ivhb:ZH_BruestungZuschlag ;
+  ivhb:auswahl [ ivhb:art ivhb:MassUeberSchwelle ; ivhb:mass ivhb:attikageschossZahl ; ivhb:schwelle 0 ] ;
+  ivhb:auswahl [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:giebelseite ] ;
+  rdfs:comment "nur mit Attikageschoss und nur traufseitig («darf die Fassadenhöhe (traufseitig) um 1 m erhöht werden»): nicht an Seiten mit ivhb:giebelseite."@de ;
+  skos:editorialNote "Offen: Bei Flachdach setzt die Prüfung keine Giebelseite; dann gilt der Zuschlag an allen Seiten. «offen oder verglast» nicht unterschieden."@de ;
+  ivhb:wert "1.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 2" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art12_Abs2> ;
+  rd:punkt "bruestung_zuschlag" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Neftenbach_WG2_45__vollgeschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:fuerMass ivhb:vollgeschossZahl ;
+  ivhb:wert "2.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art12_Abs1> ;
+  rd:punkt "vollgeschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+# Dach- und Attikageschosse (Art. 12 Abs. 1, Spalte WG2/45: «Dachgeschosse max. 2 oder Attikageschosse max. 1»; Art. 14 Abs. 3).
+#    Zusammen höchstens 2, davon höchstens 1 Attikageschoss: gibt beide Fälle der «oder»-Zeile.
+rd:Zone_Neftenbach_WG2_45__dach_attika_geschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:fuerMass ivhb:dachUndAttikageschossZahl ;
+  ivhb:wert "2.0"^^xsd:decimal ;
+  rdfs:comment "Grundmasse WG2/45: Dachgeschosse max. 2 oder Attikageschosse max. 1. Hier die Zahl der Dach- und Attikageschosse zusammen, höchstens 2."@de ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art12_Abs1> ;
+  rd:punkt "dach_attika_geschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-11"^^xsd:date .
+
+rd:Zone_Neftenbach_WG2_45__attikageschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:fuerMass ivhb:attikageschossZahl ;
+  ivhb:wert "1.0"^^xsd:decimal ;
+  rdfs:comment "Grundmasse WG2/45: Attikageschosse max. 1; Art. 14 Abs. 3: «Bei Bauten mit Flachdächern ist maximal ein Attikageschoss zulässig.»"@de ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1; Art. 14 Abs. 3" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art12_Abs1> , <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art14_Abs3> ;
+  rd:punkt "attikageschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-11"^^xsd:date ;
+  skos:editorialNote "Offen: ein Dachgeschoss und ein Attikageschoss zugleich lässt die «oder»-Zeile offen; die Prüfung erlaubt es (zusammen 2, Attika 1)."@de .
+
+rd:Zone_Neftenbach_WG2_45__untergeschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:fuerMass ivhb:untergeschossZahl ;
+  ivhb:wert "1.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art12_Abs1> ;
+  rd:punkt "untergeschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Neftenbach_WG2_45__ausnuetzung a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:fuerMass ivhb:ausnuetzungsziffer ;
+  ivhb:wert "0.45"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 12 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art12_Abs1> ;
+  rd:punkt "ausnuetzung" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Neftenbach_WG2_45__dachaufbauten a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:vorlage ivhb:ZH_FlachdachAufbauten_Anteil ;
+  ivhb:auswahl [ ivhb:art ivhb:MassUeberSchwelle ; ivhb:mass ivhb:attikageschossZahl ; ivhb:schwelle 0 ] ;
+  rdfs:comment "Art. 14 Abs. 2: bei Attikageschossen Dachaufbauten höchstens 1/3 der Fassadenlänge. Gilt bei Flachdach (Attikageschoss), gemessen als Dachaufbauten bei Flachdach; ohne Attikageschoss gilt der Kanton (1/2, § 292 lit. b PBG). Bei Schrägdach nennt Art. 14 keinen Anteil: Kanton 1/2."@de ; skos:editorialNote "Art. 14 Abs. 1 regelt bei Schrägdach nur, dass Dachaufbauten im ersten Dachgeschoss liegen."@de ;
+  skos:editorialNote "Wortlaut von Art. 14 Abs. 2 an der Gesetzesstelle."@de ;
+  skos:editorialNote "Rundung: höchstens 1/3 als 0.33334, auf 5 Stellen aufgerundet, damit genau 1/3 eingehalten ist."@de ;
+  ivhb:wert "0.33334"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 14 Abs. 2" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art14_Abs2> ;
+  rd:punkt "dachaufbauten" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Neftenbach_WG2_45__strassenabstand a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:fuerMass ivhb:strassenAbstand ;
+  rdfs:comment "ohne Baulinie 6.00 m für oberirdische Gebäude, wie § 265 Abs. 1 PBG. Nicht abgebildet: 3.50 m gegenüber Wegen. Unterirdische Bauten und Unterniveaubauten: eigene Grenzwerte strassenabstand_unterirdisch und strassenabstand_unterniveau."@de ;
+  ivhb:wert "6.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 39" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art39> ;
+  rd:punkt "strassenabstand" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+# Strassenabstand unterirdischer Bauten und Unterniveaubauten ohne Baulinie. Die Klasse kommt aus der
+#    Einstufung über ivhb:terrainUeberragen (zuerich.ttl). Zwei Werte, weil die Bedingungen UND sind (ODER = zwei Datensätze). Fehlt das
+#    Strassengebiet in den Daten, meldet Urteil_NichtPruefbarGruende den Grund (kein Urteil).
+rd:Zone_Neftenbach_WG2_45__strassenabstand_unterirdisch a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:fuerMass ivhb:strassenAbstand ;
+  ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse ivhb:UnterirdischeBaute ] ;
+  ivhb:vorrangVor rd:Zone_Neftenbach_WG2_45__strassenabstand ;
+  rdfs:comment "ohne Baulinie 3.0 m für unterirdische Bauten (vor dem Wert für oberirdische Gebäude). «Unterirdische Bauten und Unterniveaubauten haben allgemein einen Abstand von 3.00 m einzuhalten.»"@de ;
+  ivhb:wert "3.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 39 (PDF S. 14)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art39> ;
+  rd:punkt "strassenabstand_unterirdisch" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Neftenbach_WG2_45__strassenabstand_unterniveau a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:fuerMass ivhb:strassenAbstand ;
+  ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse ivhb:Unterniveaubaute ] ;
+  ivhb:vorrangVor rd:Zone_Neftenbach_WG2_45__strassenabstand ;
+  rdfs:comment "ohne Baulinie 3.0 m für Unterniveaubauten (vor dem Wert für oberirdische Gebäude). «Unterirdische Bauten und Unterniveaubauten haben allgemein einen Abstand von 3.00 m einzuhalten.»"@de ;
+  ivhb:wert "3.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 39 (PDF S. 14)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art39> ;
+  rd:punkt "strassenabstand_unterniveau" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+

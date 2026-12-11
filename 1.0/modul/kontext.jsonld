@@ -1,0 +1,956 @@
+[
+ {
+  "@id": "https://w3id.org/ivhb/modul/kontext",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Ontology"
+  ],
+  "http://www.w3.org/ns/adms#status": [
+   {
+    "@value": "Vorschlag",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/license": [
+   {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "http://purl.org/dc/terms/creator": [
+   {
+    "@value": "Liane Keller"
+   },
+   {
+    "@value": "David Müller"
+   }
+  ],
+  "http://purl.org/dc/terms/bibliographicCitation": [
+   {
+    "@value": "Masterarbeit MSc VDC, FHNW, HS 2026",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#versionIRI": [
+   {
+    "@id": "https://w3id.org/ivhb/1.0/modul/kontext"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#imports": [
+   {
+    "@id": "https://w3id.org/ivhb/modul/ivhb"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/modul/quellen"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Werkzeug: Kontext der Parzelle (Tabelle Ebene → Rohfakt)",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#Kontextebene",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Ebene eines Geodienstes im Kontext der Parzelle",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Eine Ebene (Layer) eines Geodienstes, aus der die Prüfung Rohfakten der Umgebung lädt. Laden, nicht Messen.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#schluessel",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Kontextebene"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#string"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Schlüssel im Kontext",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Name der Liste der Geodienste im Kontext, zu der die Ebene gehört.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#rohfakt",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#ObjectProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Kontextebene"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Klasse des Rohfakts",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Die Klasse, als die jedes Objekt der Ebene in den Faktengraphen kommt (rdf:type).",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#begriff",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#ObjectProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Kontextebene"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Begriff",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Der Begriff der IVHB oder des PBG (ivhb:) oder von BOT, für den der Rohfakt steht. Nur Verweis, keine Ableitung.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#iriStamm",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Kontextebene"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#string"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Stamm der IRI ohne Kennung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Ohne feste Kennung heisst das i-te Objekt der Liste urn:<Stamm>:<i> (die eigene Parzelle urn:parzelle:eigene). Nur im Lauf eindeutig.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#kennung",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Kontextebene"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#string"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Art der festen Kennung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "egrid: eidgenössischer Grundstücksidentifikator (Art. 18 GBV); egid: eidgenössischer Gebäudeidentifikator (GWR); objid: Objekt-ID der Quelle (INTERLIS-OID), nur im Datensatz eindeutig. Das Objekt heisst urn:<kennung>:<Wert>, bei objid urn:<Stamm>:objid:<Wert>, und trägt dct:identifier <Wert>.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#reihenfolge",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Kontextebene"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Reihenfolge",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Reihenfolge, in der die Listen in den Kontext geschrieben werden; 0 = die eigene Parzelle.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#ebene",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Kontextebene"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#string"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Name der Ebene im Dienst",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Name des Layers (WFS TYPENAMES, geo.admin layer id, STAC collection), wie im Dienst, unverändert.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#auswahl",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Auswahl",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Auswahl: an einer Kontextebene als Text, welche Objekte der Ebene genommen werden; an einem Gruppenknoten der Messung der Begriff mit ivhba:elemente.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#verweis",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#ObjectProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Kontextebene"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Verweis auf eine amtliche URI",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Je Objekt der Ebene, das das Merkmal (ivhba:verweisMerkmal) hat, schreibt die Prüfung einen Verweis mit dem Prädikat ivhba:verweisPraedikat auf die URI aus ivhba:uriStamm und dem Wert. Mehrere Werte (durch Leerzeichen getrennt) geben mehrere Verweise. Fehlt das Merkmal, gibt es keinen Verweis.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#verweisMerkmal",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#string"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Merkmal",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Name des Merkmals am Eintrag des Geodienstes, das die Kennung trägt.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#verweisPraedikat",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#ObjectProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Prädikat des Verweises",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Das Prädikat, mit dem das Objekt auf die amtliche URI verweist.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#uriStamm",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#string"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Stamm der amtlichen URI",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Die URI ohne Kennung; an sie wird der Wert des Merkmals angehängt.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#Kontext_parzelle",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Kontextebene"
+  ],
+  "https://w3id.org/ivhb/ableitung#schluessel": [
+   {
+    "@value": "parzelle"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@id": "https://w3id.org/ivhb/quelle/geoadmin-cadastralwebmap"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#reihenfolge": [
+   {
+    "@value": "0",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#rohfakt": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#AVParzelle"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#begriff": [
+   {
+    "@id": "https://w3id.org/ivhb#Grundstueck"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#iriStamm": [
+   {
+    "@value": "parzelle"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#kennung": [
+   {
+    "@value": "egrid"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ebene": [
+   {
+    "@value": "ch.kantone.cadastralwebmap-farbe"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#auswahl": [
+   {
+    "@value": "die Liegenschaft, die den Anker (Mitte des Modells) enthält",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#verweis": [
+   {
+    "@id": "_:n3-210"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-210",
+  "https://w3id.org/ivhb/ableitung#verweisMerkmal": [
+   {
+    "@value": "bfs"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#verweisPraedikat": [
+   {
+    "@id": "http://schema.org/containedInPlace"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#uriStamm": [
+   {
+    "@value": "https://ld.admin.ch/municipality/"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#Kontext_terrain",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Kontextebene"
+  ],
+  "https://w3id.org/ivhb/ableitung#schluessel": [
+   {
+    "@value": "terrain"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@id": "https://w3id.org/ivhb/quelle/swissalti3d"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#rohfakt": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Terrainquelle"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#begriff": [
+   {
+    "@id": "https://w3id.org/ivhb#Terrain"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ebene": [
+   {
+    "@value": "ch.swisstopo.swissalti3d"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#auswahl": [
+   {
+    "@value": "Kacheln 0.5 m LV95, neueste Ausgabe je Kachel, bevorzugt LN02 (2056_5728)",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#Kontext_gebaeudeadressen",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Kontextebene"
+  ],
+  "https://w3id.org/ivhb/ableitung#schluessel": [
+   {
+    "@value": "gebaeudeadressen"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@id": "https://w3id.org/ivhb/quelle/geoadmin-gebaeudeadressen"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ebene": [
+   {
+    "@value": "ch.swisstopo.amtliches-gebaeudeadressverzeichnis"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#auswahl": [
+   {
+    "@value": "nur live: Adressen im Kasten der AV-Gebäude mit EGID ± 5 m; je EGID (bdg_egid) die EGAID (adr_egaid), nur wenn genau eine; gibt merkmale.adresse",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#Kontext_strassenverzeichnis",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Kontextebene"
+  ],
+  "https://w3id.org/ivhb/ableitung#schluessel": [
+   {
+    "@value": "strassenverzeichnis"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@id": "https://w3id.org/ivhb/quelle/geoadmin-strassenverzeichnis"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ebene": [
+   {
+    "@value": "ch.swisstopo.amtliches-strassenverzeichnis"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#auswahl": [
+   {
+    "@value": "nur live: Strassen im Kasten ± 60 m; je Name einer Achse des Strassengebiets und BFS-Nummer (stn_label, com_fosnr) die ESID (str_esid), nur wenn genau eine; gibt merkmale.strasse",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#hoehenbezug",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#ObjectProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Höhenbezug",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Höhensystem der Z-Werte eines Features, als IRI im EPSG-Register (5728 LN02, 5729 LHN95); die Lage steht im WKT (EPSG 2056). Gesetzt am Terrain (ivhba:Terrainquelle), wenn die Kacheln von swissALTI3D bekannt sind, je System ein Wert, ohne Umrechnung; ohne Angabe ist der Höhenbezug unbekannt.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#MP_Strassengebiet_Anteil_Min",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "0.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Schwelle, mit der die Prüfung ein Bauteil oder eine Seite einem Begriff zuordnet, den das Recht nur in Worten fasst; das Recht nennt keinen Wert.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Mindestanteil Strassenfläche einer Nachbarliegenschaft, damit sie Strassengebiet ist",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Eine Liegenschaft (nicht die eigene) zählt als ivhba:Strassengebiet, wenn mindestens dieser Anteil ihrer Fläche AV-Bodenbedeckung der Art Strasse, Trottoir oder Verkehrsinsel ist; Bahn und Flugplatz zählen als befestigte Fläche, nicht als Strasse.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#MP_Parzelle_Angrenzend_Toleranz",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "0.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Toleranz für Fugen und Rundung im Modell, damit Teile, die sich im Bau berühren, auch in der Messung zusammengehören; das Recht nennt keinen Wert.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Abstand (m), bis zu dem zwei Parzellenumrisse als angrenzend gelten",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Die Umrisse benachbarter Parzellen der amtlichen Vermessung teilen ihre Grenze; die Toleranz fängt nur Rundung auf.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#MP_Boden_Unterirdisch",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#parameter": [
+   {
+    "@value": "unterirdisch"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bodenbedeckung, die unterirdisch ist (Teilwort im Text der AV)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Unterirdische Gebäude der amtlichen Vermessung stehen nicht über dem Terrain; sie zählen weder als Nachbargebäude noch als Grünfläche.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Bodenbedeckung der amtlichen Vermessung (GIS-ZH); IVHB 7.2 Gebäudeabstand zwischen projizierten Fassadenlinien",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#MP_Boden_Gebaeude",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#parameter": [
+   {
+    "@value": "gebäude"
+   },
+   {
+    "@value": "gebaeude"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bodenbedeckung, die ein Gebäude ist (Teilwort im Text der AV)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Gebäude der amtlichen Vermessung über dem Terrain; aus ihnen wird der Gebäudeabstand zu Nachbargebäuden gemessen.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Bodenbedeckung der amtlichen Vermessung (GIS-ZH); IVHB 7.2",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#MP_Boden_Strasse",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#parameter": [
+   {
+    "@value": "strasse"
+   },
+   {
+    "@value": "trottoir"
+   },
+   {
+    "@value": "verkehrsinsel"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bodenbedeckung, die Verkehrsfläche ist (Teilwort im Text der AV)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verkehrsflächen der amtlichen Vermessung; aus ihrem Anteil folgt das Strassengebiet (ivhba:MP_Strassengebiet_Anteil_Min).",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Bodenbedeckung der amtlichen Vermessung (GIS-ZH); IVHB 8.1 Hinweis auf Strassenflächen",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#MP_Boden_Befestigt",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#parameter": [
+   {
+    "@value": "befestigt"
+   },
+   {
+    "@value": "wasserbecken"
+   },
+   {
+    "@value": "bahn"
+   },
+   {
+    "@value": "flugplatz"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bodenbedeckung, die befestigt ist (Teilwort im Text der AV)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Versiegelte Flächen ohne Gebäude und Strassen; sie zählen nicht als Grünfläche.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Bodenbedeckung der amtlichen Vermessung (GIS-ZH); IVHB 8.5 nicht versiegelt",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#MP_AVGebaeude_EigenerAnteil",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "0.3",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Anteil der Überdeckung, über dem ein Gebäude der AV das geprüfte Gebäude selbst ist",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Ein Gebäude der amtlichen Vermessung ist kein Nachbargebäude, sondern das Gebäude des Modells, wenn mehr als dieser Anteil seines Umrisses im Umriss des Modells liegt oder umgekehrt. Die Vermessung zeigt den Bestand, das Modell das Projekt; die Schwelle fängt Abweichungen der Umrisse auf.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IVHB 7.2 Gebäudeabstand zu anderen Gebäuden",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Abgrenzung und Messweise sind eine eigene Festlegung.",
+    "@language": "de"
+   }
+  ]
+ }
+]

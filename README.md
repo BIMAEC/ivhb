@@ -4,7 +4,7 @@ Maschinenlesbare Fassung der harmonisierten Baubegriffe der Schweiz (IVHB, Anhan
 Mass aus einem IFC-Modell entsteht, die Regeln des Kantons Zürich (PBG, ABV) und die IFC-Merkmale, die eine automatische Prüfung
 eines Baugesuchs aus einem BIM-Modell braucht.
 
-Version 0.3, Stand 10.12.2026. Autoren: Liane Keller ([@DPPIP3](https://github.com/DPPIP3)) und David Müller ([@BIMAEC](https://github.com/BIMAEC)), MSc VDC FHNW, HS 2026.
+Version 1.0, Stand 11.12.2026. Autoren: Liane Keller ([@DPPIP3](https://github.com/DPPIP3)) und David Müller ([@BIMAEC](https://github.com/BIMAEC)), MSc VDC FHNW, HS 2026.
 
 Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den
 SIA wieder. Massgebend ist immer der Rechtstext.
@@ -29,25 +29,27 @@ Bezeichner (w3id.org). Sie leiten auf die Seiten dieses Repositories weiter, je 
 |---|---|
 | `latest/` | Neueste Fassung: je Modul `<modul>.ttl`, `<modul>.jsonld` und `<modul>.html` |
 | `latest/modul/` | Jedes Modul genau so, wie es ist (`https://w3id.org/ivhb/modul/<name>`) |
-| `0.3/` | Version 0.3, vorerst eine Kopie von `latest/` |
+| `latest/zonen/` | Zonendateien je Gemeinde und Zone (`https://w3id.org/ivhb/zonen/<Zone>`) |
+| `1.0/` | Eingefrorene Version 1.0 (`https://w3id.org/ivhb/1.0/…`) |
 | `index.html` | Übersicht aller Module |
 
-Die Module sind in vier Schichten geordnet. Eine Datei nennt nur Begriffe aus tieferen Schichten oder aus ihrer eigenen Schicht.
+Die Module unter `latest/modul/` gehören zu vier Gruppen. Die Rechtsebenen bauen aufeinander auf (Gemeinde → Zürich → IVHB);
+IVHB und Werkzeuge verweisen gegenseitig aufeinander. Ein anderer Kanton ersetzt `zuerich` und `gemeinden`.
 
 | Schicht | Modul | Inhalt |
 |---|---|---|
-| 1 Kern | `ivhb` | Begriffe der IVHB und das Prüfmodell (Prüfgrösse, Grenzwert, Vorlage, Rechtsebene) |
-| 2 Messen | `messung`, `geo3d`, `geo3d-funktionen` | Rezepte und Messparameter; 3D-Geometrie als Funktionen; Beschreibung dieser Funktionen zum Nachbauen (Vorschlag im Stil von GeoSPARQL, kein Standard) |
-| 2 Messen | `ableitung`, `baukasten` | Namensräume der Messbegriffe: je eine Datei mit allen Begriffen dieses Namensraums |
-| 2 Messen | `sia416`, `merkmale`, `erlasse`, `quellen` | Flächenarten nach SIA 416; Merkmale aus dem IFC; Erlasse und Gesetzesstellen; Quellen der Geodaten |
-| 3 Kanton | `ivhb-zh`, `recht-zh`, `recht-gemeinden` | Zürcher Begriffe und Vorlagen; Rechtsdaten des Kantons und der Gemeinden |
-| 4 Regeln | `regeln`, `erkennung`, `kontext`, `erlasse-kontrolle` | Regeln und Formen; Erkennung der Begriffe im IFC; Kontext der Parzelle; Kontrolle der Gesetzesstellen |
+| 1 Kern | `ivhb` | Begriffe der IVHB und Prüfmodell, Messvorschriften, IVHB-Regeln, SIA 416, Wortlaut IVHB |
+| 2 Werkzeug | `regelkern`, `geo3d`, `geo3d-funktionen` | Allgemeiner Regelkern und Vokabular der Messung; 3D-Geometrie als Funktionen und ihre Beschreibung (Vorschlag im Stil von GeoSPARQL, kein Standard) |
+| 2 Werkzeug | `erkennung`, `merkmale`, `kontext`, `erlasse-kontrolle`, `quellen` | Erkennung der Begriffe im IFC; Merkmale aus dem IFC; Kontext der Parzelle; Kontrolle der Gesetzesstellen; Quellen der Daten |
+| 3 Kanton | `zuerich` | Zürcher Begriffe, Vorlagen, Zahlen, Messparameter und Regeln (PBG, ABV), Wortlaut |
+| 4 Gemeinde | `gemeinden` | Werte der Gemeinden ohne eigene Zonendatei, Wortlaut der Bau- und Zonenordnungen |
 
-Je Namensraum gibt es eine Seite gleichen Namens mit allen seinen Begriffen. Zu den Modulen oben kommen darum die Seiten `ifcm`, `ifcp`, `regeldatei` und `quelle`; `zh` ist dieselbe Seite wie `ivhb-zh`.
+Je Namensraum gibt es unter `latest/` eine Seite mit allen seinen Begriffen: `ivhb`, `ableitung`, `baukasten`, `sia416`, `geo3d`,
+`ifcm`, `ifcp`, `merkmale`, `erlasse`, `regeln`, `regeldatei` und `quelle`.
 
 
 ## Zitierweise
-Keller, L., Müller, D., 2026. IVHB Grundontologie für IFC-Prüfung + Erweiterungen Kanton Zürich, Version 0.3.
+Keller, L., Müller, D., 2026. IVHB Grundontologie für IFC-Prüfung + Erweiterungen Kanton Zürich, Version 1.0.
 Zenodo. DOI: _DOI folgt beim GitHub-Release_. https://w3id.org/ivhb
 
 Die Angaben zum Zitieren stehen auch in `CITATION.cff`. GitHub zeigt sie über «Cite this repository» an.
@@ -57,9 +59,9 @@ Die Angaben zum Zitieren stehen auch in `CITATION.cff`. GitHub zeigt sie über �
 - **Nicht von einer Fachperson bestätigt.** Die Werte der Zonen wurden mit Hilfe eines Sprachmodells aus den Bau- und Zonenordnungen
   gelesen und gegen den Text geprüft. Eine unabhängige Fachperson hat sie nicht bestätigt. Auslegungen von
   Gesetzestexten sind als solche vermerkt.
-- **Lücken im Data Dictionary.** Von 111 Begriffen haben 0 keine deutsche Definition (`skos:definition`) und 2 keine Fundstelle
+- **Lücken im Data Dictionary.** Von 123 Begriffen haben 12 keine deutsche Definition (`skos:definition`) und 3 keine Fundstelle
   (`dct:source`). 37 Begriffe haben einen französischen Namen.
-- **Vorläufig.** Die Version 0.3 ist ein Zwischenstand. Begriffe können sich noch ändern.
+- **Stand.** Die Version 1.0 ist ein eingefrorener Stand. Spätere Änderungen erscheinen unter einer neuen Version.
 
 Genauer beschreibt die Grenzen der Ontologie und ihrer Anwendung das README des
 [IVHB-IFC-Checkers](https://github.com/BIMAEC/IVHB-IFC-Checker).

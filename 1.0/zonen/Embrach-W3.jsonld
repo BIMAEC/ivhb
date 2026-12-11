@@ -1,0 +1,2090 @@
+[
+ {
+  "@id": "https://w3id.org/ivhb/zonen/Embrach-W3",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Ontology"
+  ],
+  "http://www.w3.org/ns/adms#status": [
+   {
+    "@value": "Vorschlag",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/license": [
+   {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "http://purl.org/dc/terms/creator": [
+   {
+    "@value": "Liane Keller"
+   },
+   {
+    "@value": "David Müller"
+   }
+  ],
+  "http://purl.org/dc/terms/bibliographicCitation": [
+   {
+    "@value": "Masterarbeit MSc VDC, FHNW, HS 2026",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#versionIRI": [
+   {
+    "@id": "https://w3id.org/ivhb/1.0/zonen/Embrach-W3"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#imports": [
+   {
+    "@id": "https://w3id.org/ivhb/modul/gemeinden"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3",
+  "@type": [
+   "https://w3id.org/ivhb#Bauzone"
+  ],
+  "https://w3id.org/ivhb#zonenCode": [
+   {
+    "@value": "W3"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#gemeinde": [
+   {
+    "@value": "Embrach"
+   }
+  ],
+  "https://w3id.org/ivhb#ueberbauungsart": [
+   {
+    "@id": "https://w3id.org/ivhb#GeschlosseneUeberbauung"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#fundstelle_ueberbauungsart": [
+   {
+    "@value": "BZO Embrach, Art. 33; Art. 11 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#anmerkung_ueberbauungsart": [
+   {
+    "@value": "Nur wenn an ein bestehendes Gebäude angebaut oder gleichzeitig gebaut wird (Art. 11 Abs. 1): Bedingung nicht abgebildet. Gesamtlänge bis zur zonengemässen Gebäudelänge: als Grenzwert gesamtlaenge (Art. 33)."
+   }
+  ],
+  "https://w3id.org/ivhb#regelt": [
+   {
+    "@id": "https://w3id.org/ivhb#H23_HwsZweifel"
+   },
+   {
+    "@id": "https://w3id.org/ivhb#H03_Nutzweise"
+   },
+   {
+    "@id": "https://w3id.org/ivhb#H09_Arealueberbauung"
+   },
+   {
+    "@id": "https://w3id.org/ivhb#H20_Messvorschriften"
+   }
+  ],
+  "https://w3id.org/ivhb#hinweisFundstelle": [
+   {
+    "@id": "_:n3-311"
+   },
+   {
+    "@id": "_:n3-312"
+   },
+   {
+    "@id": "_:n3-313"
+   },
+   {
+    "@id": "_:n3-314"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#nichtGeregelt": [
+   {
+    "@id": "_:n3-315"
+   },
+   {
+    "@id": "_:n3-316"
+   },
+   {
+    "@id": "_:n3-321"
+   },
+   {
+    "@id": "_:n3-322"
+   },
+   {
+    "@id": "_:n3-323"
+   },
+   {
+    "@id": "_:n3-324"
+   },
+   {
+    "@id": "_:n3-325"
+   },
+   {
+    "@id": "_:n3-326"
+   },
+   {
+    "@id": "_:n3-327"
+   },
+   {
+    "@id": "_:n3-328"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#nichtValidiert": [
+   {
+    "@id": "_:n3-317"
+   },
+   {
+    "@id": "_:n3-318"
+   },
+   {
+    "@id": "_:n3-319"
+   },
+   {
+    "@id": "_:n3-320"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-311",
+  "https://w3id.org/ivhb#hinweisart": [
+   {
+    "@id": "https://w3id.org/ivhb#H23_HwsZweifel"
+   }
+  ],
+  "https://w3id.org/ivhb#artikel": [
+   {
+    "@value": "BZO Embrach Art. 47 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "Durchsicht des Autors, 08.12.2026"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-312",
+  "https://w3id.org/ivhb#hinweisart": [
+   {
+    "@id": "https://w3id.org/ivhb#H03_Nutzweise"
+   }
+  ],
+  "https://w3id.org/ivhb#artikel": [
+   {
+    "@value": "BZO Embrach Art. 34"
+   }
+  ],
+  "https://w3id.org/ivhb#randtitel": [
+   {
+    "@value": "Nutzweise"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 3 von 3 Läufen"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-313",
+  "https://w3id.org/ivhb#hinweisart": [
+   {
+    "@id": "https://w3id.org/ivhb#H20_Messvorschriften"
+   }
+  ],
+  "https://w3id.org/ivhb#artikel": [
+   {
+    "@value": "BZO Embrach Art. 45 Abs. 2"
+   }
+  ],
+  "https://w3id.org/ivhb#randtitel": [
+   {
+    "@value": "Kleinbauten und Anbauten: Fassadenlängen unter 4.00 m Abstand zusammenrechnen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Embrach Art. 45 Abs. 2"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-314",
+  "https://w3id.org/ivhb#hinweisart": [
+   {
+    "@id": "https://w3id.org/ivhb#H09_Arealueberbauung"
+   }
+  ],
+  "https://w3id.org/ivhb#artikel": [
+   {
+    "@value": "BZO Embrach Art. 43"
+   }
+  ],
+  "https://w3id.org/ivhb#randtitel": [
+   {
+    "@value": "Arealüberbauung"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 3 von 3 Läufen"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-315",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "grundabstand_herabsetzung"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Embrach, Art. 31 Abs. 1 und 2 Grundmasse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-316",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "grundabstand_herabsetzung_grenze"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Embrach, Art. 31 Abs. 1 und 2 Grundmasse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-317",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "gebaeudeabstand"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "§ 271 PBG"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#anmerkung": [
+   {
+    "@value": "Kein eigener Wert der BZO für W3 (Art. 11 mit 7.00 m gilt für die Kernzone); es gilt der Kanton (§ 271 PBG)"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-318",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "breite_max"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-319",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "laenge_kleinbauten"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-320",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "zusammenrechnen_gebaeudelaenge"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-321",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "gesamthoehe"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Embrach Art. 31 (Grundmasse der Zone): Gesamthöhe nur für W4, nicht für W3"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-322",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "dachgeschosse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Embrach, Art. 31 Abs. 1 und 2 Grundmasse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-323",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "attikageschosse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Embrach, Art. 31 Abs. 1 und 2 Grundmasse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-324",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "kniestock"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "Kantonal geregelt: § 275 Abs. 2 PBG, Kniestockhöhe bis 1,5 m; die BZO regelt nichts Eigenes"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-325",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "raumhoehe"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO ohne eigene Vorgabe zur lichten Höhe; § 304 PBG"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#folge": [
+   {
+    "@value": "es gilt der Kanton: 2.4 m"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-326",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "ausnuetzung"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Embrach Art. 31 (Grundmasse der Zone) ohne Ausnützungsziffer"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-327",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "ueberbauung"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Embrach Art. 31 (Grundmasse der Zone) ohne Überbauungsziffer"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-328",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "strassenabstand"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "BZO Embrach Art. 48 regelt nur unterirdische Bauten und Unterniveaubauten (3.50 m); für oberirdische Gebäude gilt § 265 Abs. 1 PBG"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__grenzabstand_klein",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_KleinerGrundabstand"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "5.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 31 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "grenzabstand_klein"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__grenzabstand_gross",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_GrosserGrundabstand"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "14.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 31 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "grenzabstand_gross"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__grenzabstand_kleinbaute",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_KleinbautenGrenzabstand"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "3.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 45 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art45_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "grenzabstand_kleinbaute"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__mehrlaenge_klein",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_MehrlaengeKlein"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "12.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#anteil": [
+   {
+    "@value": "0.2",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#hoechstwert": [
+   {
+    "@value": "5.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#ausnahme": [
+   {
+    "@id": "_:n3-329"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 47 Abs. 2 (kleiner Grundabstand; kein Mehrlängenzuschlag auf der Seite gegenüber dem grossen Grundabstand)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art47_Abs2"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "mehrlaenge_klein_schwelle"
+   },
+   {
+    "@value": "mehrlaenge_klein_anteil"
+   },
+   {
+    "@value": "mehrlaenge_klein_hoechst"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-329",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#gegenueberHauptwohnseite"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "BZO Embrach, Art. 47 Abs. 2: «Für die Gebäudeseite, welche gegenüber dem grossen Grundabstand (Abs. 1) liegt, ist kein Mehrlängenzuschlag zu beachten.»",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__mehrlaenge_gross",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_MehrlaengeGross"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "20.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#anteil": [
+   {
+    "@value": "0.2",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#hoechstwert": [
+   {
+    "@value": "7.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 47 Abs. 3"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art47_Abs3"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "mehrlaenge_gross_schwelle"
+   },
+   {
+    "@value": "mehrlaenge_gross_anteil"
+   },
+   {
+    "@value": "mehrlaenge_gross_hoechst"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__hws_seite",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMessweise": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Hauptwohnseite_Messweise"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Hauptwohnseite: Merkmal",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#parameter": [
+   {
+    "@value": "besonnte_seite"
+   },
+   {
+    "@value": "laengere_seite"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 47 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art47_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "hws_seite"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__hws_zweifel",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMessweise": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Hauptwohnseite_Messweise"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Hauptwohnseite: Entscheid im Zweifel",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#parameter": [
+   {
+    "@value": "behoerde"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 47 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art47_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "hws_zweifel"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__laenge_max",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gebaeudeLaenge"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "40.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 31 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "laenge_max"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__gesamtlaenge",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gesamtLaenge"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "40.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 33 (Gesamtlänge = zonengemässe Gebäudelänge, Art. 31 Abs. 1)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art33"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "gesamtlaenge"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-09",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__zusammenrechnen_mehrlaenge",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Zusammenrechnen_Mehrlaenge"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMessweise": [
+   {
+    "@id": "https://w3id.org/ivhb#Mehrlaenge_Messweise"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Mehrlänge: Gebäude mit kleinerem Abstand (m) zusammenrechnen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "7.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 47 Abs. 4 (Mehrlänge)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art47_Abs4"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "zusammenrechnen_mehrlaenge"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__fassadenhoehe",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#fassadenHoehe"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "10.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 31 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "fassadenhoehe"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__giebel_zuschlag",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_GiebelZuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb#hoechstwert": [
+   {
+    "@value": "7.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 31 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "giebel_zuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__attika_zuschlag",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_AttikaZuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "3.3",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 31 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "attika_zuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__bruestung_zuschlag",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_BruestungZuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-330"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "nur mit Attikageschoss; die Fussnote hängt an der Zeile «Fassadenhöhe mit Attikageschoss». «Innerhalb von einem Meter ab Fassadenflucht» = Rückversatz unter 1 m wie § 278 Abs. 2 PBG.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Offen: «offen oder verglast», «an dieser Stelle» (je Abschnitt) und «max. 1.00 m … möglich» (hier immer 1.0) nicht unterschieden.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "1.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 31 Fussnote *"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Fn1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "bruestung_zuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-330",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#attikageschossZahl"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "0",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__vollgeschosse",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#vollgeschossZahl"
+   }
+  ],
+  "https://w3id.org/ivhb#entfaellt": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 31 Abs. 2"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs2"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "vollgeschosse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__dach_attika_geschosse",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#dachUndAttikageschossZahl"
+   }
+  ],
+  "https://w3id.org/ivhb#entfaellt": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 31 Abs. 2"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs2"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "dach_attika_geschosse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__untergeschosse",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#untergeschossZahl"
+   }
+  ],
+  "https://w3id.org/ivhb#entfaellt": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 31 Abs. 2"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs2"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "untergeschosse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__baumasse",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#baumassenziffer"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "2.8",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#ausnahme": [
+   {
+    "@id": "_:n3-331"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 31 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "baumasse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-331",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#istKleinbaute"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "BZO Embrach, Art. 45 Abs. 3: Kleinbauten und Anbauten gemäss ABV sind nicht an die Baumassenziffer anrechenbar; Kleinbauten zählen nicht zur Baumasse",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__gruenflaeche",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gruenflaechenziffer"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "0.4",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 31 Abs. 1 (min. 40 %)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "gruenflaeche"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__strassenabstand_unterirdisch",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#strassenAbstand"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-332"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "ohne Baulinie 3.5 m für unterirdische Bauten (Zone vor Kanton: vor § 265 Abs. 1 PBG).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Offen: Die BZO nennt nur kommunale Strassen; die Art der Strasse steht nicht in den Daten, der Wert gilt gegenüber jedem Strassengebiet.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "3.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 48 (PDF S. 18)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art48"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "strassenabstand_unterirdisch"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-332",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#KontextInKlasse"
+   }
+  ],
+  "https://w3id.org/ivhb#klasse": [
+   {
+    "@id": "https://w3id.org/ivhb#UnterirdischeBaute"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__strassenabstand_unterniveau",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#strassenAbstand"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-333"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "ohne Baulinie 3.5 m für Unterniveaubauten (Zone vor Kanton: vor § 265 Abs. 1 PBG).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Offen: Die BZO nennt nur kommunale Strassen; die Art der Strasse steht nicht in den Daten, der Wert gilt gegenüber jedem Strassengebiet.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "3.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 48 (PDF S. 18)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art48"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "strassenabstand_unterniveau"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-333",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#KontextInKlasse"
+   }
+  ],
+  "https://w3id.org/ivhb#klasse": [
+   {
+    "@id": "https://w3id.org/ivhb#Unterniveaubaute"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__grenzabstand_kleinbaute_klein",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_KleinbautenGrenzabstand"
+   }
+  ],
+  "https://w3id.org/ivhb#auswahl": [
+   {
+    "@id": "_:n3-334"
+   }
+  ],
+  "https://w3id.org/ivhb#vorrangVor": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Embrach_W3__grenzabstand_kleinbaute"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Grenzabstand von Kleinbauten und Anbauten 2.0 m, sofern die Fassadenlängen nicht mehr als 6.0 m betragen (Gebäudelänge ≤ 6.0 m). Nicht abgebildet: Fassadenlängen von Kleinbauten und Anbauten unter 4.0 m gegenseitigem Abstand zusammenrechnen (Hinweis H20).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Auslegung, nicht amtlich bestätigt: «kann reduziert werden» als Recht des Bauherrn gelesen, nicht als Ermessen der Behörde.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "2.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Embrach, Art. 45 Abs. 2 (PDF S. 18)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Embrach_Art45_Abs2"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "grenzabstand_kleinbaute_klein"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-08",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-334",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
+   }
+  ],
+  "https://w3id.org/ivhb#mass": [
+   {
+    "@id": "https://w3id.org/ivhb#gebaeudeLaenge"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "6.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ]
+ }
+]

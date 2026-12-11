@@ -48,10 +48,3 @@ ifcm:schicht a owl:ObjectProperty;
     rdfs:comment "Verbindet ein Element mit einer seiner Materialschichten."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn."@de.
-<https://w3id.org/ivhb/ifcm#> a owl:Ontology;
-    adms:status "Vorschlag"@de;
-    dct:license <https://creativecommons.org/licenses/by/4.0/>;
-    dct:creator "Liane Keller", "David Müller";
-    dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de;
-    owl:versionIRI <https://w3id.org/ivhb/0.3/ifcm>;
-    rdfs:label "IVHB: Materialschichten aus dem IFC"@de.

@@ -1,6 +1,6 @@
 [
  {
-  "@id": "https://w3id.org/ivhb/kontext",
+  "@id": "https://w3id.org/ivhb/modul/kontext",
   "@type": [
    "http://www.w3.org/2002/07/owl#Ontology"
   ],
@@ -31,23 +31,20 @@
   ],
   "http://www.w3.org/2002/07/owl#versionIRI": [
    {
-    "@id": "https://w3id.org/ivhb/0.3/kontext"
+    "@id": "https://w3id.org/ivhb/1.0/modul/kontext"
    }
   ],
   "http://www.w3.org/2002/07/owl#imports": [
    {
-    "@id": "https://w3id.org/ivhb/zh"
+    "@id": "https://w3id.org/ivhb/modul/ivhb"
    },
    {
-    "@id": "https://w3id.org/ivhb/recht-zh"
-   },
-   {
-    "@id": "https://w3id.org/ivhb/recht-gemeinden"
+    "@id": "https://w3id.org/ivhb/modul/quellen"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
-    "@value": "Kontext: Zuordnung Ebene → Rohfakt, Höhenbezug",
+    "@value": "Werkzeug: Kontext der Parzelle (Tabelle Ebene → Rohfakt)",
     "@language": "de"
    }
   ]
@@ -355,12 +352,7 @@
  {
   "@id": "https://w3id.org/ivhb/ableitung#auswahl",
   "@type": [
-   "http://www.w3.org/2002/07/owl#DatatypeProperty"
-  ],
-  "http://www.w3.org/2000/01/rdf-schema#range": [
-   {
-    "@id": "http://www.w3.org/2001/XMLSchema#string"
-   }
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
@@ -370,7 +362,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Welche Objekte der Ebene genommen werden (als Text).",
+    "@value": "Auswahl: an einer Kontextebene als Text, welche Objekte der Ebene genommen werden; an einem Gruppenknoten der Messung der Begriff mit ivhba:elemente.",
     "@language": "de"
    }
   ],
@@ -405,7 +397,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Je Objekt der Ebene, das das Merkmal (ivhba:verweisMerkmal) hat, schreibt die Prüfung <Objekt> <ivhba:verweisPraedikat> <ivhba:uriStamm + Wert>. Mehrere Werte (durch Leerzeichen getrennt) geben mehrere Verweise. Fehlt das Merkmal, gibt es keinen Verweis.",
+    "@value": "Je Objekt der Ebene, das das Merkmal (ivhba:verweisMerkmal) hat, schreibt die Prüfung einen Verweis mit dem Prädikat ivhba:verweisPraedikat auf die URI aus ivhba:uriStamm und dem Wert. Mehrere Werte (durch Leerzeichen getrennt) geben mehrere Verweise. Fehlt das Merkmal, gibt es keinen Verweis.",
     "@language": "de"
    }
   ],
@@ -576,12 +568,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#verweis": [
    {
-    "@id": "_:n3-205"
+    "@id": "_:n3-210"
    }
   ]
  },
  {
-  "@id": "_:n3-205",
+  "@id": "_:n3-210",
   "https://w3id.org/ivhb/ableitung#verweisMerkmal": [
    {
     "@value": "bfs"
@@ -595,456 +587,6 @@
   "https://w3id.org/ivhb/ableitung#uriStamm": [
    {
     "@value": "https://ld.admin.ch/municipality/"
-   }
-  ]
- },
- {
-  "@id": "https://w3id.org/ivhb/ableitung#Kontext_avGebaeude",
-  "@type": [
-   "https://w3id.org/ivhb/ableitung#Kontextebene"
-  ],
-  "https://w3id.org/ivhb/ableitung#schluessel": [
-   {
-    "@value": "avGebaeude"
-   }
-  ],
-  "http://purl.org/dc/terms/source": [
-   {
-    "@id": "https://w3id.org/ivhb/quelle/giszh-ogd-0401"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#reihenfolge": [
-   {
-    "@value": "1",
-    "@type": "http://www.w3.org/2001/XMLSchema#integer"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#rohfakt": [
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#AVGebaeude"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#begriff": [
-   {
-    "@id": "https://w3id.org/bot#Building"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#iriStamm": [
-   {
-    "@value": "avgebaeude"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#kennung": [
-   {
-    "@value": "egid"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#ebene": [
-   {
-    "@value": "ms:ogd-0401_arv_basis_avzh_bodenbedeckung_f"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#auswahl": [
-   {
-    "@value": "Bodenbedeckung Art Gebäude im Suchrand 30 m um die Umrisse der Baukörper, ohne die eigenen",
-    "@language": "de"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#verweis": [
-   {
-    "@id": "_:n3-206"
-   },
-   {
-    "@id": "_:n3-207"
-   }
-  ]
- },
- {
-  "@id": "_:n3-206",
-  "https://w3id.org/ivhb/ableitung#verweisMerkmal": [
-   {
-    "@value": "bfs"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#verweisPraedikat": [
-   {
-    "@id": "http://schema.org/containedInPlace"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#uriStamm": [
-   {
-    "@value": "https://ld.admin.ch/municipality/"
-   }
-  ]
- },
- {
-  "@id": "_:n3-207",
-  "https://w3id.org/ivhb/ableitung#verweisMerkmal": [
-   {
-    "@value": "adresse"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#verweisPraedikat": [
-   {
-    "@id": "http://schema.org/address"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#uriStamm": [
-   {
-    "@value": "https://geo.ld.admin.ch/location/address/"
-   }
-  ]
- },
- {
-  "@id": "https://w3id.org/ivhb/ableitung#Kontext_verkehrsbaulinien",
-  "@type": [
-   "https://w3id.org/ivhb/ableitung#Kontextebene"
-  ],
-  "https://w3id.org/ivhb/ableitung#schluessel": [
-   {
-    "@value": "verkehrsbaulinien"
-   }
-  ],
-  "http://purl.org/dc/terms/source": [
-   {
-    "@id": "https://w3id.org/ivhb/quelle/giszh-ogd-0158"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#reihenfolge": [
-   {
-    "@value": "2",
-    "@type": "http://www.w3.org/2001/XMLSchema#integer"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#rohfakt": [
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#Verkehrsbaulinie"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#begriff": [
-   {
-    "@id": "https://w3id.org/ivhb#Baulinie"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#iriStamm": [
-   {
-    "@value": "verkehrsbaulinie"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#kennung": [
-   {
-    "@value": "objid"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#ebene": [
-   {
-    "@value": "ms:ogd-0158_arv_basis_abstandslinie_baulinie_l"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#auswahl": [
-   {
-    "@value": "typ_txt Baulinie.Verkehr, wirksamkeit links oder rechts; rechts umgedreht",
-    "@language": "de"
-   }
-  ]
- },
- {
-  "@id": "https://w3id.org/ivhb/ableitung#Kontext_waldabstandslinien",
-  "@type": [
-   "https://w3id.org/ivhb/ableitung#Kontextebene"
-  ],
-  "https://w3id.org/ivhb/ableitung#schluessel": [
-   {
-    "@value": "waldabstandslinien"
-   }
-  ],
-  "http://purl.org/dc/terms/source": [
-   {
-    "@id": "https://w3id.org/ivhb/quelle/giszh-ogd-0152"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#reihenfolge": [
-   {
-    "@value": "3",
-    "@type": "http://www.w3.org/2001/XMLSchema#integer"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#rohfakt": [
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#WaldabstandslinieGis"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#begriff": [
-   {
-    "@id": "https://w3id.org/ivhb#Waldabstandslinie"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#iriStamm": [
-   {
-    "@value": "waldabstandslinie"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#kennung": [
-   {
-    "@value": "objid"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#ebene": [
-   {
-    "@value": "ms:ogd-0152_arv_basis_abstandslinie_wald_l"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#auswahl": [
-   {
-    "@value": "typ_txt Waldabstandslinie, rechtsstatus inKraft, wirksamkeit links oder rechts",
-    "@language": "de"
-   }
-  ]
- },
- {
-  "@id": "https://w3id.org/ivhb/ableitung#Kontext_waldgrenzen",
-  "@type": [
-   "https://w3id.org/ivhb/ableitung#Kontextebene"
-  ],
-  "https://w3id.org/ivhb/ableitung#schluessel": [
-   {
-    "@value": "waldgrenzen"
-   }
-  ],
-  "http://purl.org/dc/terms/source": [
-   {
-    "@id": "https://w3id.org/ivhb/quelle/giszh-ogd-0150"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#reihenfolge": [
-   {
-    "@value": "4",
-    "@type": "http://www.w3.org/2001/XMLSchema#integer"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#rohfakt": [
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#Waldgrenze"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#iriStamm": [
-   {
-    "@value": "waldgrenze"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#kennung": [
-   {
-    "@value": "objid"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#ebene": [
-   {
-    "@value": "ms:ogd-0150_arv_basis_abstandslinie_waldgrenze_l"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#auswahl": [
-   {
-    "@value": "alle Linien",
-    "@language": "de"
-   }
-  ]
- },
- {
-  "@id": "https://w3id.org/ivhb/ableitung#Kontext_gewaesserabstandslinien",
-  "@type": [
-   "https://w3id.org/ivhb/ableitung#Kontextebene"
-  ],
-  "https://w3id.org/ivhb/ableitung#schluessel": [
-   {
-    "@value": "gewaesserabstandslinien"
-   }
-  ],
-  "http://purl.org/dc/terms/source": [
-   {
-    "@id": "https://w3id.org/ivhb/quelle/giszh-ogd-0153"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#reihenfolge": [
-   {
-    "@value": "5",
-    "@type": "http://www.w3.org/2001/XMLSchema#integer"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#rohfakt": [
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#GewaesserabstandslinieGis"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#begriff": [
-   {
-    "@id": "https://w3id.org/ivhb#Gewaesserabstandslinie"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#iriStamm": [
-   {
-    "@value": "gewaesserabstandslinie"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#kennung": [
-   {
-    "@value": "objid"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#ebene": [
-   {
-    "@value": "ms:ogd-0153_arv_basis_abstandslinie_gewaesser_l"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#auswahl": [
-   {
-    "@value": "rechtsstatus inKraft (fehlt er: inKraft), wirksamkeit links oder rechts",
-    "@language": "de"
-   }
-  ]
- },
- {
-  "@id": "https://w3id.org/ivhb/ableitung#Kontext_strassengebiet",
-  "@type": [
-   "https://w3id.org/ivhb/ableitung#Kontextebene"
-  ],
-  "https://w3id.org/ivhb/ableitung#schluessel": [
-   {
-    "@value": "strassengebiet"
-   }
-  ],
-  "http://purl.org/dc/terms/source": [
-   {
-    "@id": "https://w3id.org/ivhb/quelle/giszh-ogd-0404"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#reihenfolge": [
-   {
-    "@value": "6",
-    "@type": "http://www.w3.org/2001/XMLSchema#integer"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#rohfakt": [
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#Strassengebiet"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#iriStamm": [
-   {
-    "@value": "strassengebiet"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#kennung": [
-   {
-    "@value": "egrid"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#ebene": [
-   {
-    "@value": "ms:ogd-0404_arv_basis_avzh_liegenschaften_f"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#auswahl": [
-   {
-    "@value": "Liegenschaften im Kasten ± 60 m, ab 50 % Bodenbedeckung Strasse, Trottoir oder Verkehrsinsel, nicht die eigene; Namen aus ms:ogd-0476_arv_basis_avzh_strassenachsen_l",
-    "@language": "de"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#verweis": [
-   {
-    "@id": "_:n3-208"
-   }
-  ]
- },
- {
-  "@id": "_:n3-208",
-  "https://w3id.org/ivhb/ableitung#verweisMerkmal": [
-   {
-    "@value": "strasse"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#verweisPraedikat": [
-   {
-    "@id": "http://purl.org/dc/terms/relation"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#uriStamm": [
-   {
-    "@value": "https://geo.ld.admin.ch/location/street/"
-   }
-  ]
- },
- {
-  "@id": "https://w3id.org/ivhb/ableitung#Kontext_bodenflaechen",
-  "@type": [
-   "https://w3id.org/ivhb/ableitung#Kontextebene"
-  ],
-  "https://w3id.org/ivhb/ableitung#schluessel": [
-   {
-    "@value": "bodenflaechen"
-   }
-  ],
-  "http://purl.org/dc/terms/source": [
-   {
-    "@id": "https://w3id.org/ivhb/quelle/giszh-ogd-0401"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#reihenfolge": [
-   {
-    "@value": "7",
-    "@type": "http://www.w3.org/2001/XMLSchema#integer"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#rohfakt": [
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#Bodenflaeche"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#iriStamm": [
-   {
-    "@value": "bodenflaeche"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#ebene": [
-   {
-    "@value": "ms:ogd-0401_arv_basis_avzh_bodenbedeckung_f"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#auswahl": [
-   {
-    "@value": "alle Flächen im Kasten ± 60 m",
-    "@language": "de"
-   }
-  ]
- },
- {
-  "@id": "https://w3id.org/ivhb/ableitung#Kontext_zonen",
-  "@type": [
-   "https://w3id.org/ivhb/ableitung#Kontextebene"
-  ],
-  "https://w3id.org/ivhb/ableitung#schluessel": [
-   {
-    "@value": "zonen"
-   }
-  ],
-  "http://purl.org/dc/terms/source": [
-   {
-    "@id": "https://w3id.org/ivhb/quelle/giszh-ogd-0156"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#begriff": [
-   {
-    "@id": "https://w3id.org/ivhb#Bauzone"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#ebene": [
-   {
-    "@value": "ms:ogd-0156_arv_basis_np_gn_zonenflaeche_f"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#auswahl": [
-   {
-    "@value": "die Grundnutzung mit dem grössten Anteil an der Parzelle; mit Zonendatei dazu die Zonendatei",
-    "@language": "de"
    }
   ]
  },
@@ -1388,7 +930,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
-    "@value": "Anteil der Überdeckung, ab dem ein Gebäude der AV das geprüfte Gebäude selbst ist",
+    "@value": "Anteil der Überdeckung, über dem ein Gebäude der AV das geprüfte Gebäude selbst ist",
     "@language": "de"
    }
   ],

@@ -119,13 +119,3 @@ ifcp:pset a owl:AnnotationProperty;
     rdfs:comment "Name des Property Sets oder Quantity Sets im IFC, aus dem das Merkmal gelesen wird."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Angabe, wo ein Merkmal im IFC steht (Property Set, Name); die IFC-Norm schreibt das nicht als Begriff vor."@de.
-<https://w3id.org/ivhb/ifcp/> a owl:Ontology;
-    adms:status "Vorschlag"@de;
-    dct:license <https://creativecommons.org/licenses/by/4.0/>;
-    dct:creator "Liane Keller", "David Müller";
-    dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de;
-    owl:versionIRI <https://w3id.org/ivhb/0.3/ifcp>;
-    owl:imports <https://w3id.org/ivhb>;
-    rdfs:label "IVHB: Merkmale aus dem IFC (eigene Psets, Qto, Attribute)"@de;
-    owl:versionInfo "0.3";
-    dct:issued "2026-12-09"^^xsd:date.

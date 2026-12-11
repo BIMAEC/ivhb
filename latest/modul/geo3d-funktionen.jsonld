@@ -1,6 +1,6 @@
 [
  {
-  "@id": "https://w3id.org/ivhb/geo3d-funktionen",
+  "@id": "https://w3id.org/ivhb/modul/geo3d-funktionen",
   "@type": [
    "http://www.w3.org/2002/07/owl#Ontology"
   ],
@@ -26,22 +26,6 @@
   "http://purl.org/dc/terms/bibliographicCitation": [
    {
     "@value": "Masterarbeit MSc VDC, FHNW, HS 2026",
-    "@language": "de"
-   }
-  ],
-  "http://www.w3.org/2002/07/owl#versionIRI": [
-   {
-    "@id": "https://w3id.org/ivhb/0.3/geo3d-funktionen"
-   }
-  ],
-  "http://www.w3.org/2002/07/owl#imports": [
-   {
-    "@id": "https://w3id.org/ivhb/geo3d#"
-   }
-  ],
-  "http://www.w3.org/2000/01/rdf-schema#label": [
-   {
-    "@value": "IVHB: geo3d-funktionen, Beschreibung der 3D-Funktionen zum Nachbauen",
     "@language": "de"
    }
   ],
@@ -82,6 +66,22 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Eigene Festlegung: GeoSPARQL 1.1 rechnet Topologie und Masse in 2D; Höhen über Terrain, Fassadenlinien und Volumen brauchen eigene Funktionen. Offene Umsetzung im Repo IVHB-IFC-Checker.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#versionIRI": [
+   {
+    "@id": "https://w3id.org/ivhb/1.0/modul/geo3d-funktionen"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#imports": [
+   {
+    "@id": "https://w3id.org/ivhb/modul/geo3d"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Werkzeug: Beschreibung der geo3d-Funktionen",
     "@language": "de"
    }
   ]

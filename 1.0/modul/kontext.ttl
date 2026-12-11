@@ -1,0 +1,173 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ivhb: <https://w3id.org/ivhb#> .
+@prefix ivhba: <https://w3id.org/ivhb/ableitung#> .
+@prefix q: <https://w3id.org/ivhb/quelle/> .
+@prefix schema: <http://schema.org/> .
+
+# Werkzeug: Kontext der Parzelle (Tabelle Ebene → Rohfakt)
+# IVHB ist die Grundlage, Zürich die Erweiterung, dazu die Gemeinden und das Werkzeug ohne kantonalen Bezug.
+
+<https://w3id.org/ivhb/modul/kontext> a owl:Ontology ;
+  adms:status "Vorschlag"@de ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dct:creator "Liane Keller" , "David Müller" ;
+  dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ; ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0/modul/kontext> ;
+  owl:imports <https://w3id.org/ivhb/modul/ivhb> , <https://w3id.org/ivhb/modul/quellen> ;
+  rdfs:label "Werkzeug: Kontext der Parzelle (Tabelle Ebene → Rohfakt)"@de .
+
+# ====================================================================================================
+# aus kontext.ttl
+# ====================================================================================================
+# Kontext der Parzelle: welche Ebene eines Geodienstes welcher Begriff ist (Geodaten wie IFC).
+# Die Tabelle legt je Ebene fest, als welche Klasse, mit welcher IRI (feste Kennung oder Stamm) und in welcher Reihenfolge die Objekte
+# in den Kontext kommen. Die Abfrage der Dienste selbst (Adresse, Filter) gehört nicht zur Ontologie.
+# Keine neue fachliche Bedeutung: die Rohfakt-Klassen (ivhba:AVParzelle, ivhba:AVGebaeude, ...) bestehen schon;
+# ivhba:begriff nennt nur den Begriff der IVHB/des PBG, für den der Rohfakt steht.
+
+# ---------------------------------------------------------------------------------------------------------------- Vokabular der Tabelle
+ivhba:Kontextebene a owl:Class ; rdfs:label "Ebene eines Geodienstes im Kontext der Parzelle"@de ;
+  rdfs:comment "Eine Ebene (Layer) eines Geodienstes, aus der die Prüfung Rohfakten der Umgebung lädt. Laden, nicht Messen."@de ;
+  dct:source "Eigene Festlegung"@de .
+
+ivhba:schluessel a owl:DatatypeProperty ; rdfs:domain ivhba:Kontextebene ; rdfs:range xsd:string ;
+  rdfs:label "Schlüssel im Kontext"@de ; rdfs:comment "Name der Liste der Geodienste im Kontext, zu der die Ebene gehört."@de ; dct:source "Eigene Festlegung"@de .
+
+ivhba:rohfakt a owl:ObjectProperty ; rdfs:domain ivhba:Kontextebene ;
+  rdfs:label "Klasse des Rohfakts"@de ; rdfs:comment "Die Klasse, als die jedes Objekt der Ebene in den Faktengraphen kommt (rdf:type)."@de ; dct:source "Eigene Festlegung"@de .
+
+ivhba:begriff a owl:ObjectProperty ; rdfs:domain ivhba:Kontextebene ;
+  rdfs:label "Begriff"@de ; rdfs:comment "Der Begriff der IVHB oder des PBG (ivhb:) oder von BOT, für den der Rohfakt steht. Nur Verweis, keine Ableitung."@de ; dct:source "Eigene Festlegung"@de .
+
+ivhba:iriStamm a owl:DatatypeProperty ; rdfs:domain ivhba:Kontextebene ; rdfs:range xsd:string ;
+  rdfs:label "Stamm der IRI ohne Kennung"@de ; rdfs:comment "Ohne feste Kennung heisst das i-te Objekt der Liste urn:<Stamm>:<i> (die eigene Parzelle urn:parzelle:eigene). Nur im Lauf eindeutig."@de ;
+    dct:source "Eigene Festlegung"@de .
+
+ivhba:kennung a owl:DatatypeProperty ; rdfs:domain ivhba:Kontextebene ; rdfs:range xsd:string ;
+  rdfs:label "Art der festen Kennung"@de ;
+  rdfs:comment "egrid: eidgenössischer Grundstücksidentifikator (Art. 18 GBV); egid: eidgenössischer Gebäudeidentifikator (GWR); objid: Objekt-ID der Quelle (INTERLIS-OID), nur im Datensatz eindeutig. Das Objekt heisst urn:<kennung>:<Wert>, bei objid urn:<Stamm>:objid:<Wert>, und trägt dct:identifier <Wert>."@de ;
+    dct:source "Eigene Festlegung"@de .
+
+ivhba:reihenfolge a owl:DatatypeProperty ; rdfs:domain ivhba:Kontextebene ; rdfs:range xsd:integer ;
+  rdfs:label "Reihenfolge"@de ; rdfs:comment "Reihenfolge, in der die Listen in den Kontext geschrieben werden; 0 = die eigene Parzelle."@de ; dct:source "Eigene Festlegung"@de .
+
+ivhba:ebene a owl:DatatypeProperty ; rdfs:domain ivhba:Kontextebene ; rdfs:range xsd:string ;
+  rdfs:label "Name der Ebene im Dienst"@de ; rdfs:comment "Name des Layers (WFS TYPENAMES, geo.admin layer id, STAC collection), wie im Dienst, unverändert."@de ; dct:source "Eigene Festlegung"@de .
+
+ivhba:auswahl a owl:AnnotationProperty ; rdfs:label "Auswahl"@de ;
+  rdfs:comment "Auswahl: an einer Kontextebene als Text, welche Objekte der Ebene genommen werden; an einem Gruppenknoten der Messung der Begriff mit ivhba:elemente."@de ; dct:source "Eigene Festlegung"@de .
+
+# Verweise auf amtliche URIs. Nur Verweise, keine Geometrie und keine Werte daraus; die Regeln lesen sie nicht.
+ivhba:verweis a owl:ObjectProperty ; rdfs:domain ivhba:Kontextebene ;
+  rdfs:label "Verweis auf eine amtliche URI"@de ;
+  rdfs:comment "Je Objekt der Ebene, das das Merkmal (ivhba:verweisMerkmal) hat, schreibt die Prüfung einen Verweis mit dem Prädikat ivhba:verweisPraedikat auf die URI aus ivhba:uriStamm und dem Wert. Mehrere Werte (durch Leerzeichen getrennt) geben mehrere Verweise. Fehlt das Merkmal, gibt es keinen Verweis."@de .
+
+ivhba:verweisMerkmal a owl:DatatypeProperty ; rdfs:range xsd:string ;
+  rdfs:label "Merkmal"@de ; rdfs:comment "Name des Merkmals am Eintrag des Geodienstes, das die Kennung trägt."@de ; dct:source "Eigene Festlegung"@de .
+
+ivhba:verweisPraedikat a owl:ObjectProperty ;
+  rdfs:label "Prädikat des Verweises"@de ; rdfs:comment "Das Prädikat, mit dem das Objekt auf die amtliche URI verweist."@de ; dct:source "Eigene Festlegung"@de .
+
+ivhba:uriStamm a owl:DatatypeProperty ; rdfs:range xsd:string ;
+  rdfs:label "Stamm der amtlichen URI"@de ; rdfs:comment "Die URI ohne Kennung; an sie wird der Wert des Merkmals angehängt."@de ; dct:source "Eigene Festlegung"@de .
+
+# ---------------------------------------------------------------------------------------------------------------- Tabelle
+ivhba:Kontext_parzelle a ivhba:Kontextebene ; ivhba:schluessel "parzelle" ; dct:source q:geoadmin-cadastralwebmap ; ivhba:reihenfolge 0 ;
+  ivhba:rohfakt ivhba:AVParzelle ; ivhba:begriff ivhb:Grundstueck ; ivhba:iriStamm "parzelle" ; ivhba:kennung "egrid" ;
+  ivhba:ebene "ch.kantone.cadastralwebmap-farbe" ; ivhba:auswahl "die Liegenschaft, die den Anker (Mitte des Modells) enthält"@de ;
+  ivhba:verweis [ ivhba:verweisMerkmal "bfs" ; ivhba:verweisPraedikat schema:containedInPlace ; ivhba:uriStamm "https://ld.admin.ch/municipality/" ] .
+
+ivhba:Kontext_terrain a ivhba:Kontextebene ; ivhba:schluessel "terrain" ; dct:source q:swissalti3d ; ivhba:rohfakt ivhba:Terrainquelle ; ivhba:begriff ivhb:Terrain ;
+  ivhba:ebene "ch.swisstopo.swissalti3d" ; ivhba:auswahl "Kacheln 0.5 m LV95, neueste Ausgabe je Kachel, bevorzugt LN02 (2056_5728)"@de .
+
+ivhba:Kontext_gebaeudeadressen a ivhba:Kontextebene ; ivhba:schluessel "gebaeudeadressen" ; dct:source q:geoadmin-gebaeudeadressen ;
+  ivhba:ebene "ch.swisstopo.amtliches-gebaeudeadressverzeichnis" ;
+  ivhba:auswahl "nur live: Adressen im Kasten der AV-Gebäude mit EGID ± 5 m; je EGID (bdg_egid) die EGAID (adr_egaid), nur wenn genau eine; gibt merkmale.adresse"@de .
+
+ivhba:Kontext_strassenverzeichnis a ivhba:Kontextebene ; ivhba:schluessel "strassenverzeichnis" ; dct:source q:geoadmin-strassenverzeichnis ;
+  ivhba:ebene "ch.swisstopo.amtliches-strassenverzeichnis" ;
+  ivhba:auswahl "nur live: Strassen im Kasten ± 60 m; je Name einer Achse des Strassengebiets und BFS-Nummer (stn_label, com_fosnr) die ESID (str_esid), nur wenn genau eine; gibt merkmale.strasse"@de .
+
+# ---------------------------------------------------------------------------------------------------------------- Höhenbezug
+# Das WKT bleibt bei EPSG 2056 (Lage), und der Höhenbezug steht am Feature. So geht er bei abgeleiteten Geometrien nicht verloren,
+# und der Graph hat keine gemischten Bezugssysteme.
+ivhb:hoehenbezug a owl:ObjectProperty ;
+  rdfs:label "Höhenbezug"@de ;
+  rdfs:comment "Höhensystem der Z-Werte eines Features, als IRI im EPSG-Register (5728 LN02, 5729 LHN95); die Lage steht im WKT (EPSG 2056). Gesetzt am Terrain (ivhba:Terrainquelle), wenn die Kacheln von swissALTI3D bekannt sind, je System ein Wert, ohne Umrechnung; ohne Angabe ist der Höhenbezug unbekannt."@de .
+
+# ---------------------------------------------------------------------------------------------------------------- Messparameter des Kontexts
+# Zwei Schwellen des Kontexts.
+ivhba:MP_Strassengebiet_Anteil_Min a ivhb:Messparameter ; ivhb:wert 0.5 ;
+  skos:editorialNote "Begründung: Schwelle, mit der die Prüfung ein Bauteil oder eine Seite einem Begriff zuordnet, den das Recht nur in Worten fasst; das Recht nennt keinen Wert."@de ;
+  rdfs:label "Mindestanteil Strassenfläche einer Nachbarliegenschaft, damit sie Strassengebiet ist"@de ;
+  rdfs:comment "Eine Liegenschaft (nicht die eigene) zählt als ivhba:Strassengebiet, wenn mindestens dieser Anteil ihrer Fläche AV-Bodenbedeckung der Art Strasse, Trottoir oder Verkehrsinsel ist; Bahn und Flugplatz zählen als befestigte Fläche, nicht als Strasse."@de ;
+  dct:source "Eigene Festlegung"@de .
+
+ivhba:MP_Parzelle_Angrenzend_Toleranz a ivhb:Messparameter ; ivhb:wert 0.5 ;
+  skos:editorialNote "Begründung: Toleranz für Fugen und Rundung im Modell, damit Teile, die sich im Bau berühren, auch in der Messung zusammengehören; das Recht nennt keinen Wert."@de ;
+  rdfs:label "Abstand (m), bis zu dem zwei Parzellenumrisse als angrenzend gelten"@de ;
+  rdfs:comment "Die Umrisse benachbarter Parzellen der amtlichen Vermessung teilen ihre Grenze; die Toleranz fängt nur Rundung auf."@de ;
+  dct:source "Eigene Festlegung"@de .
+
+# Arten der AV-Bodenbedeckung (Teilwörter im Text von art und artzh, klein geschrieben). Eine Fläche wird in dieser
+#   Reihenfolge zugeordnet: unterirdisch, Gebäude, Strasse, befestigt, grün (ivhba:MP_Gruen_Bodenarten), sonst «andere».
+#   Zusammen sind die vier Listen genau ivhba:MP_Gruen_Ausschluss.
+ivhba:MP_Boden_Unterirdisch a ivhb:Messparameter ; ivhb:parameter "unterirdisch" ;
+  rdfs:label "Bodenbedeckung, die unterirdisch ist (Teilwort im Text der AV)"@de ;
+  rdfs:comment "Unterirdische Gebäude der amtlichen Vermessung stehen nicht über dem Terrain; sie zählen weder als Nachbargebäude noch als Grünfläche."@de ;
+  dct:source "Bodenbedeckung der amtlichen Vermessung (GIS-ZH); IVHB 7.2 Gebäudeabstand zwischen projizierten Fassadenlinien"@de .
+
+ivhba:MP_Boden_Gebaeude a ivhb:Messparameter ; ivhb:parameter "gebäude", "gebaeude" ;
+  rdfs:label "Bodenbedeckung, die ein Gebäude ist (Teilwort im Text der AV)"@de ;
+  rdfs:comment "Gebäude der amtlichen Vermessung über dem Terrain; aus ihnen wird der Gebäudeabstand zu Nachbargebäuden gemessen."@de ;
+  dct:source "Bodenbedeckung der amtlichen Vermessung (GIS-ZH); IVHB 7.2"@de .
+
+ivhba:MP_Boden_Strasse a ivhb:Messparameter ; ivhb:parameter "strasse", "trottoir", "verkehrsinsel" ;
+  rdfs:label "Bodenbedeckung, die Verkehrsfläche ist (Teilwort im Text der AV)"@de ;
+  rdfs:comment "Verkehrsflächen der amtlichen Vermessung; aus ihrem Anteil folgt das Strassengebiet (ivhba:MP_Strassengebiet_Anteil_Min)."@de ;
+  dct:source "Bodenbedeckung der amtlichen Vermessung (GIS-ZH); IVHB 8.1 Hinweis auf Strassenflächen"@de .
+
+ivhba:MP_Boden_Befestigt a ivhb:Messparameter ; ivhb:parameter "befestigt", "wasserbecken", "bahn", "flugplatz" ;
+  rdfs:label "Bodenbedeckung, die befestigt ist (Teilwort im Text der AV)"@de ;
+  rdfs:comment "Versiegelte Flächen ohne Gebäude und Strassen; sie zählen nicht als Grünfläche."@de ;
+  dct:source "Bodenbedeckung der amtlichen Vermessung (GIS-ZH); IVHB 8.5 nicht versiegelt"@de .
+
+ivhba:MP_AVGebaeude_EigenerAnteil a ivhb:Messparameter ; ivhb:wert 0.3 ;
+  rdfs:label "Anteil der Überdeckung, über dem ein Gebäude der AV das geprüfte Gebäude selbst ist"@de ;
+  rdfs:comment "Ein Gebäude der amtlichen Vermessung ist kein Nachbargebäude, sondern das Gebäude des Modells, wenn mehr als dieser Anteil seines Umrisses im Umriss des Modells liegt oder umgekehrt. Die Vermessung zeigt den Bestand, das Modell das Projekt; die Schwelle fängt Abweichungen der Umrisse auf."@de ;
+  dct:source "IVHB 7.2 Gebäudeabstand zu anderen Gebäuden"@de ; skos:editorialNote "Abgrenzung und Messweise sind eine eigene Festlegung."@de .
+
+# ---- Herkunft der Begriffe ohne Rechtsquelle (eigene Festlegung, mit Begründung) ----
+ivhba:Kontextebene skos:editorialNote "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn."@de .
+
+ivhba:schluessel skos:editorialNote "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn."@de .
+
+ivhba:rohfakt skos:editorialNote "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn."@de .
+
+ivhba:begriff skos:editorialNote "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn."@de .
+
+ivhba:iriStamm skos:editorialNote "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn."@de .
+
+ivhba:kennung skos:editorialNote "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn."@de .
+
+ivhba:reihenfolge skos:editorialNote "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn."@de .
+
+ivhba:ebene skos:editorialNote "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn."@de .
+
+ivhba:auswahl skos:editorialNote "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn."@de .
+
+ivhba:verweis dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn."@de .
+
+ivhba:verweisMerkmal skos:editorialNote "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn."@de .
+
+ivhba:verweisPraedikat skos:editorialNote "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn."@de .
+
+ivhba:uriStamm skos:editorialNote "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn."@de .
+
+ivhb:hoehenbezug dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Begriff der Kontextdaten: beschreibt, wie Geodaten der Umgebung in den Graphen kommen. Kein Erlass regelt ihn."@de .

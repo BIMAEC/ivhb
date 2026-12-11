@@ -1,0 +1,301 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix ivhb: <https://w3id.org/ivhb#> .
+@prefix rd: <https://w3id.org/ivhb/regeldatei#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/ivhb/zonen/Durnten-W_2_9> a owl:Ontology ;
+  adms:status "Vorschlag"@de ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dct:creator "Liane Keller" , "David Müller" ;
+  dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0/zonen/Durnten-W_2_9> ;
+  owl:imports <https://w3id.org/ivhb/modul/gemeinden> .
+
+# Regeldatei der Zone Dürnten W 2.9.
+# Jeder Wert und jeder Zustand trägt einen Prüfstand (rd:pruefstand): entwurf = gegen den BZO-Text gelesen, nicht fachlich bestätigt; durchgesehen = fachlich bestätigt (rd:geprueftAm).
+
+rd:Zone_Durnten_W_2_9 a ivhb:Bauzone ;
+  ivhb:zonenCode "W 2.9" ;
+  rd:gemeinde "Dürnten" ;
+  ivhb:ueberbauungsart ivhb:GeschlosseneUeberbauung ;
+  rd:fundstelle_ueberbauungsart "BZO Dürnten, Ziffer 3.5 Abs. 1" ;
+  rd:anmerkung_ueberbauungsart "Nur wenn an ein bestehendes Gebäude angebaut wird oder der Nachbar schriftlich zustimmt: Bedingung nicht abgebildet. Gesamtlänge bis zur zonengemässen Gebäudelänge: als Grenzwert gesamtlaenge." ;
+  ivhb:regelt ivhb:H09_Arealueberbauung ;
+  ivhb:hinweisFundstelle [ ivhb:hinweisart ivhb:H09_Arealueberbauung ; ivhb:artikel "BZO Dürnten 7.1" ; ivhb:randtitel "Arealüberbauungen" ; rd:quelle "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 3 von 3 Läufen" ] ;
+  rd:nichtGeregelt [ rd:punkt "grundabstand_herabsetzung" ; rd:quelle "BZO Dürnten, Ziffer 3.1 Abs. 1 (Masstabelle Wohnzonen); BZO Dürnten, Ziffer 3.6 Abs. 3 (nur WG/2.3, WG/2.9, WG/3.2)" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "grundabstand_herabsetzung_grenze" ; rd:quelle "BZO Dürnten, Ziffer 3.1 Abs. 1 (Masstabelle Wohnzonen); BZO Dürnten, Ziffer 3.6 Abs. 3 (nur WG/2.3, WG/2.9, WG/3.2)" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "gebaeudeabstand" ; rd:quelle "BZO Dürnten Ziffer 3.1 Abs. 1 (Masstabelle Wohnzonen) ohne Gebäudeabstand; Ziffer 2.3 Abs. 5 (weniger als 5 m gelten als ein Gebäude) gilt nur in der Kernzone" ; rd:folge "es gilt der Kanton (§ 271 PBG)" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "hws_zweifel" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "breite_max" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "laenge_kleinbauten" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "zusammenrechnen_gebaeudelaenge" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "gesamthoehe" ; rd:quelle "BZO Dürnten Ziffer 3.1 Abs. 1 (Grundmasse der Zone) ohne Gesamthöhe" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "dachgeschosse" ; rd:quelle "BZO Dürnten, Ziffer 3.1 Abs. 1 (Masstabelle Wohnzonen); BZO Dürnten, Ziffer 3.1 Abs. 2" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "attikageschosse" ; rd:quelle "BZO Dürnten, Ziffer 3.1 Abs. 1 (Masstabelle Wohnzonen); BZO Dürnten, Ziffer 3.1 Abs. 2" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "kniestock" ; rd:quelle "Kantonal geregelt: § 275 Abs. 2 PBG, Kniestockhöhe bis 1,5 m; die BZO regelt nichts Eigenes" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "raumhoehe" ; rd:quelle "BZO ohne eigene Vorgabe zur lichten Höhe; § 304 PBG" ; rd:folge "es gilt der Kanton: 2.4 m" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "ausnuetzung" ; rd:quelle "BZO Dürnten Ziffer 3.1 Abs. 1 (Grundmasse der Zone) ohne Ausnützungsziffer" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "ueberbauung" ; rd:quelle "BZO Dürnten Ziffer 3.1 Abs. 1 (Grundmasse der Zone) ohne Überbauungsziffer" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "strassenabstand" ; rd:quelle "BZO Dürnten Ziffer 8.1 Abs. 3 regelt nur unterirdische Bauten und Unterniveaubauten (2.0 m); für oberirdische Gebäude gilt § 265 Abs. 1 PBG" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] .
+
+rd:Zone_Durnten_W_2_9__grenzabstand_klein a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:vorlage ivhb:ZH_KleinerGrundabstand ;
+  ivhb:wert "5.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1> ;
+  rd:punkt "grenzabstand_klein" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Durnten_W_2_9__grenzabstand_gross a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:vorlage ivhb:ZH_GrosserGrundabstand ;
+  ivhb:wert "10.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1> ;
+  rd:punkt "grenzabstand_gross" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Durnten_W_2_9__grenzabstand_kleinbaute a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:vorlage ivhb:ZH_KleinbautenGrenzabstand ;
+  ivhb:wert "3.5"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 8.1 Abs. 2" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z8.1_Abs2> ;
+  rd:punkt "grenzabstand_kleinbaute" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Durnten_W_2_9__mehrlaenge_klein a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:vorlage ivhb:ZH_MehrlaengeKlein ;
+  ivhb:schwelle "25.0"^^xsd:decimal ;
+  ivhb:anteil "0.33333"^^xsd:decimal ;
+  ivhb:hoechstwert "3.0"^^xsd:decimal ;
+  rdfs:comment "Ziffer 3.2 Abs. 1: «Bei einer Fassadenlänge von mehr als 25 m Länge ist der Grundabstand um einen Drittel der Mehrlänge, jedoch höchstens um 3 m zu erhöhen.» Der Drittel ist ein Zuschlagsanteil."@de ;
+  skos:editorialNote "Rundung: 0.33333 ist so gerundet, dass ein Bau genau am gesetzlichen Drittel nie als verletzt gilt: Höchstwerte auf-, Zuschlagsanteile abrunden."@de ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 3.2; Ziffer 3.2 (1/3)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.2> ;
+  rd:punkt "mehrlaenge_klein_schwelle" , "mehrlaenge_klein_anteil" , "mehrlaenge_klein_hoechst" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Durnten_W_2_9__mehrlaenge_gross a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:vorlage ivhb:ZH_MehrlaengeGross ;
+  ivhb:schwelle "25.0"^^xsd:decimal ;
+  ivhb:anteil "0.33333"^^xsd:decimal ;
+  ivhb:hoechstwert "3.0"^^xsd:decimal ;
+  rdfs:comment "Ziffer 3.2 Abs. 1: «Bei einer Fassadenlänge von mehr als 25 m Länge ist der Grundabstand um einen Drittel der Mehrlänge, jedoch höchstens um 3 m zu erhöhen.» Der Drittel ist ein Zuschlagsanteil."@de ;
+  skos:editorialNote "Rundung: 0.33333 ist so gerundet, dass ein Bau genau am gesetzlichen Drittel nie als verletzt gilt: Höchstwerte auf-, Zuschlagsanteile abrunden."@de ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 3.2 Abs. 1 («der Grundabstand», gilt für beide)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.2_Abs1> ; ivhb:begruendung "«der Grundabstand», gilt für beide"@de ;
+  rd:punkt "mehrlaenge_gross_schwelle" , "mehrlaenge_gross_anteil" , "mehrlaenge_gross_hoechst" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Durnten_W_2_9__hws_seite a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise ;
+  rdfs:label "Hauptwohnseite: Merkmal"@de ;
+  ivhb:parameter "sued" , "west" ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 8.1 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z8.1_Abs1> ;
+  rd:punkt "hws_seite" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Durnten_W_2_9__laenge_max a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:fuerMass ivhb:gebaeudeLaenge ;
+  ivhb:wert "35.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1> ;
+  rd:punkt "laenge_max" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+# Gesamtlänge der geschlossenen Bauweise, geprüft an zusammengebauten Hauptgebäuden (ivhb:gesamtLaenge).
+#    Bedingungen der BZO (angebaut, gleichzeitig erstellt, Zustimmung des Nachbarn) sind nicht am Modell geprüft.
+rd:Zone_Durnten_W_2_9__gesamtlaenge a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:fuerMass ivhb:gesamtLaenge ;
+  ivhb:wert "35.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 3.5 Abs. 1 (geschlossene Überbauung bis zur zonengemässen Gebäudelänge, Ziffer 3.1 Abs. 1)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.5_Abs1> , <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1> ;
+  rd:punkt "gesamtlaenge" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Durnten_W_2_9__zusammenrechnen_mehrlaenge a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:vorlage ivhb:ZH_Zusammenrechnen_Mehrlaenge ;
+  ivhb:fuerMessweise ivhb:Mehrlaenge_Messweise ;
+  rdfs:label "Mehrlänge: Gebäude mit kleinerem Abstand (m) zusammenrechnen"@de ;
+  ivhb:wert "7.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 3.2 (Mehrlänge)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.2> ;
+  rd:punkt "zusammenrechnen_mehrlaenge" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Durnten_W_2_9__fassadenhoehe a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:fuerMass ivhb:fassadenHoehe ;
+  ivhb:wert "10.5"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1> ;
+  rd:punkt "fassadenhoehe" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Durnten_W_2_9__giebel_zuschlag a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:vorlage ivhb:ZH_GiebelZuschlag ;
+  ivhb:hoechstwert "7.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1> ;
+  rd:punkt "giebel_zuschlag" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Durnten_W_2_9__attika_zuschlag a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:vorlage ivhb:ZH_AttikaZuschlag ;
+  ivhb:wert "3.3"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1> ;
+  rd:punkt "attika_zuschlag" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Durnten_W_2_9__bruestung_zuschlag a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:vorlage ivhb:ZH_BruestungZuschlag ;
+  rdfs:comment "bei jedem Flachdachbau mit Brüstung oder Geländer in der Flucht, ohne Attika-Bedingung (Ziff. 3.1 Abs. 3)."@de ;
+  skos:editorialNote "Offen: «an dieser Stelle» (je Abschnitt der Seite) nicht unterschieden."@de ;
+  ivhb:wert "1.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 3" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs3> ;
+  rd:punkt "bruestung_zuschlag" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Durnten_W_2_9__vollgeschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:fuerMass ivhb:vollgeschossZahl ;
+  ivhb:entfaellt true ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 2" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs2> ;
+  rd:punkt "vollgeschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Durnten_W_2_9__dach_attika_geschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:fuerMass ivhb:dachUndAttikageschossZahl ;
+  ivhb:entfaellt true ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 2" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs2> ;
+  rd:punkt "dach_attika_geschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Durnten_W_2_9__untergeschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:fuerMass ivhb:untergeschossZahl ;
+  ivhb:entfaellt true ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 2" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs2> ;
+  rd:punkt "untergeschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Durnten_W_2_9__baumasse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:fuerMass ivhb:baumassenziffer ;
+  ivhb:wert "2.9"^^xsd:decimal ;
+  ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:istKleinbaute ; rdfs:comment "BZO Dürnten, Ziffer 3.1 Abs. 4: Klein- und Anbauten sind ohne Anrechnung an die zonengemässe Baumassenziffer auf allen Grundstücken erlaubt; Kleinbauten zählen nicht zur Baumasse"@de ] ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1> ;
+  rd:punkt "baumasse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Durnten_W_2_9__baumasse_mindest a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:vorlage ivhb:ZH_Mindestbaumasse ;
+  rdfs:comment "Mindestdichte: bei neuen Bauten mindestens 80 % der zulässigen Baumasse (Ziffer 8.0 mit Ziffer 3.1 Abs. 1: 0.8 × 2.9 = 2.32), wo es die örtlichen Verhältnisse zulassen."@de ;
+  skos:editorialNote "Zitat aus der Antwort des Baurechtsbots Atlas, gleich wie der Wortlaut der BZO."@de ;
+  skos:editorialNote "Offen: Nur Neubauten: die Modelle gelten als Neubau, ohne eigenen Begriff; «örtliche Verhältnisse» nicht geprüft."@de ;
+  ivhb:wert "2.32"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Dürnten Ziffer 8.0" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z8.0_Abs1> ;
+  rd:punkt "baumasse_mindest" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Durnten_W_2_9__gruenflaeche a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:fuerMass ivhb:gruenflaechenziffer ;
+  ivhb:wert "0.3"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 3.1 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z3.1_Abs1> ;
+  rd:punkt "gruenflaeche" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+# Strassenabstand unterirdischer Bauten und Unterniveaubauten ohne Baulinie. Die Klasse kommt aus der
+#    Einstufung über ivhb:terrainUeberragen (zuerich.ttl). Zwei Werte, weil die Bedingungen UND sind (ODER = zwei Datensätze). Fehlt das
+#    Strassengebiet in den Daten, meldet Urteil_NichtPruefbarGruende den Grund (kein Urteil).
+rd:Zone_Durnten_W_2_9__strassenabstand_unterirdisch a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:fuerMass ivhb:strassenAbstand ;
+  ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse ivhb:UnterirdischeBaute ] ;
+  rdfs:comment "ohne Baulinie 2.0 m für unterirdische Bauten (Zone vor Kanton: vor § 265 Abs. 1 PBG)."@de ;
+  ivhb:wert "2.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 8.1 Abs. 3 (PDF S. 18)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z8.1_Abs3> ;
+  rd:punkt "strassenabstand_unterirdisch" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Durnten_W_2_9__strassenabstand_unterniveau a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Durnten_W_2_9 ;
+  ivhb:fuerMass ivhb:strassenAbstand ;
+  ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse ivhb:Unterniveaubaute ] ;
+  rdfs:comment "ohne Baulinie 2.0 m für Unterniveaubauten (Zone vor Kanton: vor § 265 Abs. 1 PBG)."@de ;
+  ivhb:wert "2.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Dürnten, Ziffer 8.1 Abs. 3 (PDF S. 18)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Duernten_Z8.1_Abs3> ;
+  rd:punkt "strassenabstand_unterniveau" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+

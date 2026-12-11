@@ -1,0 +1,323 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix ivhb: <https://w3id.org/ivhb#> .
+@prefix rd: <https://w3id.org/ivhb/regeldatei#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/ivhb/zonen/Embrach-W3> a owl:Ontology ;
+  adms:status "Vorschlag"@de ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dct:creator "Liane Keller" , "David Müller" ;
+  dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0/zonen/Embrach-W3> ;
+  owl:imports <https://w3id.org/ivhb/modul/gemeinden> .
+
+# Regeldatei der Zone Embrach W3.
+# Jeder Wert und jeder Zustand trägt einen Prüfstand (rd:pruefstand): entwurf = gegen den BZO-Text gelesen, nicht fachlich bestätigt; durchgesehen = fachlich bestätigt (rd:geprueftAm).
+
+rd:Zone_Embrach_W3 a ivhb:Bauzone ;
+  ivhb:zonenCode "W3" ;
+  rd:gemeinde "Embrach" ;
+  ivhb:ueberbauungsart ivhb:GeschlosseneUeberbauung ;
+  rd:fundstelle_ueberbauungsart "BZO Embrach, Art. 33; Art. 11 Abs. 1" ;
+  rd:anmerkung_ueberbauungsart "Nur wenn an ein bestehendes Gebäude angebaut oder gleichzeitig gebaut wird (Art. 11 Abs. 1): Bedingung nicht abgebildet. Gesamtlänge bis zur zonengemässen Gebäudelänge: als Grenzwert gesamtlaenge (Art. 33)." ;
+  ivhb:regelt ivhb:H23_HwsZweifel ;
+  ivhb:hinweisFundstelle [ ivhb:hinweisart ivhb:H23_HwsZweifel ; ivhb:artikel "BZO Embrach Art. 47 Abs. 1" ; rd:quelle "Durchsicht des Autors, 08.12.2026" ] ;
+  ivhb:regelt ivhb:H03_Nutzweise ;
+  ivhb:hinweisFundstelle [ ivhb:hinweisart ivhb:H03_Nutzweise ; ivhb:artikel "BZO Embrach Art. 34" ; ivhb:randtitel "Nutzweise" ; rd:quelle "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 3 von 3 Läufen" ] ;
+  ivhb:regelt ivhb:H09_Arealueberbauung ;
+  ivhb:regelt ivhb:H20_Messvorschriften ;
+  ivhb:hinweisFundstelle [ ivhb:hinweisart ivhb:H20_Messvorschriften ; ivhb:artikel "BZO Embrach Art. 45 Abs. 2" ; ivhb:randtitel "Kleinbauten und Anbauten: Fassadenlängen unter 4.00 m Abstand zusammenrechnen" ; rd:quelle "BZO Embrach Art. 45 Abs. 2" ] ;
+  ivhb:hinweisFundstelle [ ivhb:hinweisart ivhb:H09_Arealueberbauung ; ivhb:artikel "BZO Embrach Art. 43" ; ivhb:randtitel "Arealüberbauung" ; rd:quelle "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 3 von 3 Läufen" ] ;
+  rd:nichtGeregelt [ rd:punkt "grundabstand_herabsetzung" ; rd:quelle "BZO Embrach, Art. 31 Abs. 1 und 2 Grundmasse" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "grundabstand_herabsetzung_grenze" ; rd:quelle "BZO Embrach, Art. 31 Abs. 1 und 2 Grundmasse" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "gebaeudeabstand" ; rd:quelle "§ 271 PBG" ; rd:anmerkung "Kein eigener Wert der BZO für W3 (Art. 11 mit 7.00 m gilt für die Kernzone); es gilt der Kanton (§ 271 PBG)" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "breite_max" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "laenge_kleinbauten" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtValidiert [ rd:punkt "zusammenrechnen_gebaeudelaenge" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "gesamthoehe" ; rd:quelle "BZO Embrach Art. 31 (Grundmasse der Zone): Gesamthöhe nur für W4, nicht für W3" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "dachgeschosse" ; rd:quelle "BZO Embrach, Art. 31 Abs. 1 und 2 Grundmasse" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "attikageschosse" ; rd:quelle "BZO Embrach, Art. 31 Abs. 1 und 2 Grundmasse" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "kniestock" ; rd:quelle "Kantonal geregelt: § 275 Abs. 2 PBG, Kniestockhöhe bis 1,5 m; die BZO regelt nichts Eigenes" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "raumhoehe" ; rd:quelle "BZO ohne eigene Vorgabe zur lichten Höhe; § 304 PBG" ; rd:folge "es gilt der Kanton: 2.4 m" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "ausnuetzung" ; rd:quelle "BZO Embrach Art. 31 (Grundmasse der Zone) ohne Ausnützungsziffer" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "ueberbauung" ; rd:quelle "BZO Embrach Art. 31 (Grundmasse der Zone) ohne Überbauungsziffer" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "strassenabstand" ; rd:quelle "BZO Embrach Art. 48 regelt nur unterirdische Bauten und Unterniveaubauten (3.50 m); für oberirdische Gebäude gilt § 265 Abs. 1 PBG" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] .
+
+rd:Zone_Embrach_W3__grenzabstand_klein a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:vorlage ivhb:ZH_KleinerGrundabstand ;
+  ivhb:wert "5.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1> ;
+  rd:punkt "grenzabstand_klein" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Embrach_W3__grenzabstand_gross a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:vorlage ivhb:ZH_GrosserGrundabstand ;
+  ivhb:wert "14.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1> ;
+  rd:punkt "grenzabstand_gross" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Embrach_W3__grenzabstand_kleinbaute a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:vorlage ivhb:ZH_KleinbautenGrenzabstand ;
+  ivhb:wert "3.5"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Embrach, Art. 45 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art45_Abs1> ;
+  rd:punkt "grenzabstand_kleinbaute" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Embrach_W3__mehrlaenge_klein a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:vorlage ivhb:ZH_MehrlaengeKlein ;
+  ivhb:schwelle "12.0"^^xsd:decimal ;
+  ivhb:anteil "0.2"^^xsd:decimal ;
+  ivhb:hoechstwert "5.0"^^xsd:decimal ;
+  ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:gegenueberHauptwohnseite ;
+    rdfs:comment "BZO Embrach, Art. 47 Abs. 2: «Für die Gebäudeseite, welche gegenüber dem grossen Grundabstand (Abs. 1) liegt, ist kein Mehrlängenzuschlag zu beachten.»"@de ] ;
+  ivhb:fundstelle "BZO Embrach, Art. 47 Abs. 2 (kleiner Grundabstand; kein Mehrlängenzuschlag auf der Seite gegenüber dem grossen Grundabstand)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art47_Abs2> ;
+  rd:punkt "mehrlaenge_klein_schwelle" , "mehrlaenge_klein_anteil" , "mehrlaenge_klein_hoechst" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Embrach_W3__mehrlaenge_gross a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:vorlage ivhb:ZH_MehrlaengeGross ;
+  ivhb:schwelle "20.0"^^xsd:decimal ;
+  ivhb:anteil "0.2"^^xsd:decimal ;
+  ivhb:hoechstwert "7.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Embrach, Art. 47 Abs. 3" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art47_Abs3> ;
+  rd:punkt "mehrlaenge_gross_schwelle" , "mehrlaenge_gross_anteil" , "mehrlaenge_gross_hoechst" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Embrach_W3__hws_seite a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise ;
+  rdfs:label "Hauptwohnseite: Merkmal"@de ;
+  ivhb:parameter "besonnte_seite" , "laengere_seite" ;
+  ivhb:fundstelle "BZO Embrach, Art. 47 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art47_Abs1> ;
+  rd:punkt "hws_seite" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Embrach_W3__hws_zweifel a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise ;
+  rdfs:label "Hauptwohnseite: Entscheid im Zweifel"@de ;
+  ivhb:parameter "behoerde" ;
+  ivhb:fundstelle "BZO Embrach, Art. 47 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art47_Abs1> ;
+  rd:punkt "hws_zweifel" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Embrach_W3__laenge_max a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:fuerMass ivhb:gebaeudeLaenge ;
+  ivhb:wert "40.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1> ;
+  rd:punkt "laenge_max" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+# Gesamtlänge der geschlossenen Bauweise, geprüft an zusammengebauten Hauptgebäuden (ivhb:gesamtLaenge).
+#    Bedingungen der BZO sind nicht am Modell geprüft.
+rd:Zone_Embrach_W3__gesamtlaenge a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:fuerMass ivhb:gesamtLaenge ;
+  ivhb:wert "40.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Embrach, Art. 33 (Gesamtlänge = zonengemässe Gebäudelänge, Art. 31 Abs. 1)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art33> , <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1> ;
+  rd:punkt "gesamtlaenge" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-09"^^xsd:date .
+
+rd:Zone_Embrach_W3__zusammenrechnen_mehrlaenge a ivhb:Messparameter ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:vorlage ivhb:ZH_Zusammenrechnen_Mehrlaenge ;
+  ivhb:fuerMessweise ivhb:Mehrlaenge_Messweise ;
+  rdfs:label "Mehrlänge: Gebäude mit kleinerem Abstand (m) zusammenrechnen"@de ;
+  ivhb:wert "7.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Embrach, Art. 47 Abs. 4 (Mehrlänge)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art47_Abs4> ;
+  rd:punkt "zusammenrechnen_mehrlaenge" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Embrach_W3__fassadenhoehe a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:fuerMass ivhb:fassadenHoehe ;
+  ivhb:wert "10.5"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1> ;
+  rd:punkt "fassadenhoehe" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Embrach_W3__giebel_zuschlag a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:vorlage ivhb:ZH_GiebelZuschlag ;
+  ivhb:hoechstwert "7.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1> ;
+  rd:punkt "giebel_zuschlag" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Embrach_W3__attika_zuschlag a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:vorlage ivhb:ZH_AttikaZuschlag ;
+  ivhb:wert "3.3"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1> ;
+  rd:punkt "attika_zuschlag" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Embrach_W3__bruestung_zuschlag a ivhb:Zuschlag ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:vorlage ivhb:ZH_BruestungZuschlag ;
+  ivhb:auswahl [ ivhb:art ivhb:MassUeberSchwelle ; ivhb:mass ivhb:attikageschossZahl ; ivhb:schwelle 0 ] ;
+  rdfs:comment "nur mit Attikageschoss; die Fussnote hängt an der Zeile «Fassadenhöhe mit Attikageschoss». «Innerhalb von einem Meter ab Fassadenflucht» = Rückversatz unter 1 m wie § 278 Abs. 2 PBG."@de ;
+  skos:editorialNote "Offen: «offen oder verglast», «an dieser Stelle» (je Abschnitt) und «max. 1.00 m … möglich» (hier immer 1.0) nicht unterschieden."@de ;
+  ivhb:wert "1.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Embrach, Art. 31 Fussnote *" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Fn1> ;
+  rd:punkt "bruestung_zuschlag" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Embrach_W3__vollgeschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:fuerMass ivhb:vollgeschossZahl ;
+  ivhb:entfaellt true ;
+  ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 2" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs2> ;
+  rd:punkt "vollgeschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Embrach_W3__dach_attika_geschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:fuerMass ivhb:dachUndAttikageschossZahl ;
+  ivhb:entfaellt true ;
+  ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 2" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs2> ;
+  rd:punkt "dach_attika_geschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Embrach_W3__untergeschosse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:fuerMass ivhb:untergeschossZahl ;
+  ivhb:entfaellt true ;
+  ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 2" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs2> ;
+  rd:punkt "untergeschosse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Embrach_W3__baumasse a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:fuerMass ivhb:baumassenziffer ;
+  ivhb:wert "2.8"^^xsd:decimal ;
+  ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:istKleinbaute ; rdfs:comment "BZO Embrach, Art. 45 Abs. 3: Kleinbauten und Anbauten gemäss ABV sind nicht an die Baumassenziffer anrechenbar; Kleinbauten zählen nicht zur Baumasse"@de ] ;
+  ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1> ;
+  rd:punkt "baumasse" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Embrach_W3__gruenflaeche a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:fuerMass ivhb:gruenflaechenziffer ;
+  ivhb:wert "0.4"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Embrach, Art. 31 Abs. 1 (min. 40 %)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art31_Abs1> ;
+  rd:punkt "gruenflaeche" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+# Strassenabstand unterirdischer Bauten und Unterniveaubauten ohne Baulinie. Die Klasse kommt aus der
+#    Einstufung über ivhb:terrainUeberragen (zuerich.ttl). Zwei Werte, weil die Bedingungen UND sind (ODER = zwei Datensätze). Fehlt das
+#    Strassengebiet in den Daten, meldet Urteil_NichtPruefbarGruende den Grund (kein Urteil).
+rd:Zone_Embrach_W3__strassenabstand_unterirdisch a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:fuerMass ivhb:strassenAbstand ;
+  ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse ivhb:UnterirdischeBaute ] ;
+  rdfs:comment "ohne Baulinie 3.5 m für unterirdische Bauten (Zone vor Kanton: vor § 265 Abs. 1 PBG)."@de ;
+  skos:editorialNote "Offen: Die BZO nennt nur kommunale Strassen; die Art der Strasse steht nicht in den Daten, der Wert gilt gegenüber jedem Strassengebiet."@de ;
+  ivhb:wert "3.5"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Embrach, Art. 48 (PDF S. 18)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art48> ;
+  rd:punkt "strassenabstand_unterirdisch" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+rd:Zone_Embrach_W3__strassenabstand_unterniveau a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:fuerMass ivhb:strassenAbstand ;
+  ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse ivhb:Unterniveaubaute ] ;
+  rdfs:comment "ohne Baulinie 3.5 m für Unterniveaubauten (Zone vor Kanton: vor § 265 Abs. 1 PBG)."@de ;
+  skos:editorialNote "Offen: Die BZO nennt nur kommunale Strassen; die Art der Strasse steht nicht in den Daten, der Wert gilt gegenüber jedem Strassengebiet."@de ;
+  ivhb:wert "3.5"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Embrach, Art. 48 (PDF S. 18)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art48> ;
+  rd:punkt "strassenabstand_unterniveau" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .
+
+# Kleinbauten und Anbauten 2.0 m statt 3.5 m, wenn die Fassadenlängen höchstens 6.0 m sind.
+#    Fassadenlängen = Gebäudelänge (längere Seite des flächenkleinsten Rechtecks, IVHB 4.1) höchstens 6.0 m. Das Zusammenrechnen bei weniger
+#    als 4.0 m Abstand ist nicht abgebildet: gesamtLaenge gilt nur für zusammengebaute Hauptgebäude, Kleinbauten zählen dort nicht.
+#    Darum der Hinweis H20 (besondere Messvorschriften) an der Zone.
+rd:Zone_Embrach_W3__grenzabstand_kleinbaute_klein a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Embrach_W3 ;
+  ivhb:vorlage ivhb:ZH_KleinbautenGrenzabstand ;
+  ivhb:auswahl [ ivhb:art ivhb:MassHoechstensSchwelle ; ivhb:mass ivhb:gebaeudeLaenge ; ivhb:schwelle "6.0"^^xsd:decimal ] ;
+  ivhb:vorrangVor rd:Zone_Embrach_W3__grenzabstand_kleinbaute ;
+  rdfs:comment "Grenzabstand von Kleinbauten und Anbauten 2.0 m, sofern die Fassadenlängen nicht mehr als 6.0 m betragen (Gebäudelänge ≤ 6.0 m). Nicht abgebildet: Fassadenlängen von Kleinbauten und Anbauten unter 4.0 m gegenseitigem Abstand zusammenrechnen (Hinweis H20)."@de ;
+  skos:editorialNote "Auslegung, nicht amtlich bestätigt: «kann reduziert werden» als Recht des Bauherrn gelesen, nicht als Ermessen der Behörde."@de ;
+  ivhb:wert "2.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Embrach, Art. 45 Abs. 2 (PDF S. 18)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Embrach_Art45_Abs2> ;
+  rd:punkt "grenzabstand_kleinbaute_klein" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-08"^^xsd:date .

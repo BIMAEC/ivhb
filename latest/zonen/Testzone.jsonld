@@ -1,0 +1,1191 @@
+[
+ {
+  "@id": "https://w3id.org/ivhb/zonen/Testzone",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Ontology"
+  ],
+  "http://www.w3.org/ns/adms#status": [
+   {
+    "@value": "Vorschlag",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/license": [
+   {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "http://purl.org/dc/terms/creator": [
+   {
+    "@value": "Liane Keller"
+   },
+   {
+    "@value": "David Müller"
+   }
+  ],
+  "http://purl.org/dc/terms/bibliographicCitation": [
+   {
+    "@value": "Masterarbeit MSc VDC, FHNW, HS 2026",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#versionIRI": [
+   {
+    "@id": "https://w3id.org/ivhb/1.0/zonen/Testzone"
+   }
+  ],
+  "http://www.w3.org/2002/07/owl#imports": [
+   {
+    "@id": "https://w3id.org/ivhb/modul/gemeinden"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ",
+  "@type": [
+   "https://w3id.org/ivhb#Bauzone",
+   "https://w3id.org/ivhb#Kernzone"
+  ],
+  "https://w3id.org/ivhb#zonenCode": [
+   {
+    "@value": "TZ"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#gemeinde": [
+   {
+    "@value": "Testgemeinde (fiktiv)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "FIKTIVE TESTZONE TZ (nur für Testmodelle)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Erfunden für die Testmodelle; kein geltendes Recht, nie für echte Parzellen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#ueberbauungsart": [
+   {
+    "@id": "https://w3id.org/ivhb#OffeneUeberbauung"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#nichtGeregelt": [
+   {
+    "@id": "_:n3-384"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-384",
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "bruestung_zuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#quelle": [
+   {
+    "@value": "fiktiv: kein Zuschlag, damit T2.3/T2.4 die Brüstung allein zeigen"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__grenzabstand_klein",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_KleinerGrundabstand"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "4.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Testfall T3.1: Seite genau 4.000 m von der Grenze (G).",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "grenzabstand_klein"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__grenzabstand_gross",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_GrosserGrundabstand"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "8.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Grosser Grundabstand an der Hauptwohnseite.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "grenzabstand_gross"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__grenzabstand_kleinbaute",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_KleinbautenGrenzabstand"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "3.5",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Kantonaler Wert (§ 270 PBG).",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "grenzabstand_kleinbaute"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__mehrlaenge_klein",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_MehrlaengeKlein"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "16.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#anteil": [
+   {
+    "@value": "0.25",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#hoechstwert": [
+   {
+    "@value": "5.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Mehrlängenzuschlag ab 16 m Fassadenlänge.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Testfall T3.5.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "mehrlaenge_klein"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__mehrlaenge_gross",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_MehrlaengeGross"
+   }
+  ],
+  "https://w3id.org/ivhb#schwelle": [
+   {
+    "@value": "16.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#anteil": [
+   {
+    "@value": "0.25",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#hoechstwert": [
+   {
+    "@value": "5.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wie der kleine Grundabstand.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Testfall T3.5.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "mehrlaenge_gross"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__hws_seite",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMessweise": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Hauptwohnseite_Messweise"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Hauptwohnseite: Merkmal",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#parameter": [
+   {
+    "@value": "fenster_hauptwohnraeume"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Testfall T4c.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Hauptwohnseite nach den Fenstern der Hauptwohnräume; ohne OccupancyType nicht bestimmbar.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "hws_seite"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__laenge_max",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gebaeudeLaenge"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "40.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Testfall T3.5: 41 m verletzt, die übrigen Gebäude eingehalten.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "laenge_max"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__gesamtlaenge",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gesamtLaenge"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "20.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Gesamtlänge der geschlossenen Bauweise.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Testfälle: T3G 15 m eingehalten, T3GL 22.5 m verletzt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "gesamtlaenge"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__zusammenrechnen_gebaeudelaenge",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Zusammenrechnen_Gebaeudelaenge"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMessweise": [
+   {
+    "@id": "https://w3id.org/ivhb#Gebaeudelaenge_Messweise"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Gebäudelänge: Gebäude mit kleinerem Abstand (m) zusammenrechnen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "6.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Zweites Hauptgebäude unter dem Abstand: Längen zusammen.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Testfall T3.4: zweites Hauptgebäude 5 m entfernt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "zusammenrechnen_gebaeudelaenge"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__zusammenrechnen_mehrlaenge",
+  "@type": [
+   "https://w3id.org/ivhb#Messparameter"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_Zusammenrechnen_Mehrlaenge"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMessweise": [
+   {
+    "@id": "https://w3id.org/ivhb#Mehrlaenge_Messweise"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Mehrlänge: Gebäude mit kleinerem Abstand (m) zusammenrechnen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "7.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Fassadenlängen für die Mehrlänge zusammen.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Testfall T3.4.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "zusammenrechnen_mehrlaenge"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__fassadenhoehe",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#fassadenHoehe"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "7.692",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Testfälle: T2.6, eine Fassade von T2 genau so hoch (G); T2.2 mit Attikazuschlag.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "fassadenhoehe"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__attika_zuschlag",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_AttikaZuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "3.3",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Attikazuschlag 3.3 m wie § 280 Abs. 2 PBG.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Testfall T2.2.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "attika_zuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__giebel_zuschlag",
+  "@type": [
+   "https://w3id.org/ivhb#Zuschlag"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#vorlage": [
+   {
+    "@id": "https://w3id.org/ivhb#ZH_GiebelZuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb#hoechstwert": [
+   {
+    "@value": "7.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Giebelzuschlag wie § 280 Abs. 1 PBG.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "giebel_zuschlag"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__gesamthoehe",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gesamtHoehe"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "10.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Gesamthöhe mit Grenzwert.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Testfall T1.7.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "gesamthoehe"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__vollgeschosse",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#vollgeschossZahl"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "2.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Vollgeschosse.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Testfall T2.1.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "vollgeschosse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__dach_attika_geschosse",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#dachUndAttikageschossZahl"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "1.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Testfälle T1.3, T2.1.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "dach_attika_geschosse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__untergeschosse",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#untergeschossZahl"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "1.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Testfall T1.10: 2/1 verletzt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "untergeschosse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__ausnuetzung",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#ausnuetzungsziffer"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "0.3",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wie Elgg W2A, zum Vergleich.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "ausnuetzung"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__baumasse",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#baumassenziffer"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "1.3",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Baumassenziffer.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Testfälle T3.7, T3.8.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "baumasse"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ__gewerbeanteil",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Testgemeinde_TZ"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gewerbeanteilGeschossflaeche"
+   }
+  ],
+  "https://w3id.org/ivhb#operator": [
+   {
+    "@id": "https://w3id.org/ivhb#Hoechstens"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "0.33334",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wie Elgg W2A (1/3).",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#begruendung": [
+   {
+    "@value": "FIKTIVE TESTZONE: Testwert, kein geltendes Recht; nie für echte Parzellen",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "gewerbeanteil"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "fiktiv"
+   }
+  ]
+ }
+]

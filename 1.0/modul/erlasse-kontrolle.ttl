@@ -1,0 +1,47 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ivhb: <https://w3id.org/ivhb#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix erl: <https://w3id.org/ivhb/erlasse#> .
+
+# Werkzeug: Kontrolle der Gesetzesstellen
+# IVHB ist die Grundlage, Zürich die Erweiterung, dazu die Gemeinden und das Werkzeug ohne kantonalen Bezug.
+
+<https://w3id.org/ivhb/modul/erlasse-kontrolle> a owl:Ontology ;
+  adms:status "Vorschlag"@de ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dct:creator "Liane Keller" , "David Müller" ;
+  dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ; ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0/modul/erlasse-kontrolle> ;
+  owl:imports <https://w3id.org/ivhb/modul/ivhb> ;
+  rdfs:label "Werkzeug: Kontrolle der Gesetzesstellen"@de .
+
+# ====================================================================================================
+# aus erlasse-kontrolle.ttl
+# ====================================================================================================
+
+# ---- Kontrolle der Rechtsgrundlagen ----
+erl:RechtsgrundlageForm a sh:NodeShape ;
+  rdfs:comment "Jeder Grenzwert, Zuschlag und jede Vorlage zeigt auf mindestens eine Gesetzesstelle oder trägt eine Begründung (höchstens eine)."@de ;
+  sh:targetClass ivhb:Grenzwert , ivhb:Zuschlag , ivhb:Vorlage ;
+  sh:or ( [ sh:path ivhb:rechtsgrundlage ; sh:minCount 1 ] [ sh:path ivhb:begruendung ; sh:minCount 1 ] ) ;
+  sh:property [ sh:path ivhb:begruendung ; sh:maxCount 1 ; sh:datatype rdf:langString ] ;
+  sh:property [ sh:path ivhb:rechtsgrundlage ; sh:class ivhb:Gesetzesstelle ] .
+
+erl:GesetzesstelleForm a sh:NodeShape ;
+  rdfs:comment "Jede Gesetzesstelle hat eine Bezeichnung und gehört zu genau einem Erlass mit Bezeichnung; ein Wortlaut steht nur mit seinem Stand."@de ;
+  sh:targetClass ivhb:Gesetzesstelle ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path dct:isPartOf ; sh:minCount 1 ; sh:maxCount 1 ; sh:node erl:ErlassForm ] ;
+  sh:property [ sh:path dct:date ; sh:maxCount 1 ; sh:datatype xsd:date ] ;
+  sh:property [ sh:path ivhb:wortlaut ; sh:maxCount 1 ; sh:datatype rdf:langString ] ;
+  sh:property [ sh:path ivhb:wortlautStand ; sh:maxCount 1 ; sh:datatype xsd:date ] ;
+  sh:or ( [ sh:path ivhb:wortlaut ; sh:maxCount 0 ] [ sh:path ivhb:wortlautStand ; sh:minCount 1 ] ) .
+
+erl:ErlassForm a sh:NodeShape ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:maxCount 1 ] .

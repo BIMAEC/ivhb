@@ -39,16 +39,18 @@ svg{max-width:100%;height:auto}
 <p>Inhalt</p>
 <ol>
 <li><a href="#abschnitt-1">1. Status</a></li>
-<li><a href="#abschnitt-2">2. Module (22)</a></li>
-<li><a href="#abschnitt-3">3. Lizenz</a></li>
+<li><a href="#abschnitt-2">2. Namensräume (12)</a></li>
+<li><a href="#abschnitt-3">3. Module (11)</a></li>
+<li><a href="#abschnitt-4">4. Zonendateien (7)</a></li>
+<li><a href="#abschnitt-5">5. Lizenz</a></li>
 </ol>
 </nav>
 <main>
 <h1>ivhb Ontologie</h1>
-<p class="unter">Version 0.3, Stand 2026-12-10 · Nicht amtlich</p>
+<p class="unter">Version 1.0, Stand 2026-12-11 · Nicht amtlich</p>
 <dl class="kopf">
 <dt>Autoren</dt><dd>Liane Keller (<a href="https://github.com/DPPIP3">@DPPIP3</a>) und David Müller (<a href="https://github.com/BIMAEC">@BIMAEC</a>), MSc VDC FHNW, HS 2026.</dd>
-<dt>Diese Version</dt><dd><a href="0.3/ivhb.html">https://w3id.org/ivhb/0.3</a></dd>
+<dt>Diese Version</dt><dd><a href="1.0/ivhb.html">https://w3id.org/ivhb/1.0</a></dd>
 <dt>Neueste Version</dt><dd><a href="latest/ivhb.html">https://w3id.org/ivhb</a></dd>
 <dt>Namensraum</dt><dd><code>https://w3id.org/ivhb#</code></dd>
 <dt>Präfix</dt><dd><code>ivhb:</code></dd>
@@ -58,34 +60,48 @@ svg{max-width:100%;height:auto}
 <h2 id="abschnitt-zusammenfassung">Zusammenfassung</h2>
 <p>Maschinenlesbare Fassung der harmonisierten Baubegriffe der Schweiz (IVHB, Anhang 1). Dazu gehören die Messweisen, mit denen ein Mass aus einem IFC-Modell entsteht, die Regeln des Kantons Zürich (PBG, ABV) und die IFC-Merkmale, die eine automatische Prüfung eines Baugesuchs aus einem BIM-Modell braucht.</p>
 <h2 id="abschnitt-1">1. Status</h2>
-<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 0.3, Stand 2026-12-10.</p>
-<p>Die Version 0.3 ist ein Zwischenstand. Begriffe können sich noch ändern.</p>
-<h2 id="abschnitt-2">2. Module (22)</h2>
+<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 1.0, Stand 2026-12-11.</p>
+<p>Die Version 1.0 ist ein eingefrorener Stand. Spätere Änderungen erscheinen unter einer neuen Version.</p>
+<h2 id="abschnitt-2">2. Namensräume (12)</h2>
 <div class="t"><table><thead><tr><th>Modul</th><th>Bezeichnung</th><th>Schicht</th><th>HTML</th><th>Turtle</th><th>JSON-LD</th></tr></thead><tbody>
-<tr><td>ivhb</td><td>IVHB-Ontologie (Begriffe und Messweisen)</td><td>1 Kern</td><td><a href="latest/ivhb.html">ivhb.html</a></td><td><a href="latest/ivhb.ttl">ivhb.ttl</a></td><td><a href="latest/ivhb.jsonld">ivhb.jsonld</a></td></tr>
-<tr><td>ivhb-zh</td><td>IVHB-Ontologie, Erweiterung Kanton Zürich</td><td>3 Kanton</td><td><a href="latest/ivhb-zh.html">ivhb-zh.html</a></td><td><a href="latest/ivhb-zh.ttl">ivhb-zh.ttl</a></td><td><a href="latest/ivhb-zh.jsonld">ivhb-zh.jsonld</a></td></tr>
-<tr><td>zh</td><td>wie ivhb-zh</td><td></td><td><a href="latest/zh.html">zh.html</a></td><td><a href="latest/zh.ttl">zh.ttl</a></td><td><a href="latest/zh.jsonld">zh.jsonld</a></td></tr>
-<tr><td>recht-zh</td><td>Rechtsdaten Kanton Zürich (PBG, ABV)</td><td>3 Kanton</td><td><a href="latest/recht-zh.html">recht-zh.html</a></td><td><a href="latest/recht-zh.ttl">recht-zh.ttl</a></td><td><a href="latest/recht-zh.jsonld">recht-zh.jsonld</a></td></tr>
-<tr><td>sia416</td><td>SIA 416: Flächenarten</td><td>2 Messen</td><td><a href="latest/sia416.html">sia416.html</a></td><td><a href="latest/sia416.ttl">sia416.ttl</a></td><td><a href="latest/sia416.jsonld">sia416.jsonld</a></td></tr>
-<tr><td>regeln</td><td>Regeln und Formen</td><td>4 Regeln</td><td><a href="latest/regeln.html">regeln.html</a></td><td><a href="latest/regeln.ttl">regeln.ttl</a></td><td><a href="latest/regeln.jsonld">regeln.jsonld</a></td></tr>
-<tr><td>geo3d</td><td>IVHB: geo3d, Funktionen und Baukörper für 3D-Höhen</td><td>2 Messen</td><td><a href="latest/geo3d.html">geo3d.html</a></td><td><a href="latest/geo3d.ttl">geo3d.ttl</a></td><td><a href="latest/geo3d.jsonld">geo3d.jsonld</a></td></tr>
-<tr><td>messung</td><td>Messung: Messvorschriften und Messparameter der IVHB-Masse</td><td>2 Messen</td><td><a href="latest/messung.html">messung.html</a></td><td><a href="latest/messung.ttl">messung.ttl</a></td><td><a href="latest/messung.jsonld">messung.jsonld</a></td></tr>
-<tr><td>merkmale</td><td>IVHB: Merkmale aus dem IFC (eigene Psets, Qto, Attribute)</td><td>2 Messen</td><td><a href="latest/merkmale.html">merkmale.html</a></td><td><a href="latest/merkmale.ttl">merkmale.ttl</a></td><td><a href="latest/merkmale.jsonld">merkmale.jsonld</a></td></tr>
-<tr><td>erkennung</td><td>Erkennung der Begriffe im IFC (IDS)</td><td>4 Regeln</td><td><a href="latest/erkennung.html">erkennung.html</a></td><td><a href="latest/erkennung.ttl">erkennung.ttl</a></td><td><a href="latest/erkennung.jsonld">erkennung.jsonld</a></td></tr>
-<tr><td>kontext</td><td>Kontext: Zuordnung Ebene → Rohfakt, Höhenbezug</td><td>4 Regeln</td><td><a href="latest/kontext.html">kontext.html</a></td><td><a href="latest/kontext.ttl">kontext.ttl</a></td><td><a href="latest/kontext.jsonld">kontext.jsonld</a></td></tr>
-<tr><td>erlasse</td><td>Erlasse und Gesetzesstellen</td><td>2 Messen</td><td><a href="latest/erlasse.html">erlasse.html</a></td><td><a href="latest/erlasse.ttl">erlasse.ttl</a></td><td><a href="latest/erlasse.jsonld">erlasse.jsonld</a></td></tr>
-<tr><td>erlasse-kontrolle</td><td>Kontrolle der Gesetzesstellen</td><td>4 Regeln</td><td><a href="latest/erlasse-kontrolle.html">erlasse-kontrolle.html</a></td><td><a href="latest/erlasse-kontrolle.ttl">erlasse-kontrolle.ttl</a></td><td><a href="latest/erlasse-kontrolle.jsonld">erlasse-kontrolle.jsonld</a></td></tr>
-<tr><td>recht-gemeinden</td><td>Grenzwerte der Gemeinden ohne Zonendatei</td><td>3 Kanton</td><td><a href="latest/recht-gemeinden.html">recht-gemeinden.html</a></td><td><a href="latest/recht-gemeinden.ttl">recht-gemeinden.ttl</a></td><td><a href="latest/recht-gemeinden.jsonld">recht-gemeinden.jsonld</a></td></tr>
-<tr><td>geo3d-funktionen</td><td>IVHB: geo3d-funktionen, Beschreibung der 3D-Funktionen zum Nachbauen</td><td>2 Messen</td><td><a href="latest/geo3d-funktionen.html">geo3d-funktionen.html</a></td><td><a href="latest/geo3d-funktionen.ttl">geo3d-funktionen.ttl</a></td><td><a href="latest/geo3d-funktionen.jsonld">geo3d-funktionen.jsonld</a></td></tr>
-<tr><td>quellen</td><td>Quellen der Geodaten und Dienste</td><td>2 Messen</td><td><a href="latest/quellen.html">quellen.html</a></td><td><a href="latest/quellen.ttl">quellen.ttl</a></td><td><a href="latest/quellen.jsonld">quellen.jsonld</a></td></tr>
-<tr><td>ableitung</td><td>Namensraum ableitung</td><td>2 Messen</td><td><a href="latest/ableitung.html">ableitung.html</a></td><td><a href="latest/ableitung.ttl">ableitung.ttl</a></td><td><a href="latest/ableitung.jsonld">ableitung.jsonld</a></td></tr>
-<tr><td>baukasten</td><td>Namensraum baukasten</td><td>2 Messen</td><td><a href="latest/baukasten.html">baukasten.html</a></td><td><a href="latest/baukasten.ttl">baukasten.ttl</a></td><td><a href="latest/baukasten.jsonld">baukasten.jsonld</a></td></tr>
+<tr><td>ivhb</td><td>IVHB: Begriffe, Messvorschriften und Prüfregeln (Grundlage)</td><td>1 Kern</td><td><a href="latest/ivhb.html">ivhb.html</a></td><td><a href="latest/ivhb.ttl">ivhb.ttl</a></td><td><a href="latest/ivhb.jsonld">ivhb.jsonld</a></td></tr>
+<tr><td>ableitung</td><td>Namensraum ableitung</td><td></td><td><a href="latest/ableitung.html">ableitung.html</a></td><td><a href="latest/ableitung.ttl">ableitung.ttl</a></td><td><a href="latest/ableitung.jsonld">ableitung.jsonld</a></td></tr>
+<tr><td>baukasten</td><td>Namensraum baukasten</td><td></td><td><a href="latest/baukasten.html">baukasten.html</a></td><td><a href="latest/baukasten.ttl">baukasten.ttl</a></td><td><a href="latest/baukasten.jsonld">baukasten.jsonld</a></td></tr>
+<tr><td>sia416</td><td>Namensraum sia416</td><td></td><td><a href="latest/sia416.html">sia416.html</a></td><td><a href="latest/sia416.ttl">sia416.ttl</a></td><td><a href="latest/sia416.jsonld">sia416.jsonld</a></td></tr>
+<tr><td>geo3d</td><td>Werkzeug: 3D-Geometrie als Funktionen und Baukörper</td><td>2 Werkzeug</td><td><a href="latest/geo3d.html">geo3d.html</a></td><td><a href="latest/geo3d.ttl">geo3d.ttl</a></td><td><a href="latest/geo3d.jsonld">geo3d.jsonld</a></td></tr>
+<tr><td>merkmale</td><td>Werkzeug: IFC-Merkmale</td><td>2 Werkzeug</td><td><a href="latest/merkmale.html">merkmale.html</a></td><td><a href="latest/merkmale.ttl">merkmale.ttl</a></td><td><a href="latest/merkmale.jsonld">merkmale.jsonld</a></td></tr>
+<tr><td>erlasse</td><td>Namensraum erlasse</td><td></td><td><a href="latest/erlasse.html">erlasse.html</a></td><td><a href="latest/erlasse.ttl">erlasse.ttl</a></td><td><a href="latest/erlasse.jsonld">erlasse.jsonld</a></td></tr>
+<tr><td>regeln</td><td>Namensraum regeln</td><td></td><td><a href="latest/regeln.html">regeln.html</a></td><td><a href="latest/regeln.ttl">regeln.ttl</a></td><td><a href="latest/regeln.jsonld">regeln.jsonld</a></td></tr>
 <tr><td>ifcm</td><td>Namensraum ifcm</td><td></td><td><a href="latest/ifcm.html">ifcm.html</a></td><td><a href="latest/ifcm.ttl">ifcm.ttl</a></td><td><a href="latest/ifcm.jsonld">ifcm.jsonld</a></td></tr>
 <tr><td>ifcp</td><td>Namensraum ifcp</td><td></td><td><a href="latest/ifcp.html">ifcp.html</a></td><td><a href="latest/ifcp.ttl">ifcp.ttl</a></td><td><a href="latest/ifcp.jsonld">ifcp.jsonld</a></td></tr>
 <tr><td>regeldatei</td><td>Namensraum regeldatei</td><td></td><td><a href="latest/regeldatei.html">regeldatei.html</a></td><td><a href="latest/regeldatei.ttl">regeldatei.ttl</a></td><td><a href="latest/regeldatei.jsonld">regeldatei.jsonld</a></td></tr>
 <tr><td>quelle</td><td>Namensraum quelle</td><td></td><td><a href="latest/quelle.html">quelle.html</a></td><td><a href="latest/quelle.ttl">quelle.ttl</a></td><td><a href="latest/quelle.jsonld">quelle.jsonld</a></td></tr>
 </tbody></table></div>
-<h2 id="abschnitt-3">3. Lizenz</h2>
+<h2 id="abschnitt-3">3. Module (11)</h2>
+<div class="t"><table><thead><tr><th>Datei</th><th>Bezeichnung</th><th>Schicht</th><th>HTML</th><th>Turtle</th><th>JSON-LD</th></tr></thead><tbody>
+<tr><td>ivhb</td><td>IVHB: Begriffe, Messvorschriften und Prüfregeln (Grundlage)</td><td>1 Kern</td><td><a href="latest/modul/ivhb.html">ivhb.html</a></td><td><a href="latest/modul/ivhb.ttl">ivhb.ttl</a></td><td><a href="latest/modul/ivhb.jsonld">ivhb.jsonld</a></td></tr>
+<tr><td>zuerich</td><td>Kanton Zürich: Begriffe, Parameter, Regeln und Wortlaut PBG/ABV (Erweiterung der IVHB)</td><td>3 Kanton</td><td><a href="latest/modul/zuerich.html">zuerich.html</a></td><td><a href="latest/modul/zuerich.ttl">zuerich.ttl</a></td><td><a href="latest/modul/zuerich.jsonld">zuerich.jsonld</a></td></tr>
+<tr><td>gemeinden</td><td>Gemeinden: Werte ohne Zonendatei und Wortlaut der BZO</td><td>4 Gemeinde</td><td><a href="latest/modul/gemeinden.html">gemeinden.html</a></td><td><a href="latest/modul/gemeinden.ttl">gemeinden.ttl</a></td><td><a href="latest/modul/gemeinden.jsonld">gemeinden.jsonld</a></td></tr>
+<tr><td>regelkern</td><td>Werkzeug: allgemeiner Regelkern und Vokabular der Messung</td><td>2 Werkzeug</td><td><a href="latest/modul/regelkern.html">regelkern.html</a></td><td><a href="latest/modul/regelkern.ttl">regelkern.ttl</a></td><td><a href="latest/modul/regelkern.jsonld">regelkern.jsonld</a></td></tr>
+<tr><td>geo3d</td><td>Werkzeug: 3D-Geometrie als Funktionen und Baukörper</td><td>2 Werkzeug</td><td><a href="latest/modul/geo3d.html">geo3d.html</a></td><td><a href="latest/modul/geo3d.ttl">geo3d.ttl</a></td><td><a href="latest/modul/geo3d.jsonld">geo3d.jsonld</a></td></tr>
+<tr><td>geo3d-funktionen</td><td>Werkzeug: Beschreibung der geo3d-Funktionen</td><td>2 Werkzeug</td><td><a href="latest/modul/geo3d-funktionen.html">geo3d-funktionen.html</a></td><td><a href="latest/modul/geo3d-funktionen.ttl">geo3d-funktionen.ttl</a></td><td><a href="latest/modul/geo3d-funktionen.jsonld">geo3d-funktionen.jsonld</a></td></tr>
+<tr><td>erkennung</td><td>Werkzeug: Erkennung der Begriffe im IFC</td><td>2 Werkzeug</td><td><a href="latest/modul/erkennung.html">erkennung.html</a></td><td><a href="latest/modul/erkennung.ttl">erkennung.ttl</a></td><td><a href="latest/modul/erkennung.jsonld">erkennung.jsonld</a></td></tr>
+<tr><td>merkmale</td><td>Werkzeug: IFC-Merkmale</td><td>2 Werkzeug</td><td><a href="latest/modul/merkmale.html">merkmale.html</a></td><td><a href="latest/modul/merkmale.ttl">merkmale.ttl</a></td><td><a href="latest/modul/merkmale.jsonld">merkmale.jsonld</a></td></tr>
+<tr><td>kontext</td><td>Werkzeug: Kontext der Parzelle (Tabelle Ebene → Rohfakt)</td><td>2 Werkzeug</td><td><a href="latest/modul/kontext.html">kontext.html</a></td><td><a href="latest/modul/kontext.ttl">kontext.ttl</a></td><td><a href="latest/modul/kontext.jsonld">kontext.jsonld</a></td></tr>
+<tr><td>erlasse-kontrolle</td><td>Werkzeug: Kontrolle der Gesetzesstellen</td><td>2 Werkzeug</td><td><a href="latest/modul/erlasse-kontrolle.html">erlasse-kontrolle.html</a></td><td><a href="latest/modul/erlasse-kontrolle.ttl">erlasse-kontrolle.ttl</a></td><td><a href="latest/modul/erlasse-kontrolle.jsonld">erlasse-kontrolle.jsonld</a></td></tr>
+<tr><td>quellen</td><td>Quellen der Geodaten und Dienste</td><td>2 Werkzeug</td><td><a href="latest/modul/quellen.html">quellen.html</a></td><td><a href="latest/modul/quellen.ttl">quellen.ttl</a></td><td><a href="latest/modul/quellen.jsonld">quellen.jsonld</a></td></tr>
+</tbody></table></div>
+<h2 id="abschnitt-4">4. Zonendateien (7)</h2>
+<div class="t"><table><thead><tr><th>Datei</th><th>Bezeichnung</th><th>Schicht</th><th>HTML</th><th>Turtle</th><th>JSON-LD</th></tr></thead><tbody>
+<tr><td>Bassersdorf-W2L_1_5</td><td></td><td></td><td><a href="latest/zonen/Bassersdorf-W2L_1_5.html">Bassersdorf-W2L_1_5.html</a></td><td><a href="latest/zonen/Bassersdorf-W2L_1_5.ttl">Bassersdorf-W2L_1_5.ttl</a></td><td><a href="latest/zonen/Bassersdorf-W2L_1_5.jsonld">Bassersdorf-W2L_1_5.jsonld</a></td></tr>
+<tr><td>Durnten-W_2_9</td><td></td><td></td><td><a href="latest/zonen/Durnten-W_2_9.html">Durnten-W_2_9.html</a></td><td><a href="latest/zonen/Durnten-W_2_9.ttl">Durnten-W_2_9.ttl</a></td><td><a href="latest/zonen/Durnten-W_2_9.jsonld">Durnten-W_2_9.jsonld</a></td></tr>
+<tr><td>Elgg-W2A</td><td></td><td></td><td><a href="latest/zonen/Elgg-W2A.html">Elgg-W2A.html</a></td><td><a href="latest/zonen/Elgg-W2A.ttl">Elgg-W2A.ttl</a></td><td><a href="latest/zonen/Elgg-W2A.jsonld">Elgg-W2A.jsonld</a></td></tr>
+<tr><td>Embrach-W3</td><td></td><td></td><td><a href="latest/zonen/Embrach-W3.html">Embrach-W3.html</a></td><td><a href="latest/zonen/Embrach-W3.ttl">Embrach-W3.ttl</a></td><td><a href="latest/zonen/Embrach-W3.jsonld">Embrach-W3.jsonld</a></td></tr>
+<tr><td>Neftenbach-WG2_45</td><td></td><td></td><td><a href="latest/zonen/Neftenbach-WG2_45.html">Neftenbach-WG2_45.html</a></td><td><a href="latest/zonen/Neftenbach-WG2_45.ttl">Neftenbach-WG2_45.ttl</a></td><td><a href="latest/zonen/Neftenbach-WG2_45.jsonld">Neftenbach-WG2_45.jsonld</a></td></tr>
+<tr><td>Richterswil-W2_30</td><td></td><td></td><td><a href="latest/zonen/Richterswil-W2_30.html">Richterswil-W2_30.html</a></td><td><a href="latest/zonen/Richterswil-W2_30.ttl">Richterswil-W2_30.ttl</a></td><td><a href="latest/zonen/Richterswil-W2_30.jsonld">Richterswil-W2_30.jsonld</a></td></tr>
+<tr><td>Testzone</td><td></td><td></td><td><a href="latest/zonen/Testzone.html">Testzone.html</a></td><td><a href="latest/zonen/Testzone.ttl">Testzone.ttl</a></td><td><a href="latest/zonen/Testzone.jsonld">Testzone.jsonld</a></td></tr>
+</tbody></table></div>
+<h2 id="abschnitt-5">5. Lizenz</h2>
 <p>Die Ontologie steht unter <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a> (Namensnennung).</p>
 </main>
 </body>
