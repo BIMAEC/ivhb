@@ -29,9 +29,9 @@
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   dct:creator "Liane Keller" , "David Müller" ;
   dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
-  owl:versionInfo "1.0" ;
+  owl:versionInfo "1.0.1" ;
   dct:issued "2026-12-09"^^xsd:date ;
-  owl:versionIRI <https://w3id.org/ivhb/1.0/modul/zuerich> ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0.1/modul/zuerich> ;
   owl:imports <https://w3id.org/ivhb/modul/ivhb> , <https://w3id.org/ivhb/modul/erkennung> , <https://w3id.org/ivhb/modul/kontext> ;
   rdfs:label "Kanton Zürich: Begriffe, Parameter, Regeln und Wortlaut PBG/ABV (Erweiterung der IVHB)"@de .
 
@@ -162,8 +162,12 @@ ivhb:gebaeudeAbstandGebaeude ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr 
 
 ivhb:gebaeudeAbstandGebaeude ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:geschlossenUeberbaut ] .
 
-# Am Gebäudeabstand gilt § 272 PBG über ivhb:ueberVerkehrsraum am Abstand je Ziel: ausgeschlossen ist nur der Abstand über die
-#    Verkehrsbaulinie hinweg, nicht jede Seite mit einer Baulinie davor (keine Bedingung baulinieVorSeite).
+# An einer Seite mit Verkehrsbaulinie davor wird kein Gebäudeabstand gemessen, auch nicht zu Gebäuden jenseits der Strasse: die Lage
+#    regelt die Baulinie (§ 264 Abs. 1 PBG; Eigene Festlegung). Dazu § 272 PBG über ivhb:ueberVerkehrsraum am Abstand je Ziel.
+ivhb:gebaeudeAbstandGebaeude ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:baulinieVorSeite ] .
+
+ivhb:gebaeudeAbstandKleinbaute ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:baulinieVorSeite ] .
+
 ivhb:gebaeudeAbstandKleinbaute ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:abstandsfrei ] .
 
 ivhb:gebaeudeAbstandKleinbaute ivhb:ausnahme [ ivhb:art ivhb:EigenschaftNichtWahr ; ivhb:eigenschaft ivhb:geschlossenUeberbaut ] .
@@ -183,12 +187,8 @@ ivhb:lichteHoehe ivhb:ausnahme [ ivhb:art ivhb:KontextNichtInKlasse ; ivhb:klass
 
 ivhb:lichteHoeheHalbeFlaeche ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse ivhb:Dachgeschoss ] .
 
-# Die lichte Höhe gilt nur in Räumen mit Hauptnutzfläche nach SIA 416 (§ 299 Abs. 1
-#   PBG: §§ 300 ff. für Wohn-, Schlaf- und Arbeitsräume und Küchen). Der Raum ist sia416:Hauptnutzflaeche, wenn seine Klassifikation
-#   HNF sagt. NNF und VF: nicht anwendbar; ohne Klassifikation ebenso, dazu ein Hinweis.
-ivhb:lichteHoehe ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse sia416:Hauptnutzflaeche ] .
-
-ivhb:lichteHoeheHalbeFlaeche ivhb:auswahl [ ivhb:art ivhb:KontextInKlasse ; ivhb:klasse sia416:Hauptnutzflaeche ] .
+# Die lichte Höhe wird in allen Räumen geprüft, in jedem Geschoss, ohne Auswahl nach Flächenart (§ 304 PBG); im Dachgeschoss
+#   gilt weiter die Regel mit der halben Fläche.
 
 # § 304 Abs. 2 PBG «in Kernzonen gilt eine lichte Höhe von mindestens 2,3 m».
 #   Kernzone: die Zonendatei sagt selbst «a ivhb:Bauzone , ivhb:Kernzone», keine Erkennung über den Namen. Nur für
@@ -1089,7 +1089,7 @@ ivhb:wertStatus a owl:ObjectProperty ; rdfs:domain ivhb:Grenzwert ; rdfs:range i
 
 ivhb:gewaesserAbstand a owl:DatatypeProperty , ivhb:Pruefgroesse ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M ; ivhb:gemessenAn ivhb:Fassadenabschnitt ;
   rdfs:label "Gewässerabstand"@de ;
-  rdfs:comment "Kleinster Abstand der projizierten Fassadenlinie der Seite zu einem öffentlichen Oberflächengewässer. Geprüft nur, wo die BZO einen Wert nennt; eine Gewässerabstandslinie (§ 67 PBG) gilt zusätzlich. Ohne Messung. Die 5 m des aufgehobenen § 21 WWG sind nur ein Hinweis (ivhb:H24_Gewaesserabstand)."@de ;
+  rdfs:comment "Kleinster Abstand der projizierten Fassadenlinie der Seite zu einem öffentlichen Oberflächengewässer. Geprüft nur, wo die BZO einen Wert nennt; eine Gewässerabstandslinie (§ 67 PBG) gilt zusätzlich. Ohne Messung. Ohne Gewässerabstandslinie in den Daten nur ein Hinweis (ivhb:H24_Gewaesserabstand)."@de ;
   dct:source "§ 67 PBG; BZO der Gemeinden"@de .
 
 ivhb:gewaesserAbstand ivhb:operator ivhb:Mindestens .
@@ -1104,7 +1104,7 @@ ivhb:ZH_Gewaesserabstandslinie_Kanton a ivhb:Grenzwert ;
   rdfs:label "Gewässerabstandslinie"@de ;
   ivhb:fuerMass ivhb:gewaesserabstandslinienUeberschreitung ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:wert 0.0 ;
   ivhb:fundstelle "§ 67 PBG"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#PBG_67> ;
-  rdfs:comment "Gebäude dürfen die Gewässerabstandslinie nicht überschreiten: Überschreitung je Gebäude höchstens 0, wie die Baulinie (§ 67 Abs. 1 PBG). Die Linie geht über den Gewässerraum hinaus; der Gewässerabstand gilt daneben weiter (als Hinweis ivhb:H24_Gewaesserabstand)."@de ;
+  rdfs:comment "Gebäude dürfen die Gewässerabstandslinie nicht überschreiten: Überschreitung je Gebäude höchstens 0, wie die Baulinie (§ 67 Abs. 1 PBG). Die Linie geht über den Gewässerraum hinaus; liegt sie in den Daten, entfällt der Hinweis ivhb:H24_Gewaesserabstand."@de ;
     skos:editorialNote "Auslegung, nicht amtlich bestätigt: «nicht überschreiten» wie § 262 Abs. 1 für die Waldabstandslinie gelesen."@de .
 
 ivhb:ZH_WaldAbstand_Kanton a ivhb:Grenzwert ;
@@ -1186,7 +1186,7 @@ ivhb:H03_Nutzweise a ivhb:Hinweisart ; rdfs:label "Nutzweise"@de ; ivhb:festgele
   ivhb:hinweisText "Die BZO beschränkt die zulässigen Nutzungen dieser Zone. Geprüft wird nur der Anteil Wohnen und Gewerbe, wo die Zone einen Grenzwert hat und die Räume eine Nutzungsangabe tragen; andere Nutzungen werden nicht geprüft."@de .
 
 ivhb:H04_Wohnanteil a ivhb:Hinweisart ; rdfs:label "Wohnanteil, Nutzungsaufteilung"@de ; ivhb:festgelegtIn ivhb:BauUndZonenordnung ; ivhb:merkmalArt ivhb:MA_NurHinweis ;
-  ivhb:hinweisText "Die BZO schreibt einen Wohnanteil oder Grenzen für Büro- und Verkaufsflächen vor. Geprüft wird der Anteil Wohnen und Gewerbe, wo die Zone einen Grenzwert hat und die Räume eine Nutzungsangabe tragen; Büro- und Verkaufsflächen nicht."@de .
+  ivhb:hinweisText "Geprüft: Gewerbe- und Wohnanteil aus der Nutzungsangabe der Räume (Wohnen oder Gewerbe), wo die Zone einen Grenzwert hat. Nicht geprüft: Unterschiede innerhalb des Gewerbes, etwa Büro, Verkauf, Dienstleistung und Störung, weil das Modell sie nicht angibt."@de .
 
 ivhb:H05_Aussenwaende a ivhb:Hinweisart ; rdfs:label "Brennbare Aussenwände"@de ; ivhb:festgelegtIn ivhb:BauUndZonenordnung ; ivhb:merkmalArt ivhb:MA_NurHinweis ;
   ivhb:hinweisText "Die BZO regelt brennbare Aussenwände. Das Material der Wände steht nicht im Modell; bitte prüfen."@de .
@@ -1256,10 +1256,10 @@ ivhb:H23_HwsZweifel a ivhb:Hinweisart ; rdfs:label "Zweifelsregel der Hauptwohns
   ivhb:nurBeiUnklarerHauptwohnseite true ;
   rdfs:comment "Gilt, wo die BZO der Zone die Zweifelsfälle der Behörde überlässt."@de .
 
-# Die 5 m als kantonaler Hinweis, auch neben einer Gewässerabstandslinie.
-ivhb:H24_Gewaesserabstand a ivhb:Hinweisart ; rdfs:label "Gewässerabstand 5 m"@de ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:merkmalArt ivhb:MA_NurHinweis ;
-  ivhb:hinweisTextKanton "Abstand von 5 m zu offenen und eingedolten öffentlichen Oberflächengewässern (früher § 21 Abs. 1 WWG, aufgehoben): nur Hinweis, nicht geprüft. Er gilt auch neben einer Gewässerabstandslinie (§ 67 PBG). Das Wassergesetz (WsG, LS 724.1, in Kraft seit 01.06.2026) kennt keine feste 5-m-Regel; der Gewässerraum (GSchV) ist nicht modelliert. Bitte am Plan prüfen."@de ;
-  ivhb:fundstelle "§ 21 Abs. 1 WWG (aufgehoben; amtlicher Text nicht geprüft); WsG, LS 724.1 (gelesen 01.12.2026, ZH-Lex)"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#WsG_ganz> ; ivhb:begruendung "§ 21 Abs. 1 WWG (aufgehoben; amtlicher Text nicht geprüft)"@de ;
+# Gewässerabstand als kantonaler Hinweis, nur wo keine Gewässerabstandslinie in den Daten liegt (sonst prüft die Linie).
+ivhb:H24_Gewaesserabstand a ivhb:Hinweisart ; rdfs:label "Gewässerabstand"@de ; ivhb:kantonNurWenn ivhba:ohneGewaesserabstandslinie ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:merkmalArt ivhb:MA_NurHinweis ;
+  ivhb:hinweisTextKanton "Gewässerabstand: nicht geprüft. Massgebend ist der Gewässerraum (GSchV) bzw. eine Gewässerabstandslinie (§ 67 PBG); beide sind im Modell nicht enthalten. Bitte am Plan bzw. im ÖREB-Kataster prüfen."@de ;
+  ivhb:fundstelle "§ 67 PBG; WsG, LS 724.1 (gelesen 01.12.2026, ZH-Lex)"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#WsG_ganz> , <https://w3id.org/ivhb/erlasse#PBG_67> ; ivhb:begruendung "§ 21 Abs. 1 WWG (aufgehoben; amtlicher Text nicht geprüft)"@de ;
   rdfs:comment "WsG und WsV (LS 724.11) nennen keinen festen Abstand von 5 m; sie regeln den Gewässerraum (§§ 17–21 WsG), bis dahin Uferstreifen (§ 130 WsG; § 213 WsV: 8 m bei stehenden Gewässern bis 0,5 ha). Wortlaut der GSchV nicht gelesen. Der Hinweis steht an jedem Hauptgebäude."@de .
 
 # ---- Herkunft der Begriffe ohne Rechtsquelle (eigene Festlegung, mit Begründung) ----
@@ -1966,8 +1966,8 @@ CONSTRUCT { ?b <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
 
 ivhb:Regeln
 
-  # Hinweis_NaeherbauMitZustimmung (§ 270 Abs. 3 PBG): unterschreitet eine Seite den Grenzabstand, ein Hinweis, dass das nur
-  #   mit einem Näherbaurecht (nachbarliche Vereinbarung) geht. Das Urteil bleibt «verletzt»; die Vereinbarung steht nicht im Modell.
+  # Hinweis_NaeherbauMitZustimmung (§ 270 Abs. 3 PBG): unterschreitet eine Seite den Grenzabstand, ein Hinweis, dass ein
+  #   Näherbaurecht es eventuell erlaubt. Das Urteil bleibt «verletzt»; die Vereinbarung steht nicht im Modell. Zahlen mit Dezimalkomma.
   #   Nicht an Seiten, deren Rand an die Strasse grenzt (ivhb:grenzeAnStrasse).
   sh:rule ivhb:Hinweis_NaeherbauMitZustimmung .
 
@@ -1976,7 +1976,10 @@ ivhb:Hinweis_NaeherbauMitZustimmung a sh:SPARQLRule ; ivhba:braucht ivhb:Grenze_
 CONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
   ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ivhb:grenzAbstand ; ivhb:ist ?ist ; ivhb:grenzeUnten ?min . FILTER(?ist < ?min)
   FILTER NOT EXISTS { ?f ivhb:grenzeAnStrasse true }   # nur gegen Nachbarparzellen (ohne Angabe: Hinweis bleibt)
-  BIND(CONCAT("Grenzabstand unterschritten (", STR(?ist), " m statt ", STR(?min), " m): zulässig nur mit Näherbaurecht durch nachbarliche Vereinbarung (§ 270 Abs. 3 PBG), Zustimmung des Nachbarn nötig; nicht im Modell") AS ?h)
+  BIND(xsd:integer(ROUND(xsd:decimal(?ist) * 100)) AS ?ic) BIND(xsd:integer(FLOOR(?ic / 100)) AS ?ie) BIND(?ic - ?ie * 100 AS ?ir)
+  BIND(xsd:integer(ROUND(xsd:decimal(?min) * 100)) AS ?mc) BIND(xsd:integer(FLOOR(?mc / 100)) AS ?me) BIND(?mc - ?me * 100 AS ?mr)
+  BIND(CONCAT("Grenzabstand ", STR(?ie), ",", IF(?ir < 10, "0", ""), STR(?ir), " m (min ", STR(?me), ",", IF(?mr < 10, "0", ""), STR(?mr),
+              " m). Eventuell möglich mit Näherbaurecht (§ 270 Abs. 3 PBG); genauer prüfen.") AS ?h)
 }""" .
 
 # Genau eine Hauptwohnseite je Gebäude mit Seiten (SHACL Core)
@@ -2173,7 +2176,7 @@ CONSTRUCT { ?p ivhb:inKernzone true } WHERE {
 
 ivhb:Regeln
   # Kernzone unbekannt: Soll aus der Atlas-Antwort (rd:quelle oder rd:pruefstand «atlas…»), das die Kernzone nicht nennt, und auf dem Grundstück
-  #   HNF-Räume mit lichter Höhe: ob Kernzone, ist unbekannt (Hinweis, kein Urteil). Nicht bei Werten aus der Zonendatei.
+  #   Räume mit lichter Höhe: ob Kernzone, ist unbekannt (Hinweis, kein Urteil). Nicht bei Werten aus der Zonendatei.
   #   Nach der Einstufung der Flächenart, damit die HNF-Räume bekannt sind.
   sh:rule ivhb:Einstufen_KernzoneUnbekannt .
 
@@ -2183,7 +2186,7 @@ CONSTRUCT { ?p <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
   ?p ivhb:massgebendeZone ?z . FILTER NOT EXISTS { ?z a ivhb:Kernzone }
   FILTER(EXISTS { ?z <https://w3id.org/ivhb/regeldatei#quelle> ?zq . FILTER(STR(?zq) = "Baurechtsbot (Atlas)") }
       || EXISTS { ?w ivhb:inZone ?z ; <https://w3id.org/ivhb/regeldatei#pruefstand> ?ps . FILTER(STRSTARTS(STR(?ps), "atlas")) })
-  FILTER EXISTS { ?r a <https://w3id.org/ivhb/sia416#Hauptnutzflaeche> ; ivhb:lichteHoehe|ivhb:lichteHoeheHalbeFlaeche ?lh ;
+  FILTER EXISTS { ?r ivhb:lichteHoehe|ivhb:lichteHoeheHalbeFlaeche ?lh ;
                      ^bot:hasSpace/ivhb:geschossVon/ivhb:stehtAuf ?p }
   OPTIONAL { ?z ivhb:zonenCode ?c }
   BIND(CONCAT("Zone «", COALESCE(STR(?c), "?"), "» aus der Atlas-Antwort: ob Kernzone, nicht genannt; lichte Höhe mit 2,4 m geprüft (in Kernzonen 2,3 m, § 304 Abs. 2 PBG)") AS ?h)
@@ -2531,15 +2534,15 @@ CONSTRUCT { ?b ivhb:wohnanteil ?wa ; ivhb:gewerbeanteil ?ga } WHERE {
 ivhb:Regeln
   # Hinweis_AngabeOderZugangFehlt Nutzungsangabe oder Zugang fehlt: Hinweis
   #   mit den Räumen, wo ein Mass sie braucht: HNF-Raum ohne Nutzungsangabe (dazu Urteil_NichtPruefbarGruende, Ermitteln_RaumOhneNutzung),
-  #   VF ohne Nutzungsangabe ohne Weg zu einem HNF-Raum (dazu Urteil_NichtPruefbarGruende, Ermitteln_RaumOhneZugang), VF, deren erreichbare HNF keine Fläche haben (dazu Urteil_NichtPruefbarGruende, Ermitteln_RaumOhneZugang), HNF-Raum ohne Tür (offener Grundriss möglich, darum nur Hinweis).
+  #   VF ohne Nutzungsangabe ohne Weg zu einem HNF-Raum (dazu Urteil_NichtPruefbarGruende, Ermitteln_RaumOhneZugang), VF, deren erreichbare HNF keine Fläche haben (dazu Urteil_NichtPruefbarGruende, Ermitteln_RaumOhneZugang), HNF-Raum ohne Tür (offener Grundriss möglich, darum nur Hinweis; als eigener Hinweis ohne das Mass, weil die Nutzung des Raums in seiner Angabe steht).
   #   Der Hinweis kommt zusätzlich, Urteil_NichtPruefbarGruende und der Anteil bleiben.
   sh:rule ivhb:Hinweis_AngabeOderZugangFehlt .
 
 ivhb:Hinweis_AngabeOderZugangFehlt a sh:SPARQLRule ; ivhba:braucht ivhb:Ermitteln_Zugang, ivhb:Ermitteln_RaumOhneNutzung, ivhb:Grenze_BesterRang ;
   sh:order 1207 ; rdfs:label "Hinweis · Angabe oder Zugang fehlt"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
 CONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
-  { SELECT ?f ?l (COUNT(DISTINCT ?r) AS ?n) (GROUP_CONCAT(?txt ; separator=", ") AS ?namen) WHERE {
-      { SELECT DISTINCT ?f ?l ?r ?txt WHERE {
+  { SELECT ?f ?l ?tuer (COUNT(DISTINCT ?r) AS ?n) (GROUP_CONCAT(?txt ; separator=", ") AS ?namen) WHERE {
+      { SELECT DISTINCT ?f ?l ?r ?txt ?tuer WHERE {
           ?f ivhb:gilt ?g . ?g a ivhb:Grenzwert ; ivhb:fuerMass ?pp . FILTER NOT EXISTS { ?g ivhb:entfaellt true }
           ?pp <https://w3id.org/ivhb/ableitung#benoetigt> <https://w3id.org/ivhb/ableitung#tuerBegrenztRaum> ; rdfs:label ?l . FILTER(LANG(?l) = "de")
           { ?st ivhb:geschossVon ?f } UNION { ?st ivhb:geschossVon/ivhb:stehtAuf ?f }
@@ -2553,10 +2556,18 @@ CONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
                  NOT EXISTS { ?r <https://w3id.org/ivhb/ableitung#zugangZu>+ ?hh . ?hh <https://w3id.org/ivhb/ableitung#raumtypSia416> ?th . FILTER(UCASE(STR(?th)) = "HNF") } &&
                  NOT EXISTS { ?r <https://w3id.org/ivhb/ableitung#nutzungsangabe> ?o . { <https://w3id.org/ivhb/ableitung#MP_Nutzung_Wohnen> ivhb:parameter ?p } UNION { <https://w3id.org/ivhb/ableitung#MP_Nutzung_Gewerbe> ivhb:parameter ?p } FILTER(UCASE(STR(?o)) = UCASE(STR(?p))) }))))
           OPTIONAL { ?r ivhb:raumName ?rn }
-          BIND(CONCAT(IF(BOUND(?rn), STR(?rn), IF(CONTAINS(STR(?r), "#"), STRAFTER(STR(?r), "#"), STR(?r))), " (", ?art, ")") AS ?txt)
+          # ein HNF-Raum ohne Tür: nur der Zugang fehlt (die Nutzung des Raums steht in seiner Angabe), darum ein eigener Hinweis ohne das Mass
+          BIND(?art = "HNF, keine Tür" AS ?tuer)
+          OPTIONAL { ?r <https://w3id.org/ivhb/ableitung#nutzungsangabe> ?o1 }
+          BIND(IF(BOUND(?o1) && EXISTS { <https://w3id.org/ivhb/ableitung#MP_Nutzung_Wohnen> ivhb:parameter ?pw1 . FILTER(UCASE(STR(?o1)) = UCASE(STR(?pw1))) }, "Wohnen",
+               IF(BOUND(?o1) && EXISTS { <https://w3id.org/ivhb/ableitung#MP_Nutzung_Gewerbe> ivhb:parameter ?pg1 . FILTER(UCASE(STR(?o1)) = UCASE(STR(?pg1))) }, "Gewerbe", "")) AS ?nutzung)
+          BIND(IF(BOUND(?rn), STR(?rn), IF(CONTAINS(STR(?r), "#"), STRAFTER(STR(?r), "#"), STR(?r))) AS ?rname)
+          BIND(IF(?tuer, CONCAT(?rname, ": keine Tür (Zugang), ", IF(?nutzung != "", CONCAT("Nutzung ", ?nutzung, " angegeben"), "keine gültige Nutzungsangabe")),
+                  CONCAT(?rname, " (", ?art, ")")) AS ?txt)
         } ORDER BY ?f ?l ?txt ?r }
-    } GROUP BY ?f ?l }
-  BIND(CONCAT(STR(?l), IF(CONTAINS(?namen, "ohne Fläche)"), ": Nutzungsangabe, Zugang oder Fläche fehlt an ", ": Nutzungsangabe oder Zugang fehlt an "), STR(?n), IF(?n = 1, " Raum: ", " Räumen: "), ?namen, IF(CONTAINS(?namen, "keine Tür)"), "; ohne Tür kann bei offenem Grundriss richtig sein", "")) AS ?h)
+    } GROUP BY ?f ?l ?tuer }
+  BIND(IF(?tuer, CONCAT("Zugang fehlt an ", STR(?n), IF(?n = 1, " Raum: ", " Räumen: "), ?namen, "; ohne Tür kann bei offenem Grundriss richtig sein"),
+          CONCAT(STR(?l), IF(CONTAINS(?namen, "ohne Fläche)"), ": Nutzungsangabe, Zugang oder Fläche fehlt an ", ": Nutzungsangabe oder Zugang fehlt an "), STR(?n), IF(?n = 1, " Raum: ", " Räumen: "), ?namen)) AS ?h)
 }""" .
 
 ivhb:Regeln
@@ -2628,20 +2639,22 @@ CONSTRUCT { ?b ivhb:bauvolumenUeberTerrain ?v } WHERE {
 }""" .
 
 ivhb:Regeln
-  # Hinweis_DachaufbautenWaende (§ 292 PBG): an jeder Seite mit Dachaufbauten die Wände, die zählen (ivhba:dachaufbauWand), und die,
-  #   die nach ihrem Namen nicht zählen (ivhba:dachaufbauAusgenommen: Kamine, Solaranlagen), mit Name und GlobalId. Kein Urteil.
+  # Hinweis_DachaufbautenWaende (§ 292 PBG): an jeder Seite mit Dachaufbauten die Zahl der Wände, die zählen (ivhba:dachaufbauWand), und
+  #   die Elemente, die nicht zählen (ivhba:dachaufbauAusgenommen: Kamine, Solaranlagen nach Klasse oder Name), je mit GlobalId. Kein Urteil.
   sh:rule ivhb:Hinweis_DachaufbautenWaende .
 
 ivhb:Hinweis_DachaufbautenWaende a sh:SPARQLRule ;
   sh:order 1210 ; rdfs:label "Hinweis · Wände der Dachaufbauten"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
 CONSTRUCT { ?s <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
-  { SELECT ?s (GROUP_CONCAT(DISTINCT ?zn; separator=", ") AS ?gezaehlt) (GROUP_CONCAT(DISTINCT ?an; separator=", ") AS ?aus) WHERE {
-      { ?s <https://w3id.org/ivhb/ableitung#dachaufbauWand> ?z . OPTIONAL { ?z rdfs:label ?zl } BIND(CONCAT(COALESCE(STR(?zl), "ohne Name"), " (", STR(?z), ")") AS ?zn) }
-      UNION
-      { ?s <https://w3id.org/ivhb/ableitung#dachaufbauAusgenommen> ?x . OPTIONAL { ?x rdfs:label ?xl } BIND(CONCAT(COALESCE(STR(?xl), "ohne Name"), " (", STR(?x), ")") AS ?an) }
-    } GROUP BY ?s }
-  BIND(CONCAT("Dachaufbauten (§ 292 PBG): gezählt ", IF(COALESCE(?gezaehlt, "") = "", "keine", ?gezaehlt),
-       "; nach dem Namen ausgenommen (Kamin, Solaranlage) ", IF(COALESCE(?aus, "") = "", "keine", ?aus)) AS ?h)
+  # zwei Hinweise, je mit den GlobalIds (der Viewer macht sie klickbar): die gezählten Wände zusammengefasst, die ausgenommenen mit kurzem Namen
+  { { SELECT ?s (COUNT(DISTINCT ?z) AS ?n) (GROUP_CONCAT(DISTINCT STR(?z); separator=", ") AS ?ids) WHERE {
+        ?s <https://w3id.org/ivhb/ableitung#dachaufbauWand> ?z } GROUP BY ?s }
+    BIND(CONCAT("Dachaufbauten (§ 292 PBG): gezählt Dachaufbau (", STR(?n), IF(?n = 1, " Wand", " Wände"), ") (", ?ids, ")") AS ?h) }
+  UNION
+  { { SELECT ?s (GROUP_CONCAT(DISTINCT ?kurz; separator=", ") AS ?namen) (GROUP_CONCAT(DISTINCT STR(?x); separator=", ") AS ?ids) WHERE {
+        ?s <https://w3id.org/ivhb/ableitung#dachaufbauAusgenommen> ?x . OPTIONAL { ?x rdfs:label ?xl }
+        BIND(COALESCE(STR(?xl), "ohne Name") AS ?l0) BIND(IF(CONTAINS(?l0, ":"), STRBEFORE(?l0, ":"), ?l0) AS ?kurz) } GROUP BY ?s }
+    BIND(CONCAT("Dachaufbauten (§ 292 PBG): ausgenommen ", ?namen, " (", ?ids, ")") AS ?h) }
 }""" .
 
 ivhb:Regeln
@@ -3284,9 +3297,10 @@ CONSTRUCT { ?s ivhba:dachaufbauWand ?e } WHERE {
 }""" ] , [ sh:construct """
 CONSTRUCT { ?s ivhba:dachaufbauAusgenommen ?e } WHERE {
   { SELECT ?e ?ew ?k_u (MIN(?d) AS ?r) WHERE {
-      ?ga ivhba:gruppe ivhba:Aussenwaende . ?e ivhba:inGruppe ?ga ; geo:hasGeometry/geo:asWKT ?ew .
-      FILTER EXISTS { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) }
-      ?k_u a geo3d:Baukoerper ; ivhb:schraegdach true ; geo3d:umriss ?u ; geo3d:seite ?s0 . ?s0 geo:asWKT ?sw0 .
+      { ?ga ivhba:gruppe ivhba:Aussenwaende . ?e ivhba:inGruppe ?ga ; geo:hasGeometry/geo:asWKT ?ew .
+        FILTER EXISTS { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) } }
+      UNION { ?gx ivhba:gruppe ivhba:Dachaufbauausnahmen . ?e ivhba:inGruppe ?gx ; geo:hasGeometry/geo:asWKT ?ew . }
+      ?k_u a geo3d:Baukoerper ; ivhb:schraegdach true ; geo3d:umriss ?u ; geo3d:seite ?s0 . ?s0 geo:asWKT ?sw0 ; ivhb:giebelseite false .
       FILTER(geo3d:enthaelt2D(?u, geo3d:mitte2D(?ew)))
       BIND(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw0) AS ?d)
     } GROUP BY ?e ?ew ?k_u }
@@ -3321,6 +3335,21 @@ CONSTRUCT { ?s ivhba:flachdachAufbautenBreite ?b ; ivhb:flachdachAufbautenAnteil
   BIND(IF(BOUND(?auf), geo3d:projektionsLaenge(geo3d:grundriss(?auf), ?sw), 0.0) AS ?b)
   ivhb:flachdachAufbautenAnteil ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)
   BIND(ROUND(?b / ?len * ?je) / ?je AS ?a)
+}""" ] , [ sh:construct """
+# die gezählten Wände der Aufbauten je Seite (dieselbe Auswahl wie oben), damit der Bericht sie zeigt
+CONSTRUCT { ?s ivhba:dachaufbauWand ?e } WHERE {
+  { SELECT ?e ?ew ?k_u (MIN(?d) AS ?r) WHERE {
+      ?ga ivhba:gruppe ivhba:Aussenwaende . ?e ivhba:inGruppe ?ga ; geo:hasGeometry/geo:asWKT ?ew .
+      FILTER NOT EXISTS { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) }
+      ?k_u a geo3d:Baukoerper ; ivhb:schraegdach false ; geo3d:umriss ?u ; geo3d:seite ?s0 . ?s0 geo:asWKT ?sw0 .
+      FILTER(geo3d:enthaelt2D(?u, geo3d:mitte2D(?ew)))
+      BIND(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw0) AS ?d)
+    } GROUP BY ?e ?ew ?k_u }
+  ?k_u geo3d:seite ?s . ?s geo:asWKT ?sw2 ; geo3d:oberkante ?ok .
+  FILTER(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw2) = ?r)
+  ivhba:MP_Dachaufbau_Ueber ivhb:wert ?ueber . ivhba:MP_Attika_Rueckversetzung ivhb:wert ?fak .
+  FILTER(geo3d:minZ(?ew) >= geo3d:minZ(?ok) - ?ueber && geo3d:maxZ(?ew) > geo3d:maxZ(?ok) + ?ueber)
+  FILTER(?r < ?fak * (geo3d:maxZ(?ew) - geo3d:minZ(?ew)))
 }""" ] .
 
 ivhba:MP_Dachhaut_Ueberdeckung a ivhb:Messparameter ; ivhb:wert 0.5 ;
@@ -3481,10 +3510,8 @@ ivhb:Hinweisart skos:editorialNote "Wortlaut gelesen: § 238, § 292, § 302 PBG
 # Grenze § 10 ABV (Ausnahmen von der Ausnützung)
 ivhb:azGeschossflaeche skos:editorialNote "Grenze: Die Ausnahmen nach § 10 ABV erkennt die Prüfung nicht (Gemeinschafts-Freizeiträume, Nebenräume für die Arbeitsplatzgestaltung bis 2 % aGF, unbeheizte verglaste Balkone, Veranden, Loggien, Wintergärten und Windfänge bis 20 % aGF); sie zählen zur AZ, dort ist die Prüfung zu streng."@de .
 
-# Dach- und Attikageschosse wie die Untergeschosse (§ 276 Abs. 1 PBG): ein Estrich oder Spitzboden ohne anrechenbare Räume zählt nicht
-ivhb:dachUndAttikageschossZahl ivhb:zaehltNurMit ivhba:azAnrechenbar .
-ivhb:dachgeschossZahl ivhb:zaehltNurMit ivhba:azAnrechenbar .
-ivhb:attikageschossZahl ivhb:zaehltNurMit ivhba:azAnrechenbar .
+# Für die Zahl der Dach- und Attikageschosse zählen alle, auch ein Estrich: die Anrechenbarkeit gilt nur für die AZ (Eigene Festlegung).
+#   Ein Dach- oder Attikageschoss kann ein freies Vollgeschoss ersetzen (§ 276 Abs. 2 PBG).
 ivhb:Anrechnung rdfs:comment "Im Kanton Zürich etwa nach § 276 Abs. 2 PBG."@de .
 
 # Begründungen der eigenen Festlegungen (Individuen und Shapes)

@@ -31,7 +31,7 @@
   ],
   "http://www.w3.org/2002/07/owl#versionIRI": [
    {
-    "@id": "https://w3id.org/ivhb/1.0/modul/regelkern"
+    "@id": "https://w3id.org/ivhb/1.0.1/modul/regelkern"
    }
   ],
   "http://www.w3.org/2002/07/owl#imports": [
@@ -59,13 +59,13 @@
   ],
   "http://www.w3.org/ns/shacl#declare": [
    {
-    "@id": "_:n3-176"
+    "@id": "_:n3-180"
    },
    {
-    "@id": "_:n3-177"
+    "@id": "_:n3-181"
    },
    {
-    "@id": "_:n3-178"
+    "@id": "_:n3-182"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -156,7 +156,7 @@
   ]
  },
  {
-  "@id": "_:n3-176",
+  "@id": "_:n3-180",
   "http://www.w3.org/ns/shacl#prefix": [
    {
     "@value": "ivhb"
@@ -170,7 +170,7 @@
   ]
  },
  {
-  "@id": "_:n3-177",
+  "@id": "_:n3-181",
   "http://www.w3.org/ns/shacl#prefix": [
    {
     "@value": "bot"
@@ -184,7 +184,7 @@
   ]
  },
  {
-  "@id": "_:n3-178",
+  "@id": "_:n3-182",
   "http://www.w3.org/ns/shacl#prefix": [
    {
     "@value": "rdfs"
@@ -998,7 +998,7 @@
   ],
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\nCONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?txt } WHERE {\n  { ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?z ivhb:regelt ?h . ?h ivhb:hinweisText ?t .\n    OPTIONAL { ?z ivhb:hinweisFundstelle ?f . ?f ivhb:hinweisart ?h ; ivhb:artikel ?a . OPTIONAL { ?f ivhb:randtitel ?rt } }\n    BIND(IF(BOUND(?a), CONCAT(STR(?t), \" (\", STR(?a), IF(BOUND(?rt), CONCAT(\" «\", STR(?rt), \"»\"), \"\"), \")\"), STR(?t)) AS ?txt)\n    # Auslegung, nicht amtlich bestätigt: Zweifelsregel nur, wenn das Gebäude eine Hauptwohnseite braucht (Einstufen_HauptwohnseitePflicht) und nicht genau eine hat\n    FILTER(NOT EXISTS { ?h ivhb:nurBeiUnklarerHauptwohnseite true } || (EXISTS { ?g ivhb:hauptwohnseitePflicht true } &&\n      (NOT EXISTS { ?s0 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true } ||\n       EXISTS { ?s1 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true . ?s2 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true . FILTER(?s1 != ?s2) })))\n    # Auslegung, nicht amtlich bestätigt: eine Fundstelle mit ivhb:mass gilt nur, wenn das Grundstück des Gebäudes dieses Mass nicht trägt (z. B. Hangneigung nicht gemessen)\n    FILTER(!BOUND(?f) || NOT EXISTS { ?f ivhb:mass ?fm } || NOT EXISTS { ?f ivhb:mass ?fm2 . ?g ivhb:stehtAuf ?gp . ?gp ?fm2 ?fv }) }\n  UNION\n  { ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?h a ivhb:Hinweisart ; ivhb:hinweisTextKanton ?tk .\n    FILTER NOT EXISTS { ?z ivhb:regelt ?h }\n    FILTER(NOT EXISTS { ?h ivhb:kantonNurWenn ?e } || EXISTS { ?h ivhb:kantonNurWenn ?e2 . ?g ?e2 true })\n    BIND(STR(?tk) AS ?txt) }\n  FILTER NOT EXISTS { ?g a ivhb:Anbaute }\n  FILTER NOT EXISTS { ?g ivhb:istKleinbaute true }\n}"
+    "@value": "\nCONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?txt } WHERE {\n  { ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?z ivhb:regelt ?h . ?h ivhb:hinweisText ?t .\n    OPTIONAL { ?z ivhb:hinweisFundstelle ?f . ?f ivhb:hinweisart ?h ; ivhb:artikel ?a . OPTIONAL { ?f ivhb:randtitel ?rt } }\n    BIND(IF(BOUND(?a), CONCAT(STR(?t), \" (\", STR(?a), IF(BOUND(?rt), CONCAT(\" «\", STR(?rt), \"»\"), \"\"), \")\"), STR(?t)) AS ?txt)\n    # Auslegung, nicht amtlich bestätigt: Zweifelsregel nur, wenn das Gebäude eine Hauptwohnseite braucht (Einstufen_HauptwohnseitePflicht) und nicht genau eine hat\n    FILTER(NOT EXISTS { ?h ivhb:nurBeiUnklarerHauptwohnseite true } || (EXISTS { ?g ivhb:hauptwohnseitePflicht true } &&\n      (NOT EXISTS { ?s0 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true } ||\n       EXISTS { ?s1 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true . ?s2 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true . FILTER(?s1 != ?s2) })))\n    # Auslegung, nicht amtlich bestätigt: eine Fundstelle mit ivhb:mass gilt nur, wenn das Grundstück des Gebäudes dieses Mass nicht trägt (z. B. Hangneigung nicht gemessen)\n    FILTER(!BOUND(?f) || NOT EXISTS { ?f ivhb:mass ?fm } || NOT EXISTS { ?f ivhb:mass ?fm2 . ?g ivhb:stehtAuf ?gp . ?gp ?fm2 ?fv }) }\n  UNION\n  { ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?h a ivhb:Hinweisart ; ivhb:hinweisTextKanton ?tk .\n    FILTER NOT EXISTS { ?z ivhb:regelt ?h }\n    # die Eigenschaft am Gebäude oder am Grundstück, auf dem es steht (z. B. keine Gewässerabstandslinie in den Daten)\n    FILTER(NOT EXISTS { ?h ivhb:kantonNurWenn ?e } || EXISTS { ?h ivhb:kantonNurWenn ?e2 . ?g ?e2 true } || EXISTS { ?h ivhb:kantonNurWenn ?e3 . ?g ivhb:stehtAuf ?gp . ?gp ?e3 true })\n    BIND(STR(?tk) AS ?txt) }\n  FILTER NOT EXISTS { ?g a ivhb:Anbaute }\n  FILTER NOT EXISTS { ?g ivhb:istKleinbaute true }\n}"
    }
   ]
  },
@@ -1238,10 +1238,10 @@
   ],
   "http://www.w3.org/ns/shacl#property": [
    {
-    "@id": "_:n3-179"
+    "@id": "_:n3-183"
    },
    {
-    "@id": "_:n3-180"
+    "@id": "_:n3-184"
    }
   ],
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
@@ -1252,7 +1252,7 @@
   ]
  },
  {
-  "@id": "_:n3-179",
+  "@id": "_:n3-183",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#ist"
@@ -1271,7 +1271,7 @@
   ]
  },
  {
-  "@id": "_:n3-180",
+  "@id": "_:n3-184",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#grenzeUnten"
@@ -1318,7 +1318,7 @@
   ],
   "http://www.w3.org/ns/shacl#property": [
    {
-    "@id": "_:n3-181"
+    "@id": "_:n3-185"
    }
   ],
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
@@ -1329,7 +1329,7 @@
   ]
  },
  {
-  "@id": "_:n3-181",
+  "@id": "_:n3-185",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#nichtPruefbar"
@@ -2935,11 +2935,43 @@
   "https://w3id.org/ivhb/ableitung#benoetigt": [
    {
     "@id": "https://w3id.org/ivhb/geo3d#nebenbauWand"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#unterniveauTeil"
    }
   ],
   "https://w3id.org/ivhb/ableitung#geo3d": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#fassadenfluchtRezept"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#umrissVorlaeufig",
+  "https://w3id.org/ivhb/ableitung#benoetigt": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#nebenbauWand"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#geo3d": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#umrissVorlaeufigRezept"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#unterniveauTeil",
+  "https://w3id.org/ivhb/ableitung#benoetigt": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#umrissVorlaeufig"
+   },
+   {
+    "@id": "https://w3id.org/ivhb#MassgebendesTerrain"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#geo3d": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#unterniveauTeilRezept"
    }
   ]
  },
@@ -3023,12 +3055,12 @@
   ],
   "http://www.w3.org/ns/shacl#sparql": [
    {
-    "@id": "_:n3-182"
+    "@id": "_:n3-186"
    }
   ]
  },
  {
-  "@id": "_:n3-182",
+  "@id": "_:n3-186",
   "http://www.w3.org/ns/shacl#message": [
    {
     "@value": "kein Dachelement (ifc43:IfcRoof oder ifc43:IfcSlabROOF) im Gebäude"
@@ -3047,12 +3079,12 @@
   ],
   "http://www.w3.org/ns/shacl#property": [
    {
-    "@id": "_:n3-183"
+    "@id": "_:n3-187"
    }
   ]
  },
  {
-  "@id": "_:n3-183",
+  "@id": "_:n3-187",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/IsExternal"
@@ -3155,7 +3187,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#ableitung": [
    {
-    "@id": "_:n3-184"
+    "@id": "_:n3-188"
    }
   ],
   "https://w3id.org/ivhb/ableitung#geo3d": [
@@ -3177,7 +3209,7 @@
   ]
  },
  {
-  "@id": "_:n3-184",
+  "@id": "_:n3-188",
   "@type": [
    "https://w3id.org/ivhb/ableitung#Ableitung"
   ],
@@ -3269,12 +3301,12 @@
   ],
   "http://www.w3.org/ns/shacl#property": [
    {
-    "@id": "_:n3-185"
+    "@id": "_:n3-189"
    }
   ]
  },
  {
-  "@id": "_:n3-185",
+  "@id": "_:n3-189",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#anrechenbareGrundstuecksflaeche"

@@ -31,7 +31,7 @@
   ],
   "http://www.w3.org/2002/07/owl#versionIRI": [
    {
-    "@id": "https://w3id.org/ivhb/1.0/modul/kontext"
+    "@id": "https://w3id.org/ivhb/1.0.1/modul/kontext"
    }
   ],
   "http://www.w3.org/2002/07/owl#imports": [
@@ -568,12 +568,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#verweis": [
    {
-    "@id": "_:n3-210"
+    "@id": "_:n3-213"
    }
   ]
  },
  {
-  "@id": "_:n3-210",
+  "@id": "_:n3-213",
   "https://w3id.org/ivhb/ableitung#verweisMerkmal": [
    {
     "@value": "bfs"

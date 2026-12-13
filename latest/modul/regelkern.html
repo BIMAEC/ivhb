@@ -46,17 +46,16 @@ svg{max-width:100%;height:auto}
 <li><a href="#abschnitt-6">6. Werte (14)</a></li>
 <li><a href="#abschnitt-7">7. Weitere Eigenschaften (61)</a></li>
 <li><a href="#abschnitt-8">8. Regeln und Formen (30)</a></li>
-<li><a href="#abschnitt-9">9. Weitere Begriffe (9)</a></li>
+<li><a href="#abschnitt-9">9. Weitere Begriffe (11)</a></li>
 <li><a href="#abschnitt-10">10. Angaben zur Datei (1)</a></li>
 <li><a href="#abschnitt-11">11. Lizenz</a></li>
 </ol>
 </nav>
 <main>
 <h1>Werkzeug: allgemeiner Regelkern und Vokabular der Messung</h1>
-<p class="unter">Version 1.0, Stand 2026-12-11 · Nicht amtlich</p>
+<p class="unter">Nicht amtlich</p>
 <dl class="kopf">
 <dt>Autoren</dt><dd>Liane Keller (<a href="https://github.com/DPPIP3">@DPPIP3</a>) und David Müller (<a href="https://github.com/BIMAEC">@BIMAEC</a>), MSc VDC FHNW, HS 2026.</dd>
-<dt>Diese Version</dt><dd><a href="../../1.0/modul/regelkern.html">https://w3id.org/ivhb/1.0/modul/regelkern</a></dd>
 <dt>Neueste Version</dt><dd><a href="../../latest/modul/regelkern.html">https://w3id.org/ivhb/modul/regelkern</a></dd>
 <dt>Namensraum</dt><dd><code>https://w3id.org/ivhb#</code><br><code>https://w3id.org/ivhb/ableitung#</code><br><code>https://w3id.org/ivhb/baukasten#</code><br><code>https://w3id.org/ivhb/geo3d#</code><br><code>https://w3id.org/ivhb/regeldatei#</code></dd>
 <dt>Präfix</dt><dd><code>ivhb:</code>, <code>ivhba:</code>, <code>bk:</code>, <code>geo3d:</code></dd>
@@ -67,11 +66,10 @@ svg{max-width:100%;height:auto}
 <h2 id="abschnitt-zusammenfassung">Zusammenfassung</h2>
 <p>Werkzeug: allgemeiner Regelkern und Vokabular der Messung Teil der Ontologie in Schicht 2 Werkzeug.</p>
 <h2 id="abschnitt-1">1. Status</h2>
-<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 1.0, Stand 2026-12-11.</p>
-<p>Die Version 1.0 ist ein eingefrorener Stand. Spätere Änderungen erscheinen unter einer neuen Version.</p>
+<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie.</p>
 <p>Status in der Ontologie: Vorschlag</p>
 <h2 id="abschnitt-2">2. Übersicht</h2>
-<p>Diese Seite führt 121 Begriffe.</p>
+<p>Diese Seite führt 123 Begriffe.</p>
 <div class="t"><table><thead><tr><th>Art</th><th>Abschnitte</th></tr></thead><tbody>
 <tr><td>Klassen</td><td>1</td></tr>
 <tr><td>Objekteigenschaften</td><td>2</td></tr>
@@ -79,7 +77,7 @@ svg{max-width:100%;height:auto}
 <tr><td>Werte</td><td>14</td></tr>
 <tr><td>Weitere Eigenschaften</td><td>61</td></tr>
 <tr><td>Regeln und Formen</td><td>30</td></tr>
-<tr><td>Weitere Begriffe</td><td>9</td></tr>
+<tr><td>Weitere Begriffe</td><td>11</td></tr>
 <tr><td>Angaben zur Datei</td><td>1</td></tr>
 </tbody></table></div>
 <h2 id="abschnitt-3">3. Klassen (1)</h2>
@@ -1547,7 +1545,8 @@ CONSTRUCT { ?g &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?txt } WHERE {
   UNION
   { ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?h a ivhb:Hinweisart ; ivhb:hinweisTextKanton ?tk .
     FILTER NOT EXISTS { ?z ivhb:regelt ?h }
-    FILTER(NOT EXISTS { ?h ivhb:kantonNurWenn ?e } || EXISTS { ?h ivhb:kantonNurWenn ?e2 . ?g ?e2 true })
+    # die Eigenschaft am Gebäude oder am Grundstück, auf dem es steht (z. B. keine Gewässerabstandslinie in den Daten)
+    FILTER(NOT EXISTS { ?h ivhb:kantonNurWenn ?e } || EXISTS { ?h ivhb:kantonNurWenn ?e2 . ?g ?e2 true } || EXISTS { ?h ivhb:kantonNurWenn ?e3 . ?g ivhb:stehtAuf ?gp . ?gp ?e3 true })
     BIND(STR(?tk) AS ?txt) }
   FILTER NOT EXISTS { ?g a ivhb:Anbaute }
   FILTER NOT EXISTS { ?g ivhb:istKleinbaute true }
@@ -1885,8 +1884,8 @@ CONSTRUCT { ?n a ivhb:Zustandsgrund ; ivhb:grundFokus ?f ; ivhb:grundMass ?p ; i
 <tr><th>sh:property</th><td>[ sh:path <a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/IsExternal">bsddp:IsExternal</a> ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype <a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a> ; sh:message Pset_WallCommon.IsExternal fehlt an der Wand ]</td></tr>
 </tbody></table></div>
 </section>
-<h2 id="abschnitt-9">9. Weitere Begriffe (9)</h2>
-<p class="kurz"><strong>Weitere Begriffe:</strong> <a href="#Baukoerper">geo3d:Baukoerper</a>, <a href="#dach">geo3d:dach</a>, <a href="#deckeTreffer">geo3d:deckeTreffer</a>, <a href="#kroneWand">geo3d:kroneWand</a>, <a href="#nebenbauKandidat">geo3d:nebenbauKandidat</a>, <a href="#nebenbauWand">geo3d:nebenbauWand</a>, <a href="#umriss">geo3d:umriss</a>, <a href="#umrissQuelle">geo3d:umrissQuelle</a>, <a href="#zusammengebautMit">geo3d:zusammengebautMit</a></p>
+<h2 id="abschnitt-9">9. Weitere Begriffe (11)</h2>
+<p class="kurz"><strong>Weitere Begriffe:</strong> <a href="#Baukoerper">geo3d:Baukoerper</a>, <a href="#dach">geo3d:dach</a>, <a href="#deckeTreffer">geo3d:deckeTreffer</a>, <a href="#kroneWand">geo3d:kroneWand</a>, <a href="#nebenbauKandidat">geo3d:nebenbauKandidat</a>, <a href="#nebenbauWand">geo3d:nebenbauWand</a>, <a href="#umriss">geo3d:umriss</a>, <a href="#umrissQuelle">geo3d:umrissQuelle</a>, <a href="#umrissVorlaeufig">geo3d:umrissVorlaeufig</a>, <a href="#unterniveauTeil">geo3d:unterniveauTeil</a>, <a href="#zusammengebautMit">geo3d:zusammengebautMit</a></p>
 <section id="Baukoerper">
 <h3>9.1 geo3d:Baukoerper</h3>
 <p><code>https://w3id.org/ivhb/geo3d#Baukoerper</code></p>
@@ -1937,7 +1936,7 @@ CONSTRUCT { ?n a ivhb:Zustandsgrund ; ivhb:grundFokus ?f ; ivhb:grundMass ?p ; i
 <h3>9.7 geo3d:umriss</h3>
 <p><code>https://w3id.org/ivhb/geo3d#umriss</code></p>
 <div class="t"><table><tbody>
-<tr><th>ivhba:benoetigt</th><td><a href="../geo3d.html#nebenbauWand">geo3d:nebenbauWand</a></td></tr>
+<tr><th>ivhba:benoetigt</th><td><a href="../geo3d.html#nebenbauWand">geo3d:nebenbauWand</a><br><a href="../geo3d.html#unterniveauTeil">geo3d:unterniveauTeil</a></td></tr>
 <tr><th>ivhba:geo3d</th><td><a href="../ableitung.html#fassadenfluchtRezept">ivhba:fassadenfluchtRezept</a></td></tr>
 </tbody></table></div>
 </section>
@@ -1949,8 +1948,24 @@ CONSTRUCT { ?n a ivhb:Zustandsgrund ; ivhb:grundFokus ?f ; ivhb:grundMass ?p ; i
 <tr><th>ivhba:geo3d</th><td><a href="../ableitung.html#dachprojektionRezept">ivhba:dachprojektionRezept</a></td></tr>
 </tbody></table></div>
 </section>
+<section id="umrissVorlaeufig">
+<h3>9.9 geo3d:umrissVorlaeufig</h3>
+<p><code>https://w3id.org/ivhb/geo3d#umrissVorlaeufig</code></p>
+<div class="t"><table><tbody>
+<tr><th>ivhba:benoetigt</th><td><a href="../geo3d.html#nebenbauWand">geo3d:nebenbauWand</a></td></tr>
+<tr><th>ivhba:geo3d</th><td><a href="../ableitung.html#umrissVorlaeufigRezept">ivhba:umrissVorlaeufigRezept</a></td></tr>
+</tbody></table></div>
+</section>
+<section id="unterniveauTeil">
+<h3>9.10 geo3d:unterniveauTeil</h3>
+<p><code>https://w3id.org/ivhb/geo3d#unterniveauTeil</code></p>
+<div class="t"><table><tbody>
+<tr><th>ivhba:benoetigt</th><td><a href="../geo3d.html#umrissVorlaeufig">geo3d:umrissVorlaeufig</a><br><a href="../ivhb.html#MassgebendesTerrain">ivhb:MassgebendesTerrain</a></td></tr>
+<tr><th>ivhba:geo3d</th><td><a href="../ableitung.html#unterniveauTeilRezept">ivhba:unterniveauTeilRezept</a></td></tr>
+</tbody></table></div>
+</section>
 <section id="zusammengebautMit">
-<h3>9.9 geo3d:zusammengebautMit</h3>
+<h3>9.11 geo3d:zusammengebautMit</h3>
 <p><code>https://w3id.org/ivhb/geo3d#zusammengebautMit</code></p>
 <div class="t"><table><tbody>
 <tr><th>ivhba:benoetigt</th><td><a href="../geo3d.html#Baukoerper">geo3d:Baukoerper</a>, <a href="../ivhb.html#Anbaute">ivhb:Anbaute</a></td></tr>
@@ -1969,7 +1984,7 @@ CONSTRUCT { ?n a ivhb:Zustandsgrund ; ivhb:grundFokus ?f ; ivhb:grundMass ?p ; i
 <tr><th>dct:license</th><td><a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a></td></tr>
 <tr><th>dct:creator</th><td>Liane Keller, David Müller</td></tr>
 <tr><th>dct:bibliographicCitation</th><td>Masterarbeit MSc VDC, FHNW, HS 2026</td></tr>
-<tr><th>owl:versionIRI</th><td><a href="https://w3id.org/ivhb/1.0/modul/regelkern">https://w3id.org/ivhb/1.0/modul/regelkern</a></td></tr>
+<tr><th>owl:versionIRI</th><td><a href="https://w3id.org/ivhb/1.0.1/modul/regelkern">https://w3id.org/ivhb/1.0.1/modul/regelkern</a></td></tr>
 <tr><th>owl:imports</th><td><a href="https://w3id.org/ivhb/modul/ivhb">https://w3id.org/ivhb/modul/ivhb</a></td></tr>
 </tbody></table></div>
 </section>

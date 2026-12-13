@@ -31,7 +31,7 @@
   ],
   "http://www.w3.org/2002/07/owl#versionInfo": [
    {
-    "@value": "1.0"
+    "@value": "1.0.1"
    }
   ],
   "http://purl.org/dc/terms/issued": [
@@ -42,7 +42,7 @@
   ],
   "http://www.w3.org/2002/07/owl#versionIRI": [
    {
-    "@id": "https://w3id.org/ivhb/1.0/modul/merkmale"
+    "@id": "https://w3id.org/ivhb/1.0.1/modul/merkmale"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [

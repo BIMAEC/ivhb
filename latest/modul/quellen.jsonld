@@ -31,7 +31,7 @@
   ],
   "http://www.w3.org/2002/07/owl#versionIRI": [
    {
-    "@id": "https://w3id.org/ivhb/1.0/modul/quellen"
+    "@id": "https://w3id.org/ivhb/0.3/modul/quellen"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -75,10 +75,10 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-227"
+    "@id": "_:n3-230"
    },
    {
-    "@id": "_:n3-229"
+    "@id": "_:n3-232"
    }
   ],
   "http://purl.org/dc/terms/rights": [
@@ -89,7 +89,7 @@
   ]
  },
  {
-  "@id": "_:n3-227",
+  "@id": "_:n3-230",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -110,12 +110,12 @@
   ],
   "http://spdx.org/rdf/terms#checksum": [
    {
-    "@id": "_:n3-228"
+    "@id": "_:n3-231"
    }
   ]
  },
  {
-  "@id": "_:n3-228",
+  "@id": "_:n3-231",
   "@type": [
    "http://spdx.org/rdf/terms#Checksum"
   ],
@@ -131,7 +131,7 @@
   ]
  },
  {
-  "@id": "_:n3-229",
+  "@id": "_:n3-232",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -152,12 +152,12 @@
   ],
   "http://spdx.org/rdf/terms#checksum": [
    {
-    "@id": "_:n3-230"
+    "@id": "_:n3-233"
    }
   ]
  },
  {
-  "@id": "_:n3-230",
+  "@id": "_:n3-233",
   "@type": [
    "http://spdx.org/rdf/terms#Checksum"
   ],
@@ -319,12 +319,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-231"
+    "@id": "_:n3-234"
    }
   ]
  },
  {
-  "@id": "_:n3-231",
+  "@id": "_:n3-234",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -373,12 +373,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-232"
+    "@id": "_:n3-235"
    }
   ]
  },
  {
-  "@id": "_:n3-232",
+  "@id": "_:n3-235",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -427,12 +427,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-233"
+    "@id": "_:n3-236"
    }
   ]
  },
  {
-  "@id": "_:n3-233",
+  "@id": "_:n3-236",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -481,12 +481,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-234"
+    "@id": "_:n3-237"
    }
   ]
  },
  {
-  "@id": "_:n3-234",
+  "@id": "_:n3-237",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -535,12 +535,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-235"
+    "@id": "_:n3-238"
    }
   ]
  },
  {
-  "@id": "_:n3-235",
+  "@id": "_:n3-238",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -589,12 +589,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-236"
+    "@id": "_:n3-239"
    }
   ]
  },
  {
-  "@id": "_:n3-236",
+  "@id": "_:n3-239",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -643,12 +643,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-237"
+    "@id": "_:n3-240"
    }
   ]
  },
  {
-  "@id": "_:n3-237",
+  "@id": "_:n3-240",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -697,12 +697,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-238"
+    "@id": "_:n3-241"
    }
   ]
  },
  {
-  "@id": "_:n3-238",
+  "@id": "_:n3-241",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -751,12 +751,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-239"
+    "@id": "_:n3-242"
    }
   ]
  },
  {
-  "@id": "_:n3-239",
+  "@id": "_:n3-242",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -799,12 +799,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-240"
+    "@id": "_:n3-243"
    }
   ]
  },
  {
-  "@id": "_:n3-240",
+  "@id": "_:n3-243",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -853,12 +853,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-241"
+    "@id": "_:n3-244"
    }
   ]
  },
  {
-  "@id": "_:n3-241",
+  "@id": "_:n3-244",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -907,12 +907,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-242"
+    "@id": "_:n3-245"
    }
   ]
  },
  {
-  "@id": "_:n3-242",
+  "@id": "_:n3-245",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],

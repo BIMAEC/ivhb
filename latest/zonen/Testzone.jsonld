@@ -31,7 +31,7 @@
   ],
   "http://www.w3.org/2002/07/owl#versionIRI": [
    {
-    "@id": "https://w3id.org/ivhb/1.0/zonen/Testzone"
+    "@id": "https://w3id.org/ivhb/1.0.1/zonen/Testzone"
    }
   ],
   "http://www.w3.org/2002/07/owl#imports": [
@@ -75,12 +75,12 @@
   ],
   "https://w3id.org/ivhb/regeldatei#nichtGeregelt": [
    {
-    "@id": "_:n3-384"
+    "@id": "_:n3-387"
    }
   ]
  },
  {
-  "@id": "_:n3-384",
+  "@id": "_:n3-387",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "bruestung_zuschlag"

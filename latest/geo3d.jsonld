@@ -31,7 +31,7 @@
   ],
   "http://www.w3.org/2002/07/owl#versionIRI": [
    {
-    "@id": "https://w3id.org/ivhb/1.0/modul/geo3d"
+    "@id": "https://w3id.org/ivhb/1.0.1/modul/geo3d"
    }
   ],
   "http://www.w3.org/2002/07/owl#imports": [
@@ -4399,13 +4399,125 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/geo3d#verlaengereBisFlucht",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punkte MULTIPOINT Z, Umriss POLYGON, Abstand (m), Kantentoleranz (m)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT Z"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: verlängert die Firstlinie (höchste Punkte) waagrecht bis zur Fassadenflucht, Proben im Abstand und am Rand auf der Höhe des Endpunkts. Einheit: m; Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Firstlinie bis zur Fassadenflucht verlängern",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Die höchsten Punkte (bis zur Kantentoleranz unter dem höchsten) bilden die Firstlinie. Sie wird an beiden Enden waagrecht in ihrer Richtung bis zum Rand des Umrisses verlängert, mit Proben im Abstand und am Rand, auf der Höhe des Endpunkts. Ein Ende ausserhalb des Umrisses wird nicht verlängert.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#note": [
+   {
+    "@value": "Signatur: geo3d:verlaengereBisFlucht(punkte: MULTIPOINT Z, umriss: POLYGON, abstand: xsd:double m, kante: xsd:double m) → MULTIPOINT Z.",
+    "@language": "de"
+   },
+   {
+    "@value": "Einordnung (c): eigene Funktion.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IVHB Anhang 1, Ziffer 5.1",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Auslegung: Der höchste Punkt der Dachkonstruktion gilt über die ganze Firstlinie bis zur Fassadenflucht; massgebend ist das tiefste Terrain lotrecht darunter (IVHB Anhang 1 Ziffer 5.1).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#fuelleLuecken",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punkte MULTIPOINT Z in Reihe, Lücke (m)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT Z"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Punkte ohne Höhe bekommen sie linear aus den Nachbarn mit Höhe (am Ende die des nächsten), wenn einer höchstens die Lücke entfernt ist. Einheit: m; Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Lücken einer Punktreihe füllen",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Ein Punkt ohne Höhe bekommt die Höhe linear zwischen dem vorigen und dem nächsten Punkt mit Höhe; am Anfang oder Ende die des nächsten Punkts mit Höhe. Nur bis zur Lücke vom nächsten Punkt mit Höhe.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#note": [
+   {
+    "@value": "Signatur: geo3d:fuelleLuecken(punkte: MULTIPOINT Z, luecke: xsd:double m) → MULTIPOINT Z.",
+    "@language": "de"
+   },
+   {
+    "@value": "Einordnung (c): eigene Funktion.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Eigene Festlegung: Oberkante der Dachkonstruktion zwischen Sparren.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/geo3d#probenEntlang",
   "@type": [
    "https://w3id.org/ivhb/geo3d#Funktion"
   ],
   "https://w3id.org/ivhb/geo3d#eingang": [
    {
-    "@value": "Linie, Abstand"
+    "@value": "Linie, Abstand, Rand (optional)"
    }
   ],
   "https://w3id.org/ivhb/geo3d#ergebnis": [
@@ -4415,7 +4527,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Misst: Punkte entlang einer Linie bis zu einem Abstand, beide Enden eingeschlossen. Einheit: Abstand in m; Koordinaten in m (EPSG:2056).",
+    "@value": "Misst: Punkte entlang einer Linie bis zu einem Abstand, beide Enden eingeschlossen; mit Rand beginnen und enden sie so weit innen. Einheit: Abstand und Rand in m; Koordinaten in m (EPSG:2056).",
     "@language": "de"
    }
   ],
@@ -4439,7 +4551,7 @@
   ],
   "http://www.w3.org/2004/02/skos/core#note": [
    {
-    "@value": "Signatur: geo3d:probenEntlang(linie: LINESTRING, a: xsd:double m) → MULTIPOINT.",
+    "@value": "Signatur: geo3d:probenEntlang(linie: LINESTRING, a: xsd:double m, rand: xsd:double m, optional) → MULTIPOINT.",
     "@language": "de"
    },
    {
@@ -4910,15 +5022,19 @@
     "@language": "de"
    }
   ],
-  "http://purl.org/dc/terms/source": [
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
-    "@value": "Eigene Festlegung",
+    "@value": "Grenze: angebaute Teile im gemeinsamen Umriss werden nicht als Anbaute getrennt (z. B. ein Wintergarten am Hauptbau); sie zählen zum Hauptgebäude.",
+    "@language": "de"
+   },
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
     "@language": "de"
    }
   ],
-  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+  "http://purl.org/dc/terms/source": [
    {
-    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@value": "Eigene Festlegung",
     "@language": "de"
    }
   ],
@@ -4993,6 +5109,9 @@
   "https://w3id.org/ivhb/ableitung#benoetigt": [
    {
     "@id": "https://w3id.org/ivhb/geo3d#nebenbauWand"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#unterniveauTeil"
    }
   ],
   "https://w3id.org/ivhb/ableitung#geo3d": [
@@ -5566,6 +5685,99 @@
   "https://w3id.org/ivhb/ableitung#geo3d": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#lichteTrefferRezept"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#umrissVorlaeufig",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.opengis.net/ont/geosparql#wktLiteral"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "erster Umriss (POLYGON), nur für den Abruf des Terrains",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Umriss wie geo3d:umriss, aber aus allen Aussenwänden, auch denen unter dem Terrain. Nur für den Abruf des Terrains und der Nachbarn; keine Messung liest ihn.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung; das Terrain wird über den Umriss geholt, der endgültige Umriss braucht aber das Terrain.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#benoetigt": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#nebenbauWand"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#geo3d": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#umrissVorlaeufigRezept"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#unterniveauTeil",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Aussenwand oder Platte, die höchstens das zulässige Mass einer Unterniveaubaute über das Terrain ragt (nicht in der Fassadenflucht, kein Vorsprung)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wahr für eine Aussenwand oder Platte, deren Oberkante an keiner Probe mehr als ivhb:ZH_Unterniveaubaute_Ueberragen über dem massgebenden Terrain liegt. Die Wand bildet keine Fassadenflucht, die Platte keinen Vorsprung; der Baukörper ist das Gebäude darüber.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "§ 2c ABV",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Auslegung, nicht amtlich bestätigt: Teile eines Gebäudes, die nur bis zum Mass einer Unterniveaubaute über das Terrain ragen (z. B. eine Tiefgarage unter dem Haus), bestimmen die Fassadenflucht nicht.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#benoetigt": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#umrissVorlaeufig"
+   },
+   {
+    "@id": "https://w3id.org/ivhb#MassgebendesTerrain"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#geo3d": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#unterniveauTeilRezept"
    }
   ]
  },

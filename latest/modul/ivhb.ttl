@@ -31,11 +31,11 @@
   dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
   dct:title "IVHB-Grundontologie für die IFC-Prüfung (nicht amtlich), mit den Begriffen aus Anhang 1 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe"@de ;
   dct:source "BPUK, 2015. Vom 22. September 2005 (Stand am 1. Mai 2015)."@de ;
-  owl:versionInfo "1.0" ;
+  owl:versionInfo "1.0.1" ;
   dct:issued "2026-12-09"^^xsd:date ;
   skos:editorialNote "Grenze: Die französischen Bezeichnungen und Definitionen (@fr, AIHC Annexe 1) sind nicht gegen den amtlichen Text geprüft; massgebend ist der deutsche."@de ;
   skos:editorialNote "Grenze: Kern der IVHB (ivhb.ttl) und kantonale Begriffe (Datei des Kantons) teilen den Namensraum ivhb:; die Zugehörigkeit zeigt nur die Datei, nicht die IRI."@de ;
-  owl:versionIRI <https://w3id.org/ivhb/1.0/modul/ivhb> ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0.1/modul/ivhb> ;
   owl:imports <https://w3id.org/ivhb/modul/regelkern> , <https://w3id.org/ivhb/modul/geo3d> , <https://w3id.org/ivhb/modul/geo3d-funktionen> , <https://w3id.org/ivhb/modul/merkmale> ;
   rdfs:label "IVHB: Begriffe, Messvorschriften und Prüfregeln (Grundlage)"@de .
 
@@ -1943,7 +1943,7 @@ ivhb:hinweisText a owl:DatatypeProperty ; rdfs:domain ivhb:Hinweisart ; rdfs:lab
 ivhb:hinweisTextKanton a owl:DatatypeProperty ; rdfs:domain ivhb:Hinweisart ; rdfs:label "Hinweistext des Kantons, wenn die BZO schweigt"@de ;
   rdfs:comment "Mit Fundstelle im Text. Fehlt er, erscheint ohne BZO-Artikel kein Hinweis."@de .
 
-ivhb:kantonNurWenn a owl:ObjectProperty ; rdfs:domain ivhb:Hinweisart ; rdfs:label "Kantonshinweis nur, wenn das Gebäude diese Eigenschaft wahr hat"@de ;
+ivhb:kantonNurWenn a owl:ObjectProperty ; rdfs:domain ivhb:Hinweisart ; rdfs:label "Kantonshinweis nur, wenn das Gebäude oder sein Grundstück diese Eigenschaft wahr hat"@de ;
   rdfs:comment "Zum Beispiel ivhb:hatHauptnutzflaeche für die Wohnhygiene (Wohn- und Schlafräume)."@de .
 
 ivhb:regelt a owl:ObjectProperty ; rdfs:domain ivhb:Bauzone ; rdfs:range ivhb:Hinweisart ; rdfs:label "die BZO der Zone regelt"@de ;
@@ -2216,6 +2216,11 @@ ivhba:Rezept a owl:Class ; rdfs:label "Messvorschrift"@de ;
 # Zur Dachkonstruktion zählen die tragenden Elemente (LoadBearing = wahr, IfcSlab oder IfcBeam samt Sparren als Teil eines Dachs).
 #    Ein Dach aus einem tragenden und einem nicht tragenden Element zählt mit dem tragenden; die Eindeckung fällt so weg, Schichten werden nicht abgezogen.
 #    Trägt im Gebäude kein Dachelement die Angabe wahr, zählen alle Dachelemente, mit Hinweis im Bericht.
+# Freie Stäbe (ivhba:Stab, nicht Teil eines Ganzen) zählen zur Dachkonstruktion, wenn sie geneigt sind
+#    (ivhba:geneigtAnteil mindestens ivhba:MP_Schraegdach_Anteil) und über dem Gebäude liegen: Mitte über der Oberkante des höchsten
+#    Geschossbodens, im Grundriss im Rechteck um die Aussenwände des Gebäudes. Gezählt werden die tragenden nur unter den Dachteilen über dem
+#    Gebäude (Mitte im Grundriss im selben Rechteck); ein tragendes Vordach ausserhalb verdrängt die übrige Dachkonstruktion nicht.
+#    Ohne Aussenwände oder ohne Hüllquader zählt ein Dachteil als über dem Gebäude.
 #    Die Zahl der tragenden steht in einer Unterabfrage mit GROUP BY, nicht in einem verschachtelten EXISTS.
 # IVHB Anhang 1 Ziffer 5.1: Gesamthöhe bis zur Dachkonstruktion, Dachaufbauten gehören nicht dazu):
 #    von den Teilen eines Dachs (IfcRoof, bot:hasSubElement) zählen nur Bauteile der Dachkonstruktion (ivhba:teilKlasse). Wände, Fenster und
@@ -2230,35 +2235,108 @@ ivhba:geometrieAusTeilen a owl:DatatypeProperty ; rdfs:range xsd:boolean ; rdfs:
 ivhba:grundrissFlaeche a owl:DatatypeProperty ; rdfs:range xsd:double ; rdfs:label "Grundrissfläche (m², nur für die Auswahl)"@de ; dct:source "Eigene Festlegung" ;
   rdfs:comment "Summe der nach oben zeigenden Dreiecke des Netzes, lotrecht projiziert. Die Prüfung setzt sie nur für die Auswahl (ivhba:elemente), nicht im Messeingang."@de .
 
+# Hüllquader und Neigung je Element, nur für die Auswahl: ivhb:Dachkonstruktion erkennt damit freie geneigte Stäbe über dem Gebäude.
+ivhba:minE a owl:DatatypeProperty ; rdfs:range xsd:double ; rdfs:label "kleinste Koordinate Ost (E, LV95) des Netzes (m, nur für die Auswahl)"@de ; dct:source "Eigene Festlegung" ;
+  rdfs:comment "Hüllquader des Netzes. Die Prüfung setzt ihn nur für die Auswahl (ivhba:elemente), nicht im Messeingang."@de .
+ivhba:maxE a owl:DatatypeProperty ; rdfs:range xsd:double ; rdfs:label "grösste Koordinate Ost (E, LV95) des Netzes (m, nur für die Auswahl)"@de ; dct:source "Eigene Festlegung" ;
+  rdfs:comment "Hüllquader des Netzes. Die Prüfung setzt ihn nur für die Auswahl (ivhba:elemente), nicht im Messeingang."@de .
+ivhba:minN a owl:DatatypeProperty ; rdfs:range xsd:double ; rdfs:label "kleinste Koordinate Nord (N, LV95) des Netzes (m, nur für die Auswahl)"@de ; dct:source "Eigene Festlegung" ;
+  rdfs:comment "Hüllquader des Netzes. Die Prüfung setzt ihn nur für die Auswahl (ivhba:elemente), nicht im Messeingang."@de .
+ivhba:maxN a owl:DatatypeProperty ; rdfs:range xsd:double ; rdfs:label "grösste Koordinate Nord (N, LV95) des Netzes (m, nur für die Auswahl)"@de ; dct:source "Eigene Festlegung" ;
+  rdfs:comment "Hüllquader des Netzes. Die Prüfung setzt ihn nur für die Auswahl (ivhba:elemente), nicht im Messeingang."@de .
+ivhba:minH a owl:DatatypeProperty ; rdfs:range xsd:double ; rdfs:label "kleinste Koordinate Höhe (H, LN02) des Netzes (m, nur für die Auswahl)"@de ; dct:source "Eigene Festlegung" ;
+  rdfs:comment "Hüllquader des Netzes. Die Prüfung setzt ihn nur für die Auswahl (ivhba:elemente), nicht im Messeingang."@de .
+ivhba:maxH a owl:DatatypeProperty ; rdfs:range xsd:double ; rdfs:label "grösste Koordinate Höhe (H, LN02) des Netzes (m, nur für die Auswahl)"@de ; dct:source "Eigene Festlegung" ;
+  rdfs:comment "Hüllquader des Netzes. Die Prüfung setzt ihn nur für die Auswahl (ivhba:elemente), nicht im Messeingang."@de .
+ivhba:geneigtAnteil a owl:DatatypeProperty ; rdfs:range xsd:double ; rdfs:label "Anteil geneigter Fläche des Netzes (nur für die Auswahl)"@de ; dct:source "Eigene Festlegung" ;
+  rdfs:comment "Wie geo3d:geneigtAnteil an einem Element: Fläche der Dreiecke mit Neigung von ivhba:MP_Dach_Neigung_Min bis ivhba:MP_Dach_Neigung_Max gegen die Fläche der flacheren; steilere zählen nicht. Nur für die Auswahl (ivhba:elemente), nicht im Messeingang."@de .
+
 # IfcCovering gehört nicht zur Dachkonstruktion (das Traggerüst im bautechnischen Sinn; eine Bekleidung trägt nicht).
 ivhb:Dachkonstruktion ivhba:teilKlasse ifc43:IfcSlab , ifc43:IfcPlate , ifc43:IfcMember , ifc43:IfcBeam ;
   dct:source "IVHB Anhang 1, Ziffer 5.1" ;
-  skos:editorialNote "Grenze: Ist ein Dachelement tragend (LoadBearing wahr), zählen nur tragende Elemente. Die Angabe wird nur an Platten und Trägern gelesen (IfcSlab, IfcBeam); Sparren als IfcMember ohne Angabe fallen dann weg."@de .
+  skos:editorialNote "Grenze: Ist ein Dachteil über dem Gebäude tragend (LoadBearing wahr), zählen nur tragende Elemente. Die Angabe wird nur an Platten und Trägern gelesen (IfcSlab, IfcBeam); Sparren als IfcMember ohne Angabe fallen dann weg."@de ;
+  skos:editorialNote "Grenze: «Über dem Gebäude» ist eine Näherung: Mitte im Rechteck um die Aussenwände (nicht im Umriss), freie Stäbe zudem mit der Mitte über dem höchsten Geschossboden. Ein Vordach im Winkel eines L-förmigen Gebäudes zählt so mit; Stäbe unter einem Geschossboden im Dachraum (Spitzboden) nicht."@de .
 ivhb:Dachkonstruktion
   ivhba:elemente """SELECT DISTINCT ?e WHERE {
-      $this bot:hasStorey/bot:containsElement ?d .
-      ?d a ivhba:Dachelement .
-      OPTIONAL { ?d bot:hasSubElement ?t FILTER NOT EXISTS { ?d ivhb:traegtOeffnung ?t } FILTER EXISTS { ivhb:Dachkonstruktion ivhba:teilKlasse ?kt . ?t a ?kt } }   # Teile, keine Öffnungen
-      BIND(COALESCE(?t, ?d) AS ?e)
-      OPTIONAL { SELECT ?this (COUNT(DISTINCT ?x) AS ?nW) WHERE {   # Zahl der tragenden Dachelemente des Gebäudes
-          ?this bot:hasStorey/bot:containsElement ?d2 .
-          ?d2 a ivhba:Dachelement .
-          OPTIONAL { ?d2 bot:hasSubElement ?t2 FILTER NOT EXISTS { ?d2 ivhb:traegtOeffnung ?t2 } FILTER EXISTS { ivhb:Dachkonstruktion ivhba:teilKlasse ?kt2 . ?t2 a ?kt2 } }
-          BIND(COALESCE(?t2, ?d2) AS ?x)
-          ?x bsddp:LoadBearing true } GROUP BY ?this }
+      { $this bot:hasStorey/bot:containsElement ?d .
+        ?d a ivhba:Dachelement .
+        OPTIONAL { ?d bot:hasSubElement ?t FILTER NOT EXISTS { ?d ivhb:traegtOeffnung ?t } FILTER EXISTS { ivhb:Dachkonstruktion ivhba:teilKlasse ?kt . ?t a ?kt } }   # Teile, keine Öffnungen
+        BIND(COALESCE(?t, ?d) AS ?e) }
+      UNION
+      { $this bot:hasStorey/bot:containsElement ?e .   # freier geneigter Stab über dem Gebäude
+        ?e a ivhba:Stab .
+        FILTER NOT EXISTS { ?g bot:hasSubElement ?e }
+        ?e ivhba:geneigtAnteil ?ga ; ivhba:minE ?e0 ; ivhba:maxE ?e1 ; ivhba:minN ?n0 ; ivhba:maxN ?n1 ; ivhba:minH ?h0 ; ivhba:maxH ?h1 .
+        ivhba:MP_Schraegdach_Anteil ivhb:wert ?schr .
+        { SELECT ?this (MIN(?sa0) AS ?swe0) (MAX(?sa1) AS ?swe1) (MIN(?sb0) AS ?swn0) (MAX(?sb1) AS ?swn1) WHERE {   # Rechteck um die Aussenwände
+            ?this bot:hasStorey/bot:containsElement ?sw . ?sw a ivhb:Aussenwand ; ivhba:minE ?sa0 ; ivhba:maxE ?sa1 ; ivhba:minN ?sb0 ; ivhba:maxN ?sb1 } GROUP BY ?this }
+        { SELECT ?this (MAX(?o1) AS ?ob) WHERE {   # Oberkante des höchsten Geschossbodens
+            ?this bot:hasStorey/bot:containsElement ?gb . ?gb a ivhba:Geschossboden ; ivhba:maxH ?o1 } GROUP BY ?this }
+        FILTER(?ga >= ?schr && (?h0 + ?h1) / 2 > ?ob
+          && (?e0 + ?e1) / 2 >= ?swe0 && (?e0 + ?e1) / 2 <= ?swe1 && (?n0 + ?n1) / 2 >= ?swn0 && (?n0 + ?n1) / 2 <= ?swn1) }
+      OPTIONAL { SELECT ?this (COUNT(DISTINCT ?x) AS ?nW) WHERE {   # Zahl der tragenden Dachteile über dem Gebäude
+          { $this bot:hasStorey/bot:containsElement ?zd .
+            ?zd a ivhba:Dachelement .
+            OPTIONAL { ?zd bot:hasSubElement ?zt FILTER NOT EXISTS { ?zd ivhb:traegtOeffnung ?zt } FILTER EXISTS { ivhb:Dachkonstruktion ivhba:teilKlasse ?zkt . ?zt a ?zkt } }   # Teile, keine Öffnungen
+            BIND(COALESCE(?zt, ?zd) AS ?x) }
+          UNION
+          { $this bot:hasStorey/bot:containsElement ?x .   # freier geneigter Stab über dem Gebäude
+            ?x a ivhba:Stab .
+            FILTER NOT EXISTS { ?zg bot:hasSubElement ?x }
+            ?x ivhba:geneigtAnteil ?zga ; ivhba:minE ?ze0 ; ivhba:maxE ?ze1 ; ivhba:minN ?zn0 ; ivhba:maxN ?zn1 ; ivhba:minH ?zh0 ; ivhba:maxH ?zh1 .
+            ivhba:MP_Schraegdach_Anteil ivhb:wert ?zschr .
+            { SELECT ?this (MIN(?zsa0) AS ?zswe0) (MAX(?zsa1) AS ?zswe1) (MIN(?zsb0) AS ?zswn0) (MAX(?zsb1) AS ?zswn1) WHERE {   # Rechteck um die Aussenwände
+                ?this bot:hasStorey/bot:containsElement ?zsw . ?zsw a ivhb:Aussenwand ; ivhba:minE ?zsa0 ; ivhba:maxE ?zsa1 ; ivhba:minN ?zsb0 ; ivhba:maxN ?zsb1 } GROUP BY ?this }
+            { SELECT ?this (MAX(?zo1) AS ?zob) WHERE {   # Oberkante des höchsten Geschossbodens
+                ?this bot:hasStorey/bot:containsElement ?zgb . ?zgb a ivhba:Geschossboden ; ivhba:maxH ?zo1 } GROUP BY ?this }
+            FILTER(?zga >= ?zschr && (?zh0 + ?zh1) / 2 > ?zob
+              && (?ze0 + ?ze1) / 2 >= ?zswe0 && (?ze0 + ?ze1) / 2 <= ?zswe1 && (?zn0 + ?zn1) / 2 >= ?zswn0 && (?zn0 + ?zn1) / 2 <= ?zswn1) }
+          ?x bsddp:LoadBearing true .
+          OPTIONAL { ?x ivhba:minE ?xe0 ; ivhba:maxE ?xe1 ; ivhba:minN ?xn0 ; ivhba:maxN ?xn1 }
+          OPTIONAL { SELECT ?this (MIN(?ua0) AS ?uwe0) (MAX(?ua1) AS ?uwe1) (MIN(?ub0) AS ?uwn0) (MAX(?ub1) AS ?uwn1) WHERE {   # Rechteck um die Aussenwände
+            ?this bot:hasStorey/bot:containsElement ?uw . ?uw a ivhb:Aussenwand ; ivhba:minE ?ua0 ; ivhba:maxE ?ua1 ; ivhba:minN ?ub0 ; ivhba:maxN ?ub1 } GROUP BY ?this }
+          FILTER(!BOUND(?xe0) || !BOUND(?uwe0) || ((?xe0 + ?xe1) / 2 >= ?uwe0 && (?xe0 + ?xe1) / 2 <= ?uwe1 && (?xn0 + ?xn1) / 2 >= ?uwn0 && (?xn0 + ?xn1) / 2 <= ?uwn1)) } GROUP BY ?this }
       FILTER(COALESCE(?nW, 0) = 0 || EXISTS { ?e bsddp:LoadBearing true }) }""" ;
   ivhba:hinweis [ rdfs:label "Kein Dachelement mit LoadBearing = wahr: alle Dachelemente zählen zur Dachkonstruktion"@de ;
     ivhba:elemente """SELECT DISTINCT ?e WHERE {
-      $this bot:hasStorey/bot:containsElement ?d .
-      ?d a ivhba:Dachelement .
-      OPTIONAL { ?d bot:hasSubElement ?t FILTER NOT EXISTS { ?d ivhb:traegtOeffnung ?t } FILTER EXISTS { ivhb:Dachkonstruktion ivhba:teilKlasse ?kt . ?t a ?kt } }   # Teile, keine Öffnungen
-      BIND(COALESCE(?t, ?d) AS ?e)
-      OPTIONAL { SELECT ?this (COUNT(DISTINCT ?x) AS ?nW) WHERE {   # Zahl der tragenden Dachelemente des Gebäudes
-          ?this bot:hasStorey/bot:containsElement ?d2 .
-          ?d2 a ivhba:Dachelement .
-          OPTIONAL { ?d2 bot:hasSubElement ?t2 FILTER NOT EXISTS { ?d2 ivhb:traegtOeffnung ?t2 } FILTER EXISTS { ivhb:Dachkonstruktion ivhba:teilKlasse ?kt2 . ?t2 a ?kt2 } }
-          BIND(COALESCE(?t2, ?d2) AS ?x)
-          ?x bsddp:LoadBearing true } GROUP BY ?this }
+      { $this bot:hasStorey/bot:containsElement ?d .
+        ?d a ivhba:Dachelement .
+        OPTIONAL { ?d bot:hasSubElement ?t FILTER NOT EXISTS { ?d ivhb:traegtOeffnung ?t } FILTER EXISTS { ivhb:Dachkonstruktion ivhba:teilKlasse ?kt . ?t a ?kt } }   # Teile, keine Öffnungen
+        BIND(COALESCE(?t, ?d) AS ?e) }
+      UNION
+      { $this bot:hasStorey/bot:containsElement ?e .   # freier geneigter Stab über dem Gebäude
+        ?e a ivhba:Stab .
+        FILTER NOT EXISTS { ?g bot:hasSubElement ?e }
+        ?e ivhba:geneigtAnteil ?ga ; ivhba:minE ?e0 ; ivhba:maxE ?e1 ; ivhba:minN ?n0 ; ivhba:maxN ?n1 ; ivhba:minH ?h0 ; ivhba:maxH ?h1 .
+        ivhba:MP_Schraegdach_Anteil ivhb:wert ?schr .
+        { SELECT ?this (MIN(?sa0) AS ?swe0) (MAX(?sa1) AS ?swe1) (MIN(?sb0) AS ?swn0) (MAX(?sb1) AS ?swn1) WHERE {   # Rechteck um die Aussenwände
+            ?this bot:hasStorey/bot:containsElement ?sw . ?sw a ivhb:Aussenwand ; ivhba:minE ?sa0 ; ivhba:maxE ?sa1 ; ivhba:minN ?sb0 ; ivhba:maxN ?sb1 } GROUP BY ?this }
+        { SELECT ?this (MAX(?o1) AS ?ob) WHERE {   # Oberkante des höchsten Geschossbodens
+            ?this bot:hasStorey/bot:containsElement ?gb . ?gb a ivhba:Geschossboden ; ivhba:maxH ?o1 } GROUP BY ?this }
+        FILTER(?ga >= ?schr && (?h0 + ?h1) / 2 > ?ob
+          && (?e0 + ?e1) / 2 >= ?swe0 && (?e0 + ?e1) / 2 <= ?swe1 && (?n0 + ?n1) / 2 >= ?swn0 && (?n0 + ?n1) / 2 <= ?swn1) }
+      OPTIONAL { SELECT ?this (COUNT(DISTINCT ?x) AS ?nW) WHERE {   # Zahl der tragenden Dachteile über dem Gebäude
+          { $this bot:hasStorey/bot:containsElement ?zd .
+            ?zd a ivhba:Dachelement .
+            OPTIONAL { ?zd bot:hasSubElement ?zt FILTER NOT EXISTS { ?zd ivhb:traegtOeffnung ?zt } FILTER EXISTS { ivhb:Dachkonstruktion ivhba:teilKlasse ?zkt . ?zt a ?zkt } }   # Teile, keine Öffnungen
+            BIND(COALESCE(?zt, ?zd) AS ?x) }
+          UNION
+          { $this bot:hasStorey/bot:containsElement ?x .   # freier geneigter Stab über dem Gebäude
+            ?x a ivhba:Stab .
+            FILTER NOT EXISTS { ?zg bot:hasSubElement ?x }
+            ?x ivhba:geneigtAnteil ?zga ; ivhba:minE ?ze0 ; ivhba:maxE ?ze1 ; ivhba:minN ?zn0 ; ivhba:maxN ?zn1 ; ivhba:minH ?zh0 ; ivhba:maxH ?zh1 .
+            ivhba:MP_Schraegdach_Anteil ivhb:wert ?zschr .
+            { SELECT ?this (MIN(?zsa0) AS ?zswe0) (MAX(?zsa1) AS ?zswe1) (MIN(?zsb0) AS ?zswn0) (MAX(?zsb1) AS ?zswn1) WHERE {   # Rechteck um die Aussenwände
+                ?this bot:hasStorey/bot:containsElement ?zsw . ?zsw a ivhb:Aussenwand ; ivhba:minE ?zsa0 ; ivhba:maxE ?zsa1 ; ivhba:minN ?zsb0 ; ivhba:maxN ?zsb1 } GROUP BY ?this }
+            { SELECT ?this (MAX(?zo1) AS ?zob) WHERE {   # Oberkante des höchsten Geschossbodens
+                ?this bot:hasStorey/bot:containsElement ?zgb . ?zgb a ivhba:Geschossboden ; ivhba:maxH ?zo1 } GROUP BY ?this }
+            FILTER(?zga >= ?zschr && (?zh0 + ?zh1) / 2 > ?zob
+              && (?ze0 + ?ze1) / 2 >= ?zswe0 && (?ze0 + ?ze1) / 2 <= ?zswe1 && (?zn0 + ?zn1) / 2 >= ?zswn0 && (?zn0 + ?zn1) / 2 <= ?zswn1) }
+          ?x bsddp:LoadBearing true .
+          OPTIONAL { ?x ivhba:minE ?xe0 ; ivhba:maxE ?xe1 ; ivhba:minN ?xn0 ; ivhba:maxN ?xn1 }
+          OPTIONAL { SELECT ?this (MIN(?ua0) AS ?uwe0) (MAX(?ua1) AS ?uwe1) (MIN(?ub0) AS ?uwn0) (MAX(?ub1) AS ?uwn1) WHERE {   # Rechteck um die Aussenwände
+            ?this bot:hasStorey/bot:containsElement ?uw . ?uw a ivhb:Aussenwand ; ivhba:minE ?ua0 ; ivhba:maxE ?ua1 ; ivhba:minN ?ub0 ; ivhba:maxN ?ub1 } GROUP BY ?this }
+          FILTER(!BOUND(?xe0) || !BOUND(?uwe0) || ((?xe0 + ?xe1) / 2 >= ?uwe0 && (?xe0 + ?xe1) / 2 <= ?uwe1 && (?xn0 + ?xn1) / 2 >= ?uwn0 && (?xn0 + ?xn1) / 2 <= ?uwn1)) } GROUP BY ?this }
       FILTER(COALESCE(?nW, 0) = 0) }""" ] .
 
 
@@ -2516,6 +2594,7 @@ CONSTRUCT { ?k ivhb:schraegdach ?sd ; ivhb:dachNeigung ?n . } WHERE {
 #    tiefere bleiben ganz (mit ivhba:MP_Vorsprung_Zuschlag = 2 zählten auch sie ganz). Offen: Erker, die nicht rechteckig sind. 30 Modelle: 0 Erker.
 #    Offen: Platten auf dem Terrain (Terrassen) ausserhalb der Fassadenflucht zählten mit; die 30 Modelle haben keine.
 # Anteil am zugehörigen Fassadenabschnitt; vorspringende Teile auf unterschiedlichen Stockwerken werden zusammengezählt. Abschnitt = die Seite.
+#    Also: die Breite zählt zusammen je Seite, die Tiefe gilt einzeln je Vorsprung; Dachvorsprünge zählen nicht zur Breite.
 #    Die Platten vor der Seite (ohne Dach:
 #    «mit Ausnahme der Dachvorsprünge») aller Geschosse projiziert auf die Seite, Länge der Vereinigung (geo3d:projektionsLaenge);
 #    übereinander zählt einmal, versetzt nebeneinander. Mehr als ivhba:MP_Vorsprung_Anteil × Länge der Seite: die Platten gehören ganz
@@ -2555,18 +2634,18 @@ CONSTRUCT { ?s ivhba:vorsprung ?v ; ivhba:vorsprungBreite ?br ; geo3d:vorsprungT
               ?k geo3d:dach ?d . ?d geo:hasGeometry/geo:asWKT ?wd } GROUP BY ?k }   # Dachkonstruktion des Baukörpers
           OPTIONAL { SELECT (CONCAT("GEOMETRYCOLLECTION Z (", GROUP_CONCAT(REPLACE(STR(?wz), "^<[^>]*> *", ""); separator=", "), ")") AS ?dga) WHERE { ?kz geo3d:dach ?dz . ?dz geo:hasGeometry/geo:asWKT ?wz } HAVING(COUNT(?dz) > 0) }   # alle Dachkonstruktionen
           { ?k geo3d:dach ?e . ?e geo:hasGeometry/geo:asWKT ?w }
-          UNION { ?gb ivhba:gruppe ivhba:Geschossboeden . ?e ivhba:inGruppe ?gb ; geo:hasGeometry/geo:asWKT ?w }
+          UNION { ?gb ivhba:gruppe ivhba:Geschossboeden . ?e ivhba:inGruppe ?gb ; geo:hasGeometry/geo:asWKT ?w . FILTER NOT EXISTS { ?e geo3d:unterniveauTeil true } }   # § 2c ABV: Platte bis 0.5 m über Terrain ist kein Vorsprung
           UNION { ?e a ivhba:Dachplatte ; geo:hasGeometry/geo:asWKT ?w . FILTER NOT EXISTS { ?kx geo3d:dach ?e } BIND(?w AS ?wv) }   # Vordach oder Dachhaut
           ivhba:MP_Dach_Umriss_Abstand ivhb:wert ?tdu . FILTER(<http://www.opengis.net/def/function/geosparql/distance>(geo3d:grundriss(?w), ?ku, <http://www.opengis.net/def/uom/OGC/1.0/metre>) <= ?tdu)
           ivhba:MP_Dachhaut_Ueberdeckung ivhb:wert ?ueb .
           FILTER(!BOUND(?wv) || !BOUND(?dga) || geo3d:flaeche2D(geo3d:schnitt(geo3d:grundriss(?wv), geo3d:grundriss(?dga))) <= ?ueb * geo3d:flaeche2D(geo3d:grundriss(?wv)) || (BOUND(?dg) && geo3d:flaeche2D(geo3d:schnitt(geo3d:grundriss(?wv), geo3d:grundriss(?dg))) > ?ueb * geo3d:flaeche2D(geo3d:grundriss(?wv)))) } }   # Dachhaut nur beim eigenen Baukörper
   } GROUP BY ?k }
   OPTIONAL { SELECT ?k (CONCAT("GEOMETRYCOLLECTION Z (", GROUP_CONCAT(REPLACE(STR(?wp), "^<[^>]*> *", ""); separator=", "), ")") AS ?gp) WHERE {
-      { SELECT DISTINCT ?k ?wp WHERE {   # nur Platten (ohne Dachvorsprünge)
+      { SELECT DISTINCT ?k ?wp WHERE {   # nur Platten der Geschossböden (ohne Dachvorsprünge)
           ?k a geo3d:Baukoerper ; geo3d:umriss ?ku2 .
           OPTIONAL { SELECT (CONCAT("GEOMETRYCOLLECTION Z (", GROUP_CONCAT(REPLACE(STR(?wz), "^<[^>]*> *", ""); separator=", "), ")") AS ?dga) WHERE { ?kz geo3d:dach ?dz . ?dz geo:hasGeometry/geo:asWKT ?wz } HAVING(COUNT(?dz) > 0) }   # alle Dachkonstruktionen
-          { ?gb2 ivhba:gruppe ivhba:Geschossboeden . ?e2 ivhba:inGruppe ?gb2 ; geo:hasGeometry/geo:asWKT ?wp }
-          UNION { ?e2 a ivhba:Dachplatte ; geo:hasGeometry/geo:asWKT ?wp . FILTER NOT EXISTS { ?kx2 geo3d:dach ?e2 } BIND(?wp AS ?wv) }   # Vordach wie Platte
+          # Dachvorsprünge (Dachhaut, Vordach) nicht in der Breite: nach IVHB Anhang 1 Ziffer 3.4 gilt der Anteil nicht für sie, nur die Tiefe
+          { ?gb2 ivhba:gruppe ivhba:Geschossboeden . ?e2 ivhba:inGruppe ?gb2 ; geo:hasGeometry/geo:asWKT ?wp . FILTER NOT EXISTS { ?e2 geo3d:unterniveauTeil true } }
           ivhba:MP_Dach_Umriss_Abstand ivhb:wert ?tdu . FILTER(<http://www.opengis.net/def/function/geosparql/distance>(geo3d:grundriss(?wp), ?ku2, <http://www.opengis.net/def/uom/OGC/1.0/metre>) <= ?tdu)
           ivhba:MP_Dachhaut_Ueberdeckung ivhb:wert ?ueb .
           FILTER(!BOUND(?wv) || !BOUND(?dga) || geo3d:flaeche2D(geo3d:schnitt(geo3d:grundriss(?wv), geo3d:grundriss(?dga))) <= ?ueb * geo3d:flaeche2D(geo3d:grundriss(?wv))) } }   # Dachhaut: Dachvorsprung, nicht in der Breite
@@ -2588,7 +2667,14 @@ CONSTRUCT { ?s ivhba:vorsprung ?v ; ivhba:vorsprungBreite ?br ; geo3d:vorsprungT
   BIND(ROUND(?br0 * ?je) / ?je AS ?br)
   BIND(IF(?v > ?vmax, ?va,
           IF(?br0 > ?vant * geo3d:laenge2D(?sw), geo3d:vereinige(?pe), ?nichts)) AS ?vz)  # sonst kein Teil
-}""" ] .
+}""" ], [ sh:construct """
+CONSTRUCT { ?s ivhba:vorsprungElement ?e } WHERE {
+  ?k a geo3d:Baukoerper ; geo3d:seite ?s . ?s geo3d:vorsprungTeil ?vz .
+  { ?k geo3d:dach ?e } UNION { ?gb ivhba:gruppe ivhba:Geschossboeden . ?e ivhba:inGruppe ?gb . FILTER NOT EXISTS { ?e geo3d:unterniveauTeil true } } UNION { ?e a ivhba:Dachplatte }
+  ?e geo:hasGeometry/geo:asWKT ?w .
+  ivhba:MP_Vorsprung_Flaeche_Min ivhb:wert ?tvf .
+  FILTER(geo3d:flaeche2D(geo3d:schnitt(geo3d:grundriss(?w), ?vz)) > ?tvf)
+}""" ] .   # die Elemente im Teil, der ganz zählt (läuft nach der ersten Regel: Text sortiert, «vorsprung ?v» vor «vorsprungElement»)
 
 ivhb:gesamtHoehe ivhba:imPruefeingang true .
 
@@ -2658,6 +2744,11 @@ ivhba:grenzAbstandMesslinie a owl:DatatypeProperty ; rdfs:range <http://www.open
 ivhba:grenzAbstandLotrechtMesslinie a owl:DatatypeProperty ; rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral> ; ivhba:linieVon ivhba:grenzAbstandLotrecht ; rdfs:label "Messlinie des Grenzabstands, Messart lotrecht"@de ;
   rdfs:comment "Wie ivhba:grenzAbstandMesslinie, aber nur lotrecht vor der Seite; gilt, wo der Grenzwert ivhba:grenzAbstandLotrecht prüft (Hauptwohnseite)."@de ; dct:source "Eigene Festlegung"@de .
 
+ivhba:vorsprungElement a owl:ObjectProperty ; rdfs:domain ivhb:Fassadenabschnitt ; ivhba:elementVon ivhba:vorsprung ; rdfs:label "Element eines vorspringenden Teils, der ganz zählt"@de ;
+  rdfs:comment "An der Seite: jedes Element (Platte, Dach, Vordach), dessen Grundriss im Teil liegt, der nach IVHB 3.4 ganz zum Gebäude zählt (geo3d:vorsprungTeil). Nur zur Anzeige, keine Regel liest es."@de ; dct:source "Eigene Festlegung"@de .
+
+ivhba:vorsprungElement skos:editorialNote "Begründung: nennt die Bauteile, die nach IVHB 3.4 ganz zum Gebäude zählen, damit der Hinweis am Modell nachprüfbar ist. Kein Erlass regelt sie."@de .
+
 ivhba:gemessenesDach a owl:ObjectProperty ; rdfs:domain bot:Building ; rdfs:range ivhba:Dachelement ; ivhba:elementVon ivhb:dachNeigung ; rdfs:label "gemessenes Dachelement"@de ;
   rdfs:comment "Am Baukörper: die Dachelemente (geo3d:dach), an denen die Dachneigung gemessen ist."@de ; dct:source "Eigene Festlegung"@de .
 
@@ -2717,12 +2808,15 @@ CONSTRUCT { ?s ivhba:grenzAbstandLotrecht ?a ; ivhba:grenzAbstandLotrechtMesslin
   BIND(IF(?a1 < ?a0, IF(?zus * ?tief = 0, geo3d:kuerzesteLinie(?vt, ?vorne), ?nichts), geo3d:kuerzesteLinie(?sw, ?vorne)) AS ?linie)
 }""" ] .
 
-ivhb:gebaeudeLaenge ivhba:aufloesung 0.001 ; ivhba:benoetigt geo3d:Baukoerper ; ivhba:geo3d ivhba:gebaeudeLaengeRezept .
+# Gebäudelänge und -breite: Umriss samt geo3d:vorsprungTeil (Vorsprünge, die nach IVHB Anhang 1, Ziffer 3.4 zum Gebäude zählen).
+ivhb:gebaeudeLaenge ivhba:aufloesung 0.001 ; ivhba:benoetigt geo3d:Baukoerper , ivhba:vorsprung ; ivhba:geo3d ivhba:gebaeudeLaengeRezept .
 
 ivhba:gebaeudeLaengeRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ;
   ivhba:regel [ sh:select """
 SELECT ?k (ROUND(MAX(?l) * ?je) / ?je AS ?h) (MIN(?t) AS ?linie) WHERE {   # ?linie = die gemessene Seite (gleich lange: kleinster Text)
-  ?k a geo3d:Baukoerper ; geo3d:umriss ?u .
+  ?k a geo3d:Baukoerper ; geo3d:umriss ?u0 .
+  OPTIONAL { SELECT ?k (GROUP_CONCAT(REPLACE(STR(?vt), "^<[^>]*> *", ""); separator=", ") AS ?vg) WHERE { ?k geo3d:seite ?sv . ?sv geo3d:vorsprungTeil ?vt } GROUP BY ?k }
+  BIND(IF(BOUND(?vg), geo3d:vereinige(CONCAT("GEOMETRYCOLLECTION (", REPLACE(STR(?u0), "^<[^>]*> *", ""), ", ", ?vg, ")")), ?u0) AS ?u)   # mit den Vorsprüngen, die zum Gebäude zählen
   ivhb:gebaeudeLaenge ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)
   BIND(geo3d:seiten(geo3d:minRechteck(?u)) AS ?r)
   VALUES ?i { 1 2 3 4 }
@@ -2779,12 +2873,14 @@ SELECT ?k (ROUND(geo3d:flaeche2D(?u) * ?je) / ?je AS ?h) WHERE {
 } ORDER BY ?k""" ] .
 
 # Gebäudebreite (IVHB Anhang 1, Ziffer 4.2): kürzere Seite des flächenkleinsten Rechtecks um die projizierte Fassadenlinie.
-ivhb:gebaeudeBreite ivhba:aufloesung 0.001 ; ivhba:benoetigt geo3d:Baukoerper ; ivhba:geo3d ivhba:gebaeudeBreiteRezept .
+ivhb:gebaeudeBreite ivhba:aufloesung 0.001 ; ivhba:benoetigt geo3d:Baukoerper , ivhba:vorsprung ; ivhba:geo3d ivhba:gebaeudeBreiteRezept .
 
 ivhba:gebaeudeBreiteRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ;
   ivhba:regel [ sh:select """
 SELECT ?k (ROUND(MIN(?l) * ?je) / ?je AS ?h) (MIN(?t) AS ?linie) WHERE {   # ?linie = die gemessene Seite (gleich lange: kleinster Text)
-  ?k a geo3d:Baukoerper ; geo3d:umriss ?u .
+  ?k a geo3d:Baukoerper ; geo3d:umriss ?u0 .
+  OPTIONAL { SELECT ?k (GROUP_CONCAT(REPLACE(STR(?vt), "^<[^>]*> *", ""); separator=", ") AS ?vg) WHERE { ?k geo3d:seite ?sv . ?sv geo3d:vorsprungTeil ?vt } GROUP BY ?k }
+  BIND(IF(BOUND(?vg), geo3d:vereinige(CONCAT("GEOMETRYCOLLECTION (", REPLACE(STR(?u0), "^<[^>]*> *", ""), ", ", ?vg, ")")), ?u0) AS ?u)   # mit den Vorsprüngen, die zum Gebäude zählen
   ivhb:gebaeudeBreite ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)
   BIND(geo3d:seiten(geo3d:minRechteck(?u)) AS ?r)
   VALUES ?i { 1 2 3 4 }
@@ -2892,7 +2988,10 @@ SELECT ?k ?zo ?zu ?h ?n ?lbfalsch ?linie WHERE {
   ivhba:MP_First_Kantentoleranz ivhb:wert ?kante .
   ivhb:gesamtHoehe ivhba:aufloesung ?aufl .
   ?ter a ivhba:Terrainquelle ; geo:hasGeometry/geo:asWKT ?tw .
-  BIND(geo3d:lotlinie(geo3d:lotrechtAuf(geo3d:hoechsteLinie(?roh, ?abstand, ?kante), ?oben), ?tw) AS ?linie)   # massgebender Punkt und Terrainfuss
+  ?k geo3d:umriss ?u .
+  # Auslegung: der höchste Punkt der Dachkonstruktion gilt über die ganze Firstlinie bis zur Fassadenflucht; massgebend ist das
+  # tiefste Terrain lotrecht darunter (IVHB Anhang 1 Ziffer 5.1). Die Firstlinie wird waagrecht bis zum Umriss verlängert
+  BIND(geo3d:lotlinie(geo3d:verlaengereBisFlucht(geo3d:lotrechtAuf(geo3d:hoechsteLinie(?roh, ?abstand, ?kante), ?oben), ?u, ?abstand, ?kante), ?tw) AS ?linie)   # massgebender Punkt und Terrainfuss
   BIND(geo3d:maxZ(?linie) AS ?zo)
   BIND(geo3d:minZ(?linie) AS ?zu)
   BIND(1.0e0 / xsd:double(?aufl) AS ?je)
@@ -2924,6 +3023,38 @@ CONSTRUCT { ?wd geo3d:nebenbauWand true . } WHERE {
   FILTER(geo3d:getragen(?dw, CONCAT("GEOMETRYCOLLECTION Z (", STR(?ww), ")"), ?ab, ?tol))
 }""" ] .
 
+ivhba:umrissVorlaeufigRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ;
+  ivhba:regel [ sh:construct """
+CONSTRUCT { ?kv geo3d:umrissVorlaeufig ?u . } WHERE {
+  { SELECT ?grp (CONCAT("GEOMETRYCOLLECTION (", GROUP_CONCAT(?rj; separator=", "), ")") AS ?jeGebaeude) WHERE {   # Ringe je Gebäude, alle Aussenwände
+      { SELECT ?grp ?g (CONCAT("GEOMETRYCOLLECTION Z (", GROUP_CONCAT(STR(?wg); separator=", "), ")") AS ?gcg) WHERE {
+          ivhb:Fassadenflucht ivhba:bestimmtDurch/ivhba:auf ?grp . ?g ivhba:gruppe ?grp . ?eg ivhba:inGruppe ?g ; geo:hasGeometry/geo:asWKT ?wg
+          FILTER NOT EXISTS { ?eg geo3d:nebenbauWand true }
+        } GROUP BY ?grp ?g }
+      ivhb:Fassadenflucht ivhba:bestimmtDurch ?rzg . ?rzg ivhba:auf ?grp ; ivhba:schliessen/ivhb:wert ?slg ;
+        ivhba:vereinfachen/ivhb:wert ?vfg ; ivhba:mindestflaeche/ivhb:wert ?mfg ; ivhba:beruehrung/ivhb:wert ?btg .
+      BIND(STRAFTER(STR(geo3d:aussenRinge(?gcg, ?slg, ?vfg, ?mfg, ?btg)), "GEOMETRYCOLLECTION (") AS ?rg)
+      FILTER(STRLEN(?rg) > 0)
+      BIND(SUBSTR(?rg, 1, STRLEN(?rg) - 1) AS ?rj)
+    } GROUP BY ?grp }
+  BIND(geo3d:nachFlaeche(?jeGebaeude) AS ?aussen)
+  VALUES ?z1 { 0 1 2 } VALUES ?z2 { 0 1 2 3 4 5 6 7 8 9 } VALUES ?z3 { 0 1 2 3 4 5 6 7 8 9 } BIND(100 * ?z1 + 10 * ?z2 + ?z3 + 1 AS ?nr)
+  FILTER(?nr <= geo3d:anzahlTeile(?aussen))
+  BIND(IRI(CONCAT("urn:baukoerper:vorlaeufig:", STR(?nr))) AS ?kv)
+  BIND(geo3d:teil(?aussen, ?nr) AS ?u)
+}""" ] .
+
+ivhba:unterniveauTeilRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ;
+  ivhba:regel [ sh:construct """
+CONSTRUCT { ?e geo3d:unterniveauTeil true . } WHERE {
+  { ivhb:Fassadenflucht ivhba:bestimmtDurch/ivhba:auf ?grp . ?g ivhba:gruppe ?grp } UNION { ?g ivhba:gruppe ivhba:Geschossboeden }   # Aussenwände und Platten
+  ?e ivhba:inGruppe ?g ; geo:hasGeometry/geo:asWKT ?w .
+  ?ter a ivhba:Terrainquelle ; geo:hasGeometry/geo:asWKT ?tw .
+  ivhb:ZH_Unterniveaubaute_Ueberragen ivhb:massWert ?max . ivhba:MP_Untergeschoss_Probeabstand ivhb:wert ?pa .
+  BIND(geo3d:maxM(geo3d:ueberEbene(geo3d:probenUmriss(geo3d:grundriss(CONCAT("GEOMETRYCOLLECTION Z (", STR(?w), ")")), ?pa), geo3d:maxZ(?w), ?tw)) AS ?h)
+  FILTER(BOUND(?h) && ?h <= ?max)
+}""" ] .
+
 ivhba:fassadenfluchtRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ;
   ivhba:regel [ sh:construct """
 CONSTRUCT { ?k a geo3d:Baukoerper ; geo3d:nr ?nr ; geo3d:umriss ?u . <urn:fassadenflucht> geo3d:aussen ?aussen ; geo3d:innen ?innen . } WHERE {
@@ -2931,12 +3062,12 @@ CONSTRUCT { ?k a geo3d:Baukoerper ; geo3d:nr ?nr ; geo3d:umriss ?u . <urn:fassad
     ivhba:vereinfachen/ivhb:wert ?vf ; ivhba:mindestflaeche/ivhb:wert ?mf ; ivhba:beruehrung/ivhb:wert ?bt .
   { SELECT ?grp (CONCAT("GEOMETRYCOLLECTION Z (", GROUP_CONCAT(STR(?w); separator=", "), ")") AS ?gc) WHERE {
       ivhb:Fassadenflucht ivhba:bestimmtDurch/ivhba:auf ?grp . ?g ivhba:gruppe ?grp . ?e ivhba:inGruppe ?g ; geo:hasGeometry/geo:asWKT ?w
-      FILTER NOT EXISTS { ?e geo3d:nebenbauWand true }
+      FILTER NOT EXISTS { ?e geo3d:nebenbauWand true } FILTER NOT EXISTS { ?e geo3d:unterniveauTeil true }   # § 2c ABV
     } GROUP BY ?grp }
   { SELECT ?grp (CONCAT("GEOMETRYCOLLECTION (", GROUP_CONCAT(?rj; separator=", "), ")") AS ?jeGebaeude) WHERE {   # Ringe je Gebäude
       { SELECT ?grp ?g (CONCAT("GEOMETRYCOLLECTION Z (", GROUP_CONCAT(STR(?wg); separator=", "), ")") AS ?gcg) WHERE {
           ivhb:Fassadenflucht ivhba:bestimmtDurch/ivhba:auf ?grp . ?g ivhba:gruppe ?grp . ?eg ivhba:inGruppe ?g ; geo:hasGeometry/geo:asWKT ?wg
-          FILTER NOT EXISTS { ?eg geo3d:nebenbauWand true }
+          FILTER NOT EXISTS { ?eg geo3d:nebenbauWand true } FILTER NOT EXISTS { ?eg geo3d:unterniveauTeil true }
         } GROUP BY ?grp ?g }
       ivhb:Fassadenflucht ivhba:bestimmtDurch ?rzg . ?rzg ivhba:auf ?grp ; ivhba:schliessen/ivhb:wert ?slg ;
         ivhba:vereinfachen/ivhb:wert ?vfg ; ivhba:mindestflaeche/ivhb:wert ?mfg ; ivhba:beruehrung/ivhb:wert ?btg .
@@ -3117,11 +3248,13 @@ CONSTRUCT { ?s ivhb:giebelseite ?gs ; geo3d:oberkante ?ok . ?k geo3d:dachLbFalsc
     } GROUP BY ?s }
   ivhba:MP_Oberkante_Abstand ivhb:wert ?abst . ivhba:MP_Krone_Fang ivhb:wert ?fang . ivhba:MP_Lotrecht_Kante ivhb:wert ?kante .
   ivhba:MP_Seite_Mindestlaenge ivhb:wert ?minlen . ivhba:MP_Giebel_Mindestanstieg ivhb:wert ?anstieg .
-  BIND(geo3d:probenEntlang(?sw, ?abst) AS ?pr)
+  ivhba:MP_Seite_Endabstand ivhb:wert ?rand .
+  BIND(geo3d:probenEntlang(?sw, ?abst, ?rand) AS ?pr)   # nicht auf der Ecke: dort steht oft ein höheres Bauteil an
   BIND(geo3d:ersetzeLeer(geo3d:lotrechtJePunkt(?pr, ?dach, ?kante),
        geo3d:leerIn(geo3d:lotrechtJePunkt(geo3d:nachInnen(?pr, ?sw, ?u, ?abst), ?dach, ?kante), ?zr)) AS ?hd)
   BIND(geo3d:lotrechtJePunkt(?pr, COALESCE(?krone, ""), ?fang) AS ?hk)   # Krone an der Fassadenflucht
-  BIND(geo3d:ohneLeer(geo3d:maxJePunkt(?hd, ?hk)) AS ?ok)
+  ivhba:MP_Oberkante_Luecke ivhb:wert ?luecke .
+  BIND(geo3d:ohneLeer(geo3d:maxJePunkt(geo3d:fuelleLuecken(?hd, ?luecke), ?hk)) AS ?ok)   # zwischen den Sparren läuft die Oberkante durch, vor der Krone
   BIND(geo3d:anzahl(?ok) AS ?np)
   FILTER(?len >= ?minlen && ?np >= 2)
   BIND(IF(BOUND(?dachG), geo3d:ohneLeer(geo3d:ersetzeLeer(geo3d:lotrechtJePunkt(?pr, ?dachG, ?kante),
@@ -3368,6 +3501,14 @@ ivhba:Bauvolumenelemente a owl:NamedIndividual ; rdfs:label "Elemente des Bauvol
       FILTER NOT EXISTS { ?e <https://w3id.org/ivhb/ifcp/ifcKlasse> "IfcChimney" }
       FILTER NOT EXISTS { ?e a ivhb:Absturzsicherung }
       FILTER NOT EXISTS { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) } }""" .
+
+# Dachaufbau-Ausnahmen (§ 292 PBG): Kamine und Solaranlagen nach IFC-Klasse oder Name, damit der Hinweis zu den Dachaufbauten sie nennt.
+ivhba:Dachaufbauausnahmen a owl:NamedIndividual ; rdfs:label "Kamine und Solaranlagen (Auswahl)"@de ;
+  rdfs:comment "Elemente der Geschosse, die als Dachaufbau nicht zählen: IfcChimney, IfcSolarDevice oder ein Name wie bei ivhba:MP_Dachaufbau_Ausnahme."@de ;
+  ivhba:elemente """SELECT DISTINCT ?e WHERE {
+      $this bot:hasStorey/bot:containsElement ?e .
+      { ?e <https://w3id.org/ivhb/ifcp/ifcKlasse> ?k . FILTER(?k IN ("IfcChimney", "IfcSolarDevice")) }
+      UNION { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) } }""" .
 
 ivhba:Abschluesse a owl:NamedIndividual ; rdfs:label "Abschlüsse (Auswahl)"@de ;
   rdfs:comment "Was einen Teil umgrenzt: Wände, Vorhangfassaden, Türen, Fenster."@de ;
@@ -3784,6 +3925,16 @@ ivhba:MP_Baukoerper_Zone a ivhb:Messparameter ; ivhb:wert 3.0 ;
   skos:editorialNote "Begründung: Toleranz für Fugen und Rundung im Modell, damit Teile, die sich im Bau berühren, auch in der Messung zusammengehören; das Recht nennt keinen Wert."@de ;
   rdfs:label "Elemente gehören zum Baukörper, wenn ihr Mittelpunkt im Umriss plus diesem Abstand liegt (m)"@de ; dct:source "Eigene Festlegung"@de .
 
+ivhba:MP_Oberkante_Luecke a ivhb:Messparameter ; ivhb:wert 3.0 ;
+  skos:editorialNote "Begründung: Toleranz für Fugen und Rundung im Modell, damit Teile, die sich im Bau berühren, auch in der Messung zusammengehören; das Recht nennt keinen Wert."@de ;
+  rdfs:label "Oberkante einer Seite: eine Probe ohne Treffer (zwischen zwei Sparren) bekommt die Höhe der Nachbarn, wenn einer höchstens so weit (m) entfernt ist"@de ; dct:source "Eigene Festlegung"@de ;
+  skos:editorialNote "Die Oberkante der Dachkonstruktion ist eine durchgehende Linie (IVHB Anhang 1, Ziffer 5.2), auch wenn das Modell nur Sparren hat."@de .
+
+ivhba:MP_Seite_Endabstand a ivhb:Messparameter ; ivhb:wert 0.05 ;
+  skos:editorialNote "Begründung: Toleranz für Fugen und Rundung im Modell, damit Teile, die sich im Bau berühren, auch in der Messung zusammengehören; das Recht nennt keinen Wert."@de ;
+  rdfs:label "Oberkante einer Seite: die Proben beginnen und enden so weit (m) innerhalb ihrer Ecken"@de ; dct:source "Eigene Festlegung"@de ;
+  skos:editorialNote "An der Ecke zu einem höheren Bauteil (Wintergarten am Hauptbau) gehört dessen Dach nicht zur Seite (IVHB Anhang 1, Ziffer 5.2: Fassadenhöhe je Fassade)."@de .
+
 ivhba:MP_Oberkante_Abstand a ivhb:Messparameter ; ivhb:wert 0.5 ;
   skos:editorialNote "Begründung: Auflösung der Messung (Raster oder Probeabstand); ein kleinerer Wert misst genauer, rechnet aber länger; das Recht nennt keinen Wert."@de ;
   rdfs:label "Oberkante der Dachkonstruktion: Probeabstand entlang der Fassadenflucht und Tiefe nach hinten (m)"@de ; dct:source "Eigene Festlegung"@de .
@@ -4027,6 +4178,9 @@ ivhba:Bodenelement a owl:Class ; rdfs:label "Bodenelement (Element)"@de ; dct:so
 ivhba:Deckenelement a owl:Class ; rdfs:label "Deckenelement (Element)"@de ; dct:source "Eigene Festlegung" ;
   rdfs:comment "Element, dessen Unterkante die fertige Decke bilden kann. Geschrieben von ivhba:erk_FertigeDecke; Auswahl ivhb:FertigeDecke."@de .
 
+ivhba:Stab a owl:Class ; rdfs:label "Stab (Balken, Sparren; Element)"@de ; dct:source "Eigene Festlegung" ;
+  rdfs:comment "Balken oder Stab, etwa ein Sparren. Ein freier geneigter Stab über dem Gebäude zählt zur Dachkonstruktion. Geschrieben von ivhba:erk_Stab."@de .
+
 ivhba:Dachtraeger a owl:Class ; rdfs:label "Träger einer Dachkonstruktion (Element)"@de ; dct:source "Eigene Festlegung" ;
   rdfs:comment "Stütze oder Wand, die eine Dachkonstruktion tragen kann. Geschrieben von ivhba:erk_Traeger; Auswahl ivhba:Traeger."@de .
 
@@ -4043,8 +4197,8 @@ ivhba:Tuer a owl:Class ; rdfs:label "Tür (Element)"@de ; dct:source "Eigene Fes
 ivhba:Nutzungsraum a owl:Class ; rdfs:label "Nutzungsraum (Raum ausser Geschossraum)"@de ; dct:source "Eigene Festlegung" ;
   rdfs:comment "Raum (bot:Space) ohne PredefinedType GFA. Geschrieben von ivhba:erk_Nutzungsraum; Raumfläche, AZ, lichte Höhe, Raumgrenzen."@de .
 
-# Untergeschosszahl zählt nur Geschosse mit anrechenbaren Räumen
-ivhb:untergeschossZahl ivhb:zaehltNurMit ivhba:azAnrechenbar .  # nur Untergeschosse mit anrechenbaren Räumen; Angabe am Raum, nicht am Geschoss
+# Für die Zahl der Untergeschosse zählen alle Untergeschosse, auch ohne anrechenbare Räume: die Anrechenbarkeit gilt nur für die AZ
+#   (Eigene Festlegung). Ein Untergeschoss kann ein freies Vollgeschoss ersetzen (§ 276 Abs. 2 PBG).
 
 # Grenzwinkel der Talseite
 ivhba:MP_Talseite_Grenzwinkel a ivhb:Messparameter ; ivhb:fuerMessweise ivhb:Talseite_Messweise ; ivhb:wert 45.0 ;
@@ -4086,6 +4240,20 @@ ivhba:Rezept dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung
 ivhba:geometrieAusTeilen skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de .
 
 ivhba:grundrissFlaeche skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de .
+
+ivhba:minE skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de .
+
+ivhba:maxE skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de .
+
+ivhba:minN skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de .
+
+ivhba:maxN skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de .
+
+ivhba:minH skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de .
+
+ivhba:maxH skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de .
+
+ivhba:geneigtAnteil skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de .
 
 ivhba:Terrainquelle dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de .
 
@@ -4154,6 +4322,8 @@ ivhba:Bodenelement skos:editorialNote "Begründung: Rolle eines Elements in der 
 ivhba:Deckenelement skos:editorialNote "Begründung: Rolle eines Elements in der Messung; die Erkennung ordnet ihr die IFC-Klassen zu. So hängt die Messung nicht am IFC-Schema."@de .
 
 ivhba:Dachtraeger skos:editorialNote "Begründung: Rolle eines Elements in der Messung; die Erkennung ordnet ihr die IFC-Klassen zu. So hängt die Messung nicht am IFC-Schema."@de .
+
+ivhba:Stab skos:editorialNote "Begründung: Rolle eines Elements in der Messung; die Erkennung ordnet ihr die IFC-Klassen zu. So hängt die Messung nicht am IFC-Schema."@de .
 
 ivhba:Abschlusselement skos:editorialNote "Begründung: Rolle eines Elements in der Messung; die Erkennung ordnet ihr die IFC-Klassen zu. So hängt die Messung nicht am IFC-Schema."@de .
 

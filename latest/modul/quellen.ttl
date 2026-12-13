@@ -21,7 +21,7 @@
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   dct:creator "Liane Keller" , "David Müller" ;
   dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
-  owl:versionIRI <https://w3id.org/ivhb/1.0/modul/quellen> ;
+  owl:versionIRI <https://w3id.org/ivhb/0.3/modul/quellen> ;
   rdfs:label "Quellen der Geodaten und Dienste"@de .
 
 # >>> bSDD IFC 4.3 (erzeugt, nicht von Hand ändern)

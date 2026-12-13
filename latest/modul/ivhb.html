@@ -40,10 +40,10 @@ svg{max-width:100%;height:auto}
 <ol>
 <li><a href="#abschnitt-1">1. Status</a></li>
 <li><a href="#abschnitt-2">2. Übersicht</a></li>
-<li><a href="#abschnitt-3">3. Klassen (105)</a></li>
-<li><a href="#abschnitt-4">4. Objekteigenschaften (79)</a></li>
-<li><a href="#abschnitt-5">5. Datentyp-Eigenschaften (140)</a></li>
-<li><a href="#abschnitt-6">6. Werte (204)</a></li>
+<li><a href="#abschnitt-3">3. Klassen (106)</a></li>
+<li><a href="#abschnitt-4">4. Objekteigenschaften (80)</a></li>
+<li><a href="#abschnitt-5">5. Datentyp-Eigenschaften (147)</a></li>
+<li><a href="#abschnitt-6">6. Werte (209)</a></li>
 <li><a href="#abschnitt-7">7. Weitere Eigenschaften (21)</a></li>
 <li><a href="#abschnitt-8">8. Regeln und Formen (13)</a></li>
 <li><a href="#abschnitt-9">9. Weitere Begriffe (1)</a></li>
@@ -53,10 +53,9 @@ svg{max-width:100%;height:auto}
 </nav>
 <main>
 <h1>IVHB: Begriffe, Messvorschriften und Prüfregeln (Grundlage)</h1>
-<p class="unter">Version 1.0, Stand 2026-12-11 · Nicht amtlich</p>
+<p class="unter">Nicht amtlich</p>
 <dl class="kopf">
 <dt>Autoren</dt><dd>Liane Keller (<a href="https://github.com/DPPIP3">@DPPIP3</a>) und David Müller (<a href="https://github.com/BIMAEC">@BIMAEC</a>), MSc VDC FHNW, HS 2026.</dd>
-<dt>Diese Version</dt><dd><a href="../../1.0/modul/ivhb.html">https://w3id.org/ivhb/1.0/modul/ivhb</a></dd>
 <dt>Neueste Version</dt><dd><a href="../../latest/modul/ivhb.html">https://w3id.org/ivhb/modul/ivhb</a></dd>
 <dt>Namensraum</dt><dd><code>https://w3id.org/ivhb#</code><br><code>https://w3id.org/ivhb/ableitung#</code><br><code>https://w3id.org/ivhb/erlasse#</code><br><code>https://w3id.org/ivhb/sia416#</code></dd>
 <dt>Präfix</dt><dd><code>ivhb:</code>, <code>ivhba:</code>, <code>erl:</code>, <code>sia416:</code></dd>
@@ -67,25 +66,24 @@ svg{max-width:100%;height:auto}
 <h2 id="abschnitt-zusammenfassung">Zusammenfassung</h2>
 <p>IVHB-Grundontologie für die IFC-Prüfung (nicht amtlich), mit den Begriffen aus Anhang 1 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe</p>
 <h2 id="abschnitt-1">1. Status</h2>
-<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 1.0, Stand 2026-12-11.</p>
-<p>Die Version 1.0 ist ein eingefrorener Stand. Spätere Änderungen erscheinen unter einer neuen Version.</p>
+<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie.</p>
 <p>Status in der Ontologie: Vorschlag</p>
 <p>Grenze: Die französischen Bezeichnungen und Definitionen (@fr, AIHC Annexe 1) sind nicht gegen den amtlichen Text geprüft; massgebend ist der deutsche.</p>
 <p>Grenze: Kern der IVHB (ivhb.ttl) und kantonale Begriffe (Datei des Kantons) teilen den Namensraum ivhb:; die Zugehörigkeit zeigt nur die Datei, nicht die IRI.</p>
 <h2 id="abschnitt-2">2. Übersicht</h2>
-<p>Diese Seite führt 565 Begriffe.</p>
+<p>Diese Seite führt 579 Begriffe.</p>
 <div class="t"><table><thead><tr><th>Art</th><th>Abschnitte</th></tr></thead><tbody>
-<tr><td>Klassen</td><td>105</td></tr>
-<tr><td>Objekteigenschaften</td><td>79</td></tr>
-<tr><td>Datentyp-Eigenschaften</td><td>140</td></tr>
-<tr><td>Werte</td><td>204</td></tr>
+<tr><td>Klassen</td><td>106</td></tr>
+<tr><td>Objekteigenschaften</td><td>80</td></tr>
+<tr><td>Datentyp-Eigenschaften</td><td>147</td></tr>
+<tr><td>Werte</td><td>209</td></tr>
 <tr><td>Weitere Eigenschaften</td><td>21</td></tr>
 <tr><td>Regeln und Formen</td><td>13</td></tr>
 <tr><td>Weitere Begriffe</td><td>1</td></tr>
 <tr><td>Angaben zur Datei</td><td>1</td></tr>
 </tbody></table></div>
-<h2 id="abschnitt-3">3. Klassen (105)</h2>
-<p class="kurz"><strong>Klassen:</strong> <a href="#Building">bot:Building</a>, <a href="#Element">bot:Element</a>, <a href="#Site">bot:Site</a>, <a href="#Space">bot:Space</a>, <a href="#Storey">bot:Storey</a>, <a href="#Zone">bot:Zone</a>, <a href="#Abstandslinie">ivhb:Abstandslinie</a>, <a href="#Absturzsicherung">ivhb:Absturzsicherung</a>, <a href="#AbzugGrundstuecksflaeche">ivhb:AbzugGrundstuecksflaeche</a>, <a href="#Anbaute">ivhb:Anbaute</a>, <a href="#Attikageschoss">ivhb:Attikageschoss</a>, <a href="#Aussenwand">ivhb:Aussenwand</a>, <a href="#Baubereich">ivhb:Baubereich</a>, <a href="#Baulinie">ivhb:Baulinie</a>, <a href="#Bauzone">ivhb:Bauzone</a>, <a href="#Bedingung">ivhb:Bedingung</a>, <a href="#Bedingungsart">ivhb:Bedingungsart</a>, <a href="#Betragsart">ivhb:Betragsart</a>, <a href="#Bezugsflaeche">ivhb:Bezugsflaeche</a>, <a href="#Dachgeschoss">ivhb:Dachgeschoss</a>, <a href="#Dachgeschossboden">ivhb:Dachgeschossboden</a>, <a href="#Dachkonstruktion">ivhb:Dachkonstruktion</a>, <a href="#Einstufungsregel">ivhb:Einstufungsregel</a>, <a href="#EnergiesparenderGebaeudeteil">ivhb:EnergiesparenderGebaeudeteil</a>, <a href="#Erlassart">ivhb:Erlassart</a>, <a href="#Erschliessungsflaeche">ivhb:Erschliessungsflaeche</a>, <a href="#Fassadenabschnitt">ivhb:Fassadenabschnitt</a>, <a href="#Fassadenflucht">ivhb:Fassadenflucht</a>, <a href="#Fassadenlinie">ivhb:Fassadenlinie</a>, <a href="#Fassadenoberkante">ivhb:Fassadenoberkante</a>, <a href="#Feinerschliessungsflaeche">ivhb:Feinerschliessungsflaeche</a>, <a href="#FertigeDecke">ivhb:FertigeDecke</a>, <a href="#FertigerBoden">ivhb:FertigerBoden</a>, <a href="#FlaecheAusserhalbBauzone">ivhb:FlaecheAusserhalbBauzone</a>, <a href="#Gebaeudeteil">ivhb:Gebaeudeteil</a>, <a href="#Gesetzesstelle">ivhb:Gesetzesstelle</a>, <a href="#Grenzwert">ivhb:Grenzwert</a>, <a href="#Groberschliessungsflaeche">ivhb:Groberschliessungsflaeche</a>, <a href="#Gruenflaeche">ivhb:Gruenflaeche</a>, <a href="#Grunderschliessungsflaeche">ivhb:Grunderschliessungsflaeche</a>, <a href="#Grundstueck">ivhb:Grundstueck</a>, <a href="#Hauszufahrt">ivhb:Hauszufahrt</a>, <a href="#Himmelsrichtung">ivhb:Himmelsrichtung</a>, <a href="#Hinweisart">ivhb:Hinweisart</a>, <a href="#HoechsterPunktDachkonstruktion">ivhb:HoechsterPunktDachkonstruktion</a>, <a href="#Innenwand">ivhb:Innenwand</a>, <a href="#Kleinbaute">ivhb:Kleinbaute</a>, <a href="#MassgebendesTerrain">ivhb:MassgebendesTerrain</a>, <a href="#Messparameter">ivhb:Messparameter</a>, <a href="#Messweise">ivhb:Messweise</a>, <a href="#Operator">ivhb:Operator</a>, <a href="#Parzellengrenze">ivhb:Parzellengrenze</a>, <a href="#ProjizierteFassadenlinie">ivhb:ProjizierteFassadenlinie</a>, <a href="#Pruefgroesse">ivhb:Pruefgroesse</a>, <a href="#Pruefung">ivhb:Pruefung</a>, <a href="#Rechtswert">ivhb:Rechtswert</a>, <a href="#Richtungsbezug">ivhb:Richtungsbezug</a>, <a href="#RueckspringenderGebaeudeteil">ivhb:RueckspringenderGebaeudeteil</a>, <a href="#Terrain">ivhb:Terrain</a>, <a href="#Untergeschoss">ivhb:Untergeschoss</a>, <a href="#UnterirdischeBaute">ivhb:UnterirdischeBaute</a>, <a href="#Unterniveaubaute">ivhb:Unterniveaubaute</a>, <a href="#Vollgeschoss">ivhb:Vollgeschoss</a>, <a href="#Vorlage">ivhb:Vorlage</a>, <a href="#VorspringenderGebaeudeteil">ivhb:VorspringenderGebaeudeteil</a>, <a href="#Zuschlag">ivhb:Zuschlag</a>, <a href="#Zustandsgrund">ivhb:Zustandsgrund</a>, <a href="#AVGebaeude">ivhba:AVGebaeude</a>, <a href="#AVParzelle">ivhba:AVParzelle</a>, <a href="#Ableitung">ivhba:Ableitung</a>, <a href="#Abschlusselement">ivhba:Abschlusselement</a>, <a href="#Bodenelement">ivhba:Bodenelement</a>, <a href="#Bodenflaeche">ivhba:Bodenflaeche</a>, <a href="#Dachelement">ivhba:Dachelement</a>, <a href="#Dachplatte">ivhba:Dachplatte</a>, <a href="#Dachtraeger">ivhba:Dachtraeger</a>, <a href="#Deckenelement">ivhba:Deckenelement</a>, <a href="#Fenster">ivhba:Fenster</a>, <a href="#Geschossboden">ivhba:Geschossboden</a>, <a href="#Nutzungsraum">ivhba:Nutzungsraum</a>, <a href="#Regelart">ivhba:Regelart</a>, <a href="#Rezept">ivhba:Rezept</a>, <a href="#Strassengebiet">ivhba:Strassengebiet</a>, <a href="#Terrainquelle">ivhba:Terrainquelle</a>, <a href="#Tuer">ivhba:Tuer</a>, <a href="#UeberdeckterTeil">ivhba:UeberdeckterTeil</a>, <a href="#Verfahren">ivhba:Verfahren</a>, <a href="#Verkehrsbaulinie">ivhba:Verkehrsbaulinie</a>, <a href="#Wand">ivhba:Wand</a>, <a href="#BearbeiteteUmgebungsflaeche">sia416:BearbeiteteUmgebungsflaeche</a>, <a href="#Flaechenart">sia416:Flaechenart</a>, <a href="#Funktionsflaeche">sia416:Funktionsflaeche</a>, <a href="#Gebaeudegrundflaeche">sia416:Gebaeudegrundflaeche</a>, <a href="#Geschossflaeche">sia416:Geschossflaeche</a>, <a href="#Grundstuecksflaeche">sia416:Grundstuecksflaeche</a>, <a href="#Hauptnutzflaeche">sia416:Hauptnutzflaeche</a>, <a href="#Konstruktionsflaeche">sia416:Konstruktionsflaeche</a>, <a href="#KonstruktionsflaecheNichtTragend">sia416:KonstruktionsflaecheNichtTragend</a>, <a href="#KonstruktionsflaecheTragend">sia416:KonstruktionsflaecheTragend</a>, <a href="#Nebennutzflaeche">sia416:Nebennutzflaeche</a>, <a href="#Nettogeschossflaeche">sia416:Nettogeschossflaeche</a>, <a href="#Nutzflaeche">sia416:Nutzflaeche</a>, <a href="#Umgebungsflaeche">sia416:Umgebungsflaeche</a>, <a href="#UnbearbeiteteUmgebungsflaeche">sia416:UnbearbeiteteUmgebungsflaeche</a>, <a href="#Verkehrsflaeche">sia416:Verkehrsflaeche</a></p>
+<h2 id="abschnitt-3">3. Klassen (106)</h2>
+<p class="kurz"><strong>Klassen:</strong> <a href="#Building">bot:Building</a>, <a href="#Element">bot:Element</a>, <a href="#Site">bot:Site</a>, <a href="#Space">bot:Space</a>, <a href="#Storey">bot:Storey</a>, <a href="#Zone">bot:Zone</a>, <a href="#Abstandslinie">ivhb:Abstandslinie</a>, <a href="#Absturzsicherung">ivhb:Absturzsicherung</a>, <a href="#AbzugGrundstuecksflaeche">ivhb:AbzugGrundstuecksflaeche</a>, <a href="#Anbaute">ivhb:Anbaute</a>, <a href="#Attikageschoss">ivhb:Attikageschoss</a>, <a href="#Aussenwand">ivhb:Aussenwand</a>, <a href="#Baubereich">ivhb:Baubereich</a>, <a href="#Baulinie">ivhb:Baulinie</a>, <a href="#Bauzone">ivhb:Bauzone</a>, <a href="#Bedingung">ivhb:Bedingung</a>, <a href="#Bedingungsart">ivhb:Bedingungsart</a>, <a href="#Betragsart">ivhb:Betragsart</a>, <a href="#Bezugsflaeche">ivhb:Bezugsflaeche</a>, <a href="#Dachgeschoss">ivhb:Dachgeschoss</a>, <a href="#Dachgeschossboden">ivhb:Dachgeschossboden</a>, <a href="#Dachkonstruktion">ivhb:Dachkonstruktion</a>, <a href="#Einstufungsregel">ivhb:Einstufungsregel</a>, <a href="#EnergiesparenderGebaeudeteil">ivhb:EnergiesparenderGebaeudeteil</a>, <a href="#Erlassart">ivhb:Erlassart</a>, <a href="#Erschliessungsflaeche">ivhb:Erschliessungsflaeche</a>, <a href="#Fassadenabschnitt">ivhb:Fassadenabschnitt</a>, <a href="#Fassadenflucht">ivhb:Fassadenflucht</a>, <a href="#Fassadenlinie">ivhb:Fassadenlinie</a>, <a href="#Fassadenoberkante">ivhb:Fassadenoberkante</a>, <a href="#Feinerschliessungsflaeche">ivhb:Feinerschliessungsflaeche</a>, <a href="#FertigeDecke">ivhb:FertigeDecke</a>, <a href="#FertigerBoden">ivhb:FertigerBoden</a>, <a href="#FlaecheAusserhalbBauzone">ivhb:FlaecheAusserhalbBauzone</a>, <a href="#Gebaeudeteil">ivhb:Gebaeudeteil</a>, <a href="#Gesetzesstelle">ivhb:Gesetzesstelle</a>, <a href="#Grenzwert">ivhb:Grenzwert</a>, <a href="#Groberschliessungsflaeche">ivhb:Groberschliessungsflaeche</a>, <a href="#Gruenflaeche">ivhb:Gruenflaeche</a>, <a href="#Grunderschliessungsflaeche">ivhb:Grunderschliessungsflaeche</a>, <a href="#Grundstueck">ivhb:Grundstueck</a>, <a href="#Hauszufahrt">ivhb:Hauszufahrt</a>, <a href="#Himmelsrichtung">ivhb:Himmelsrichtung</a>, <a href="#Hinweisart">ivhb:Hinweisart</a>, <a href="#HoechsterPunktDachkonstruktion">ivhb:HoechsterPunktDachkonstruktion</a>, <a href="#Innenwand">ivhb:Innenwand</a>, <a href="#Kleinbaute">ivhb:Kleinbaute</a>, <a href="#MassgebendesTerrain">ivhb:MassgebendesTerrain</a>, <a href="#Messparameter">ivhb:Messparameter</a>, <a href="#Messweise">ivhb:Messweise</a>, <a href="#Operator">ivhb:Operator</a>, <a href="#Parzellengrenze">ivhb:Parzellengrenze</a>, <a href="#ProjizierteFassadenlinie">ivhb:ProjizierteFassadenlinie</a>, <a href="#Pruefgroesse">ivhb:Pruefgroesse</a>, <a href="#Pruefung">ivhb:Pruefung</a>, <a href="#Rechtswert">ivhb:Rechtswert</a>, <a href="#Richtungsbezug">ivhb:Richtungsbezug</a>, <a href="#RueckspringenderGebaeudeteil">ivhb:RueckspringenderGebaeudeteil</a>, <a href="#Terrain">ivhb:Terrain</a>, <a href="#Untergeschoss">ivhb:Untergeschoss</a>, <a href="#UnterirdischeBaute">ivhb:UnterirdischeBaute</a>, <a href="#Unterniveaubaute">ivhb:Unterniveaubaute</a>, <a href="#Vollgeschoss">ivhb:Vollgeschoss</a>, <a href="#Vorlage">ivhb:Vorlage</a>, <a href="#VorspringenderGebaeudeteil">ivhb:VorspringenderGebaeudeteil</a>, <a href="#Zuschlag">ivhb:Zuschlag</a>, <a href="#Zustandsgrund">ivhb:Zustandsgrund</a>, <a href="#AVGebaeude">ivhba:AVGebaeude</a>, <a href="#AVParzelle">ivhba:AVParzelle</a>, <a href="#Ableitung">ivhba:Ableitung</a>, <a href="#Abschlusselement">ivhba:Abschlusselement</a>, <a href="#Bodenelement">ivhba:Bodenelement</a>, <a href="#Bodenflaeche">ivhba:Bodenflaeche</a>, <a href="#Dachelement">ivhba:Dachelement</a>, <a href="#Dachplatte">ivhba:Dachplatte</a>, <a href="#Dachtraeger">ivhba:Dachtraeger</a>, <a href="#Deckenelement">ivhba:Deckenelement</a>, <a href="#Fenster">ivhba:Fenster</a>, <a href="#Geschossboden">ivhba:Geschossboden</a>, <a href="#Nutzungsraum">ivhba:Nutzungsraum</a>, <a href="#Regelart">ivhba:Regelart</a>, <a href="#Rezept">ivhba:Rezept</a>, <a href="#Stab">ivhba:Stab</a>, <a href="#Strassengebiet">ivhba:Strassengebiet</a>, <a href="#Terrainquelle">ivhba:Terrainquelle</a>, <a href="#Tuer">ivhba:Tuer</a>, <a href="#UeberdeckterTeil">ivhba:UeberdeckterTeil</a>, <a href="#Verfahren">ivhba:Verfahren</a>, <a href="#Verkehrsbaulinie">ivhba:Verkehrsbaulinie</a>, <a href="#Wand">ivhba:Wand</a>, <a href="#BearbeiteteUmgebungsflaeche">sia416:BearbeiteteUmgebungsflaeche</a>, <a href="#Flaechenart">sia416:Flaechenart</a>, <a href="#Funktionsflaeche">sia416:Funktionsflaeche</a>, <a href="#Gebaeudegrundflaeche">sia416:Gebaeudegrundflaeche</a>, <a href="#Geschossflaeche">sia416:Geschossflaeche</a>, <a href="#Grundstuecksflaeche">sia416:Grundstuecksflaeche</a>, <a href="#Hauptnutzflaeche">sia416:Hauptnutzflaeche</a>, <a href="#Konstruktionsflaeche">sia416:Konstruktionsflaeche</a>, <a href="#KonstruktionsflaecheNichtTragend">sia416:KonstruktionsflaecheNichtTragend</a>, <a href="#KonstruktionsflaecheTragend">sia416:KonstruktionsflaecheTragend</a>, <a href="#Nebennutzflaeche">sia416:Nebennutzflaeche</a>, <a href="#Nettogeschossflaeche">sia416:Nettogeschossflaeche</a>, <a href="#Nutzflaeche">sia416:Nutzflaeche</a>, <a href="#Umgebungsflaeche">sia416:Umgebungsflaeche</a>, <a href="#UnbearbeiteteUmgebungsflaeche">sia416:UnbearbeiteteUmgebungsflaeche</a>, <a href="#Verkehrsflaeche">sia416:Verkehrsflaeche</a></p>
 <section id="Building">
 <h3>3.1 bot:Building ⊑ bot:Zone</h3>
 <p><code>https://w3id.org/bot#Building</code></p>
@@ -348,34 +346,90 @@ svg{max-width:100%;height:auto}
 <tr><th>IFC 4.3 / bSDD (Vorschlag)</th><td>Erkennung aus: <a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRoof">IfcRoof</a>, <a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlabROOF">IfcSlabROOF</a></td></tr>
 <tr><th>rdfs:comment</th><td>Tragende Dachkonstruktion ohne Eindeckung und Abdichtung.</td></tr>
 <tr><th>ivhba:teilKlasse</th><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab">ifc43:IfcSlab</a><br><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPlate">ifc43:IfcPlate</a><br><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMember">ifc43:IfcMember</a><br><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBeam">ifc43:IfcBeam</a></td></tr>
-<tr><th>skos:editorialNote</th><td>Grenze: Ist ein Dachelement tragend (LoadBearing wahr), zählen nur tragende Elemente. Die Angabe wird nur an Platten und Trägern gelesen (IfcSlab, IfcBeam); Sparren als IfcMember ohne Angabe fallen dann weg.</td></tr>
+<tr><th>skos:editorialNote</th><td>Grenze: Ist ein Dachteil über dem Gebäude tragend (LoadBearing wahr), zählen nur tragende Elemente. Die Angabe wird nur an Platten und Trägern gelesen (IfcSlab, IfcBeam); Sparren als IfcMember ohne Angabe fallen dann weg.<br>Grenze: «Über dem Gebäude» ist eine Näherung: Mitte im Rechteck um die Aussenwände (nicht im Umriss), freie Stäbe zudem mit der Mitte über dem höchsten Geschossboden. Ein Vordach im Winkel eines L-förmigen Gebäudes zählt so mit; Stäbe unter einem Geschossboden im Dachraum (Spitzboden) nicht.</td></tr>
 <tr><th>ivhba:elemente</th><td><details><summary>SELECT DISTINCT ?e WHERE {
-      $this bot:hasStorey/bot:containsElement ?d .
-   …</summary><pre>SELECT DISTINCT ?e WHERE {
-      $this bot:hasStorey/bot:containsElement ?d .
-      ?d a ivhba:Dachelement .
-      OPTIONAL { ?d bot:hasSubElement ?t FILTER NOT EXISTS { ?d ivhb:traegtOeffnung ?t } FILTER EXISTS { ivhb:Dachkonstruktion ivhba:teilKlasse ?kt . ?t a ?kt } }   # Teile, keine Öffnungen
-      BIND(COALESCE(?t, ?d) AS ?e)
-      OPTIONAL { SELECT ?this (COUNT(DISTINCT ?x) AS ?nW) WHERE {   # Zahl der tragenden Dachelemente des Gebäudes
-          ?this bot:hasStorey/bot:containsElement ?d2 .
-          ?d2 a ivhba:Dachelement .
-          OPTIONAL { ?d2 bot:hasSubElement ?t2 FILTER NOT EXISTS { ?d2 ivhb:traegtOeffnung ?t2 } FILTER EXISTS { ivhb:Dachkonstruktion ivhba:teilKlasse ?kt2 . ?t2 a ?kt2 } }
-          BIND(COALESCE(?t2, ?d2) AS ?x)
-          ?x bsddp:LoadBearing true } GROUP BY ?this }
+      { $this bot:hasStorey/bot:containsElement ?d .
+ …</summary><pre>SELECT DISTINCT ?e WHERE {
+      { $this bot:hasStorey/bot:containsElement ?d .
+        ?d a ivhba:Dachelement .
+        OPTIONAL { ?d bot:hasSubElement ?t FILTER NOT EXISTS { ?d ivhb:traegtOeffnung ?t } FILTER EXISTS { ivhb:Dachkonstruktion ivhba:teilKlasse ?kt . ?t a ?kt } }   # Teile, keine Öffnungen
+        BIND(COALESCE(?t, ?d) AS ?e) }
+      UNION
+      { $this bot:hasStorey/bot:containsElement ?e .   # freier geneigter Stab über dem Gebäude
+        ?e a ivhba:Stab .
+        FILTER NOT EXISTS { ?g bot:hasSubElement ?e }
+        ?e ivhba:geneigtAnteil ?ga ; ivhba:minE ?e0 ; ivhba:maxE ?e1 ; ivhba:minN ?n0 ; ivhba:maxN ?n1 ; ivhba:minH ?h0 ; ivhba:maxH ?h1 .
+        ivhba:MP_Schraegdach_Anteil ivhb:wert ?schr .
+        { SELECT ?this (MIN(?sa0) AS ?swe0) (MAX(?sa1) AS ?swe1) (MIN(?sb0) AS ?swn0) (MAX(?sb1) AS ?swn1) WHERE {   # Rechteck um die Aussenwände
+            ?this bot:hasStorey/bot:containsElement ?sw . ?sw a ivhb:Aussenwand ; ivhba:minE ?sa0 ; ivhba:maxE ?sa1 ; ivhba:minN ?sb0 ; ivhba:maxN ?sb1 } GROUP BY ?this }
+        { SELECT ?this (MAX(?o1) AS ?ob) WHERE {   # Oberkante des höchsten Geschossbodens
+            ?this bot:hasStorey/bot:containsElement ?gb . ?gb a ivhba:Geschossboden ; ivhba:maxH ?o1 } GROUP BY ?this }
+        FILTER(?ga &gt;= ?schr &amp;&amp; (?h0 + ?h1) / 2 &gt; ?ob
+          &amp;&amp; (?e0 + ?e1) / 2 &gt;= ?swe0 &amp;&amp; (?e0 + ?e1) / 2 &lt;= ?swe1 &amp;&amp; (?n0 + ?n1) / 2 &gt;= ?swn0 &amp;&amp; (?n0 + ?n1) / 2 &lt;= ?swn1) }
+      OPTIONAL { SELECT ?this (COUNT(DISTINCT ?x) AS ?nW) WHERE {   # Zahl der tragenden Dachteile über dem Gebäude
+          { $this bot:hasStorey/bot:containsElement ?zd .
+            ?zd a ivhba:Dachelement .
+            OPTIONAL { ?zd bot:hasSubElement ?zt FILTER NOT EXISTS { ?zd ivhb:traegtOeffnung ?zt } FILTER EXISTS { ivhb:Dachkonstruktion ivhba:teilKlasse ?zkt . ?zt a ?zkt } }   # Teile, keine Öffnungen
+            BIND(COALESCE(?zt, ?zd) AS ?x) }
+          UNION
+          { $this bot:hasStorey/bot:containsElement ?x .   # freier geneigter Stab über dem Gebäude
+            ?x a ivhba:Stab .
+            FILTER NOT EXISTS { ?zg bot:hasSubElement ?x }
+            ?x ivhba:geneigtAnteil ?zga ; ivhba:minE ?ze0 ; ivhba:maxE ?ze1 ; ivhba:minN ?zn0 ; ivhba:maxN ?zn1 ; ivhba:minH ?zh0 ; ivhba:maxH ?zh1 .
+            ivhba:MP_Schraegdach_Anteil ivhb:wert ?zschr .
+            { SELECT ?this (MIN(?zsa0) AS ?zswe0) (MAX(?zsa1) AS ?zswe1) (MIN(?zsb0) AS ?zswn0) (MAX(?zsb1) AS ?zswn1) WHERE {   # Rechteck um die Aussenwände
+                ?this bot:hasStorey/bot:containsElement ?zsw . ?zsw a ivhb:Aussenwand ; ivhba:minE ?zsa0 ; ivhba:maxE ?zsa1 ; ivhba:minN ?zsb0 ; ivhba:maxN ?zsb1 } GROUP BY ?this }
+            { SELECT ?this (MAX(?zo1) AS ?zob) WHERE {   # Oberkante des höchsten Geschossbodens
+                ?this bot:hasStorey/bot:containsElement ?zgb . ?zgb a ivhba:Geschossboden ; ivhba:maxH ?zo1 } GROUP BY ?this }
+            FILTER(?zga &gt;= ?zschr &amp;&amp; (?zh0 + ?zh1) / 2 &gt; ?zob
+              &amp;&amp; (?ze0 + ?ze1) / 2 &gt;= ?zswe0 &amp;&amp; (?ze0 + ?ze1) / 2 &lt;= ?zswe1 &amp;&amp; (?zn0 + ?zn1) / 2 &gt;= ?zswn0 &amp;&amp; (?zn0 + ?zn1) / 2 &lt;= ?zswn1) }
+          ?x bsddp:LoadBearing true .
+          OPTIONAL { ?x ivhba:minE ?xe0 ; ivhba:maxE ?xe1 ; ivhba:minN ?xn0 ; ivhba:maxN ?xn1 }
+          OPTIONAL { SELECT ?this (MIN(?ua0) AS ?uwe0) (MAX(?ua1) AS ?uwe1) (MIN(?ub0) AS ?uwn0) (MAX(?ub1) AS ?uwn1) WHERE {   # Rechteck um die Aussenwände
+            ?this bot:hasStorey/bot:containsElement ?uw . ?uw a ivhb:Aussenwand ; ivhba:minE ?ua0 ; ivhba:maxE ?ua1 ; ivhba:minN ?ub0 ; ivhba:maxN ?ub1 } GROUP BY ?this }
+          FILTER(!BOUND(?xe0) || !BOUND(?uwe0) || ((?xe0 + ?xe1) / 2 &gt;= ?uwe0 &amp;&amp; (?xe0 + ?xe1) / 2 &lt;= ?uwe1 &amp;&amp; (?xn0 + ?xn1) / 2 &gt;= ?uwn0 &amp;&amp; (?xn0 + ?xn1) / 2 &lt;= ?uwn1)) } GROUP BY ?this }
       FILTER(COALESCE(?nW, 0) = 0 || EXISTS { ?e bsddp:LoadBearing true }) }</pre></details></td></tr>
 <tr><th>ivhba:hinweis</th><td>[ rdfs:label Kein Dachelement mit LoadBearing = wahr: alle Dachelemente zählen zur Dachkonstruktion <small>@de</small> ; ivhba:elemente <details><summary>SELECT DISTINCT ?e WHERE {
-      $this bot:hasStorey/bot:containsElement ?d .
-   …</summary><pre>SELECT DISTINCT ?e WHERE {
-      $this bot:hasStorey/bot:containsElement ?d .
-      ?d a ivhba:Dachelement .
-      OPTIONAL { ?d bot:hasSubElement ?t FILTER NOT EXISTS { ?d ivhb:traegtOeffnung ?t } FILTER EXISTS { ivhb:Dachkonstruktion ivhba:teilKlasse ?kt . ?t a ?kt } }   # Teile, keine Öffnungen
-      BIND(COALESCE(?t, ?d) AS ?e)
-      OPTIONAL { SELECT ?this (COUNT(DISTINCT ?x) AS ?nW) WHERE {   # Zahl der tragenden Dachelemente des Gebäudes
-          ?this bot:hasStorey/bot:containsElement ?d2 .
-          ?d2 a ivhba:Dachelement .
-          OPTIONAL { ?d2 bot:hasSubElement ?t2 FILTER NOT EXISTS { ?d2 ivhb:traegtOeffnung ?t2 } FILTER EXISTS { ivhb:Dachkonstruktion ivhba:teilKlasse ?kt2 . ?t2 a ?kt2 } }
-          BIND(COALESCE(?t2, ?d2) AS ?x)
-          ?x bsddp:LoadBearing true } GROUP BY ?this }
+      { $this bot:hasStorey/bot:containsElement ?d .
+ …</summary><pre>SELECT DISTINCT ?e WHERE {
+      { $this bot:hasStorey/bot:containsElement ?d .
+        ?d a ivhba:Dachelement .
+        OPTIONAL { ?d bot:hasSubElement ?t FILTER NOT EXISTS { ?d ivhb:traegtOeffnung ?t } FILTER EXISTS { ivhb:Dachkonstruktion ivhba:teilKlasse ?kt . ?t a ?kt } }   # Teile, keine Öffnungen
+        BIND(COALESCE(?t, ?d) AS ?e) }
+      UNION
+      { $this bot:hasStorey/bot:containsElement ?e .   # freier geneigter Stab über dem Gebäude
+        ?e a ivhba:Stab .
+        FILTER NOT EXISTS { ?g bot:hasSubElement ?e }
+        ?e ivhba:geneigtAnteil ?ga ; ivhba:minE ?e0 ; ivhba:maxE ?e1 ; ivhba:minN ?n0 ; ivhba:maxN ?n1 ; ivhba:minH ?h0 ; ivhba:maxH ?h1 .
+        ivhba:MP_Schraegdach_Anteil ivhb:wert ?schr .
+        { SELECT ?this (MIN(?sa0) AS ?swe0) (MAX(?sa1) AS ?swe1) (MIN(?sb0) AS ?swn0) (MAX(?sb1) AS ?swn1) WHERE {   # Rechteck um die Aussenwände
+            ?this bot:hasStorey/bot:containsElement ?sw . ?sw a ivhb:Aussenwand ; ivhba:minE ?sa0 ; ivhba:maxE ?sa1 ; ivhba:minN ?sb0 ; ivhba:maxN ?sb1 } GROUP BY ?this }
+        { SELECT ?this (MAX(?o1) AS ?ob) WHERE {   # Oberkante des höchsten Geschossbodens
+            ?this bot:hasStorey/bot:containsElement ?gb . ?gb a ivhba:Geschossboden ; ivhba:maxH ?o1 } GROUP BY ?this }
+        FILTER(?ga &gt;= ?schr &amp;&amp; (?h0 + ?h1) / 2 &gt; ?ob
+          &amp;&amp; (?e0 + ?e1) / 2 &gt;= ?swe0 &amp;&amp; (?e0 + ?e1) / 2 &lt;= ?swe1 &amp;&amp; (?n0 + ?n1) / 2 &gt;= ?swn0 &amp;&amp; (?n0 + ?n1) / 2 &lt;= ?swn1) }
+      OPTIONAL { SELECT ?this (COUNT(DISTINCT ?x) AS ?nW) WHERE {   # Zahl der tragenden Dachteile über dem Gebäude
+          { $this bot:hasStorey/bot:containsElement ?zd .
+            ?zd a ivhba:Dachelement .
+            OPTIONAL { ?zd bot:hasSubElement ?zt FILTER NOT EXISTS { ?zd ivhb:traegtOeffnung ?zt } FILTER EXISTS { ivhb:Dachkonstruktion ivhba:teilKlasse ?zkt . ?zt a ?zkt } }   # Teile, keine Öffnungen
+            BIND(COALESCE(?zt, ?zd) AS ?x) }
+          UNION
+          { $this bot:hasStorey/bot:containsElement ?x .   # freier geneigter Stab über dem Gebäude
+            ?x a ivhba:Stab .
+            FILTER NOT EXISTS { ?zg bot:hasSubElement ?x }
+            ?x ivhba:geneigtAnteil ?zga ; ivhba:minE ?ze0 ; ivhba:maxE ?ze1 ; ivhba:minN ?zn0 ; ivhba:maxN ?zn1 ; ivhba:minH ?zh0 ; ivhba:maxH ?zh1 .
+            ivhba:MP_Schraegdach_Anteil ivhb:wert ?zschr .
+            { SELECT ?this (MIN(?zsa0) AS ?zswe0) (MAX(?zsa1) AS ?zswe1) (MIN(?zsb0) AS ?zswn0) (MAX(?zsb1) AS ?zswn1) WHERE {   # Rechteck um die Aussenwände
+                ?this bot:hasStorey/bot:containsElement ?zsw . ?zsw a ivhb:Aussenwand ; ivhba:minE ?zsa0 ; ivhba:maxE ?zsa1 ; ivhba:minN ?zsb0 ; ivhba:maxN ?zsb1 } GROUP BY ?this }
+            { SELECT ?this (MAX(?zo1) AS ?zob) WHERE {   # Oberkante des höchsten Geschossbodens
+                ?this bot:hasStorey/bot:containsElement ?zgb . ?zgb a ivhba:Geschossboden ; ivhba:maxH ?zo1 } GROUP BY ?this }
+            FILTER(?zga &gt;= ?zschr &amp;&amp; (?zh0 + ?zh1) / 2 &gt; ?zob
+              &amp;&amp; (?ze0 + ?ze1) / 2 &gt;= ?zswe0 &amp;&amp; (?ze0 + ?ze1) / 2 &lt;= ?zswe1 &amp;&amp; (?zn0 + ?zn1) / 2 &gt;= ?zswn0 &amp;&amp; (?zn0 + ?zn1) / 2 &lt;= ?zswn1) }
+          ?x bsddp:LoadBearing true .
+          OPTIONAL { ?x ivhba:minE ?xe0 ; ivhba:maxE ?xe1 ; ivhba:minN ?xn0 ; ivhba:maxN ?xn1 }
+          OPTIONAL { SELECT ?this (MIN(?ua0) AS ?uwe0) (MAX(?ua1) AS ?uwe1) (MIN(?ub0) AS ?uwn0) (MAX(?ub1) AS ?uwn1) WHERE {   # Rechteck um die Aussenwände
+            ?this bot:hasStorey/bot:containsElement ?uw . ?uw a ivhb:Aussenwand ; ivhba:minE ?ua0 ; ivhba:maxE ?ua1 ; ivhba:minN ?ub0 ; ivhba:maxN ?ub1 } GROUP BY ?this }
+          FILTER(!BOUND(?xe0) || !BOUND(?uwe0) || ((?xe0 + ?xe1) / 2 &gt;= ?uwe0 &amp;&amp; (?xe0 + ?xe1) / 2 &lt;= ?uwe1 &amp;&amp; (?xn0 + ?xn1) / 2 &gt;= ?uwn0 &amp;&amp; (?xn0 + ?xn1) / 2 &lt;= ?uwn1)) } GROUP BY ?this }
       FILTER(COALESCE(?nW, 0) = 0) }</pre></details> ]</td></tr>
 </tbody></table></div>
 </section>
@@ -1088,8 +1142,19 @@ svg{max-width:100%;height:auto}
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
+<section id="Stab">
+<h3>3.83 ivhba:Stab</h3>
+<p><code>https://w3id.org/ivhb/ableitung#Stab</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
+<p><em>Stab (Balken, Sparren; Element)</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Balken oder Stab, etwa ein Sparren. Ein freier geneigter Stab über dem Gebäude zählt zur Dachkonstruktion. Geschrieben von ivhba:erk_Stab.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Rolle eines Elements in der Messung; die Erkennung ordnet ihr die IFC-Klassen zu. So hängt die Messung nicht am IFC-Schema.</td></tr>
+</tbody></table></div>
+</section>
 <section id="Strassengebiet">
-<h3>3.83 ivhba:Strassengebiet</h3>
+<h3>3.84 ivhba:Strassengebiet</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Strassengebiet</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Strassengebiet</em> – <em>Definition fehlt</em></p>
@@ -1099,7 +1164,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Terrainquelle">
-<h3>3.84 ivhba:Terrainquelle</h3>
+<h3>3.85 ivhba:Terrainquelle</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Terrainquelle</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Terrainpunkte [e, n, h] in LV95/LN02 aus ivhba:SwissALTI3D_05</em> – <em>Definition fehlt</em></p>
@@ -1110,7 +1175,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Tuer">
-<h3>3.85 ivhba:Tuer</h3>
+<h3>3.86 ivhba:Tuer</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Tuer</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Tür (Element)</em> – <em>Definition fehlt</em></p>
@@ -1121,7 +1186,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="UeberdeckterTeil">
-<h3>3.86 ivhba:UeberdeckterTeil</h3>
+<h3>3.87 ivhba:UeberdeckterTeil</h3>
 <p><code>https://w3id.org/ivhb/ableitung#UeberdeckterTeil</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>überdeckter Teil ohne Abschluss</em> – <em>Definition fehlt</em></p>
@@ -1135,7 +1200,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Verfahren">
-<h3>3.87 ivhba:Verfahren</h3>
+<h3>3.88 ivhba:Verfahren</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Verfahren</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Verfahren einer Ableitung</em> – <em>Definition fehlt</em></p>
@@ -1145,7 +1210,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Verkehrsbaulinie">
-<h3>3.88 ivhba:Verkehrsbaulinie ⊑ ivhb:Baulinie</h3>
+<h3>3.89 ivhba:Verkehrsbaulinie ⊑ ivhb:Baulinie</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Verkehrsbaulinie</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Verkehrsbaulinie</em> – <em>Definition fehlt</em></p>
@@ -1156,7 +1221,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Wand">
-<h3>3.89 ivhba:Wand</h3>
+<h3>3.90 ivhba:Wand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Wand</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Wand (Wand oder Vorhangfassade)</em> – <em>Definition fehlt</em></p>
@@ -1167,7 +1232,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="BearbeiteteUmgebungsflaeche">
-<h3>3.90 sia416:BearbeiteteUmgebungsflaeche ⊑ sia416:Flaechenart</h3>
+<h3>3.91 sia416:BearbeiteteUmgebungsflaeche ⊑ sia416:Flaechenart</h3>
 <p><code>https://w3id.org/ivhb/sia416#BearbeiteteUmgebungsflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Bearbeitete Umgebungsfläche</em> – <em>Definition fehlt</em></p>
@@ -1179,7 +1244,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Flaechenart">
-<h3>3.91 sia416:Flaechenart</h3>
+<h3>3.92 sia416:Flaechenart</h3>
 <p><code>https://w3id.org/ivhb/sia416#Flaechenart</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Flächenart nach SIA 416</em> – <em>Definition fehlt</em></p>
@@ -1189,7 +1254,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Funktionsflaeche">
-<h3>3.92 sia416:Funktionsflaeche ⊑ sia416:Flaechenart</h3>
+<h3>3.93 sia416:Funktionsflaeche ⊑ sia416:Flaechenart</h3>
 <p><code>https://w3id.org/ivhb/sia416#Funktionsflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Funktionsfläche</em> – <em>Definition fehlt</em></p>
@@ -1202,7 +1267,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Gebaeudegrundflaeche">
-<h3>3.93 sia416:Gebaeudegrundflaeche ⊑ sia416:Flaechenart</h3>
+<h3>3.94 sia416:Gebaeudegrundflaeche ⊑ sia416:Flaechenart</h3>
 <p><code>https://w3id.org/ivhb/sia416#Gebaeudegrundflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Gebäudegrundfläche</em> – <em>Definition fehlt</em></p>
@@ -1214,7 +1279,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Geschossflaeche">
-<h3>3.94 sia416:Geschossflaeche ⊑ sia416:Flaechenart</h3>
+<h3>3.95 sia416:Geschossflaeche ⊑ sia416:Flaechenart</h3>
 <p><code>https://w3id.org/ivhb/sia416#Geschossflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Geschossfläche</em> – <em>Definition fehlt</em></p>
@@ -1226,7 +1291,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Grundstuecksflaeche">
-<h3>3.95 sia416:Grundstuecksflaeche ⊑ sia416:Flaechenart</h3>
+<h3>3.96 sia416:Grundstuecksflaeche ⊑ sia416:Flaechenart</h3>
 <p><code>https://w3id.org/ivhb/sia416#Grundstuecksflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Grundstücksfläche</em> – <em>Definition fehlt</em></p>
@@ -1237,7 +1302,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Hauptnutzflaeche">
-<h3>3.96 sia416:Hauptnutzflaeche ⊑ sia416:Flaechenart</h3>
+<h3>3.97 sia416:Hauptnutzflaeche ⊑ sia416:Flaechenart</h3>
 <p><code>https://w3id.org/ivhb/sia416#Hauptnutzflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Hauptnutzfläche</em> – <em>Definition fehlt</em></p>
@@ -1250,7 +1315,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Konstruktionsflaeche">
-<h3>3.97 sia416:Konstruktionsflaeche ⊑ sia416:Flaechenart</h3>
+<h3>3.98 sia416:Konstruktionsflaeche ⊑ sia416:Flaechenart</h3>
 <p><code>https://w3id.org/ivhb/sia416#Konstruktionsflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Konstruktionsfläche</em> – <em>Definition fehlt</em></p>
@@ -1263,7 +1328,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="KonstruktionsflaecheNichtTragend">
-<h3>3.98 sia416:KonstruktionsflaecheNichtTragend ⊑ sia416:Flaechenart</h3>
+<h3>3.99 sia416:KonstruktionsflaecheNichtTragend ⊑ sia416:Flaechenart</h3>
 <p><code>https://w3id.org/ivhb/sia416#KonstruktionsflaecheNichtTragend</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Konstruktionsfläche nicht tragend</em> – <em>Definition fehlt</em></p>
@@ -1274,7 +1339,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="KonstruktionsflaecheTragend">
-<h3>3.99 sia416:KonstruktionsflaecheTragend ⊑ sia416:Flaechenart</h3>
+<h3>3.100 sia416:KonstruktionsflaecheTragend ⊑ sia416:Flaechenart</h3>
 <p><code>https://w3id.org/ivhb/sia416#KonstruktionsflaecheTragend</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Konstruktionsfläche tragend</em> – <em>Definition fehlt</em></p>
@@ -1285,7 +1350,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Nebennutzflaeche">
-<h3>3.100 sia416:Nebennutzflaeche ⊑ sia416:Flaechenart</h3>
+<h3>3.101 sia416:Nebennutzflaeche ⊑ sia416:Flaechenart</h3>
 <p><code>https://w3id.org/ivhb/sia416#Nebennutzflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Nebennutzfläche</em> – <em>Definition fehlt</em></p>
@@ -1298,7 +1363,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Nettogeschossflaeche">
-<h3>3.101 sia416:Nettogeschossflaeche ⊑ sia416:Flaechenart</h3>
+<h3>3.102 sia416:Nettogeschossflaeche ⊑ sia416:Flaechenart</h3>
 <p><code>https://w3id.org/ivhb/sia416#Nettogeschossflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Nettogeschossfläche</em> – <em>Definition fehlt</em></p>
@@ -1311,7 +1376,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Nutzflaeche">
-<h3>3.102 sia416:Nutzflaeche ⊑ sia416:Flaechenart</h3>
+<h3>3.103 sia416:Nutzflaeche ⊑ sia416:Flaechenart</h3>
 <p><code>https://w3id.org/ivhb/sia416#Nutzflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Nutzfläche</em> – <em>Definition fehlt</em></p>
@@ -1324,7 +1389,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Umgebungsflaeche">
-<h3>3.103 sia416:Umgebungsflaeche ⊑ sia416:Flaechenart</h3>
+<h3>3.104 sia416:Umgebungsflaeche ⊑ sia416:Flaechenart</h3>
 <p><code>https://w3id.org/ivhb/sia416#Umgebungsflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Umgebungsfläche</em> – <em>Definition fehlt</em></p>
@@ -1336,7 +1401,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="UnbearbeiteteUmgebungsflaeche">
-<h3>3.104 sia416:UnbearbeiteteUmgebungsflaeche ⊑ sia416:Flaechenart</h3>
+<h3>3.105 sia416:UnbearbeiteteUmgebungsflaeche ⊑ sia416:Flaechenart</h3>
 <p><code>https://w3id.org/ivhb/sia416#UnbearbeiteteUmgebungsflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Unbearbeitete Umgebungsfläche</em> – <em>Definition fehlt</em></p>
@@ -1348,7 +1413,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Verkehrsflaeche">
-<h3>3.105 sia416:Verkehrsflaeche ⊑ sia416:Flaechenart</h3>
+<h3>3.106 sia416:Verkehrsflaeche ⊑ sia416:Flaechenart</h3>
 <p><code>https://w3id.org/ivhb/sia416#Verkehrsflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
 <p><em>Verkehrsfläche</em> – <em>Definition fehlt</em></p>
@@ -1360,8 +1425,8 @@ svg{max-width:100%;height:auto}
 <tr><th>rdfs:comment</th><td>Teil der Nettogeschossfläche für den Zugang zu den Räumen: Korridore ausserhalb der Wohnung, Treppen, Rampen, Lifte.</td></tr>
 </tbody></table></div>
 </section>
-<h2 id="abschnitt-4">4. Objekteigenschaften (79)</h2>
-<p class="kurz"><strong>Objekteigenschaften:</strong> <a href="#adjacentElement">bot:adjacentElement</a>, <a href="#containsElement">bot:containsElement</a>, <a href="#hasBuilding">bot:hasBuilding</a>, <a href="#hasElement">bot:hasElement</a>, <a href="#hasSpace">bot:hasSpace</a>, <a href="#hasStorey">bot:hasStorey</a>, <a href="#hasSubElement">bot:hasSubElement</a>, <a href="#hostsElement">bot:hostsElement</a>, <a href="#abstandZaehltNichtZu">ivhb:abstandZaehltNichtZu</a>, <a href="#absturzsicherungAn">ivhb:absturzsicherungAn</a>, <a href="#anKlasse">ivhb:anKlasse</a>, <a href="#anSeite">ivhb:anSeite</a>, <a href="#anwendbar">ivhb:anwendbar</a>, <a href="#anwendbarAlsBezug">ivhb:anwendbarAlsBezug</a>, <a href="#art">ivhb:art</a>, <a href="#aufBaugrundstueck">ivhb:aufBaugrundstueck</a>, <a href="#ausnahme">ivhb:ausnahme</a>, <a href="#auswahl">ivhb:auswahl</a>, <a href="#bedingung">ivhb:bedingung</a>, <a href="#betragsart">ivhb:betragsart</a>, <a href="#bezugMass">ivhb:bezugMass</a>, <a href="#eigenschaft">ivhb:eigenschaft</a>, <a href="#ersetzt">ivhb:ersetzt</a>, <a href="#festgelegtIn">ivhb:festgelegtIn</a>, <a href="#fokus">ivhb:fokus</a>, <a href="#fuerMass">ivhb:fuerMass</a>, <a href="#fuerMessweise">ivhb:fuerMessweise</a>, <a href="#gebaeudeAbstandZu">ivhb:gebaeudeAbstandZu</a>, <a href="#geschossVon">ivhb:geschossVon</a>, <a href="#gilt">ivhb:gilt</a>, <a href="#giltAlsBezug">ivhb:giltAlsBezug</a>, <a href="#grundFokus">ivhb:grundFokus</a>, <a href="#grundMass">ivhb:grundMass</a>, <a href="#grundwert">ivhb:grundwert</a>, <a href="#gruppe">ivhb:gruppe</a>, <a href="#hatSeite">ivhb:hatSeite</a>, <a href="#hinweisart">ivhb:hinweisart</a>, <a href="#hwsMerkmal">ivhb:hwsMerkmal</a>, <a href="#inZone">ivhb:inZone</a>, <a href="#istAus">ivhb:istAus</a>, <a href="#kantonNurWenn">ivhb:kantonNurWenn</a>, <a href="#keineLinie">ivhb:keineLinie</a>, <a href="#klasse">ivhb:klasse</a>, <a href="#kontext">ivhb:kontext</a>, <a href="#mass">ivhb:mass</a>, <a href="#massgebendeZone">ivhb:massgebendeZone</a>, <a href="#merkmalArt">ivhb:merkmalArt</a>, <a href="#messGrundstueck">ivhb:messGrundstueck</a>, <a href="#messart">ivhb:messart</a>, <a href="#nichtAnwendbar">ivhb:nichtAnwendbar</a>, <a href="#nichtGeregelt">ivhb:nichtGeregelt</a>, <a href="#operator">ivhb:operator</a>, <a href="#rechtsgrundlage">ivhb:rechtsgrundlage</a>, <a href="#regelt">ivhb:regelt</a>, <a href="#restVon">ivhb:restVon</a>, <a href="#seiteVon">ivhb:seiteVon</a>, <a href="#setzt">ivhb:setzt</a>, <a href="#setztKlasse">ivhb:setztKlasse</a>, <a href="#standardMessweise">ivhb:standardMessweise</a>, <a href="#stehtAuf">ivhb:stehtAuf</a>, <a href="#traegtOeffnung">ivhb:traegtOeffnung</a>, <a href="#umfasst">ivhb:umfasst</a>, <a href="#vorlage">ivhb:vorlage</a>, <a href="#vorrangVor">ivhb:vorrangVor</a>, <a href="#wertAus">ivhb:wertAus</a>, <a href="#winkelZu">ivhb:winkelZu</a>, <a href="#zaehltNurMit">ivhb:zaehltNurMit</a>, <a href="#zusammengerechnetMit">ivhb:zusammengerechnetMit</a>, <a href="#zustandsEigenschaft">ivhb:zustandsEigenschaft</a>, <a href="#zustandsKlasse">ivhb:zustandsKlasse</a>, <a href="#abstandNachVorlage">ivhba:abstandNachVorlage</a>, <a href="#begrenztDurchLinie">ivhba:begrenztDurchLinie</a>, <a href="#braucht">ivhba:braucht</a>, <a href="#gemessenesDach">ivhba:gemessenesDach</a>, <a href="#hnfRaumOhneNutzung">ivhba:hnfRaumOhneNutzung</a>, <a href="#raumOhneZugang">ivhba:raumOhneZugang</a>, <a href="#regelart">ivhba:regelart</a>, <a href="#teilVon">ivhba:teilVon</a>, <a href="#zugangZu">ivhba:zugangZu</a></p>
+<h2 id="abschnitt-4">4. Objekteigenschaften (80)</h2>
+<p class="kurz"><strong>Objekteigenschaften:</strong> <a href="#adjacentElement">bot:adjacentElement</a>, <a href="#containsElement">bot:containsElement</a>, <a href="#hasBuilding">bot:hasBuilding</a>, <a href="#hasElement">bot:hasElement</a>, <a href="#hasSpace">bot:hasSpace</a>, <a href="#hasStorey">bot:hasStorey</a>, <a href="#hasSubElement">bot:hasSubElement</a>, <a href="#hostsElement">bot:hostsElement</a>, <a href="#abstandZaehltNichtZu">ivhb:abstandZaehltNichtZu</a>, <a href="#absturzsicherungAn">ivhb:absturzsicherungAn</a>, <a href="#anKlasse">ivhb:anKlasse</a>, <a href="#anSeite">ivhb:anSeite</a>, <a href="#anwendbar">ivhb:anwendbar</a>, <a href="#anwendbarAlsBezug">ivhb:anwendbarAlsBezug</a>, <a href="#art">ivhb:art</a>, <a href="#aufBaugrundstueck">ivhb:aufBaugrundstueck</a>, <a href="#ausnahme">ivhb:ausnahme</a>, <a href="#auswahl">ivhb:auswahl</a>, <a href="#bedingung">ivhb:bedingung</a>, <a href="#betragsart">ivhb:betragsart</a>, <a href="#bezugMass">ivhb:bezugMass</a>, <a href="#eigenschaft">ivhb:eigenschaft</a>, <a href="#ersetzt">ivhb:ersetzt</a>, <a href="#festgelegtIn">ivhb:festgelegtIn</a>, <a href="#fokus">ivhb:fokus</a>, <a href="#fuerMass">ivhb:fuerMass</a>, <a href="#fuerMessweise">ivhb:fuerMessweise</a>, <a href="#gebaeudeAbstandZu">ivhb:gebaeudeAbstandZu</a>, <a href="#geschossVon">ivhb:geschossVon</a>, <a href="#gilt">ivhb:gilt</a>, <a href="#giltAlsBezug">ivhb:giltAlsBezug</a>, <a href="#grundFokus">ivhb:grundFokus</a>, <a href="#grundMass">ivhb:grundMass</a>, <a href="#grundwert">ivhb:grundwert</a>, <a href="#gruppe">ivhb:gruppe</a>, <a href="#hatSeite">ivhb:hatSeite</a>, <a href="#hinweisart">ivhb:hinweisart</a>, <a href="#hwsMerkmal">ivhb:hwsMerkmal</a>, <a href="#inZone">ivhb:inZone</a>, <a href="#istAus">ivhb:istAus</a>, <a href="#kantonNurWenn">ivhb:kantonNurWenn</a>, <a href="#keineLinie">ivhb:keineLinie</a>, <a href="#klasse">ivhb:klasse</a>, <a href="#kontext">ivhb:kontext</a>, <a href="#mass">ivhb:mass</a>, <a href="#massgebendeZone">ivhb:massgebendeZone</a>, <a href="#merkmalArt">ivhb:merkmalArt</a>, <a href="#messGrundstueck">ivhb:messGrundstueck</a>, <a href="#messart">ivhb:messart</a>, <a href="#nichtAnwendbar">ivhb:nichtAnwendbar</a>, <a href="#nichtGeregelt">ivhb:nichtGeregelt</a>, <a href="#operator">ivhb:operator</a>, <a href="#rechtsgrundlage">ivhb:rechtsgrundlage</a>, <a href="#regelt">ivhb:regelt</a>, <a href="#restVon">ivhb:restVon</a>, <a href="#seiteVon">ivhb:seiteVon</a>, <a href="#setzt">ivhb:setzt</a>, <a href="#setztKlasse">ivhb:setztKlasse</a>, <a href="#standardMessweise">ivhb:standardMessweise</a>, <a href="#stehtAuf">ivhb:stehtAuf</a>, <a href="#traegtOeffnung">ivhb:traegtOeffnung</a>, <a href="#umfasst">ivhb:umfasst</a>, <a href="#vorlage">ivhb:vorlage</a>, <a href="#vorrangVor">ivhb:vorrangVor</a>, <a href="#wertAus">ivhb:wertAus</a>, <a href="#winkelZu">ivhb:winkelZu</a>, <a href="#zaehltNurMit">ivhb:zaehltNurMit</a>, <a href="#zusammengerechnetMit">ivhb:zusammengerechnetMit</a>, <a href="#zustandsEigenschaft">ivhb:zustandsEigenschaft</a>, <a href="#zustandsKlasse">ivhb:zustandsKlasse</a>, <a href="#abstandNachVorlage">ivhba:abstandNachVorlage</a>, <a href="#begrenztDurchLinie">ivhba:begrenztDurchLinie</a>, <a href="#braucht">ivhba:braucht</a>, <a href="#gemessenesDach">ivhba:gemessenesDach</a>, <a href="#hnfRaumOhneNutzung">ivhba:hnfRaumOhneNutzung</a>, <a href="#raumOhneZugang">ivhba:raumOhneZugang</a>, <a href="#regelart">ivhba:regelart</a>, <a href="#teilVon">ivhba:teilVon</a>, <a href="#vorsprungElement">ivhba:vorsprungElement</a>, <a href="#zugangZu">ivhba:zugangZu</a></p>
 <section id="adjacentElement">
 <h3>4.1 bot:adjacentElement ⊑ bot:hasElement</h3>
 <p><code>https://w3id.org/bot#adjacentElement</code></p>
@@ -1835,7 +1900,7 @@ svg{max-width:100%;height:auto}
 <h3>4.41 ivhb:kantonNurWenn</h3>
 <p><code>https://w3id.org/ivhb#kantonNurWenn</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>Kantonshinweis nur, wenn das Gebäude diese Eigenschaft wahr hat</em> – <em>Definition fehlt</em></p>
+<p><em>Kantonshinweis nur, wenn das Gebäude oder sein Grundstück diese Eigenschaft wahr hat</em> – <em>Definition fehlt</em></p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Hinweisart">ivhb:Hinweisart</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
@@ -2291,8 +2356,21 @@ svg{max-width:100%;height:auto}
 <tr><th>rdfs:comment</th><td>Gliederung der Flächen nach SIA 416: die Fläche ist ein Teil der genannten Fläche. Die Teile einer Ebene überschneiden sich nicht und ergeben zusammen das Ganze. Die Summe der Masse (Werte) steht getrennt davon in ivhb:summeVon.</td></tr>
 </tbody></table></div>
 </section>
+<section id="vorsprungElement">
+<h3>4.79 ivhba:vorsprungElement</h3>
+<p><code>https://w3id.org/ivhb/ableitung#vorsprungElement</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
+<p><em>Element eines vorspringenden Teils, der ganz zählt</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Domain</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>ivhba:elementVon</th><td><a href="../ableitung.html#vorsprung">ivhba:vorsprung</a></td></tr>
+<tr><th>rdfs:comment</th><td>An der Seite: jedes Element (Platte, Dach, Vordach), dessen Grundriss im Teil liegt, der nach IVHB 3.4 ganz zum Gebäude zählt (geo3d:vorsprungTeil). Nur zur Anzeige, keine Regel liest es.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: nennt die Bauteile, die nach IVHB 3.4 ganz zum Gebäude zählen, damit der Hinweis am Modell nachprüfbar ist. Kein Erlass regelt sie.</td></tr>
+</tbody></table></div>
+</section>
 <section id="zugangZu">
-<h3>4.79 ivhba:zugangZu</h3>
+<h3>4.80 ivhba:zugangZu</h3>
 <p><code>https://w3id.org/ivhb/ableitung#zugangZu</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
 <p><em>Zugang zu</em> – <em>Definition fehlt</em></p>
@@ -2304,8 +2382,8 @@ svg{max-width:100%;height:auto}
 <tr><th>rdfs:comment</th><td>Von einer Verkehrsfläche (VF) durch eine Tür in einen HNF-Raum, oder, wenn sie keine Tür zu einem HNF-Raum hat, in jeden Raum dahinter.</td></tr>
 </tbody></table></div>
 </section>
-<h2 id="abschnitt-5">5. Datentyp-Eigenschaften (140)</h2>
-<p class="kurz"><strong>Datentyp-Eigenschaften:</strong> <a href="#abstandsfrei">ivhb:abstandsfrei</a>, <a href="#anliegend">ivhb:anliegend</a>, <a href="#anrechenbareGebaeudeflaeche">ivhb:anrechenbareGebaeudeflaeche</a>, <a href="#anrechenbareGruenflaeche">ivhb:anrechenbareGruenflaeche</a>, <a href="#anrechenbareGrundstuecksflaeche">ivhb:anrechenbareGrundstuecksflaeche</a>, <a href="#anteil">ivhb:anteil</a>, <a href="#attikaFassadenbuendig">ivhb:attikaFassadenbuendig</a>, <a href="#attikageschossZahl">ivhb:attikageschossZahl</a>, <a href="#azimut">ivhb:azimut</a>, <a href="#basis">ivhb:basis</a>, <a href="#baumassenziffer">ivhb:baumassenziffer</a>, <a href="#bauvolumenUeberTerrain">ivhb:bauvolumenUeberTerrain</a>, <a href="#bauvolumenUeberTerrainGrundstueck">ivhb:bauvolumenUeberTerrainGrundstueck</a>, <a href="#begruendung">ivhb:begruendung</a>, <a href="#bezugGrenze">ivhb:bezugGrenze</a>, <a href="#bruestungInFassadenflucht">ivhb:bruestungInFassadenflucht</a>, <a href="#dachNeigung">ivhb:dachNeigung</a>, <a href="#dachUndAttikageschossZahl">ivhb:dachUndAttikageschossZahl</a>, <a href="#dachgeschossZahl">ivhb:dachgeschossZahl</a>, <a href="#entfaellt">ivhb:entfaellt</a>, <a href="#entfaelltUeberEcke">ivhb:entfaelltUeberEcke</a>, <a href="#falllinie">ivhb:falllinie</a>, <a href="#fassadenHoehe">ivhb:fassadenHoehe</a>, <a href="#fassadenLaenge">ivhb:fassadenLaenge</a>, <a href="#fensterflaeche">ivhb:fensterflaeche</a>, <a href="#firstRichtung">ivhb:firstRichtung</a>, <a href="#flachdach">ivhb:flachdach</a>, <a href="#flachdachDarunter">ivhb:flachdachDarunter</a>, <a href="#fundstelle">ivhb:fundstelle</a>, <a href="#funktionsflaeche">ivhb:funktionsflaeche</a>, <a href="#gebaeudeAbstand">ivhb:gebaeudeAbstand</a>, <a href="#gebaeudeAbstandGebaeude">ivhb:gebaeudeAbstandGebaeude</a>, <a href="#gebaeudeAbstandKleinbaute">ivhb:gebaeudeAbstandKleinbaute</a>, <a href="#gebaeudeBreite">ivhb:gebaeudeBreite</a>, <a href="#gebaeudeLaenge">ivhb:gebaeudeLaenge</a>, <a href="#gesamtHoehe">ivhb:gesamtHoehe</a>, <a href="#gesamtLaenge">ivhb:gesamtLaenge</a>, <a href="#geschossflaeche">ivhb:geschossflaeche</a>, <a href="#geschossflaechenziffer">ivhb:geschossflaechenziffer</a>, <a href="#gewerbeanteil">ivhb:gewerbeanteil</a>, <a href="#giebelseite">ivhb:giebelseite</a>, <a href="#grenzAbstand">ivhb:grenzAbstand</a>, <a href="#grenze">ivhb:grenze</a>, <a href="#grenzeNichtUeber">ivhb:grenzeNichtUeber</a>, <a href="#grenzeNichtUnter">ivhb:grenzeNichtUnter</a>, <a href="#grenzeOben">ivhb:grenzeOben</a>, <a href="#grenzeUeberEcke">ivhb:grenzeUeberEcke</a>, <a href="#grenzeUnten">ivhb:grenzeUnten</a>, <a href="#gruenflaechenziffer">ivhb:gruenflaechenziffer</a>, <a href="#grundRang">ivhb:grundRang</a>, <a href="#grundText">ivhb:grundText</a>, <a href="#grundflaeche">ivhb:grundflaeche</a>, <a href="#hangneigung">ivhb:hangneigung</a>, <a href="#hatHauptnutzflaeche">ivhb:hatHauptnutzflaeche</a>, <a href="#hauptnutzflaeche">ivhb:hauptnutzflaeche</a>, <a href="#hauptwohnseiteMehrdeutig">ivhb:hauptwohnseiteMehrdeutig</a>, <a href="#hauptwohnseitePflicht">ivhb:hauptwohnseitePflicht</a>, <a href="#hinweisText">ivhb:hinweisText</a>, <a href="#hinweisTextKanton">ivhb:hinweisTextKanton</a>, <a href="#hoechstwert">ivhb:hoechstwert</a>, <a href="#hwsLaenge">ivhb:hwsLaenge</a>, <a href="#hwsRichtung">ivhb:hwsRichtung</a>, <a href="#ist">ivhb:ist</a>, <a href="#istAussenwand">ivhb:istAussenwand</a>, <a href="#istHauptwohnseite">ivhb:istHauptwohnseite</a>, <a href="#istKleinbaute">ivhb:istKleinbaute</a>, <a href="#jeEinheit">ivhb:jeEinheit</a>, <a href="#katasterFlaeche">ivhb:katasterFlaeche</a>, <a href="#kennung">ivhb:kennung</a>, <a href="#kniestockHoehe">ivhb:kniestockHoehe</a>, <a href="#konstruktionsflaeche">ivhb:konstruktionsflaeche</a>, <a href="#lichteHoehe">ivhb:lichteHoehe</a>, <a href="#lichteHoeheHalbeFlaeche">ivhb:lichteHoeheHalbeFlaeche</a>, <a href="#muster">ivhb:muster</a>, <a href="#namenshinweis">ivhb:namenshinweis</a>, <a href="#nebennutzflaeche">ivhb:nebennutzflaeche</a>, <a href="#nichtPruefbar">ivhb:nichtPruefbar</a>, <a href="#nurBeiUnklarerHauptwohnseite">ivhb:nurBeiUnklarerHauptwohnseite</a>, <a href="#nurFuerUrteil">ivhb:nurFuerUrteil</a>, <a href="#oberkanteUeberFassadenlinie">ivhb:oberkanteUeberFassadenlinie</a>, <a href="#parameter">ivhb:parameter</a>, <a href="#rang">ivhb:rang</a>, <a href="#raumName">ivhb:raumName</a>, <a href="#reihenfolge">ivhb:reihenfolge</a>, <a href="#ruecksprungTraufseiten">ivhb:ruecksprungTraufseiten</a>, <a href="#rueckversatz">ivhb:rueckversatz</a>, <a href="#schraegdach">ivhb:schraegdach</a>, <a href="#schwelle">ivhb:schwelle</a>, <a href="#talseitig">ivhb:talseitig</a>, <a href="#terrainUeberragen">ivhb:terrainUeberragen</a>, <a href="#ueberbauungsziffer">ivhb:ueberbauungsziffer</a>, <a href="#ugAusragungMittel">ivhb:ugAusragungMittel</a>, <a href="#untergeschossZahl">ivhb:untergeschossZahl</a>, <a href="#verkehrsflaeche">ivhb:verkehrsflaeche</a>, <a href="#vollgeschossZahl">ivhb:vollgeschossZahl</a>, <a href="#wandGrundflaeche">ivhb:wandGrundflaeche</a>, <a href="#wert">ivhb:wert</a>, <a href="#winkel">ivhb:winkel</a>, <a href="#wohnanteil">ivhb:wohnanteil</a>, <a href="#wortlaut">ivhb:wortlaut</a>, <a href="#wortlautStand">ivhb:wortlautStand</a>, <a href="#zeichen">ivhb:zeichen</a>, <a href="#zonenCode">ivhb:zonenCode</a>, <a href="#zuschlagSumme">ivhb:zuschlagSumme</a>, <a href="#abschlussAussen">ivhba:abschlussAussen</a>, <a href="#anrechenbareGebaeudeflaecheMessflaeche">ivhba:anrechenbareGebaeudeflaecheMessflaeche</a>, <a href="#anrechenbareGruenflaecheMessflaeche">ivhba:anrechenbareGruenflaecheMessflaeche</a>, <a href="#bodenArt">ivhba:bodenArt</a>, <a href="#bruestungOberkante">ivhba:bruestungOberkante</a>, <a href="#dachaufbautenBreite">ivhba:dachaufbautenBreite</a>, <a href="#fassadenHoeheMesslinie">ivhba:fassadenHoeheMesslinie</a>, <a href="#flachdachAufbautenBreite">ivhba:flachdachAufbautenBreite</a>, <a href="#flaeche">ivhba:flaeche</a>, <a href="#gebaeudeAbstandMesslinie">ivhba:gebaeudeAbstandMesslinie</a>, <a href="#gebaeudeBreiteMesslinie">ivhba:gebaeudeBreiteMesslinie</a>, <a href="#gebaeudeLaengeMesslinie">ivhba:gebaeudeLaengeMesslinie</a>, <a href="#gebaeudeUmriss">ivhba:gebaeudeUmriss</a>, <a href="#geometrieAusTeilen">ivhba:geometrieAusTeilen</a>, <a href="#gesamtHoeheMesslinie">ivhba:gesamtHoeheMesslinie</a>, <a href="#gesamtLaengeMesslinie">ivhba:gesamtLaengeMesslinie</a>, <a href="#grenzAbstandLotrecht">ivhba:grenzAbstandLotrecht</a>, <a href="#grenzAbstandLotrechtMesslinie">ivhba:grenzAbstandLotrechtMesslinie</a>, <a href="#grenzAbstandMesslinie">ivhba:grenzAbstandMesslinie</a>, <a href="#grundrissFlaeche">ivhba:grundrissFlaeche</a>, <a href="#hoeheWelt">ivhba:hoeheWelt</a>, <a href="#huellvolumen">ivhba:huellvolumen</a>, <a href="#imUmriss">ivhba:imUmriss</a>, <a href="#kniestockHoeheMesslinie">ivhba:kniestockHoeheMesslinie</a>, <a href="#nutzungsangabe">ivhba:nutzungsangabe</a>, <a href="#ohneGewaesserabstandslinie">ivhba:ohneGewaesserabstandslinie</a>, <a href="#ohneWaldabstandslinie">ivhba:ohneWaldabstandslinie</a>, <a href="#raumtypSia416">ivhba:raumtypSia416</a>, <a href="#teilFlaeche">ivhba:teilFlaeche</a>, <a href="#teilVolumen">ivhba:teilVolumen</a>, <a href="#umgrenzungsanteil">ivhba:umgrenzungsanteil</a>, <a href="#unbebauteParzellenflaeche">ivhba:unbebauteParzellenflaeche</a>, <a href="#volumenUmriss">ivhba:volumenUmriss</a>, <a href="#volumenUmrissKoerper">ivhba:volumenUmrissKoerper</a>, <a href="#vorsprung">ivhba:vorsprung</a>, <a href="#vorsprungBreite">ivhba:vorsprungBreite</a></p>
+<h2 id="abschnitt-5">5. Datentyp-Eigenschaften (147)</h2>
+<p class="kurz"><strong>Datentyp-Eigenschaften:</strong> <a href="#abstandsfrei">ivhb:abstandsfrei</a>, <a href="#anliegend">ivhb:anliegend</a>, <a href="#anrechenbareGebaeudeflaeche">ivhb:anrechenbareGebaeudeflaeche</a>, <a href="#anrechenbareGruenflaeche">ivhb:anrechenbareGruenflaeche</a>, <a href="#anrechenbareGrundstuecksflaeche">ivhb:anrechenbareGrundstuecksflaeche</a>, <a href="#anteil">ivhb:anteil</a>, <a href="#attikaFassadenbuendig">ivhb:attikaFassadenbuendig</a>, <a href="#attikageschossZahl">ivhb:attikageschossZahl</a>, <a href="#azimut">ivhb:azimut</a>, <a href="#basis">ivhb:basis</a>, <a href="#baumassenziffer">ivhb:baumassenziffer</a>, <a href="#bauvolumenUeberTerrain">ivhb:bauvolumenUeberTerrain</a>, <a href="#bauvolumenUeberTerrainGrundstueck">ivhb:bauvolumenUeberTerrainGrundstueck</a>, <a href="#begruendung">ivhb:begruendung</a>, <a href="#bezugGrenze">ivhb:bezugGrenze</a>, <a href="#bruestungInFassadenflucht">ivhb:bruestungInFassadenflucht</a>, <a href="#dachNeigung">ivhb:dachNeigung</a>, <a href="#dachUndAttikageschossZahl">ivhb:dachUndAttikageschossZahl</a>, <a href="#dachgeschossZahl">ivhb:dachgeschossZahl</a>, <a href="#entfaellt">ivhb:entfaellt</a>, <a href="#entfaelltUeberEcke">ivhb:entfaelltUeberEcke</a>, <a href="#falllinie">ivhb:falllinie</a>, <a href="#fassadenHoehe">ivhb:fassadenHoehe</a>, <a href="#fassadenLaenge">ivhb:fassadenLaenge</a>, <a href="#fensterflaeche">ivhb:fensterflaeche</a>, <a href="#firstRichtung">ivhb:firstRichtung</a>, <a href="#flachdach">ivhb:flachdach</a>, <a href="#flachdachDarunter">ivhb:flachdachDarunter</a>, <a href="#fundstelle">ivhb:fundstelle</a>, <a href="#funktionsflaeche">ivhb:funktionsflaeche</a>, <a href="#gebaeudeAbstand">ivhb:gebaeudeAbstand</a>, <a href="#gebaeudeAbstandGebaeude">ivhb:gebaeudeAbstandGebaeude</a>, <a href="#gebaeudeAbstandKleinbaute">ivhb:gebaeudeAbstandKleinbaute</a>, <a href="#gebaeudeBreite">ivhb:gebaeudeBreite</a>, <a href="#gebaeudeLaenge">ivhb:gebaeudeLaenge</a>, <a href="#gesamtHoehe">ivhb:gesamtHoehe</a>, <a href="#gesamtLaenge">ivhb:gesamtLaenge</a>, <a href="#geschossflaeche">ivhb:geschossflaeche</a>, <a href="#geschossflaechenziffer">ivhb:geschossflaechenziffer</a>, <a href="#gewerbeanteil">ivhb:gewerbeanteil</a>, <a href="#giebelseite">ivhb:giebelseite</a>, <a href="#grenzAbstand">ivhb:grenzAbstand</a>, <a href="#grenze">ivhb:grenze</a>, <a href="#grenzeNichtUeber">ivhb:grenzeNichtUeber</a>, <a href="#grenzeNichtUnter">ivhb:grenzeNichtUnter</a>, <a href="#grenzeOben">ivhb:grenzeOben</a>, <a href="#grenzeUeberEcke">ivhb:grenzeUeberEcke</a>, <a href="#grenzeUnten">ivhb:grenzeUnten</a>, <a href="#gruenflaechenziffer">ivhb:gruenflaechenziffer</a>, <a href="#grundRang">ivhb:grundRang</a>, <a href="#grundText">ivhb:grundText</a>, <a href="#grundflaeche">ivhb:grundflaeche</a>, <a href="#hangneigung">ivhb:hangneigung</a>, <a href="#hatHauptnutzflaeche">ivhb:hatHauptnutzflaeche</a>, <a href="#hauptnutzflaeche">ivhb:hauptnutzflaeche</a>, <a href="#hauptwohnseiteMehrdeutig">ivhb:hauptwohnseiteMehrdeutig</a>, <a href="#hauptwohnseitePflicht">ivhb:hauptwohnseitePflicht</a>, <a href="#hinweisText">ivhb:hinweisText</a>, <a href="#hinweisTextKanton">ivhb:hinweisTextKanton</a>, <a href="#hoechstwert">ivhb:hoechstwert</a>, <a href="#hwsLaenge">ivhb:hwsLaenge</a>, <a href="#hwsRichtung">ivhb:hwsRichtung</a>, <a href="#ist">ivhb:ist</a>, <a href="#istAussenwand">ivhb:istAussenwand</a>, <a href="#istHauptwohnseite">ivhb:istHauptwohnseite</a>, <a href="#istKleinbaute">ivhb:istKleinbaute</a>, <a href="#jeEinheit">ivhb:jeEinheit</a>, <a href="#katasterFlaeche">ivhb:katasterFlaeche</a>, <a href="#kennung">ivhb:kennung</a>, <a href="#kniestockHoehe">ivhb:kniestockHoehe</a>, <a href="#konstruktionsflaeche">ivhb:konstruktionsflaeche</a>, <a href="#lichteHoehe">ivhb:lichteHoehe</a>, <a href="#lichteHoeheHalbeFlaeche">ivhb:lichteHoeheHalbeFlaeche</a>, <a href="#muster">ivhb:muster</a>, <a href="#namenshinweis">ivhb:namenshinweis</a>, <a href="#nebennutzflaeche">ivhb:nebennutzflaeche</a>, <a href="#nichtPruefbar">ivhb:nichtPruefbar</a>, <a href="#nurBeiUnklarerHauptwohnseite">ivhb:nurBeiUnklarerHauptwohnseite</a>, <a href="#nurFuerUrteil">ivhb:nurFuerUrteil</a>, <a href="#oberkanteUeberFassadenlinie">ivhb:oberkanteUeberFassadenlinie</a>, <a href="#parameter">ivhb:parameter</a>, <a href="#rang">ivhb:rang</a>, <a href="#raumName">ivhb:raumName</a>, <a href="#reihenfolge">ivhb:reihenfolge</a>, <a href="#ruecksprungTraufseiten">ivhb:ruecksprungTraufseiten</a>, <a href="#rueckversatz">ivhb:rueckversatz</a>, <a href="#schraegdach">ivhb:schraegdach</a>, <a href="#schwelle">ivhb:schwelle</a>, <a href="#talseitig">ivhb:talseitig</a>, <a href="#terrainUeberragen">ivhb:terrainUeberragen</a>, <a href="#ueberbauungsziffer">ivhb:ueberbauungsziffer</a>, <a href="#ugAusragungMittel">ivhb:ugAusragungMittel</a>, <a href="#untergeschossZahl">ivhb:untergeschossZahl</a>, <a href="#verkehrsflaeche">ivhb:verkehrsflaeche</a>, <a href="#vollgeschossZahl">ivhb:vollgeschossZahl</a>, <a href="#wandGrundflaeche">ivhb:wandGrundflaeche</a>, <a href="#wert">ivhb:wert</a>, <a href="#winkel">ivhb:winkel</a>, <a href="#wohnanteil">ivhb:wohnanteil</a>, <a href="#wortlaut">ivhb:wortlaut</a>, <a href="#wortlautStand">ivhb:wortlautStand</a>, <a href="#zeichen">ivhb:zeichen</a>, <a href="#zonenCode">ivhb:zonenCode</a>, <a href="#zuschlagSumme">ivhb:zuschlagSumme</a>, <a href="#abschlussAussen">ivhba:abschlussAussen</a>, <a href="#anrechenbareGebaeudeflaecheMessflaeche">ivhba:anrechenbareGebaeudeflaecheMessflaeche</a>, <a href="#anrechenbareGruenflaecheMessflaeche">ivhba:anrechenbareGruenflaecheMessflaeche</a>, <a href="#bodenArt">ivhba:bodenArt</a>, <a href="#bruestungOberkante">ivhba:bruestungOberkante</a>, <a href="#dachaufbautenBreite">ivhba:dachaufbautenBreite</a>, <a href="#fassadenHoeheMesslinie">ivhba:fassadenHoeheMesslinie</a>, <a href="#flachdachAufbautenBreite">ivhba:flachdachAufbautenBreite</a>, <a href="#flaeche">ivhba:flaeche</a>, <a href="#gebaeudeAbstandMesslinie">ivhba:gebaeudeAbstandMesslinie</a>, <a href="#gebaeudeBreiteMesslinie">ivhba:gebaeudeBreiteMesslinie</a>, <a href="#gebaeudeLaengeMesslinie">ivhba:gebaeudeLaengeMesslinie</a>, <a href="#gebaeudeUmriss">ivhba:gebaeudeUmriss</a>, <a href="#geneigtAnteil">ivhba:geneigtAnteil</a>, <a href="#geometrieAusTeilen">ivhba:geometrieAusTeilen</a>, <a href="#gesamtHoeheMesslinie">ivhba:gesamtHoeheMesslinie</a>, <a href="#gesamtLaengeMesslinie">ivhba:gesamtLaengeMesslinie</a>, <a href="#grenzAbstandLotrecht">ivhba:grenzAbstandLotrecht</a>, <a href="#grenzAbstandLotrechtMesslinie">ivhba:grenzAbstandLotrechtMesslinie</a>, <a href="#grenzAbstandMesslinie">ivhba:grenzAbstandMesslinie</a>, <a href="#grundrissFlaeche">ivhba:grundrissFlaeche</a>, <a href="#hoeheWelt">ivhba:hoeheWelt</a>, <a href="#huellvolumen">ivhba:huellvolumen</a>, <a href="#imUmriss">ivhba:imUmriss</a>, <a href="#kniestockHoeheMesslinie">ivhba:kniestockHoeheMesslinie</a>, <a href="#maxE">ivhba:maxE</a>, <a href="#maxH">ivhba:maxH</a>, <a href="#maxN">ivhba:maxN</a>, <a href="#minE">ivhba:minE</a>, <a href="#minH">ivhba:minH</a>, <a href="#minN">ivhba:minN</a>, <a href="#nutzungsangabe">ivhba:nutzungsangabe</a>, <a href="#ohneGewaesserabstandslinie">ivhba:ohneGewaesserabstandslinie</a>, <a href="#ohneWaldabstandslinie">ivhba:ohneWaldabstandslinie</a>, <a href="#raumtypSia416">ivhba:raumtypSia416</a>, <a href="#teilFlaeche">ivhba:teilFlaeche</a>, <a href="#teilVolumen">ivhba:teilVolumen</a>, <a href="#umgrenzungsanteil">ivhba:umgrenzungsanteil</a>, <a href="#unbebauteParzellenflaeche">ivhba:unbebauteParzellenflaeche</a>, <a href="#volumenUmriss">ivhba:volumenUmriss</a>, <a href="#volumenUmrissKoerper">ivhba:volumenUmrissKoerper</a>, <a href="#vorsprung">ivhba:vorsprung</a>, <a href="#vorsprungBreite">ivhba:vorsprungBreite</a></p>
 <section id="abstandsfrei">
 <h3>5.1 ivhb:abstandsfrei</h3>
 <p><code>https://w3id.org/ivhb#abstandsfrei</code></p>
@@ -2864,7 +2942,7 @@ svg{max-width:100%;height:auto}
 <tr><th>ivhb:ausDem</th><td><a href="../ivhb.html#ProjizierteFassadenlinie">ivhb:ProjizierteFassadenlinie</a></td></tr>
 <tr><th>ivhba:imPruefeingang</th><td>true</td></tr>
 <tr><th>ivhba:aufloesung</th><td>0.001</td></tr>
-<tr><th>ivhba:benoetigt</th><td><a href="../geo3d.html#Baukoerper">geo3d:Baukoerper</a></td></tr>
+<tr><th>ivhba:benoetigt</th><td><a href="../geo3d.html#Baukoerper">geo3d:Baukoerper</a>, <a href="../ableitung.html#vorsprung">ivhba:vorsprung</a></td></tr>
 <tr><th>ivhba:geo3d</th><td><a href="../ableitung.html#gebaeudeBreiteRezept">ivhba:gebaeudeBreiteRezept</a></td></tr>
 <tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
 </tbody></table></div>
@@ -2890,7 +2968,7 @@ svg{max-width:100%;height:auto}
 <tr><th>ivhb:standardMessweise</th><td><a href="../ivhb.html#Gebaeudelaenge_Messweise">ivhb:Gebaeudelaenge_Messweise</a></td></tr>
 <tr><th>ivhba:imPruefeingang</th><td>true</td></tr>
 <tr><th>ivhba:aufloesung</th><td>0.001</td></tr>
-<tr><th>ivhba:benoetigt</th><td><a href="../geo3d.html#Baukoerper">geo3d:Baukoerper</a></td></tr>
+<tr><th>ivhba:benoetigt</th><td><a href="../geo3d.html#Baukoerper">geo3d:Baukoerper</a>, <a href="../ableitung.html#vorsprung">ivhba:vorsprung</a></td></tr>
 <tr><th>ivhba:geo3d</th><td><a href="../ableitung.html#gebaeudeLaengeRezept">ivhba:gebaeudeLaengeRezept</a></td></tr>
 <tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
 </tbody></table></div>
@@ -3781,7 +3859,6 @@ svg{max-width:100%;height:auto}
 <tr><th>ivhb:zaehlt</th><td><a href="../ivhb.html#Untergeschoss">ivhb:Untergeschoss</a></td></tr>
 <tr><th>qudt:hasUnit</th><td><a href="http://qudt.org/vocab/unit/NUM">unit:NUM</a></td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Zählgrösse oder Messgrösse am Gebäude, aus der Messung; die IVHB nennt die Begriffe, die Zahl als eigene Grösse legt die Prüfung fest.</td></tr>
-<tr><th>ivhb:zaehltNurMit</th><td><a href="../ableitung.html#azAnrechenbar">ivhba:azAnrechenbar</a></td></tr>
 <tr><th>ivhb:operator</th><td><a href="../ivhb.html#Hoechstens">ivhb:Hoechstens</a></td></tr>
 <tr><th>ivhba:ddKategorie</th><td>IVHB_Geschosse</td></tr>
 </tbody></table></div>
@@ -4113,8 +4190,20 @@ svg{max-width:100%;height:auto}
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
+<section id="geneigtAnteil">
+<h3>5.118 ivhba:geneigtAnteil</h3>
+<p><code>https://w3id.org/ivhb/ableitung#geneigtAnteil</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>Anteil geneigter Fläche des Netzes (nur für die Auswahl)</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#double">xsd:double</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Wie geo3d:geneigtAnteil an einem Element: Fläche der Dreiecke mit Neigung von ivhba:MP_Dach_Neigung_Min bis ivhba:MP_Dach_Neigung_Max gegen die Fläche der flacheren; steilere zählen nicht. Nur für die Auswahl (ivhba:elemente), nicht im Messeingang.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
+</tbody></table></div>
+</section>
 <section id="geometrieAusTeilen">
-<h3>5.118 ivhba:geometrieAusTeilen</h3>
+<h3>5.119 ivhba:geometrieAusTeilen</h3>
 <p><code>https://w3id.org/ivhb/ableitung#geometrieAusTeilen</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Geometrie aus den Teilen</em> – <em>Definition fehlt</em></p>
@@ -4126,7 +4215,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="gesamtHoeheMesslinie">
-<h3>5.119 ivhba:gesamtHoeheMesslinie</h3>
+<h3>5.120 ivhba:gesamtHoeheMesslinie</h3>
 <p><code>https://w3id.org/ivhb/ableitung#gesamtHoeheMesslinie</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Messlinie der Gesamthöhe</em> – <em>Definition fehlt</em></p>
@@ -4139,7 +4228,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="gesamtLaengeMesslinie">
-<h3>5.120 ivhba:gesamtLaengeMesslinie</h3>
+<h3>5.121 ivhba:gesamtLaengeMesslinie</h3>
 <p><code>https://w3id.org/ivhb/ableitung#gesamtLaengeMesslinie</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Messlinie der Gesamtlänge</em> – <em>Definition fehlt</em></p>
@@ -4152,7 +4241,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="grenzAbstandLotrecht">
-<h3>5.121 ivhba:grenzAbstandLotrecht ⊑ ivhb:grenzAbstand</h3>
+<h3>5.122 ivhba:grenzAbstandLotrecht ⊑ ivhb:grenzAbstand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#grenzAbstandLotrecht</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Grenzabstand, Messart lotrecht (Messwert)</em> – <em>Definition fehlt</em></p>
@@ -4168,7 +4257,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="grenzAbstandLotrechtMesslinie">
-<h3>5.122 ivhba:grenzAbstandLotrechtMesslinie</h3>
+<h3>5.123 ivhba:grenzAbstandLotrechtMesslinie</h3>
 <p><code>https://w3id.org/ivhb/ableitung#grenzAbstandLotrechtMesslinie</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Messlinie des Grenzabstands, Messart lotrecht</em> – <em>Definition fehlt</em></p>
@@ -4181,7 +4270,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="grenzAbstandMesslinie">
-<h3>5.123 ivhba:grenzAbstandMesslinie</h3>
+<h3>5.124 ivhba:grenzAbstandMesslinie</h3>
 <p><code>https://w3id.org/ivhb/ableitung#grenzAbstandMesslinie</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Messlinie des Grenzabstands</em> – <em>Definition fehlt</em></p>
@@ -4194,7 +4283,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="grundrissFlaeche">
-<h3>5.124 ivhba:grundrissFlaeche</h3>
+<h3>5.125 ivhba:grundrissFlaeche</h3>
 <p><code>https://w3id.org/ivhb/ableitung#grundrissFlaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Grundrissfläche (m², nur für die Auswahl)</em> – <em>Definition fehlt</em></p>
@@ -4206,7 +4295,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="hoeheWelt">
-<h3>5.125 ivhba:hoeheWelt</h3>
+<h3>5.126 ivhba:hoeheWelt</h3>
 <p><code>https://w3id.org/ivhb/ableitung#hoeheWelt</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Höhe des Geschosses in Weltkoordinaten</em> – <em>Definition fehlt</em></p>
@@ -4220,7 +4309,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="huellvolumen">
-<h3>5.126 ivhba:huellvolumen</h3>
+<h3>5.127 ivhba:huellvolumen</h3>
 <p><code>https://w3id.org/ivhb/ableitung#huellvolumen</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Volumen über dem massgebenden Terrain, mit offenen Teilen (m³)</em> – <em>Definition fehlt</em></p>
@@ -4236,7 +4325,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="imUmriss">
-<h3>5.127 ivhba:imUmriss</h3>
+<h3>5.128 ivhba:imUmriss</h3>
 <p><code>https://w3id.org/ivhb/ableitung#imUmriss</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>überdeckter Teil liegt im Umriss</em> – <em>Definition fehlt</em></p>
@@ -4248,7 +4337,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="kniestockHoeheMesslinie">
-<h3>5.128 ivhba:kniestockHoeheMesslinie</h3>
+<h3>5.129 ivhba:kniestockHoeheMesslinie</h3>
 <p><code>https://w3id.org/ivhb/ableitung#kniestockHoeheMesslinie</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Messlinie der Kniestockhöhe</em> – <em>Definition fehlt</em></p>
@@ -4261,8 +4350,80 @@ svg{max-width:100%;height:auto}
 <tr><th>skos:editorialNote</th><td>Begründung: Messlinie oder Messfläche für den Bericht: zeigt, wo und woran gemessen wurde, damit das Urteil am Modell nachprüfbar ist. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
+<section id="maxE">
+<h3>5.130 ivhba:maxE</h3>
+<p><code>https://w3id.org/ivhb/ableitung#maxE</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>grösste Koordinate Ost (E, LV95) des Netzes (m, nur für die Auswahl)</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#double">xsd:double</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Hüllquader des Netzes. Die Prüfung setzt ihn nur für die Auswahl (ivhba:elemente), nicht im Messeingang.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
+</tbody></table></div>
+</section>
+<section id="maxH">
+<h3>5.131 ivhba:maxH</h3>
+<p><code>https://w3id.org/ivhb/ableitung#maxH</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>grösste Koordinate Höhe (H, LN02) des Netzes (m, nur für die Auswahl)</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#double">xsd:double</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Hüllquader des Netzes. Die Prüfung setzt ihn nur für die Auswahl (ivhba:elemente), nicht im Messeingang.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
+</tbody></table></div>
+</section>
+<section id="maxN">
+<h3>5.132 ivhba:maxN</h3>
+<p><code>https://w3id.org/ivhb/ableitung#maxN</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>grösste Koordinate Nord (N, LV95) des Netzes (m, nur für die Auswahl)</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#double">xsd:double</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Hüllquader des Netzes. Die Prüfung setzt ihn nur für die Auswahl (ivhba:elemente), nicht im Messeingang.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
+</tbody></table></div>
+</section>
+<section id="minE">
+<h3>5.133 ivhba:minE</h3>
+<p><code>https://w3id.org/ivhb/ableitung#minE</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>kleinste Koordinate Ost (E, LV95) des Netzes (m, nur für die Auswahl)</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#double">xsd:double</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Hüllquader des Netzes. Die Prüfung setzt ihn nur für die Auswahl (ivhba:elemente), nicht im Messeingang.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
+</tbody></table></div>
+</section>
+<section id="minH">
+<h3>5.134 ivhba:minH</h3>
+<p><code>https://w3id.org/ivhb/ableitung#minH</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>kleinste Koordinate Höhe (H, LN02) des Netzes (m, nur für die Auswahl)</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#double">xsd:double</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Hüllquader des Netzes. Die Prüfung setzt ihn nur für die Auswahl (ivhba:elemente), nicht im Messeingang.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
+</tbody></table></div>
+</section>
+<section id="minN">
+<h3>5.135 ivhba:minN</h3>
+<p><code>https://w3id.org/ivhb/ableitung#minN</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>kleinste Koordinate Nord (N, LV95) des Netzes (m, nur für die Auswahl)</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#double">xsd:double</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Hüllquader des Netzes. Die Prüfung setzt ihn nur für die Auswahl (ivhba:elemente), nicht im Messeingang.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
+</tbody></table></div>
+</section>
 <section id="nutzungsangabe">
-<h3>5.129 ivhba:nutzungsangabe</h3>
+<h3>5.136 ivhba:nutzungsangabe</h3>
 <p><code>https://w3id.org/ivhb/ableitung#nutzungsangabe</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Nutzungsangabe des Raums</em> – <em>Definition fehlt</em></p>
@@ -4276,7 +4437,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="ohneGewaesserabstandslinie">
-<h3>5.130 ivhba:ohneGewaesserabstandslinie</h3>
+<h3>5.137 ivhba:ohneGewaesserabstandslinie</h3>
 <p><code>https://w3id.org/ivhb/ableitung#ohneGewaesserabstandslinie</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>keine Gewässerabstandslinie in den Daten</em> – <em>Definition fehlt</em></p>
@@ -4289,7 +4450,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="ohneWaldabstandslinie">
-<h3>5.131 ivhba:ohneWaldabstandslinie</h3>
+<h3>5.138 ivhba:ohneWaldabstandslinie</h3>
 <p><code>https://w3id.org/ivhb/ableitung#ohneWaldabstandslinie</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>keine Waldabstandslinie in den Daten</em> – <em>Definition fehlt</em></p>
@@ -4302,7 +4463,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="raumtypSia416">
-<h3>5.132 ivhba:raumtypSia416</h3>
+<h3>5.139 ivhba:raumtypSia416</h3>
 <p><code>https://w3id.org/ivhb/ableitung#raumtypSia416</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Raumtyp nach SIA 416</em> – <em>Definition fehlt</em></p>
@@ -4316,7 +4477,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="teilFlaeche">
-<h3>5.133 ivhba:teilFlaeche</h3>
+<h3>5.140 ivhba:teilFlaeche</h3>
 <p><code>https://w3id.org/ivhb/ableitung#teilFlaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Definition fehlt</em></p>
@@ -4329,7 +4490,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="teilVolumen">
-<h3>5.134 ivhba:teilVolumen</h3>
+<h3>5.141 ivhba:teilVolumen</h3>
 <p><code>https://w3id.org/ivhb/ableitung#teilVolumen</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Definition fehlt</em></p>
@@ -4342,7 +4503,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="umgrenzungsanteil">
-<h3>5.135 ivhba:umgrenzungsanteil</h3>
+<h3>5.142 ivhba:umgrenzungsanteil</h3>
 <p><code>https://w3id.org/ivhb/ableitung#umgrenzungsanteil</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Anteil des Umrisses an einem Abschluss</em> – <em>Definition fehlt</em></p>
@@ -4354,7 +4515,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="unbebauteParzellenflaeche">
-<h3>5.136 ivhba:unbebauteParzellenflaeche</h3>
+<h3>5.143 ivhba:unbebauteParzellenflaeche</h3>
 <p><code>https://w3id.org/ivhb/ableitung#unbebauteParzellenflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Parzelle ohne die Umrisse der Baukörper (m²)</em> – <em>Definition fehlt</em></p>
@@ -4370,7 +4531,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="volumenUmriss">
-<h3>5.137 ivhba:volumenUmriss</h3>
+<h3>5.144 ivhba:volumenUmriss</h3>
 <p><code>https://w3id.org/ivhb/ableitung#volumenUmriss</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Bauvolumen über dem Umriss</em> – <em>Definition fehlt</em></p>
@@ -4386,7 +4547,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="volumenUmrissKoerper">
-<h3>5.138 ivhba:volumenUmrissKoerper</h3>
+<h3>5.145 ivhba:volumenUmrissKoerper</h3>
 <p><code>https://w3id.org/ivhb/ableitung#volumenUmrissKoerper</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Körper des Bauvolumens über dem Umriss (nur Darstellung)</em> – <em>Definition fehlt</em></p>
@@ -4397,7 +4558,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="vorsprung">
-<h3>5.139 ivhba:vorsprung</h3>
+<h3>5.146 ivhba:vorsprung</h3>
 <p><code>https://w3id.org/ivhb/ableitung#vorsprung</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Tiefe des Vorsprungs über die Fassadenflucht</em> – <em>Definition fehlt</em></p>
@@ -4414,7 +4575,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="vorsprungBreite">
-<h3>5.140 ivhba:vorsprungBreite</h3>
+<h3>5.147 ivhba:vorsprungBreite</h3>
 <p><code>https://w3id.org/ivhb/ableitung#vorsprungBreite</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Breite der vorspringenden Teile, auf die Seite projiziert</em> – <em>Definition fehlt</em></p>
@@ -4427,8 +4588,8 @@ svg{max-width:100%;height:auto}
 <tr><th>ivhba:imPruefeingang</th><td>true</td></tr>
 </tbody></table></div>
 </section>
-<h2 id="abschnitt-6">6. Werte (204)</h2>
-<p class="kurz"><strong>Werte:</strong> <a href="#Anrechnung">ivhb:Anrechnung</a>, <a href="#AnteilUeberSchwelle">ivhb:AnteilUeberSchwelle</a>, <a href="#BF_BebaubarerBereich">ivhb:BF_BebaubarerBereich</a>, <a href="#BF_Grundstueck">ivhb:BF_Grundstueck</a>, <a href="#BauUndZonenordnung">ivhb:BauUndZonenordnung</a>, <a href="#BetragFest">ivhb:BetragFest</a>, <a href="#Bezug_Himmelsrichtung">ivhb:Bezug_Himmelsrichtung</a>, <a href="#Bezug_Hoehenlinie">ivhb:Bezug_Hoehenlinie</a>, <a href="#Bezug_Parzellengrenze">ivhb:Bezug_Parzellengrenze</a>, <a href="#Bezug_Strasse">ivhb:Bezug_Strasse</a>, <a href="#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a>, <a href="#EigenschaftWahr">ivhb:EigenschaftWahr</a>, <a href="#Fassadenflucht_Messweise">ivhb:Fassadenflucht_Messweise</a>, <a href="#Gebaeudelaenge_Messweise">ivhb:Gebaeudelaenge_Messweise</a>, <a href="#Grenzabstand_Messweise">ivhb:Grenzabstand_Messweise</a>, <a href="#GrenzeVonMass">ivhb:GrenzeVonMass</a>, <a href="#HR_nord">ivhb:HR_nord</a>, <a href="#HR_nordost">ivhb:HR_nordost</a>, <a href="#HR_nordwest">ivhb:HR_nordwest</a>, <a href="#HR_ost">ivhb:HR_ost</a>, <a href="#HR_sued">ivhb:HR_sued</a>, <a href="#HR_suedost">ivhb:HR_suedost</a>, <a href="#HR_suedwest">ivhb:HR_suedwest</a>, <a href="#HR_west">ivhb:HR_west</a>, <a href="#Hangneigung_Messweise">ivhb:Hangneigung_Messweise</a>, <a href="#HatElementInKlasse">ivhb:HatElementInKlasse</a>, <a href="#Hoechstens">ivhb:Hoechstens</a>, <a href="#JeFehlendeEinheit">ivhb:JeFehlendeEinheit</a>, <a href="#KantonalesRecht">ivhb:KantonalesRecht</a>, <a href="#KontextInKlasse">ivhb:KontextInKlasse</a>, <a href="#KontextNichtInKlasse">ivhb:KontextNichtInKlasse</a>, <a href="#MA_FreiWaehlbar">ivhb:MA_FreiWaehlbar</a>, <a href="#MA_LaengereSeite">ivhb:MA_LaengereSeite</a>, <a href="#MA_NichtAusModell">ivhb:MA_NichtAusModell</a>, <a href="#MA_NurHinweis">ivhb:MA_NurHinweis</a>, <a href="#MA_Richtung">ivhb:MA_Richtung</a>, <a href="#MassHoechstensGrenzwert">ivhb:MassHoechstensGrenzwert</a>, <a href="#MassHoechstensSchwelle">ivhb:MassHoechstensSchwelle</a>, <a href="#MassMindestensAnteilVon">ivhb:MassMindestensAnteilVon</a>, <a href="#MassUeberSchwelle">ivhb:MassUeberSchwelle</a>, <a href="#Mehrlaenge_Messweise">ivhb:Mehrlaenge_Messweise</a>, <a href="#Messart_Lotrecht">ivhb:Messart_Lotrecht</a>, <a href="#Messart_MitEcken">ivhb:Messart_MitEcken</a>, <a href="#Mindestens">ivhb:Mindestens</a>, <a href="#Talseite_Messweise">ivhb:Talseite_Messweise</a>, <a href="#WertPasst">ivhb:WertPasst</a>, <a href="#Zustaende">ivhb:Zustaende</a>, <a href="#ZustandErfuellt">ivhb:ZustandErfuellt</a>, <a href="#ZustandGeprueft">ivhb:ZustandGeprueft</a>, <a href="#ZustandKeineLinie">ivhb:ZustandKeineLinie</a>, <a href="#ZustandNichtAnwendbar">ivhb:ZustandNichtAnwendbar</a>, <a href="#ZustandNichtGeregelt">ivhb:ZustandNichtGeregelt</a>, <a href="#ZustandNichtPruefbar">ivhb:ZustandNichtPruefbar</a>, <a href="#ZustandVerletzt">ivhb:ZustandVerletzt</a>, <a href="#AZ_MindesthoeheDachschraege">ivhba:AZ_MindesthoeheDachschraege</a>, <a href="#Abschluesse">ivhba:Abschluesse</a>, <a href="#Absturzsicherungen">ivhba:Absturzsicherungen</a>, <a href="#Aussenwaende">ivhba:Aussenwaende</a>, <a href="#Bauvolumenelemente">ivhba:Bauvolumenelemente</a>, <a href="#Dachprojektion_Rezept">ivhba:Dachprojektion_Rezept</a>, <a href="#Einstufen">ivhba:Einstufen</a>, <a href="#Ermitteln">ivhba:Ermitteln</a>, <a href="#Fassadenflucht_Rezept">ivhba:Fassadenflucht_Rezept</a>, <a href="#Geschossboeden">ivhba:Geschossboeden</a>, <a href="#Grenze">ivhba:Grenze</a>, <a href="#Grundstueck_aus_AV_R">ivhba:Grundstueck_aus_AV_R</a>, <a href="#Hinweis">ivhba:Hinweis</a>, <a href="#LH_BodenOben">ivhba:LH_BodenOben</a>, <a href="#LH_BodenUnten">ivhba:LH_BodenUnten</a>, <a href="#LH_DeckeUeberRaum">ivhba:LH_DeckeUeberRaum</a>, <a href="#LH_Rand">ivhba:LH_Rand</a>, <a href="#LH_Raster">ivhba:LH_Raster</a>, <a href="#LH_Spalt">ivhba:LH_Spalt</a>, <a href="#MP_Absturzsicherung_Aussen">ivhba:MP_Absturzsicherung_Aussen</a>, <a href="#MP_Absturzsicherung_UnterOberkante">ivhba:MP_Absturzsicherung_UnterOberkante</a>, <a href="#MP_Anliegend_Abstand">ivhba:MP_Anliegend_Abstand</a>, <a href="#MP_Anliegend_Anteil">ivhba:MP_Anliegend_Anteil</a>, <a href="#MP_Anliegend_Winkel">ivhba:MP_Anliegend_Winkel</a>, <a href="#MP_Attika_Buendig">ivhba:MP_Attika_Buendig</a>, <a href="#MP_Baukoerper_Mindestflaeche">ivhba:MP_Baukoerper_Mindestflaeche</a>, <a href="#MP_Baukoerper_Zone">ivhba:MP_Baukoerper_Zone</a>, <a href="#MP_Bauvolumen_Zelle_Max">ivhba:MP_Bauvolumen_Zelle_Max</a>, <a href="#MP_Bauvolumen_Zelle_Min">ivhba:MP_Bauvolumen_Zelle_Min</a>, <a href="#MP_Bauvolumen_Zellen_Max">ivhba:MP_Bauvolumen_Zellen_Max</a>, <a href="#MP_Dach_Neigung_Max">ivhba:MP_Dach_Neigung_Max</a>, <a href="#MP_Dach_Neigung_Min">ivhba:MP_Dach_Neigung_Min</a>, <a href="#MP_Dach_UeberGeschoss_Puffer">ivhba:MP_Dach_UeberGeschoss_Puffer</a>, <a href="#MP_Dach_Umriss_Abstand">ivhba:MP_Dach_Umriss_Abstand</a>, <a href="#MP_Dachaufbau_Ueber">ivhba:MP_Dachaufbau_Ueber</a>, <a href="#MP_Fassadenflucht_Beruehrung">ivhba:MP_Fassadenflucht_Beruehrung</a>, <a href="#MP_Fassadenflucht_Schliessen">ivhba:MP_Fassadenflucht_Schliessen</a>, <a href="#MP_Fassadenflucht_Vereinfachen">ivhba:MP_Fassadenflucht_Vereinfachen</a>, <a href="#MP_Fassadenlinie_Probe">ivhba:MP_Fassadenlinie_Probe</a>, <a href="#MP_Fenster_Seite_Abstand">ivhba:MP_Fenster_Seite_Abstand</a>, <a href="#MP_First_Eindeutig">ivhba:MP_First_Eindeutig</a>, <a href="#MP_First_Kantentoleranz">ivhba:MP_First_Kantentoleranz</a>, <a href="#MP_Gebaeudeabstand_GleichesGebaeude">ivhba:MP_Gebaeudeabstand_GleichesGebaeude</a>, <a href="#MP_Geschoss_Hoehe_Toleranz">ivhba:MP_Geschoss_Hoehe_Toleranz</a>, <a href="#MP_Giebel_Mindestanstieg">ivhba:MP_Giebel_Mindestanstieg</a>, <a href="#MP_Grenzabstand_Streifentiefe">ivhba:MP_Grenzabstand_Streifentiefe</a>, <a href="#MP_Grenze_Vorne_Spiel">ivhba:MP_Grenze_Vorne_Spiel</a>, <a href="#MP_Gruen_Ausschluss">ivhba:MP_Gruen_Ausschluss</a>, <a href="#MP_Gruen_Bodenarten">ivhba:MP_Gruen_Bodenarten</a>, <a href="#MP_Hauptdach_Anteil">ivhba:MP_Hauptdach_Anteil</a>, <a href="#MP_Hoehenlinie_Gefaelle_Min">ivhba:MP_Hoehenlinie_Gefaelle_Min</a>, <a href="#MP_Hoehenlinie_Puffer">ivhba:MP_Hoehenlinie_Puffer</a>, <a href="#MP_Hoehenlinie_Raster">ivhba:MP_Hoehenlinie_Raster</a>, <a href="#MP_Kniestock_Mindestabstand">ivhba:MP_Kniestock_Mindestabstand</a>, <a href="#MP_Kniestock_ZoneBoden">ivhba:MP_Kniestock_ZoneBoden</a>, <a href="#MP_Krone_Fang">ivhba:MP_Krone_Fang</a>, <a href="#MP_Lotrecht_Kante">ivhba:MP_Lotrecht_Kante</a>, <a href="#MP_Nebenbau_Haus_Abstand">ivhba:MP_Nebenbau_Haus_Abstand</a>, <a href="#MP_Nebenbau_Krone_Toleranz">ivhba:MP_Nebenbau_Krone_Toleranz</a>, <a href="#MP_Nebenbau_Traeger_Abstand">ivhba:MP_Nebenbau_Traeger_Abstand</a>, <a href="#MP_Nebenbau_Traeger_Toleranz">ivhba:MP_Nebenbau_Traeger_Toleranz</a>, <a href="#MP_Nebenbau_Wandzone">ivhba:MP_Nebenbau_Wandzone</a>, <a href="#MP_Oberkante_Abstand">ivhba:MP_Oberkante_Abstand</a>, <a href="#MP_OffeneTeile_Hoechstanteil">ivhba:MP_OffeneTeile_Hoechstanteil</a>, <a href="#MP_OffenerTeil_Abschluss_Abstand">ivhba:MP_OffenerTeil_Abschluss_Abstand</a>, <a href="#MP_OffenerTeil_Umriss_Toleranz">ivhba:MP_OffenerTeil_Umriss_Toleranz</a>, <a href="#MP_RaumFenster_Abstand">ivhba:MP_RaumFenster_Abstand</a>, <a href="#MP_RaumTuer_Abstand">ivhba:MP_RaumTuer_Abstand</a>, <a href="#MP_RaumWand_Abstand">ivhba:MP_RaumWand_Abstand</a>, <a href="#MP_Ruecksprung_Puffer">ivhba:MP_Ruecksprung_Puffer</a>, <a href="#MP_Schnitt_Flaeche_Min">ivhba:MP_Schnitt_Flaeche_Min</a>, <a href="#MP_Schraegdach_Anteil">ivhba:MP_Schraegdach_Anteil</a>, <a href="#MP_Seite_Mindestlaenge">ivhba:MP_Seite_Mindestlaenge</a>, <a href="#MP_Splitter_Halbbreite">ivhba:MP_Splitter_Halbbreite</a>, <a href="#MP_Strassengebiet_Angrenzend">ivhba:MP_Strassengebiet_Angrenzend</a>, <a href="#MP_Talseite_Grenzwinkel">ivhba:MP_Talseite_Grenzwinkel</a>, <a href="#MP_Traufseite_Eindeutig">ivhba:MP_Traufseite_Eindeutig</a>, <a href="#MP_Umriss_Puffer">ivhba:MP_Umriss_Puffer</a>, <a href="#MP_Untergeschoss_Probeabstand">ivhba:MP_Untergeschoss_Probeabstand</a>, <a href="#MP_Vorsprung_Flaeche_Min">ivhba:MP_Vorsprung_Flaeche_Min</a>, <a href="#Raumkoerper">ivhba:Raumkoerper</a>, <a href="#Rechnen">ivhba:Rechnen</a>, <a href="#SwissALTI3D_05">ivhba:SwissALTI3D_05</a>, <a href="#Traeger">ivhba:Traeger</a>, <a href="#UeberdeckterTeilRezept">ivhba:UeberdeckterTeilRezept</a>, <a href="#Urteil">ivhba:Urteil</a>, <a href="#absturzsicherungRezept">ivhba:absturzsicherungRezept</a>, <a href="#anSeiteRezept">ivhba:anSeiteRezept</a>, <a href="#anbauteRezept">ivhba:anbauteRezept</a>, <a href="#anliegendRezept">ivhba:anliegendRezept</a>, <a href="#anrechenbareGebaeudeflaecheAbleitung">ivhba:anrechenbareGebaeudeflaecheAbleitung</a>, <a href="#anrechenbareGebaeudeflaecheRezept">ivhba:anrechenbareGebaeudeflaecheRezept</a>, <a href="#anrechenbareGruenflaecheRezept">ivhba:anrechenbareGruenflaecheRezept</a>, <a href="#baukoerperRezept">ivhba:baukoerperRezept</a>, <a href="#bodenUeberTerrain_B1">ivhba:bodenUeberTerrain_B1</a>, <a href="#dachNeigungRezept">ivhba:dachNeigungRezept</a>, <a href="#dachRezept">ivhba:dachRezept</a>, <a href="#dachprojektionRezept">ivhba:dachprojektionRezept</a>, <a href="#fassadenHoeheRezept">ivhba:fassadenHoeheRezept</a>, <a href="#fassadenfluchtRezept">ivhba:fassadenfluchtRezept</a>, <a href="#fensterBegrenztRaumRezept">ivhba:fensterBegrenztRaumRezept</a>, <a href="#fensterflaecheRezept">ivhba:fensterflaecheRezept</a>, <a href="#flaecheInnerhalbAussenwaendeRezept">ivhba:flaecheInnerhalbAussenwaendeRezept</a>, <a href="#gebaeudeAbstandRezept">ivhba:gebaeudeAbstandRezept</a>, <a href="#gebaeudeBreiteRezept">ivhba:gebaeudeBreiteRezept</a>, <a href="#gebaeudeLaengeRezept">ivhba:gebaeudeLaengeRezept</a>, <a href="#gesamtHoeheAbleitung">ivhba:gesamtHoeheAbleitung</a>, <a href="#gesamtHoeheRezept">ivhba:gesamtHoeheRezept</a>, <a href="#gesamtLaengeRezept">ivhba:gesamtLaengeRezept</a>, <a href="#geschossart_B1">ivhba:geschossart_B1</a>, <a href="#giebelseiteRezept">ivhba:giebelseiteRezept</a>, <a href="#grenzAbstandLotrechtRezept">ivhba:grenzAbstandLotrechtRezept</a>, <a href="#grenzAbstandRezept">ivhba:grenzAbstandRezept</a>, <a href="#grundflaecheRezept">ivhba:grundflaecheRezept</a>, <a href="#huellvolumenRezept">ivhba:huellvolumenRezept</a>, <a href="#istAussenwandRezept">ivhba:istAussenwandRezept</a>, <a href="#istAussenwand_A1">ivhba:istAussenwand_A1</a>, <a href="#kniestockHoeheRezept">ivhba:kniestockHoeheRezept</a>, <a href="#kniestockHoehe_B1">ivhba:kniestockHoehe_B1</a>, <a href="#kroneWandRezept">ivhba:kroneWandRezept</a>, <a href="#lichteHoeheHalbeFlaecheRezept">ivhba:lichteHoeheHalbeFlaecheRezept</a>, <a href="#lichteHoeheRezept">ivhba:lichteHoeheRezept</a>, <a href="#lichteHoehe_A1">ivhba:lichteHoehe_A1</a>, <a href="#lichteHoehe_A2">ivhba:lichteHoehe_A2</a>, <a href="#lichteHoehe_B1">ivhba:lichteHoehe_B1</a>, <a href="#lichteTrefferRezept">ivhba:lichteTrefferRezept</a>, <a href="#nebenbauKandidatRezept">ivhba:nebenbauKandidatRezept</a>, <a href="#nebenbauWandRezept">ivhba:nebenbauWandRezept</a>, <a href="#raumflaecheRezept">ivhba:raumflaecheRezept</a>, <a href="#raumflaeche_B1">ivhba:raumflaeche_B1</a>, <a href="#ruecksprungRezept">ivhba:ruecksprungRezept</a>, <a href="#teilLage">ivhba:teilLage</a>, <a href="#teilLageRezept">ivhba:teilLageRezept</a>, <a href="#terrainUeberragenRezept">ivhba:terrainUeberragenRezept</a>, <a href="#tuerBegrenztRaumRezept">ivhba:tuerBegrenztRaumRezept</a>, <a href="#ugAusragungRezept">ivhba:ugAusragungRezept</a>, <a href="#unbebauteParzellenflaecheRezept">ivhba:unbebauteParzellenflaecheRezept</a>, <a href="#volumenUmrissRezept">ivhba:volumenUmrissRezept</a>, <a href="#vorsprungRezept">ivhba:vorsprungRezept</a>, <a href="#wandBegrenztRaumRezept">ivhba:wandBegrenztRaumRezept</a>, <a href="#wandBegrenztRaum_A1">ivhba:wandBegrenztRaum_A1</a>, <a href="#wandBegrenztRaum_B1">ivhba:wandBegrenztRaum_B1</a>, <a href="#wandGrundflaecheRezept">ivhba:wandGrundflaecheRezept</a>, <a href="#wandGrundflaeche_B1">ivhba:wandGrundflaeche_B1</a>, <a href="#zusammengebautRezept">ivhba:zusammengebautRezept</a>, <a href="#IVHB">erl:IVHB</a>, <a href="#IVHB_A1_Z2.4">erl:IVHB_A1_Z2.4</a>, <a href="#IVHB_A1_Z2.5">erl:IVHB_A1_Z2.5</a>, <a href="#IVHB_A1_Z6.3">erl:IVHB_A1_Z6.3</a>, <a href="#IVHB_A1_Z6.4">erl:IVHB_A1_Z6.4</a></p>
+<h2 id="abschnitt-6">6. Werte (209)</h2>
+<p class="kurz"><strong>Werte:</strong> <a href="#Anrechnung">ivhb:Anrechnung</a>, <a href="#AnteilUeberSchwelle">ivhb:AnteilUeberSchwelle</a>, <a href="#BF_BebaubarerBereich">ivhb:BF_BebaubarerBereich</a>, <a href="#BF_Grundstueck">ivhb:BF_Grundstueck</a>, <a href="#BauUndZonenordnung">ivhb:BauUndZonenordnung</a>, <a href="#BetragFest">ivhb:BetragFest</a>, <a href="#Bezug_Himmelsrichtung">ivhb:Bezug_Himmelsrichtung</a>, <a href="#Bezug_Hoehenlinie">ivhb:Bezug_Hoehenlinie</a>, <a href="#Bezug_Parzellengrenze">ivhb:Bezug_Parzellengrenze</a>, <a href="#Bezug_Strasse">ivhb:Bezug_Strasse</a>, <a href="#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a>, <a href="#EigenschaftWahr">ivhb:EigenschaftWahr</a>, <a href="#Fassadenflucht_Messweise">ivhb:Fassadenflucht_Messweise</a>, <a href="#Gebaeudelaenge_Messweise">ivhb:Gebaeudelaenge_Messweise</a>, <a href="#Grenzabstand_Messweise">ivhb:Grenzabstand_Messweise</a>, <a href="#GrenzeVonMass">ivhb:GrenzeVonMass</a>, <a href="#HR_nord">ivhb:HR_nord</a>, <a href="#HR_nordost">ivhb:HR_nordost</a>, <a href="#HR_nordwest">ivhb:HR_nordwest</a>, <a href="#HR_ost">ivhb:HR_ost</a>, <a href="#HR_sued">ivhb:HR_sued</a>, <a href="#HR_suedost">ivhb:HR_suedost</a>, <a href="#HR_suedwest">ivhb:HR_suedwest</a>, <a href="#HR_west">ivhb:HR_west</a>, <a href="#Hangneigung_Messweise">ivhb:Hangneigung_Messweise</a>, <a href="#HatElementInKlasse">ivhb:HatElementInKlasse</a>, <a href="#Hoechstens">ivhb:Hoechstens</a>, <a href="#JeFehlendeEinheit">ivhb:JeFehlendeEinheit</a>, <a href="#KantonalesRecht">ivhb:KantonalesRecht</a>, <a href="#KontextInKlasse">ivhb:KontextInKlasse</a>, <a href="#KontextNichtInKlasse">ivhb:KontextNichtInKlasse</a>, <a href="#MA_FreiWaehlbar">ivhb:MA_FreiWaehlbar</a>, <a href="#MA_LaengereSeite">ivhb:MA_LaengereSeite</a>, <a href="#MA_NichtAusModell">ivhb:MA_NichtAusModell</a>, <a href="#MA_NurHinweis">ivhb:MA_NurHinweis</a>, <a href="#MA_Richtung">ivhb:MA_Richtung</a>, <a href="#MassHoechstensGrenzwert">ivhb:MassHoechstensGrenzwert</a>, <a href="#MassHoechstensSchwelle">ivhb:MassHoechstensSchwelle</a>, <a href="#MassMindestensAnteilVon">ivhb:MassMindestensAnteilVon</a>, <a href="#MassUeberSchwelle">ivhb:MassUeberSchwelle</a>, <a href="#Mehrlaenge_Messweise">ivhb:Mehrlaenge_Messweise</a>, <a href="#Messart_Lotrecht">ivhb:Messart_Lotrecht</a>, <a href="#Messart_MitEcken">ivhb:Messart_MitEcken</a>, <a href="#Mindestens">ivhb:Mindestens</a>, <a href="#Talseite_Messweise">ivhb:Talseite_Messweise</a>, <a href="#WertPasst">ivhb:WertPasst</a>, <a href="#Zustaende">ivhb:Zustaende</a>, <a href="#ZustandErfuellt">ivhb:ZustandErfuellt</a>, <a href="#ZustandGeprueft">ivhb:ZustandGeprueft</a>, <a href="#ZustandKeineLinie">ivhb:ZustandKeineLinie</a>, <a href="#ZustandNichtAnwendbar">ivhb:ZustandNichtAnwendbar</a>, <a href="#ZustandNichtGeregelt">ivhb:ZustandNichtGeregelt</a>, <a href="#ZustandNichtPruefbar">ivhb:ZustandNichtPruefbar</a>, <a href="#ZustandVerletzt">ivhb:ZustandVerletzt</a>, <a href="#AZ_MindesthoeheDachschraege">ivhba:AZ_MindesthoeheDachschraege</a>, <a href="#Abschluesse">ivhba:Abschluesse</a>, <a href="#Absturzsicherungen">ivhba:Absturzsicherungen</a>, <a href="#Aussenwaende">ivhba:Aussenwaende</a>, <a href="#Bauvolumenelemente">ivhba:Bauvolumenelemente</a>, <a href="#Dachaufbauausnahmen">ivhba:Dachaufbauausnahmen</a>, <a href="#Dachprojektion_Rezept">ivhba:Dachprojektion_Rezept</a>, <a href="#Einstufen">ivhba:Einstufen</a>, <a href="#Ermitteln">ivhba:Ermitteln</a>, <a href="#Fassadenflucht_Rezept">ivhba:Fassadenflucht_Rezept</a>, <a href="#Geschossboeden">ivhba:Geschossboeden</a>, <a href="#Grenze">ivhba:Grenze</a>, <a href="#Grundstueck_aus_AV_R">ivhba:Grundstueck_aus_AV_R</a>, <a href="#Hinweis">ivhba:Hinweis</a>, <a href="#LH_BodenOben">ivhba:LH_BodenOben</a>, <a href="#LH_BodenUnten">ivhba:LH_BodenUnten</a>, <a href="#LH_DeckeUeberRaum">ivhba:LH_DeckeUeberRaum</a>, <a href="#LH_Rand">ivhba:LH_Rand</a>, <a href="#LH_Raster">ivhba:LH_Raster</a>, <a href="#LH_Spalt">ivhba:LH_Spalt</a>, <a href="#MP_Absturzsicherung_Aussen">ivhba:MP_Absturzsicherung_Aussen</a>, <a href="#MP_Absturzsicherung_UnterOberkante">ivhba:MP_Absturzsicherung_UnterOberkante</a>, <a href="#MP_Anliegend_Abstand">ivhba:MP_Anliegend_Abstand</a>, <a href="#MP_Anliegend_Anteil">ivhba:MP_Anliegend_Anteil</a>, <a href="#MP_Anliegend_Winkel">ivhba:MP_Anliegend_Winkel</a>, <a href="#MP_Attika_Buendig">ivhba:MP_Attika_Buendig</a>, <a href="#MP_Baukoerper_Mindestflaeche">ivhba:MP_Baukoerper_Mindestflaeche</a>, <a href="#MP_Baukoerper_Zone">ivhba:MP_Baukoerper_Zone</a>, <a href="#MP_Bauvolumen_Zelle_Max">ivhba:MP_Bauvolumen_Zelle_Max</a>, <a href="#MP_Bauvolumen_Zelle_Min">ivhba:MP_Bauvolumen_Zelle_Min</a>, <a href="#MP_Bauvolumen_Zellen_Max">ivhba:MP_Bauvolumen_Zellen_Max</a>, <a href="#MP_Dach_Neigung_Max">ivhba:MP_Dach_Neigung_Max</a>, <a href="#MP_Dach_Neigung_Min">ivhba:MP_Dach_Neigung_Min</a>, <a href="#MP_Dach_UeberGeschoss_Puffer">ivhba:MP_Dach_UeberGeschoss_Puffer</a>, <a href="#MP_Dach_Umriss_Abstand">ivhba:MP_Dach_Umriss_Abstand</a>, <a href="#MP_Dachaufbau_Ueber">ivhba:MP_Dachaufbau_Ueber</a>, <a href="#MP_Fassadenflucht_Beruehrung">ivhba:MP_Fassadenflucht_Beruehrung</a>, <a href="#MP_Fassadenflucht_Schliessen">ivhba:MP_Fassadenflucht_Schliessen</a>, <a href="#MP_Fassadenflucht_Vereinfachen">ivhba:MP_Fassadenflucht_Vereinfachen</a>, <a href="#MP_Fassadenlinie_Probe">ivhba:MP_Fassadenlinie_Probe</a>, <a href="#MP_Fenster_Seite_Abstand">ivhba:MP_Fenster_Seite_Abstand</a>, <a href="#MP_First_Eindeutig">ivhba:MP_First_Eindeutig</a>, <a href="#MP_First_Kantentoleranz">ivhba:MP_First_Kantentoleranz</a>, <a href="#MP_Gebaeudeabstand_GleichesGebaeude">ivhba:MP_Gebaeudeabstand_GleichesGebaeude</a>, <a href="#MP_Geschoss_Hoehe_Toleranz">ivhba:MP_Geschoss_Hoehe_Toleranz</a>, <a href="#MP_Giebel_Mindestanstieg">ivhba:MP_Giebel_Mindestanstieg</a>, <a href="#MP_Grenzabstand_Streifentiefe">ivhba:MP_Grenzabstand_Streifentiefe</a>, <a href="#MP_Grenze_Vorne_Spiel">ivhba:MP_Grenze_Vorne_Spiel</a>, <a href="#MP_Gruen_Ausschluss">ivhba:MP_Gruen_Ausschluss</a>, <a href="#MP_Gruen_Bodenarten">ivhba:MP_Gruen_Bodenarten</a>, <a href="#MP_Hauptdach_Anteil">ivhba:MP_Hauptdach_Anteil</a>, <a href="#MP_Hoehenlinie_Gefaelle_Min">ivhba:MP_Hoehenlinie_Gefaelle_Min</a>, <a href="#MP_Hoehenlinie_Puffer">ivhba:MP_Hoehenlinie_Puffer</a>, <a href="#MP_Hoehenlinie_Raster">ivhba:MP_Hoehenlinie_Raster</a>, <a href="#MP_Kniestock_Mindestabstand">ivhba:MP_Kniestock_Mindestabstand</a>, <a href="#MP_Kniestock_ZoneBoden">ivhba:MP_Kniestock_ZoneBoden</a>, <a href="#MP_Krone_Fang">ivhba:MP_Krone_Fang</a>, <a href="#MP_Lotrecht_Kante">ivhba:MP_Lotrecht_Kante</a>, <a href="#MP_Nebenbau_Haus_Abstand">ivhba:MP_Nebenbau_Haus_Abstand</a>, <a href="#MP_Nebenbau_Krone_Toleranz">ivhba:MP_Nebenbau_Krone_Toleranz</a>, <a href="#MP_Nebenbau_Traeger_Abstand">ivhba:MP_Nebenbau_Traeger_Abstand</a>, <a href="#MP_Nebenbau_Traeger_Toleranz">ivhba:MP_Nebenbau_Traeger_Toleranz</a>, <a href="#MP_Nebenbau_Wandzone">ivhba:MP_Nebenbau_Wandzone</a>, <a href="#MP_Oberkante_Abstand">ivhba:MP_Oberkante_Abstand</a>, <a href="#MP_Oberkante_Luecke">ivhba:MP_Oberkante_Luecke</a>, <a href="#MP_OffeneTeile_Hoechstanteil">ivhba:MP_OffeneTeile_Hoechstanteil</a>, <a href="#MP_OffenerTeil_Abschluss_Abstand">ivhba:MP_OffenerTeil_Abschluss_Abstand</a>, <a href="#MP_OffenerTeil_Umriss_Toleranz">ivhba:MP_OffenerTeil_Umriss_Toleranz</a>, <a href="#MP_RaumFenster_Abstand">ivhba:MP_RaumFenster_Abstand</a>, <a href="#MP_RaumTuer_Abstand">ivhba:MP_RaumTuer_Abstand</a>, <a href="#MP_RaumWand_Abstand">ivhba:MP_RaumWand_Abstand</a>, <a href="#MP_Ruecksprung_Puffer">ivhba:MP_Ruecksprung_Puffer</a>, <a href="#MP_Schnitt_Flaeche_Min">ivhba:MP_Schnitt_Flaeche_Min</a>, <a href="#MP_Schraegdach_Anteil">ivhba:MP_Schraegdach_Anteil</a>, <a href="#MP_Seite_Endabstand">ivhba:MP_Seite_Endabstand</a>, <a href="#MP_Seite_Mindestlaenge">ivhba:MP_Seite_Mindestlaenge</a>, <a href="#MP_Splitter_Halbbreite">ivhba:MP_Splitter_Halbbreite</a>, <a href="#MP_Strassengebiet_Angrenzend">ivhba:MP_Strassengebiet_Angrenzend</a>, <a href="#MP_Talseite_Grenzwinkel">ivhba:MP_Talseite_Grenzwinkel</a>, <a href="#MP_Traufseite_Eindeutig">ivhba:MP_Traufseite_Eindeutig</a>, <a href="#MP_Umriss_Puffer">ivhba:MP_Umriss_Puffer</a>, <a href="#MP_Untergeschoss_Probeabstand">ivhba:MP_Untergeschoss_Probeabstand</a>, <a href="#MP_Vorsprung_Flaeche_Min">ivhba:MP_Vorsprung_Flaeche_Min</a>, <a href="#Raumkoerper">ivhba:Raumkoerper</a>, <a href="#Rechnen">ivhba:Rechnen</a>, <a href="#SwissALTI3D_05">ivhba:SwissALTI3D_05</a>, <a href="#Traeger">ivhba:Traeger</a>, <a href="#UeberdeckterTeilRezept">ivhba:UeberdeckterTeilRezept</a>, <a href="#Urteil">ivhba:Urteil</a>, <a href="#absturzsicherungRezept">ivhba:absturzsicherungRezept</a>, <a href="#anSeiteRezept">ivhba:anSeiteRezept</a>, <a href="#anbauteRezept">ivhba:anbauteRezept</a>, <a href="#anliegendRezept">ivhba:anliegendRezept</a>, <a href="#anrechenbareGebaeudeflaecheAbleitung">ivhba:anrechenbareGebaeudeflaecheAbleitung</a>, <a href="#anrechenbareGebaeudeflaecheRezept">ivhba:anrechenbareGebaeudeflaecheRezept</a>, <a href="#anrechenbareGruenflaecheRezept">ivhba:anrechenbareGruenflaecheRezept</a>, <a href="#baukoerperRezept">ivhba:baukoerperRezept</a>, <a href="#bodenUeberTerrain_B1">ivhba:bodenUeberTerrain_B1</a>, <a href="#dachNeigungRezept">ivhba:dachNeigungRezept</a>, <a href="#dachRezept">ivhba:dachRezept</a>, <a href="#dachprojektionRezept">ivhba:dachprojektionRezept</a>, <a href="#fassadenHoeheRezept">ivhba:fassadenHoeheRezept</a>, <a href="#fassadenfluchtRezept">ivhba:fassadenfluchtRezept</a>, <a href="#fensterBegrenztRaumRezept">ivhba:fensterBegrenztRaumRezept</a>, <a href="#fensterflaecheRezept">ivhba:fensterflaecheRezept</a>, <a href="#flaecheInnerhalbAussenwaendeRezept">ivhba:flaecheInnerhalbAussenwaendeRezept</a>, <a href="#gebaeudeAbstandRezept">ivhba:gebaeudeAbstandRezept</a>, <a href="#gebaeudeBreiteRezept">ivhba:gebaeudeBreiteRezept</a>, <a href="#gebaeudeLaengeRezept">ivhba:gebaeudeLaengeRezept</a>, <a href="#gesamtHoeheAbleitung">ivhba:gesamtHoeheAbleitung</a>, <a href="#gesamtHoeheRezept">ivhba:gesamtHoeheRezept</a>, <a href="#gesamtLaengeRezept">ivhba:gesamtLaengeRezept</a>, <a href="#geschossart_B1">ivhba:geschossart_B1</a>, <a href="#giebelseiteRezept">ivhba:giebelseiteRezept</a>, <a href="#grenzAbstandLotrechtRezept">ivhba:grenzAbstandLotrechtRezept</a>, <a href="#grenzAbstandRezept">ivhba:grenzAbstandRezept</a>, <a href="#grundflaecheRezept">ivhba:grundflaecheRezept</a>, <a href="#huellvolumenRezept">ivhba:huellvolumenRezept</a>, <a href="#istAussenwandRezept">ivhba:istAussenwandRezept</a>, <a href="#istAussenwand_A1">ivhba:istAussenwand_A1</a>, <a href="#kniestockHoeheRezept">ivhba:kniestockHoeheRezept</a>, <a href="#kniestockHoehe_B1">ivhba:kniestockHoehe_B1</a>, <a href="#kroneWandRezept">ivhba:kroneWandRezept</a>, <a href="#lichteHoeheHalbeFlaecheRezept">ivhba:lichteHoeheHalbeFlaecheRezept</a>, <a href="#lichteHoeheRezept">ivhba:lichteHoeheRezept</a>, <a href="#lichteHoehe_A1">ivhba:lichteHoehe_A1</a>, <a href="#lichteHoehe_A2">ivhba:lichteHoehe_A2</a>, <a href="#lichteHoehe_B1">ivhba:lichteHoehe_B1</a>, <a href="#lichteTrefferRezept">ivhba:lichteTrefferRezept</a>, <a href="#nebenbauKandidatRezept">ivhba:nebenbauKandidatRezept</a>, <a href="#nebenbauWandRezept">ivhba:nebenbauWandRezept</a>, <a href="#raumflaecheRezept">ivhba:raumflaecheRezept</a>, <a href="#raumflaeche_B1">ivhba:raumflaeche_B1</a>, <a href="#ruecksprungRezept">ivhba:ruecksprungRezept</a>, <a href="#teilLage">ivhba:teilLage</a>, <a href="#teilLageRezept">ivhba:teilLageRezept</a>, <a href="#terrainUeberragenRezept">ivhba:terrainUeberragenRezept</a>, <a href="#tuerBegrenztRaumRezept">ivhba:tuerBegrenztRaumRezept</a>, <a href="#ugAusragungRezept">ivhba:ugAusragungRezept</a>, <a href="#umrissVorlaeufigRezept">ivhba:umrissVorlaeufigRezept</a>, <a href="#unbebauteParzellenflaecheRezept">ivhba:unbebauteParzellenflaecheRezept</a>, <a href="#unterniveauTeilRezept">ivhba:unterniveauTeilRezept</a>, <a href="#volumenUmrissRezept">ivhba:volumenUmrissRezept</a>, <a href="#vorsprungRezept">ivhba:vorsprungRezept</a>, <a href="#wandBegrenztRaumRezept">ivhba:wandBegrenztRaumRezept</a>, <a href="#wandBegrenztRaum_A1">ivhba:wandBegrenztRaum_A1</a>, <a href="#wandBegrenztRaum_B1">ivhba:wandBegrenztRaum_B1</a>, <a href="#wandGrundflaecheRezept">ivhba:wandGrundflaecheRezept</a>, <a href="#wandGrundflaeche_B1">ivhba:wandGrundflaeche_B1</a>, <a href="#zusammengebautRezept">ivhba:zusammengebautRezept</a>, <a href="#IVHB">erl:IVHB</a>, <a href="#IVHB_A1_Z2.4">erl:IVHB_A1_Z2.4</a>, <a href="#IVHB_A1_Z2.5">erl:IVHB_A1_Z2.5</a>, <a href="#IVHB_A1_Z6.3">erl:IVHB_A1_Z6.3</a>, <a href="#IVHB_A1_Z6.4">erl:IVHB_A1_Z6.4</a></p>
 <section id="Anrechnung">
 <h3>6.1 ivhb:Anrechnung</h3>
 <p><code>https://w3id.org/ivhb#Anrechnung</code></p>
@@ -5080,8 +5241,23 @@ svg{max-width:100%;height:auto}
       FILTER NOT EXISTS { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) } }</pre></details></td></tr>
 </tbody></table></div>
 </section>
+<section id="Dachaufbauausnahmen">
+<h3>6.60 ivhba:Dachaufbauausnahmen</h3>
+<p><code>https://w3id.org/ivhb/ableitung#Dachaufbauausnahmen</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
+<p><em>Kamine und Solaranlagen (Auswahl)</em></p>
+<div class="t"><table><tbody>
+<tr><th>rdfs:comment</th><td>Elemente der Geschosse, die als Dachaufbau nicht zählen: IfcChimney, IfcSolarDevice oder ein Name wie bei ivhba:MP_Dachaufbau_Ausnahme.</td></tr>
+<tr><th>ivhba:elemente</th><td><details><summary>SELECT DISTINCT ?e WHERE {
+      $this bot:hasStorey/bot:containsElement ?e .
+   …</summary><pre>SELECT DISTINCT ?e WHERE {
+      $this bot:hasStorey/bot:containsElement ?e .
+      { ?e &lt;https://w3id.org/ivhb/ifcp/ifcKlasse&gt; ?k . FILTER(?k IN (&quot;IfcChimney&quot;, &quot;IfcSolarDevice&quot;)) }
+      UNION { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) } }</pre></details></td></tr>
+</tbody></table></div>
+</section>
 <section id="Dachprojektion_Rezept">
-<h3>6.60 ivhba:Dachprojektion_Rezept</h3>
+<h3>6.61 ivhba:Dachprojektion_Rezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Dachprojektion_Rezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <p><em>Messvorschrift der Baukörper aus der Dachprojektion</em></p>
@@ -5096,7 +5272,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Einstufen">
-<h3>6.61 ivhba:Einstufen</h3>
+<h3>6.62 ivhba:Einstufen</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Einstufen</code></p>
 <p class="typ">a <a href="../ableitung.html#Regelart">ivhba:Regelart</a></p>
 <p><em>Einstufen</em></p>
@@ -5105,7 +5281,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Ermitteln">
-<h3>6.62 ivhba:Ermitteln</h3>
+<h3>6.63 ivhba:Ermitteln</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Ermitteln</code></p>
 <p class="typ">a <a href="../ableitung.html#Regelart">ivhba:Regelart</a></p>
 <p><em>Ermitteln</em></p>
@@ -5114,7 +5290,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Fassadenflucht_Rezept">
-<h3>6.63 ivhba:Fassadenflucht_Rezept</h3>
+<h3>6.64 ivhba:Fassadenflucht_Rezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Fassadenflucht_Rezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <p><em>Messvorschrift der Fassadenflucht</em></p>
@@ -5128,7 +5304,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Geschossboeden">
-<h3>6.64 ivhba:Geschossboeden</h3>
+<h3>6.65 ivhba:Geschossboeden</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Geschossboeden</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
 <p><em>Geschossböden (Auswahl)</em></p>
@@ -5139,7 +5315,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Grenze">
-<h3>6.65 ivhba:Grenze</h3>
+<h3>6.66 ivhba:Grenze</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Grenze</code></p>
 <p class="typ">a <a href="../ableitung.html#Regelart">ivhba:Regelart</a></p>
 <p><em>Grenze</em></p>
@@ -5148,7 +5324,7 @@ svg{max-width:100%;height:auto}
 </tbody></table></div>
 </section>
 <section id="Grundstueck_aus_AV_R">
-<h3>6.66 ivhba:Grundstueck_aus_AV_R</h3>
+<h3>6.67 ivhba:Grundstueck_aus_AV_R</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Grundstueck_aus_AV_R</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -5160,7 +5336,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="Hinweis">
-<h3>6.67 ivhba:Hinweis</h3>
+<h3>6.68 ivhba:Hinweis</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Hinweis</code></p>
 <p class="typ">a <a href="../ableitung.html#Regelart">ivhba:Regelart</a></p>
 <p><em>Hinweis</em></p>
@@ -5169,7 +5345,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="LH_BodenOben">
-<h3>6.68 ivhba:LH_BodenOben</h3>
+<h3>6.69 ivhba:LH_BodenOben</h3>
 <p><code>https://w3id.org/ivhb/ableitung#LH_BodenOben</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Boden höchstens so weit über der Unterseite des Raumkörpers (m)</em></p>
@@ -5180,7 +5356,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="LH_BodenUnten">
-<h3>6.69 ivhba:LH_BodenUnten</h3>
+<h3>6.70 ivhba:LH_BodenUnten</h3>
 <p><code>https://w3id.org/ivhb/ableitung#LH_BodenUnten</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Boden höchstens so weit unter der Unterseite des Raumkörpers (m)</em></p>
@@ -5191,7 +5367,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="LH_DeckeUeberRaum">
-<h3>6.70 ivhba:LH_DeckeUeberRaum</h3>
+<h3>6.71 ivhba:LH_DeckeUeberRaum</h3>
 <p><code>https://w3id.org/ivhb/ableitung#LH_DeckeUeberRaum</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Decke höchstens so weit über der Oberseite des Raumkörpers (m)</em></p>
@@ -5202,7 +5378,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="LH_Rand">
-<h3>6.71 ivhba:LH_Rand</h3>
+<h3>6.72 ivhba:LH_Rand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#LH_Rand</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Abstand der Strahlen vom Rand des Raums (m)</em></p>
@@ -5213,7 +5389,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="LH_Raster">
-<h3>6.72 ivhba:LH_Raster</h3>
+<h3>6.73 ivhba:LH_Raster</h3>
 <p><code>https://w3id.org/ivhb/ableitung#LH_Raster</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Raster der Strahlen über dem Grundriss (m)</em></p>
@@ -5224,7 +5400,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="LH_Spalt">
-<h3>6.73 ivhba:LH_Spalt</h3>
+<h3>6.74 ivhba:LH_Spalt</h3>
 <p><code>https://w3id.org/ivhb/ableitung#LH_Spalt</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Decke mindestens so weit über dem Boden (m)</em></p>
@@ -5235,7 +5411,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Absturzsicherung_Aussen">
-<h3>6.74 ivhba:MP_Absturzsicherung_Aussen</h3>
+<h3>6.75 ivhba:MP_Absturzsicherung_Aussen</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Absturzsicherung_Aussen</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Absturzsicherung auf dem Baukörper: Mitte höchstens so weit (m) ausserhalb seines Umrisses</em></p>
@@ -5246,7 +5422,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Absturzsicherung_UnterOberkante">
-<h3>6.75 ivhba:MP_Absturzsicherung_UnterOberkante</h3>
+<h3>6.76 ivhba:MP_Absturzsicherung_UnterOberkante</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Absturzsicherung_UnterOberkante</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Absturzsicherung auf Dachhöhe: Unterkante höchstens so weit (m) unter der Oberkante der Seite</em></p>
@@ -5257,7 +5433,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Anliegend_Abstand">
-<h3>6.76 ivhba:MP_Anliegend_Abstand</h3>
+<h3>6.77 ivhba:MP_Anliegend_Abstand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Anliegend_Abstand</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Seite liegt an: höchstens dieser Abstand zur Seite eines anderen Baukörpers (m)</em></p>
@@ -5268,7 +5444,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Anliegend_Anteil">
-<h3>6.77 ivhba:MP_Anliegend_Anteil</h3>
+<h3>6.78 ivhba:MP_Anliegend_Anteil</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Anliegend_Anteil</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Seite liegt an: mindestens dieser Anteil ihrer Länge liegt an der anderen Seite (Anteil)</em></p>
@@ -5280,7 +5456,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Anliegend_Winkel">
-<h3>6.78 ivhba:MP_Anliegend_Winkel</h3>
+<h3>6.79 ivhba:MP_Anliegend_Winkel</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Anliegend_Winkel</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Seite liegt an: Gegenrichtung, Azimut 180° ± dieser Winkel (Grad)</em></p>
@@ -5291,7 +5467,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Attika_Buendig">
-<h3>6.79 ivhba:MP_Attika_Buendig</h3>
+<h3>6.80 ivhba:MP_Attika_Buendig</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Attika_Buendig</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Attika fassadenbündig: Umriss des Geschosses höchstens so weit von der Seite (m)</em></p>
@@ -5302,7 +5478,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Baukoerper_Mindestflaeche">
-<h3>6.80 ivhba:MP_Baukoerper_Mindestflaeche</h3>
+<h3>6.81 ivhba:MP_Baukoerper_Mindestflaeche</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Baukoerper_Mindestflaeche</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>kleinste Fläche eines Baukörpers (m²)</em></p>
@@ -5313,7 +5489,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Baukoerper_Zone">
-<h3>6.81 ivhba:MP_Baukoerper_Zone</h3>
+<h3>6.82 ivhba:MP_Baukoerper_Zone</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Baukoerper_Zone</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Elemente gehören zum Baukörper, wenn ihr Mittelpunkt im Umriss plus diesem Abstand liegt (m)</em></p>
@@ -5324,7 +5500,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Bauvolumen_Zelle_Max">
-<h3>6.82 ivhba:MP_Bauvolumen_Zelle_Max</h3>
+<h3>6.83 ivhba:MP_Bauvolumen_Zelle_Max</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Bauvolumen_Zelle_Max</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Bauvolumen: grösste Zellweite des Höhenrasters (m)</em></p>
@@ -5335,7 +5511,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Bauvolumen_Zelle_Min">
-<h3>6.83 ivhba:MP_Bauvolumen_Zelle_Min</h3>
+<h3>6.84 ivhba:MP_Bauvolumen_Zelle_Min</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Bauvolumen_Zelle_Min</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Bauvolumen: kleinste Zellweite des Höhenrasters (m)</em></p>
@@ -5346,7 +5522,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Bauvolumen_Zellen_Max">
-<h3>6.84 ivhba:MP_Bauvolumen_Zellen_Max</h3>
+<h3>6.85 ivhba:MP_Bauvolumen_Zellen_Max</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Bauvolumen_Zellen_Max</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Bauvolumen: höchstens so viele Zellen je Achse</em></p>
@@ -5357,7 +5533,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Dach_Neigung_Max">
-<h3>6.85 ivhba:MP_Dach_Neigung_Max</h3>
+<h3>6.86 ivhba:MP_Dach_Neigung_Max</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Dach_Neigung_Max</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Dachform: Flächen steiler als dieser Winkel (Grad, Stirnflächen, Brüstungen) sagen nichts über die Dachform</em></p>
@@ -5368,7 +5544,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Dach_Neigung_Min">
-<h3>6.86 ivhba:MP_Dach_Neigung_Min</h3>
+<h3>6.87 ivhba:MP_Dach_Neigung_Min</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Dach_Neigung_Min</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Dachform: Dachflächen ab dieser Neigung (Grad) sind geneigt, flachere flach</em></p>
@@ -5379,7 +5555,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Dach_UeberGeschoss_Puffer">
-<h3>6.87 ivhba:MP_Dach_UeberGeschoss_Puffer</h3>
+<h3>6.88 ivhba:MP_Dach_UeberGeschoss_Puffer</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Dach_UeberGeschoss_Puffer</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Höhe des Geschosses: ein Dachelement gehört zum Geschoss, wenn sein Schwerpunkt höchstens so weit (m) ausserhalb des Umrisses liegt</em></p>
@@ -5390,7 +5566,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Dach_Umriss_Abstand">
-<h3>6.88 ivhba:MP_Dach_Umriss_Abstand</h3>
+<h3>6.89 ivhba:MP_Dach_Umriss_Abstand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Dach_Umriss_Abstand</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Eine Dach- oder Bodenplatte gehört zum Baukörper, wenn ihr Grundriss höchstens so weit von seinem Umriss entfernt ist (m)</em></p>
@@ -5401,7 +5577,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Dachaufbau_Ueber">
-<h3>6.89 ivhba:MP_Dachaufbau_Ueber</h3>
+<h3>6.90 ivhba:MP_Dachaufbau_Ueber</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Dachaufbau_Ueber</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Dachaufbau: Wand ragt mindestens so weit (m) über die Traufe der Seite und über das Hauptdach</em></p>
@@ -5412,7 +5588,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Fassadenflucht_Beruehrung">
-<h3>6.90 ivhba:MP_Fassadenflucht_Beruehrung</h3>
+<h3>6.91 ivhba:MP_Fassadenflucht_Beruehrung</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Fassadenflucht_Beruehrung</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Fassadenflucht: offene Wandzüge, die sich bis hierhin nahe kommen und zusammen einen Ring bilden, verbinden (m)</em></p>
@@ -5423,7 +5599,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Fassadenflucht_Schliessen">
-<h3>6.91 ivhba:MP_Fassadenflucht_Schliessen</h3>
+<h3>6.92 ivhba:MP_Fassadenflucht_Schliessen</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Fassadenflucht_Schliessen</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Fassadenflucht: Spalten im Umriss schliessen bis (m)</em></p>
@@ -5434,7 +5610,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Fassadenflucht_Vereinfachen">
-<h3>6.92 ivhba:MP_Fassadenflucht_Vereinfachen</h3>
+<h3>6.93 ivhba:MP_Fassadenflucht_Vereinfachen</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Fassadenflucht_Vereinfachen</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Fassadenflucht: Toleranz der Vereinfachung, Douglas-Peucker (m)</em></p>
@@ -5445,7 +5621,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Fassadenlinie_Probe">
-<h3>6.93 ivhba:MP_Fassadenlinie_Probe</h3>
+<h3>6.94 ivhba:MP_Fassadenlinie_Probe</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Fassadenlinie_Probe</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Fassadenlinie: Probeabstand auf dem Terrain (m)</em></p>
@@ -5456,7 +5632,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Fenster_Seite_Abstand">
-<h3>6.94 ivhba:MP_Fenster_Seite_Abstand</h3>
+<h3>6.95 ivhba:MP_Fenster_Seite_Abstand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Fenster_Seite_Abstand</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Fenster an Seite: die Wand des Fensters liegt höchstens so weit (m) von der Seitenlinie</em></p>
@@ -5467,7 +5643,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_First_Eindeutig">
-<h3>6.95 ivhba:MP_First_Eindeutig</h3>
+<h3>6.96 ivhba:MP_First_Eindeutig</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_First_Eindeutig</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Firstrichtung: Länge des Mittels der Fallrichtungen (0 bis 1), darunter kein First aus dem Dach (Längsachse)</em></p>
@@ -5478,7 +5654,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_First_Kantentoleranz">
-<h3>6.96 ivhba:MP_First_Kantentoleranz</h3>
+<h3>6.97 ivhba:MP_First_Kantentoleranz</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_First_Kantentoleranz</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Höchste Linie der Oberseite (Gesamthöhe): Kanten, deren beide Enden höchstens so weit unter dem höchsten Punkt liegen, bilden den First (m)</em></p>
@@ -5489,7 +5665,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Gebaeudeabstand_GleichesGebaeude">
-<h3>6.97 ivhba:MP_Gebaeudeabstand_GleichesGebaeude</h3>
+<h3>6.98 ivhba:MP_Gebaeudeabstand_GleichesGebaeude</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Gebaeudeabstand_GleichesGebaeude</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Gebäudeabstand: ein AV-Gebäude, das zu mehr als diesem Anteil im Gebäude liegt (oder es enthält), ist dasselbe Gebäude (Bestand), kein Nachbar</em></p>
@@ -5500,7 +5676,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Geschoss_Hoehe_Toleranz">
-<h3>6.98 ivhba:MP_Geschoss_Hoehe_Toleranz</h3>
+<h3>6.99 ivhba:MP_Geschoss_Hoehe_Toleranz</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Geschoss_Hoehe_Toleranz</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Geschosse gelten als gleich hoch, wenn ihre Höhen höchstens so viel voneinander abweichen (m)</em></p>
@@ -5511,7 +5687,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Giebel_Mindestanstieg">
-<h3>6.99 ivhba:MP_Giebel_Mindestanstieg</h3>
+<h3>6.100 ivhba:MP_Giebel_Mindestanstieg</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Giebel_Mindestanstieg</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Seite giebelseitig, wenn die Oberkante entlang der Seite mindestens so viel ansteigt (m)</em></p>
@@ -5522,7 +5698,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Grenzabstand_Streifentiefe">
-<h3>6.100 ivhba:MP_Grenzabstand_Streifentiefe</h3>
+<h3>6.101 ivhba:MP_Grenzabstand_Streifentiefe</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Grenzabstand_Streifentiefe</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Grenzabstand: so weit reicht der Streifen lotrecht vor der Seite (m)</em></p>
@@ -5533,7 +5709,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Grenze_Vorne_Spiel">
-<h3>6.101 ivhba:MP_Grenze_Vorne_Spiel</h3>
+<h3>6.102 ivhba:MP_Grenze_Vorne_Spiel</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Grenze_Vorne_Spiel</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Eine Verkehrsbaulinie zählt bis so weit hinter dem Parzellenrand (m)</em></p>
@@ -5544,7 +5720,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Gruen_Ausschluss">
-<h3>6.102 ivhba:MP_Gruen_Ausschluss</h3>
+<h3>6.103 ivhba:MP_Gruen_Ausschluss</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Gruen_Ausschluss</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Bodenbedeckung, die nie als Grünfläche zählt (geht der Liste der grünen Arten vor)</em></p>
@@ -5555,7 +5731,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Gruen_Bodenarten">
-<h3>6.103 ivhba:MP_Gruen_Bodenarten</h3>
+<h3>6.104 ivhba:MP_Gruen_Bodenarten</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Gruen_Bodenarten</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Bodenbedeckung, die als Grünfläche zählt (Teilwort im Text der AV)</em></p>
@@ -5566,7 +5742,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Hauptdach_Anteil">
-<h3>6.104 ivhba:MP_Hauptdach_Anteil</h3>
+<h3>6.105 ivhba:MP_Hauptdach_Anteil</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Hauptdach_Anteil</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Hauptdach: Dachelement mit Grundriss ab diesem Anteil der Umrissfläche</em></p>
@@ -5577,7 +5753,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Hoehenlinie_Gefaelle_Min">
-<h3>6.105 ivhba:MP_Hoehenlinie_Gefaelle_Min</h3>
+<h3>6.106 ivhba:MP_Hoehenlinie_Gefaelle_Min</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Hoehenlinie_Gefaelle_Min</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Höhenlinie: unter diesem Gefälle (m/m) kein Hang, kein Wert</em></p>
@@ -5588,7 +5764,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Hoehenlinie_Puffer">
-<h3>6.106 ivhba:MP_Hoehenlinie_Puffer</h3>
+<h3>6.107 ivhba:MP_Hoehenlinie_Puffer</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Hoehenlinie_Puffer</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Höhenlinie: Terrain im Umriss plus diesem Abstand (m)</em></p>
@@ -5599,7 +5775,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Hoehenlinie_Raster">
-<h3>6.107 ivhba:MP_Hoehenlinie_Raster</h3>
+<h3>6.108 ivhba:MP_Hoehenlinie_Raster</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Hoehenlinie_Raster</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Höhenlinie: Raster der Terrainpunkte für die Ausgleichsebene (m)</em></p>
@@ -5610,7 +5786,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Kniestock_Mindestabstand">
-<h3>6.108 ivhba:MP_Kniestock_Mindestabstand</h3>
+<h3>6.109 ivhba:MP_Kniestock_Mindestabstand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Kniestock_Mindestabstand</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Kniestock: der Geschossboden liegt mindestens so tief unter der Oberkante (m)</em></p>
@@ -5621,7 +5797,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Kniestock_ZoneBoden">
-<h3>6.109 ivhba:MP_Kniestock_ZoneBoden</h3>
+<h3>6.110 ivhba:MP_Kniestock_ZoneBoden</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Kniestock_ZoneBoden</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Kniestock: Geschossböden zählen, wenn ihr Mittelpunkt im Umriss plus diesem Abstand liegt (m)</em></p>
@@ -5632,7 +5808,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Krone_Fang">
-<h3>6.110 ivhba:MP_Krone_Fang</h3>
+<h3>6.111 ivhba:MP_Krone_Fang</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Krone_Fang</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Krone einer Aussenwand: Probe auf der Fassadenlinie; jedes Dreieck der Krone höchstens so weit (m) daneben im Grundriss zählt, es gilt der höchste Treffer</em></p>
@@ -5643,7 +5819,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Lotrecht_Kante">
-<h3>6.111 ivhba:MP_Lotrecht_Kante</h3>
+<h3>6.112 ivhba:MP_Lotrecht_Kante</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Lotrecht_Kante</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Probe lotrecht auf Dach oder Krone: liegt sie im Grundriss höchstens so weit neben einem Dreieck, zählt sie als Treffer; es gilt der höchste Treffer (m)</em></p>
@@ -5654,7 +5830,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Nebenbau_Haus_Abstand">
-<h3>6.112 ivhba:MP_Nebenbau_Haus_Abstand</h3>
+<h3>6.113 ivhba:MP_Nebenbau_Haus_Abstand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Nebenbau_Haus_Abstand</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Dach ausserhalb der Fassadenflucht ist Kandidat eines eigenen Baukörpers, wenn seine Projektion die Flucht plus diesem Abstand nicht berührt (m)</em></p>
@@ -5665,7 +5841,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Nebenbau_Krone_Toleranz">
-<h3>6.113 ivhba:MP_Nebenbau_Krone_Toleranz</h3>
+<h3>6.114 ivhba:MP_Nebenbau_Krone_Toleranz</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Nebenbau_Krone_Toleranz</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Krone beim Baukörper aus der Dachprojektion: nur Aussenwände, die höchstens so weit über das Dach reichen (die Hauswand neben dem Carport ist nicht seine Brüstung) (m)</em></p>
@@ -5676,7 +5852,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Nebenbau_Traeger_Abstand">
-<h3>6.114 ivhba:MP_Nebenbau_Traeger_Abstand</h3>
+<h3>6.115 ivhba:MP_Nebenbau_Traeger_Abstand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Nebenbau_Traeger_Abstand</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Anbauwand trägt ein Dach: Mittelpunkt in der Dachprojektion plus diesem Abstand (m)</em></p>
@@ -5687,7 +5863,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Nebenbau_Traeger_Toleranz">
-<h3>6.115 ivhba:MP_Nebenbau_Traeger_Toleranz</h3>
+<h3>6.116 ivhba:MP_Nebenbau_Traeger_Toleranz</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Nebenbau_Traeger_Toleranz</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Träger endet höchstens so weit von der Unterseite des Dachs (m)</em></p>
@@ -5698,7 +5874,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Nebenbau_Wandzone">
-<h3>6.116 ivhba:MP_Nebenbau_Wandzone</h3>
+<h3>6.117 ivhba:MP_Nebenbau_Wandzone</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Nebenbau_Wandzone</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Krone beim Baukörper aus der Dachprojektion: Aussenwände mit Mittelpunkt im Umriss plus diesem Abstand (m)</em></p>
@@ -5709,7 +5885,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Oberkante_Abstand">
-<h3>6.117 ivhba:MP_Oberkante_Abstand</h3>
+<h3>6.118 ivhba:MP_Oberkante_Abstand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Oberkante_Abstand</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Oberkante der Dachkonstruktion: Probeabstand entlang der Fassadenflucht und Tiefe nach hinten (m)</em></p>
@@ -5719,8 +5895,19 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 <tr><th>skos:editorialNote</th><td>Begründung: Auflösung der Messung (Raster oder Probeabstand); ein kleinerer Wert misst genauer, rechnet aber länger; das Recht nennt keinen Wert.</td></tr>
 </tbody></table></div>
 </section>
+<section id="MP_Oberkante_Luecke">
+<h3>6.119 ivhba:MP_Oberkante_Luecke</h3>
+<p><code>https://w3id.org/ivhb/ableitung#MP_Oberkante_Luecke</code></p>
+<p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
+<p><em>Oberkante einer Seite: eine Probe ohne Treffer (zwischen zwei Sparren) bekommt die Höhe der Nachbarn, wenn einer höchstens so weit (m) entfernt ist</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>ivhb:wert</th><td>3.0</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Toleranz für Fugen und Rundung im Modell, damit Teile, die sich im Bau berühren, auch in der Messung zusammengehören; das Recht nennt keinen Wert.<br>Die Oberkante der Dachkonstruktion ist eine durchgehende Linie (IVHB Anhang 1, Ziffer 5.2), auch wenn das Modell nur Sparren hat.</td></tr>
+</tbody></table></div>
+</section>
 <section id="MP_OffeneTeile_Hoechstanteil">
-<h3>6.118 ivhba:MP_OffeneTeile_Hoechstanteil</h3>
+<h3>6.120 ivhba:MP_OffeneTeile_Hoechstanteil</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_OffeneTeile_Hoechstanteil</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Offene Teile: mehr als dieser Anteil am Volumen deutet auf fehlende Wände; dann zählt das ganze Volumen</em></p>
@@ -5731,7 +5918,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_OffenerTeil_Abschluss_Abstand">
-<h3>6.119 ivhba:MP_OffenerTeil_Abschluss_Abstand</h3>
+<h3>6.121 ivhba:MP_OffenerTeil_Abschluss_Abstand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_OffenerTeil_Abschluss_Abstand</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Offener Teil: ein Abschluss grenzt an ihn, wenn sein Grundriss höchstens so weit (m) vom Teil liegt</em></p>
@@ -5742,7 +5929,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_OffenerTeil_Umriss_Toleranz">
-<h3>6.120 ivhba:MP_OffenerTeil_Umriss_Toleranz</h3>
+<h3>6.122 ivhba:MP_OffenerTeil_Umriss_Toleranz</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_OffenerTeil_Umriss_Toleranz</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Offener Teil: ein Abschluss liegt ausserhalb des Umrisses, wenn mehr als die Hälfte seines Grundrisses über den Umriss plus diese Toleranz (m) hinausreicht</em></p>
@@ -5753,7 +5940,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_RaumFenster_Abstand">
-<h3>6.121 ivhba:MP_RaumFenster_Abstand</h3>
+<h3>6.123 ivhba:MP_RaumFenster_Abstand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_RaumFenster_Abstand</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Raum-Fenster-Grenze: das Fenster liegt höchstens so weit (m) vom Raum (Projektion)</em></p>
@@ -5764,7 +5951,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_RaumTuer_Abstand">
-<h3>6.122 ivhba:MP_RaumTuer_Abstand</h3>
+<h3>6.124 ivhba:MP_RaumTuer_Abstand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_RaumTuer_Abstand</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Raum-Tür-Grenze: die Tür liegt höchstens so weit (m) vom Raum (Projektion)</em></p>
@@ -5775,7 +5962,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_RaumWand_Abstand">
-<h3>6.123 ivhba:MP_RaumWand_Abstand</h3>
+<h3>6.125 ivhba:MP_RaumWand_Abstand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_RaumWand_Abstand</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Raum-Wand-Grenze: eine Wand begrenzt einen Raum, wenn ihre Projektion höchstens so weit (m) von der des Raums liegt</em></p>
@@ -5786,7 +5973,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Ruecksprung_Puffer">
-<h3>6.124 ivhba:MP_Ruecksprung_Puffer</h3>
+<h3>6.126 ivhba:MP_Ruecksprung_Puffer</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Ruecksprung_Puffer</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Rücksprung (innerer Ring, Attika): konvexe Hülle plus dieser Abstand, dort wird nicht hinter der Fassadenflucht gesucht (m)</em></p>
@@ -5797,7 +5984,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Schnitt_Flaeche_Min">
-<h3>6.125 ivhba:MP_Schnitt_Flaeche_Min</h3>
+<h3>6.127 ivhba:MP_Schnitt_Flaeche_Min</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Schnitt_Flaeche_Min</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Gebäudeabstand: kleinste Fläche des Schnitts von Eckband und Nachbar, damit die Seite zählt (m²)</em></p>
@@ -5809,7 +5996,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Schraegdach_Anteil">
-<h3>6.126 ivhba:MP_Schraegdach_Anteil</h3>
+<h3>6.128 ivhba:MP_Schraegdach_Anteil</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Schraegdach_Anteil</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Dachform: ein Dach mit mindestens diesem Anteil geneigter Fläche ist ein Schrägdach, sonst ein Flachdach</em></p>
@@ -5819,8 +6006,19 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 <tr><th>skos:editorialNote</th><td>Begründung: Schwelle, mit der die Prüfung ein Bauteil oder eine Seite einem Begriff zuordnet, den das Recht nur in Worten fasst; das Recht nennt keinen Wert.</td></tr>
 </tbody></table></div>
 </section>
+<section id="MP_Seite_Endabstand">
+<h3>6.129 ivhba:MP_Seite_Endabstand</h3>
+<p><code>https://w3id.org/ivhb/ableitung#MP_Seite_Endabstand</code></p>
+<p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
+<p><em>Oberkante einer Seite: die Proben beginnen und enden so weit (m) innerhalb ihrer Ecken</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>ivhb:wert</th><td>0.05</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Toleranz für Fugen und Rundung im Modell, damit Teile, die sich im Bau berühren, auch in der Messung zusammengehören; das Recht nennt keinen Wert.<br>An der Ecke zu einem höheren Bauteil (Wintergarten am Hauptbau) gehört dessen Dach nicht zur Seite (IVHB Anhang 1, Ziffer 5.2: Fassadenhöhe je Fassade).</td></tr>
+</tbody></table></div>
+</section>
 <section id="MP_Seite_Mindestlaenge">
-<h3>6.127 ivhba:MP_Seite_Mindestlaenge</h3>
+<h3>6.130 ivhba:MP_Seite_Mindestlaenge</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Seite_Mindestlaenge</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Seiten des Baukörpers unter dieser Länge zählen nicht (m)</em></p>
@@ -5831,7 +6029,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Splitter_Halbbreite">
-<h3>6.128 ivhba:MP_Splitter_Halbbreite</h3>
+<h3>6.131 ivhba:MP_Splitter_Halbbreite</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Splitter_Halbbreite</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Vorspringende Teile: Streifen, die schmaler sind als das Doppelte dieses Werts, zählen nicht (m)</em></p>
@@ -5842,7 +6040,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Strassengebiet_Angrenzend">
-<h3>6.129 ivhba:MP_Strassengebiet_Angrenzend</h3>
+<h3>6.132 ivhba:MP_Strassengebiet_Angrenzend</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Strassengebiet_Angrenzend</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Strassengebiet grenzt an die Parzelle: höchstens dieser Abstand (m)</em></p>
@@ -5853,7 +6051,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Talseite_Grenzwinkel">
-<h3>6.130 ivhba:MP_Talseite_Grenzwinkel</h3>
+<h3>6.133 ivhba:MP_Talseite_Grenzwinkel</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Talseite_Grenzwinkel</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Grenzwinkel der Talseite (Voreinstellung 45°)</em></p>
@@ -5866,7 +6064,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Traufseite_Eindeutig">
-<h3>6.131 ivhba:MP_Traufseite_Eindeutig</h3>
+<h3>6.134 ivhba:MP_Traufseite_Eindeutig</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Traufseite_Eindeutig</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Rücksprung: ein Umriss, der länger ist als dieses Vielfache seiner Breite, hat eine klare Längsachse (Traufseiten = lange Seiten)</em></p>
@@ -5877,7 +6075,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Umriss_Puffer">
-<h3>6.132 ivhba:MP_Umriss_Puffer</h3>
+<h3>6.135 ivhba:MP_Umriss_Puffer</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Umriss_Puffer</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Ein Punkt gilt als im Umriss, wenn er höchstens so weit ausserhalb liegt (m)</em></p>
@@ -5888,7 +6086,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Untergeschoss_Probeabstand">
-<h3>6.133 ivhba:MP_Untergeschoss_Probeabstand</h3>
+<h3>6.136 ivhba:MP_Untergeschoss_Probeabstand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Untergeschoss_Probeabstand</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Untergeschoss: Abstand der Proben entlang der Fassadenlinie (m)</em></p>
@@ -5899,7 +6097,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="MP_Vorsprung_Flaeche_Min">
-<h3>6.134 ivhba:MP_Vorsprung_Flaeche_Min</h3>
+<h3>6.137 ivhba:MP_Vorsprung_Flaeche_Min</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Vorsprung_Flaeche_Min</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
 <p><em>Vorspringende Teile: kleinste Fläche, damit ein Teil zählt (m²)</em></p>
@@ -5910,7 +6108,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="Raumkoerper">
-<h3>6.135 ivhba:Raumkoerper</h3>
+<h3>6.138 ivhba:Raumkoerper</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Raumkoerper</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
 <p><em>Raumkörper (Auswahl)</em></p>
@@ -5919,7 +6117,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="Rechnen">
-<h3>6.136 ivhba:Rechnen</h3>
+<h3>6.139 ivhba:Rechnen</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Rechnen</code></p>
 <p class="typ">a <a href="../ableitung.html#Regelart">ivhba:Regelart</a></p>
 <p><em>Rechnen</em></p>
@@ -5928,7 +6126,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="SwissALTI3D_05">
-<h3>6.137 ivhba:SwissALTI3D_05</h3>
+<h3>6.140 ivhba:SwissALTI3D_05</h3>
 <p><code>https://w3id.org/ivhb/ableitung#SwissALTI3D_05</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
 <p><em>swissALTI3D 0.5 m (swisstopo, Ausgabe 2026), linear interpoliert, Kasten um alle Baukörper plus 6 m</em></p>
@@ -5937,7 +6135,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="Traeger">
-<h3>6.138 ivhba:Traeger</h3>
+<h3>6.141 ivhba:Traeger</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Traeger</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
 <p><em>Träger (Auswahl)</em></p>
@@ -5948,7 +6146,7 @@ WHERE { ?gs a ivhba:AVParzelle ; ivhba:flaeche ?a . ?b a bot:Building }</pre></d
 </tbody></table></div>
 </section>
 <section id="UeberdeckterTeilRezept">
-<h3>6.139 ivhba:UeberdeckterTeilRezept</h3>
+<h3>6.142 ivhba:UeberdeckterTeilRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#UeberdeckterTeilRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -5974,7 +6172,7 @@ CONSTRUCT { ?t a ivhba:UeberdeckterTeil ; ivhba:teilVon ?b ; ivhba:umgrenzungsan
 </tbody></table></div>
 </section>
 <section id="Urteil">
-<h3>6.140 ivhba:Urteil</h3>
+<h3>6.143 ivhba:Urteil</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Urteil</code></p>
 <p class="typ">a <a href="../ableitung.html#Regelart">ivhba:Regelart</a></p>
 <p><em>Urteil</em></p>
@@ -5983,7 +6181,7 @@ CONSTRUCT { ?t a ivhba:UeberdeckterTeil ; ivhba:teilVon ?b ; ivhba:umgrenzungsan
 </tbody></table></div>
 </section>
 <section id="absturzsicherungRezept">
-<h3>6.141 ivhba:absturzsicherungRezept</h3>
+<h3>6.144 ivhba:absturzsicherungRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#absturzsicherungRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6007,7 +6205,7 @@ CONSTRUCT { ?e ivhb:absturzsicherungAn ?s ; ivhb:rueckversatz ?r ; ivhb:oberkant
 </tbody></table></div>
 </section>
 <section id="anSeiteRezept">
-<h3>6.142 ivhba:anSeiteRezept</h3>
+<h3>6.145 ivhba:anSeiteRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#anSeiteRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6028,7 +6226,7 @@ CONSTRUCT { ?f ivhb:anSeite ?s } WHERE {
 </tbody></table></div>
 </section>
 <section id="anbauteRezept">
-<h3>6.143 ivhba:anbauteRezept</h3>
+<h3>6.146 ivhba:anbauteRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#anbauteRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6063,7 +6261,7 @@ CONSTRUCT { ?k a ivhb:Anbaute . } WHERE {
 </tbody></table></div>
 </section>
 <section id="anliegendRezept">
-<h3>6.144 ivhba:anliegendRezept</h3>
+<h3>6.147 ivhba:anliegendRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#anliegendRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6082,7 +6280,7 @@ CONSTRUCT { ?s ivhb:anliegend ?an . } WHERE {
 </tbody></table></div>
 </section>
 <section id="anrechenbareGebaeudeflaecheAbleitung">
-<h3>6.145 ivhba:anrechenbareGebaeudeflaecheAbleitung</h3>
+<h3>6.148 ivhba:anrechenbareGebaeudeflaecheAbleitung</h3>
 <p><code>https://w3id.org/ivhb/ableitung#anrechenbareGebaeudeflaecheAbleitung</code></p>
 <p class="typ">a <a href="../ableitung.html#Ableitung">ivhba:Ableitung</a></p>
 <div class="t"><table><tbody>
@@ -6091,7 +6289,7 @@ CONSTRUCT { ?s ivhb:anliegend ?an . } WHERE {
 </tbody></table></div>
 </section>
 <section id="anrechenbareGebaeudeflaecheRezept">
-<h3>6.146 ivhba:anrechenbareGebaeudeflaecheRezept</h3>
+<h3>6.149 ivhba:anrechenbareGebaeudeflaecheRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#anrechenbareGebaeudeflaecheRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6111,7 +6309,7 @@ SELECT ?b (ROUND(geo3d:flaeche2D(?vg) * ?je) / ?je AS ?h) (?vg AS ?flaeche) WHER
 </tbody></table></div>
 </section>
 <section id="anrechenbareGruenflaecheRezept">
-<h3>6.147 ivhba:anrechenbareGruenflaecheRezept</h3>
+<h3>6.150 ivhba:anrechenbareGruenflaecheRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#anrechenbareGruenflaecheRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6133,7 +6331,7 @@ CONSTRUCT { ?pz ivhb:anrechenbareGruenflaeche ?a ; ivhba:anrechenbareGruenflaech
 </tbody></table></div>
 </section>
 <section id="baukoerperRezept">
-<h3>6.148 ivhba:baukoerperRezept</h3>
+<h3>6.151 ivhba:baukoerperRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#baukoerperRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6159,7 +6357,7 @@ CONSTRUCT { ?k geo3d:zone ?zo ; geo3d:zoneBoden ?zb ; geo3d:zurueck ?zr ; geo3d:
 </tbody></table></div>
 </section>
 <section id="bodenUeberTerrain_B1">
-<h3>6.149 ivhba:bodenUeberTerrain_B1</h3>
+<h3>6.152 ivhba:bodenUeberTerrain_B1</h3>
 <p><code>https://w3id.org/ivhb/ableitung#bodenUeberTerrain_B1</code></p>
 <p class="typ">a <a href="../ableitung.html#Ableitung">ivhba:Ableitung</a></p>
 <div class="t"><table><tbody>
@@ -6168,7 +6366,7 @@ CONSTRUCT { ?k geo3d:zone ?zo ; geo3d:zoneBoden ?zb ; geo3d:zurueck ?zr ; geo3d:
 </tbody></table></div>
 </section>
 <section id="dachNeigungRezept">
-<h3>6.150 ivhba:dachNeigungRezept</h3>
+<h3>6.153 ivhba:dachNeigungRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#dachNeigungRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6189,7 +6387,7 @@ CONSTRUCT { ?k ivhb:schraegdach ?sd ; ivhb:dachNeigung ?n . } WHERE {
 </tbody></table></div>
 </section>
 <section id="dachRezept">
-<h3>6.151 ivhba:dachRezept</h3>
+<h3>6.154 ivhba:dachRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#dachRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6205,7 +6403,7 @@ CONSTRUCT { ?k geo3d:dach ?e . } WHERE {
 </tbody></table></div>
 </section>
 <section id="dachprojektionRezept">
-<h3>6.152 ivhba:dachprojektionRezept</h3>
+<h3>6.155 ivhba:dachprojektionRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#dachprojektionRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6249,7 +6447,7 @@ CONSTRUCT { ?k a geo3d:Baukoerper ; geo3d:nr ?nr ; geo3d:umriss ?u ; geo3d:umris
 </tbody></table></div>
 </section>
 <section id="fassadenHoeheRezept">
-<h3>6.153 ivhba:fassadenHoeheRezept</h3>
+<h3>6.156 ivhba:fassadenHoeheRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#fassadenHoeheRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6263,7 +6461,7 @@ SELECT ?k ?art (MAX(?hs) AS ?h) (ROUND(MAX(?hs) * ?je) / ?je AS ?h1mm) (COUNT(?s
 </tbody></table></div>
 </section>
 <section id="fassadenfluchtRezept">
-<h3>6.154 ivhba:fassadenfluchtRezept</h3>
+<h3>6.157 ivhba:fassadenfluchtRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#fassadenfluchtRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6274,12 +6472,12 @@ CONSTRUCT { ?k a geo3d:Baukoerper ; geo3d:nr ?nr ; geo3d:umriss ?u . &lt;urn:fas
     ivhba:vereinfachen/ivhb:wert ?vf ; ivhba:mindestflaeche/ivhb:wert ?mf ; ivhba:beruehrung/ivhb:wert ?bt .
   { SELECT ?grp (CONCAT(&quot;GEOMETRYCOLLECTION Z (&quot;, GROUP_CONCAT(STR(?w); separator=&quot;, &quot;), &quot;)&quot;) AS ?gc) WHERE {
       ivhb:Fassadenflucht ivhba:bestimmtDurch/ivhba:auf ?grp . ?g ivhba:gruppe ?grp . ?e ivhba:inGruppe ?g ; geo:hasGeometry/geo:asWKT ?w
-      FILTER NOT EXISTS { ?e geo3d:nebenbauWand true }
+      FILTER NOT EXISTS { ?e geo3d:nebenbauWand true } FILTER NOT EXISTS { ?e geo3d:unterniveauTeil true }   # § 2c ABV
     } GROUP BY ?grp }
   { SELECT ?grp (CONCAT(&quot;GEOMETRYCOLLECTION (&quot;, GROUP_CONCAT(?rj; separator=&quot;, &quot;), &quot;)&quot;) AS ?jeGebaeude) WHERE {   # Ringe je Gebäude
       { SELECT ?grp ?g (CONCAT(&quot;GEOMETRYCOLLECTION Z (&quot;, GROUP_CONCAT(STR(?wg); separator=&quot;, &quot;), &quot;)&quot;) AS ?gcg) WHERE {
           ivhb:Fassadenflucht ivhba:bestimmtDurch/ivhba:auf ?grp . ?g ivhba:gruppe ?grp . ?eg ivhba:inGruppe ?g ; geo:hasGeometry/geo:asWKT ?wg
-          FILTER NOT EXISTS { ?eg geo3d:nebenbauWand true }
+          FILTER NOT EXISTS { ?eg geo3d:nebenbauWand true } FILTER NOT EXISTS { ?eg geo3d:unterniveauTeil true }
         } GROUP BY ?grp ?g }
       ivhb:Fassadenflucht ivhba:bestimmtDurch ?rzg . ?rzg ivhba:auf ?grp ; ivhba:schliessen/ivhb:wert ?slg ;
         ivhba:vereinfachen/ivhb:wert ?vfg ; ivhba:mindestflaeche/ivhb:wert ?mfg ; ivhba:beruehrung/ivhb:wert ?btg .
@@ -6300,7 +6498,7 @@ CONSTRUCT { ?k a geo3d:Baukoerper ; geo3d:nr ?nr ; geo3d:umriss ?u . &lt;urn:fas
 </tbody></table></div>
 </section>
 <section id="fensterBegrenztRaumRezept">
-<h3>6.155 ivhba:fensterBegrenztRaumRezept</h3>
+<h3>6.158 ivhba:fensterBegrenztRaumRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#fensterBegrenztRaumRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6323,7 +6521,7 @@ CONSTRUCT { ?f ivhba:fensterBegrenztRaum ?r } WHERE {
 </tbody></table></div>
 </section>
 <section id="fensterflaecheRezept">
-<h3>6.156 ivhba:fensterflaecheRezept</h3>
+<h3>6.159 ivhba:fensterflaecheRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#fensterflaecheRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6337,7 +6535,7 @@ CONSTRUCT { ?f ivhb:fensterflaeche ?a } WHERE {
 </tbody></table></div>
 </section>
 <section id="flaecheInnerhalbAussenwaendeRezept">
-<h3>6.157 ivhba:flaecheInnerhalbAussenwaendeRezept</h3>
+<h3>6.160 ivhba:flaecheInnerhalbAussenwaendeRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#flaecheInnerhalbAussenwaendeRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6355,7 +6553,7 @@ CONSTRUCT { ?st ivhba:flaecheInnerhalbAussenwaende ?a } WHERE {
 </tbody></table></div>
 </section>
 <section id="gebaeudeAbstandRezept">
-<h3>6.158 ivhba:gebaeudeAbstandRezept</h3>
+<h3>6.161 ivhba:gebaeudeAbstandRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#gebaeudeAbstandRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6400,14 +6598,16 @@ SELECT ?s ?n (MIN(?a) AS ?h) (STRAFTER(STRAFTER(MIN(?schl), &quot;|&quot;), &quo
 </tbody></table></div>
 </section>
 <section id="gebaeudeBreiteRezept">
-<h3>6.159 ivhba:gebaeudeBreiteRezept</h3>
+<h3>6.162 ivhba:gebaeudeBreiteRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#gebaeudeBreiteRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
 <tr><th>ivhba:verfahren</th><td><a href="../ableitung.html#Geo3dAbfrage">ivhba:Geo3dAbfrage</a></td></tr>
 <tr><th>ivhba:regel</th><td>[ sh:select <details><summary>SELECT ?k (ROUND(MIN(?l) * ?je) / ?je AS ?h) (MIN(?t) AS ?linie) WHERE {   # ?li …</summary><pre>
 SELECT ?k (ROUND(MIN(?l) * ?je) / ?je AS ?h) (MIN(?t) AS ?linie) WHERE {   # ?linie = die gemessene Seite (gleich lange: kleinster Text)
-  ?k a geo3d:Baukoerper ; geo3d:umriss ?u .
+  ?k a geo3d:Baukoerper ; geo3d:umriss ?u0 .
+  OPTIONAL { SELECT ?k (GROUP_CONCAT(REPLACE(STR(?vt), &quot;^&lt;[^&gt;]*&gt; *&quot;, &quot;&quot;); separator=&quot;, &quot;) AS ?vg) WHERE { ?k geo3d:seite ?sv . ?sv geo3d:vorsprungTeil ?vt } GROUP BY ?k }
+  BIND(IF(BOUND(?vg), geo3d:vereinige(CONCAT(&quot;GEOMETRYCOLLECTION (&quot;, REPLACE(STR(?u0), &quot;^&lt;[^&gt;]*&gt; *&quot;, &quot;&quot;), &quot;, &quot;, ?vg, &quot;)&quot;)), ?u0) AS ?u)   # mit den Vorsprüngen, die zum Gebäude zählen
   ivhb:gebaeudeBreite ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)
   BIND(geo3d:seiten(geo3d:minRechteck(?u)) AS ?r)
   VALUES ?i { 1 2 3 4 }
@@ -6418,14 +6618,16 @@ SELECT ?k (ROUND(MIN(?l) * ?je) / ?je AS ?h) (MIN(?t) AS ?linie) WHERE {   # ?li
 </tbody></table></div>
 </section>
 <section id="gebaeudeLaengeRezept">
-<h3>6.160 ivhba:gebaeudeLaengeRezept</h3>
+<h3>6.163 ivhba:gebaeudeLaengeRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#gebaeudeLaengeRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
 <tr><th>ivhba:verfahren</th><td><a href="../ableitung.html#Geo3dAbfrage">ivhba:Geo3dAbfrage</a></td></tr>
 <tr><th>ivhba:regel</th><td>[ sh:select <details><summary>SELECT ?k (ROUND(MAX(?l) * ?je) / ?je AS ?h) (MIN(?t) AS ?linie) WHERE {   # ?li …</summary><pre>
 SELECT ?k (ROUND(MAX(?l) * ?je) / ?je AS ?h) (MIN(?t) AS ?linie) WHERE {   # ?linie = die gemessene Seite (gleich lange: kleinster Text)
-  ?k a geo3d:Baukoerper ; geo3d:umriss ?u .
+  ?k a geo3d:Baukoerper ; geo3d:umriss ?u0 .
+  OPTIONAL { SELECT ?k (GROUP_CONCAT(REPLACE(STR(?vt), &quot;^&lt;[^&gt;]*&gt; *&quot;, &quot;&quot;); separator=&quot;, &quot;) AS ?vg) WHERE { ?k geo3d:seite ?sv . ?sv geo3d:vorsprungTeil ?vt } GROUP BY ?k }
+  BIND(IF(BOUND(?vg), geo3d:vereinige(CONCAT(&quot;GEOMETRYCOLLECTION (&quot;, REPLACE(STR(?u0), &quot;^&lt;[^&gt;]*&gt; *&quot;, &quot;&quot;), &quot;, &quot;, ?vg, &quot;)&quot;)), ?u0) AS ?u)   # mit den Vorsprüngen, die zum Gebäude zählen
   ivhb:gebaeudeLaenge ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)
   BIND(geo3d:seiten(geo3d:minRechteck(?u)) AS ?r)
   VALUES ?i { 1 2 3 4 }
@@ -6436,7 +6638,7 @@ SELECT ?k (ROUND(MAX(?l) * ?je) / ?je AS ?h) (MIN(?t) AS ?linie) WHERE {   # ?li
 </tbody></table></div>
 </section>
 <section id="gesamtHoeheAbleitung">
-<h3>6.161 ivhba:gesamtHoeheAbleitung</h3>
+<h3>6.164 ivhba:gesamtHoeheAbleitung</h3>
 <p><code>https://w3id.org/ivhb/ableitung#gesamtHoeheAbleitung</code></p>
 <p class="typ">a <a href="../ableitung.html#Ableitung">ivhba:Ableitung</a></p>
 <div class="t"><table><tbody>
@@ -6446,7 +6648,7 @@ SELECT ?k (ROUND(MAX(?l) * ?je) / ?je AS ?h) (MIN(?t) AS ?linie) WHERE {   # ?li
 </tbody></table></div>
 </section>
 <section id="gesamtHoeheRezept">
-<h3>6.162 ivhba:gesamtHoeheRezept</h3>
+<h3>6.165 ivhba:gesamtHoeheRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#gesamtHoeheRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6465,7 +6667,10 @@ SELECT ?k ?zo ?zu ?h ?n ?lbfalsch ?linie WHERE {
   ivhba:MP_First_Kantentoleranz ivhb:wert ?kante .
   ivhb:gesamtHoehe ivhba:aufloesung ?aufl .
   ?ter a ivhba:Terrainquelle ; geo:hasGeometry/geo:asWKT ?tw .
-  BIND(geo3d:lotlinie(geo3d:lotrechtAuf(geo3d:hoechsteLinie(?roh, ?abstand, ?kante), ?oben), ?tw) AS ?linie)   # massgebender Punkt und Terrainfuss
+  ?k geo3d:umriss ?u .
+  # Auslegung: der höchste Punkt der Dachkonstruktion gilt über die ganze Firstlinie bis zur Fassadenflucht; massgebend ist das
+  # tiefste Terrain lotrecht darunter (IVHB Anhang 1 Ziffer 5.1). Die Firstlinie wird waagrecht bis zum Umriss verlängert
+  BIND(geo3d:lotlinie(geo3d:verlaengereBisFlucht(geo3d:lotrechtAuf(geo3d:hoechsteLinie(?roh, ?abstand, ?kante), ?oben), ?u, ?abstand, ?kante), ?tw) AS ?linie)   # massgebender Punkt und Terrainfuss
   BIND(geo3d:maxZ(?linie) AS ?zo)
   BIND(geo3d:minZ(?linie) AS ?zu)
   BIND(1.0e0 / xsd:double(?aufl) AS ?je)
@@ -6474,7 +6679,7 @@ SELECT ?k ?zo ?zu ?h ?n ?lbfalsch ?linie WHERE {
 </tbody></table></div>
 </section>
 <section id="gesamtLaengeRezept">
-<h3>6.163 ivhba:gesamtLaengeRezept</h3>
+<h3>6.166 ivhba:gesamtLaengeRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#gesamtLaengeRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6495,7 +6700,7 @@ SELECT ?k (ROUND(MAX(?l) * ?je) / ?je AS ?h) (MIN(?t) AS ?linie) WHERE {   # ?li
 </tbody></table></div>
 </section>
 <section id="geschossart_B1">
-<h3>6.164 ivhba:geschossart_B1</h3>
+<h3>6.167 ivhba:geschossart_B1</h3>
 <p><code>https://w3id.org/ivhb/ableitung#geschossart_B1</code></p>
 <p class="typ">a <a href="../ableitung.html#Ableitung">ivhba:Ableitung</a></p>
 <div class="t"><table><tbody>
@@ -6504,7 +6709,7 @@ SELECT ?k (ROUND(MAX(?l) * ?je) / ?je AS ?h) (MIN(?t) AS ?linie) WHERE {   # ?li
 </tbody></table></div>
 </section>
 <section id="giebelseiteRezept">
-<h3>6.165 ivhba:giebelseiteRezept</h3>
+<h3>6.168 ivhba:giebelseiteRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#giebelseiteRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6548,11 +6753,13 @@ CONSTRUCT { ?s ivhb:giebelseite ?gs ; geo3d:oberkante ?ok . ?k geo3d:dachLbFalsc
     } GROUP BY ?s }
   ivhba:MP_Oberkante_Abstand ivhb:wert ?abst . ivhba:MP_Krone_Fang ivhb:wert ?fang . ivhba:MP_Lotrecht_Kante ivhb:wert ?kante .
   ivhba:MP_Seite_Mindestlaenge ivhb:wert ?minlen . ivhba:MP_Giebel_Mindestanstieg ivhb:wert ?anstieg .
-  BIND(geo3d:probenEntlang(?sw, ?abst) AS ?pr)
+  ivhba:MP_Seite_Endabstand ivhb:wert ?rand .
+  BIND(geo3d:probenEntlang(?sw, ?abst, ?rand) AS ?pr)   # nicht auf der Ecke: dort steht oft ein höheres Bauteil an
   BIND(geo3d:ersetzeLeer(geo3d:lotrechtJePunkt(?pr, ?dach, ?kante),
        geo3d:leerIn(geo3d:lotrechtJePunkt(geo3d:nachInnen(?pr, ?sw, ?u, ?abst), ?dach, ?kante), ?zr)) AS ?hd)
   BIND(geo3d:lotrechtJePunkt(?pr, COALESCE(?krone, &quot;&quot;), ?fang) AS ?hk)   # Krone an der Fassadenflucht
-  BIND(geo3d:ohneLeer(geo3d:maxJePunkt(?hd, ?hk)) AS ?ok)
+  ivhba:MP_Oberkante_Luecke ivhb:wert ?luecke .
+  BIND(geo3d:ohneLeer(geo3d:maxJePunkt(geo3d:fuelleLuecken(?hd, ?luecke), ?hk)) AS ?ok)   # zwischen den Sparren läuft die Oberkante durch, vor der Krone
   BIND(geo3d:anzahl(?ok) AS ?np)
   FILTER(?len &gt;= ?minlen &amp;&amp; ?np &gt;= 2)
   BIND(IF(BOUND(?dachG), geo3d:ohneLeer(geo3d:ersetzeLeer(geo3d:lotrechtJePunkt(?pr, ?dachG, ?kante),
@@ -6563,7 +6770,7 @@ CONSTRUCT { ?s ivhb:giebelseite ?gs ; geo3d:oberkante ?ok . ?k geo3d:dachLbFalsc
 </tbody></table></div>
 </section>
 <section id="grenzAbstandLotrechtRezept">
-<h3>6.166 ivhba:grenzAbstandLotrechtRezept</h3>
+<h3>6.169 ivhba:grenzAbstandLotrechtRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#grenzAbstandLotrechtRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6587,7 +6794,7 @@ CONSTRUCT { ?s ivhba:grenzAbstandLotrecht ?a ; ivhba:grenzAbstandLotrechtMesslin
 </tbody></table></div>
 </section>
 <section id="grenzAbstandRezept">
-<h3>6.167 ivhba:grenzAbstandRezept</h3>
+<h3>6.170 ivhba:grenzAbstandRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#grenzAbstandRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6611,7 +6818,7 @@ CONSTRUCT { ?s ivhb:grenzAbstand ?a ; ivhba:grenzAbstandMesslinie ?linie . } WHE
 </tbody></table></div>
 </section>
 <section id="grundflaecheRezept">
-<h3>6.168 ivhba:grundflaecheRezept</h3>
+<h3>6.171 ivhba:grundflaecheRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#grundflaecheRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6625,7 +6832,7 @@ SELECT ?k (ROUND(geo3d:flaeche2D(?u) * ?je) / ?je AS ?h) WHERE {
 </tbody></table></div>
 </section>
 <section id="huellvolumenRezept">
-<h3>6.169 ivhba:huellvolumenRezept</h3>
+<h3>6.172 ivhba:huellvolumenRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#huellvolumenRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6642,7 +6849,7 @@ CONSTRUCT { ?b ivhba:huellvolumen ?v } WHERE {
 </tbody></table></div>
 </section>
 <section id="istAussenwandRezept">
-<h3>6.170 ivhba:istAussenwandRezept</h3>
+<h3>6.173 ivhba:istAussenwandRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#istAussenwandRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6652,7 +6859,7 @@ CONSTRUCT { ?w ivhb:istAussenwand ?x } WHERE { { ?w a ivhb:Aussenwand BIND(true 
 </tbody></table></div>
 </section>
 <section id="istAussenwand_A1">
-<h3>6.171 ivhba:istAussenwand_A1</h3>
+<h3>6.174 ivhba:istAussenwand_A1</h3>
 <p><code>https://w3id.org/ivhb/ableitung#istAussenwand_A1</code></p>
 <p class="typ">a <a href="../ableitung.html#Ableitung">ivhba:Ableitung</a></p>
 <div class="t"><table><tbody>
@@ -6664,7 +6871,7 @@ CONSTRUCT { ?w ivhb:istAussenwand ?x } WHERE { { ?w a ivhb:Aussenwand BIND(true 
 </tbody></table></div>
 </section>
 <section id="kniestockHoeheRezept">
-<h3>6.172 ivhba:kniestockHoeheRezept</h3>
+<h3>6.175 ivhba:kniestockHoeheRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#kniestockHoeheRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6690,7 +6897,7 @@ SELECT ?k ?oben (MAX(?top) AS ?boden) (?oben - MAX(?top) AS ?h) (ROUND((?oben - 
 </tbody></table></div>
 </section>
 <section id="kniestockHoehe_B1">
-<h3>6.173 ivhba:kniestockHoehe_B1</h3>
+<h3>6.176 ivhba:kniestockHoehe_B1</h3>
 <p><code>https://w3id.org/ivhb/ableitung#kniestockHoehe_B1</code></p>
 <p class="typ">a <a href="../ableitung.html#Ableitung">ivhba:Ableitung</a></p>
 <div class="t"><table><tbody>
@@ -6699,7 +6906,7 @@ SELECT ?k ?oben (MAX(?top) AS ?boden) (?oben - MAX(?top) AS ?h) (ROUND((?oben - 
 </tbody></table></div>
 </section>
 <section id="kroneWandRezept">
-<h3>6.174 ivhba:kroneWandRezept</h3>
+<h3>6.177 ivhba:kroneWandRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#kroneWandRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6718,7 +6925,7 @@ CONSTRUCT { ?k geo3d:kroneWand ?wand . } WHERE {
 </tbody></table></div>
 </section>
 <section id="lichteHoeheHalbeFlaecheRezept">
-<h3>6.175 ivhba:lichteHoeheHalbeFlaecheRezept</h3>
+<h3>6.178 ivhba:lichteHoeheHalbeFlaecheRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#lichteHoeheHalbeFlaecheRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6735,7 +6942,7 @@ CONSTRUCT { ?r ivhb:lichteHoeheHalbeFlaeche ?h . } WHERE {
 </tbody></table></div>
 </section>
 <section id="lichteHoeheRezept">
-<h3>6.176 ivhba:lichteHoeheRezept</h3>
+<h3>6.179 ivhba:lichteHoeheRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#lichteHoeheRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6751,7 +6958,7 @@ CONSTRUCT { ?r ivhb:lichteHoehe ?h . } WHERE {
 </tbody></table></div>
 </section>
 <section id="lichteHoehe_A1">
-<h3>6.177 ivhba:lichteHoehe_A1</h3>
+<h3>6.180 ivhba:lichteHoehe_A1</h3>
 <p><code>https://w3id.org/ivhb/ableitung#lichteHoehe_A1</code></p>
 <p class="typ">a <a href="../ableitung.html#Ableitung">ivhba:Ableitung</a></p>
 <div class="t"><table><tbody>
@@ -6760,7 +6967,7 @@ CONSTRUCT { ?r ivhb:lichteHoehe ?h . } WHERE {
 </tbody></table></div>
 </section>
 <section id="lichteHoehe_A2">
-<h3>6.178 ivhba:lichteHoehe_A2</h3>
+<h3>6.181 ivhba:lichteHoehe_A2</h3>
 <p><code>https://w3id.org/ivhb/ableitung#lichteHoehe_A2</code></p>
 <p class="typ">a <a href="../ableitung.html#Ableitung">ivhba:Ableitung</a></p>
 <div class="t"><table><tbody>
@@ -6769,7 +6976,7 @@ CONSTRUCT { ?r ivhb:lichteHoehe ?h . } WHERE {
 </tbody></table></div>
 </section>
 <section id="lichteHoehe_B1">
-<h3>6.179 ivhba:lichteHoehe_B1</h3>
+<h3>6.182 ivhba:lichteHoehe_B1</h3>
 <p><code>https://w3id.org/ivhb/ableitung#lichteHoehe_B1</code></p>
 <p class="typ">a <a href="../ableitung.html#Ableitung">ivhba:Ableitung</a></p>
 <div class="t"><table><tbody>
@@ -6778,7 +6985,7 @@ CONSTRUCT { ?r ivhb:lichteHoehe ?h . } WHERE {
 </tbody></table></div>
 </section>
 <section id="lichteTrefferRezept">
-<h3>6.180 ivhba:lichteTrefferRezept</h3>
+<h3>6.183 ivhba:lichteTrefferRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#lichteTrefferRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6805,7 +7012,7 @@ CONSTRUCT { ?r geo3d:bodenTreffer ?pb ; geo3d:deckeTreffer ?pd . } WHERE {
 </tbody></table></div>
 </section>
 <section id="nebenbauKandidatRezept">
-<h3>6.181 ivhba:nebenbauKandidatRezept</h3>
+<h3>6.184 ivhba:nebenbauKandidatRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#nebenbauKandidatRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6825,7 +7032,7 @@ CONSTRUCT { ?e geo3d:nebenbauKandidat true . } WHERE {
 </tbody></table></div>
 </section>
 <section id="nebenbauWandRezept">
-<h3>6.182 ivhba:nebenbauWandRezept</h3>
+<h3>6.185 ivhba:nebenbauWandRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#nebenbauWandRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6855,7 +7062,7 @@ CONSTRUCT { ?wd geo3d:nebenbauWand true . } WHERE {
 </tbody></table></div>
 </section>
 <section id="raumflaecheRezept">
-<h3>6.183 ivhba:raumflaecheRezept</h3>
+<h3>6.186 ivhba:raumflaecheRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#raumflaecheRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6871,7 +7078,7 @@ CONSTRUCT { ?r ivhba:raumflaeche ?a } WHERE {
 </tbody></table></div>
 </section>
 <section id="raumflaeche_B1">
-<h3>6.184 ivhba:raumflaeche_B1</h3>
+<h3>6.187 ivhba:raumflaeche_B1</h3>
 <p><code>https://w3id.org/ivhb/ableitung#raumflaeche_B1</code></p>
 <p class="typ">a <a href="../ableitung.html#Ableitung">ivhba:Ableitung</a></p>
 <div class="t"><table><tbody>
@@ -6880,7 +7087,7 @@ CONSTRUCT { ?r ivhba:raumflaeche ?a } WHERE {
 </tbody></table></div>
 </section>
 <section id="ruecksprungRezept">
-<h3>6.185 ivhba:ruecksprungRezept</h3>
+<h3>6.188 ivhba:ruecksprungRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#ruecksprungRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6930,7 +7137,7 @@ SELECT ?st ?h ?hg ?au ?fl ?oben WHERE {
 </tbody></table></div>
 </section>
 <section id="teilLage">
-<h3>6.186 ivhba:teilLage</h3>
+<h3>6.189 ivhba:teilLage</h3>
 <p><code>https://w3id.org/ivhb/ableitung#teilLage</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
 <p><em>Lage der überdeckten Teile (Einstieg für imUmriss und abschlussAussen)</em></p>
@@ -6940,7 +7147,7 @@ SELECT ?st ?h ?hg ?au ?fl ?oben WHERE {
 </tbody></table></div>
 </section>
 <section id="teilLageRezept">
-<h3>6.187 ivhba:teilLageRezept</h3>
+<h3>6.190 ivhba:teilLageRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#teilLageRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6963,7 +7170,7 @@ CONSTRUCT { ?t ivhba:imUmriss ?in ; ivhba:abschlussAussen ?aa } WHERE {
 </tbody></table></div>
 </section>
 <section id="terrainUeberragenRezept">
-<h3>6.188 ivhba:terrainUeberragenRezept</h3>
+<h3>6.191 ivhba:terrainUeberragenRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#terrainUeberragenRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -6983,7 +7190,7 @@ SELECT ?k ?h WHERE {
 </tbody></table></div>
 </section>
 <section id="tuerBegrenztRaumRezept">
-<h3>6.189 ivhba:tuerBegrenztRaumRezept</h3>
+<h3>6.192 ivhba:tuerBegrenztRaumRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#tuerBegrenztRaumRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -7002,7 +7209,7 @@ CONSTRUCT { ?d ivhba:tuerBegrenztRaum ?r } WHERE {
 </tbody></table></div>
 </section>
 <section id="ugAusragungRezept">
-<h3>6.190 ivhba:ugAusragungRezept</h3>
+<h3>6.193 ivhba:ugAusragungRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#ugAusragungRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -7027,8 +7234,36 @@ SELECT ?st ?h ?hmax WHERE {
 } ORDER BY ?st</pre></details> ]</td></tr>
 </tbody></table></div>
 </section>
+<section id="umrissVorlaeufigRezept">
+<h3>6.194 ivhba:umrissVorlaeufigRezept</h3>
+<p><code>https://w3id.org/ivhb/ableitung#umrissVorlaeufigRezept</code></p>
+<p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
+<div class="t"><table><tbody>
+<tr><th>ivhba:verfahren</th><td><a href="../ableitung.html#Geo3dAbfrage">ivhba:Geo3dAbfrage</a></td></tr>
+<tr><th>ivhba:regel</th><td>[ sh:construct <details><summary>CONSTRUCT { ?kv geo3d:umrissVorlaeufig ?u . } WHERE {
+  { SELECT ?grp (CONCAT(&quot;G …</summary><pre>
+CONSTRUCT { ?kv geo3d:umrissVorlaeufig ?u . } WHERE {
+  { SELECT ?grp (CONCAT(&quot;GEOMETRYCOLLECTION (&quot;, GROUP_CONCAT(?rj; separator=&quot;, &quot;), &quot;)&quot;) AS ?jeGebaeude) WHERE {   # Ringe je Gebäude, alle Aussenwände
+      { SELECT ?grp ?g (CONCAT(&quot;GEOMETRYCOLLECTION Z (&quot;, GROUP_CONCAT(STR(?wg); separator=&quot;, &quot;), &quot;)&quot;) AS ?gcg) WHERE {
+          ivhb:Fassadenflucht ivhba:bestimmtDurch/ivhba:auf ?grp . ?g ivhba:gruppe ?grp . ?eg ivhba:inGruppe ?g ; geo:hasGeometry/geo:asWKT ?wg
+          FILTER NOT EXISTS { ?eg geo3d:nebenbauWand true }
+        } GROUP BY ?grp ?g }
+      ivhb:Fassadenflucht ivhba:bestimmtDurch ?rzg . ?rzg ivhba:auf ?grp ; ivhba:schliessen/ivhb:wert ?slg ;
+        ivhba:vereinfachen/ivhb:wert ?vfg ; ivhba:mindestflaeche/ivhb:wert ?mfg ; ivhba:beruehrung/ivhb:wert ?btg .
+      BIND(STRAFTER(STR(geo3d:aussenRinge(?gcg, ?slg, ?vfg, ?mfg, ?btg)), &quot;GEOMETRYCOLLECTION (&quot;) AS ?rg)
+      FILTER(STRLEN(?rg) &gt; 0)
+      BIND(SUBSTR(?rg, 1, STRLEN(?rg) - 1) AS ?rj)
+    } GROUP BY ?grp }
+  BIND(geo3d:nachFlaeche(?jeGebaeude) AS ?aussen)
+  VALUES ?z1 { 0 1 2 } VALUES ?z2 { 0 1 2 3 4 5 6 7 8 9 } VALUES ?z3 { 0 1 2 3 4 5 6 7 8 9 } BIND(100 * ?z1 + 10 * ?z2 + ?z3 + 1 AS ?nr)
+  FILTER(?nr &lt;= geo3d:anzahlTeile(?aussen))
+  BIND(IRI(CONCAT(&quot;urn:baukoerper:vorlaeufig:&quot;, STR(?nr))) AS ?kv)
+  BIND(geo3d:teil(?aussen, ?nr) AS ?u)
+}</pre></details> ]</td></tr>
+</tbody></table></div>
+</section>
 <section id="unbebauteParzellenflaecheRezept">
-<h3>6.191 ivhba:unbebauteParzellenflaecheRezept</h3>
+<h3>6.195 ivhba:unbebauteParzellenflaecheRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#unbebauteParzellenflaecheRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -7043,8 +7278,26 @@ CONSTRUCT { ?pz ivhba:unbebauteParzellenflaeche ?a } WHERE {
   BIND(ROUND(geo3d:flaeche2D(geo3d:differenz(?pw, geo3d:vereinige(?bk))) * ?je) / ?je AS ?a) FILTER(BOUND(?a)) }</pre></details> ]</td></tr>
 </tbody></table></div>
 </section>
+<section id="unterniveauTeilRezept">
+<h3>6.196 ivhba:unterniveauTeilRezept</h3>
+<p><code>https://w3id.org/ivhb/ableitung#unterniveauTeilRezept</code></p>
+<p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
+<div class="t"><table><tbody>
+<tr><th>ivhba:verfahren</th><td><a href="../ableitung.html#Geo3dAbfrage">ivhba:Geo3dAbfrage</a></td></tr>
+<tr><th>ivhba:regel</th><td>[ sh:construct <details><summary>CONSTRUCT { ?e geo3d:unterniveauTeil true . } WHERE {
+  { ivhb:Fassadenflucht iv …</summary><pre>
+CONSTRUCT { ?e geo3d:unterniveauTeil true . } WHERE {
+  { ivhb:Fassadenflucht ivhba:bestimmtDurch/ivhba:auf ?grp . ?g ivhba:gruppe ?grp } UNION { ?g ivhba:gruppe ivhba:Geschossboeden }   # Aussenwände und Platten
+  ?e ivhba:inGruppe ?g ; geo:hasGeometry/geo:asWKT ?w .
+  ?ter a ivhba:Terrainquelle ; geo:hasGeometry/geo:asWKT ?tw .
+  ivhb:ZH_Unterniveaubaute_Ueberragen ivhb:massWert ?max . ivhba:MP_Untergeschoss_Probeabstand ivhb:wert ?pa .
+  BIND(geo3d:maxM(geo3d:ueberEbene(geo3d:probenUmriss(geo3d:grundriss(CONCAT(&quot;GEOMETRYCOLLECTION Z (&quot;, STR(?w), &quot;)&quot;)), ?pa), geo3d:maxZ(?w), ?tw)) AS ?h)
+  FILTER(BOUND(?h) &amp;&amp; ?h &lt;= ?max)
+}</pre></details> ]</td></tr>
+</tbody></table></div>
+</section>
 <section id="volumenUmrissRezept">
-<h3>6.192 ivhba:volumenUmrissRezept</h3>
+<h3>6.197 ivhba:volumenUmrissRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#volumenUmrissRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -7068,7 +7321,7 @@ CONSTRUCT { ?b ivhba:volumenUmriss ?v ; ivhba:gebaeudeUmriss ?ug ; ivhba:volumen
 </tbody></table></div>
 </section>
 <section id="vorsprungRezept">
-<h3>6.193 ivhba:vorsprungRezept</h3>
+<h3>6.198 ivhba:vorsprungRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#vorsprungRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -7082,18 +7335,18 @@ CONSTRUCT { ?s ivhba:vorsprung ?v ; ivhba:vorsprungBreite ?br ; geo3d:vorsprungT
               ?k geo3d:dach ?d . ?d geo:hasGeometry/geo:asWKT ?wd } GROUP BY ?k }   # Dachkonstruktion des Baukörpers
           OPTIONAL { SELECT (CONCAT(&quot;GEOMETRYCOLLECTION Z (&quot;, GROUP_CONCAT(REPLACE(STR(?wz), &quot;^&lt;[^&gt;]*&gt; *&quot;, &quot;&quot;); separator=&quot;, &quot;), &quot;)&quot;) AS ?dga) WHERE { ?kz geo3d:dach ?dz . ?dz geo:hasGeometry/geo:asWKT ?wz } HAVING(COUNT(?dz) &gt; 0) }   # alle Dachkonstruktionen
           { ?k geo3d:dach ?e . ?e geo:hasGeometry/geo:asWKT ?w }
-          UNION { ?gb ivhba:gruppe ivhba:Geschossboeden . ?e ivhba:inGruppe ?gb ; geo:hasGeometry/geo:asWKT ?w }
+          UNION { ?gb ivhba:gruppe ivhba:Geschossboeden . ?e ivhba:inGruppe ?gb ; geo:hasGeometry/geo:asWKT ?w . FILTER NOT EXISTS { ?e geo3d:unterniveauTeil true } }   # § 2c ABV: Platte bis 0.5 m über Terrain ist kein Vorsprung
           UNION { ?e a ivhba:Dachplatte ; geo:hasGeometry/geo:asWKT ?w . FILTER NOT EXISTS { ?kx geo3d:dach ?e } BIND(?w AS ?wv) }   # Vordach oder Dachhaut
           ivhba:MP_Dach_Umriss_Abstand ivhb:wert ?tdu . FILTER(&lt;http://www.opengis.net/def/function/geosparql/distance&gt;(geo3d:grundriss(?w), ?ku, &lt;http://www.opengis.net/def/uom/OGC/1.0/metre&gt;) &lt;= ?tdu)
           ivhba:MP_Dachhaut_Ueberdeckung ivhb:wert ?ueb .
           FILTER(!BOUND(?wv) || !BOUND(?dga) || geo3d:flaeche2D(geo3d:schnitt(geo3d:grundriss(?wv), geo3d:grundriss(?dga))) &lt;= ?ueb * geo3d:flaeche2D(geo3d:grundriss(?wv)) || (BOUND(?dg) &amp;&amp; geo3d:flaeche2D(geo3d:schnitt(geo3d:grundriss(?wv), geo3d:grundriss(?dg))) &gt; ?ueb * geo3d:flaeche2D(geo3d:grundriss(?wv)))) } }   # Dachhaut nur beim eigenen Baukörper
   } GROUP BY ?k }
   OPTIONAL { SELECT ?k (CONCAT(&quot;GEOMETRYCOLLECTION Z (&quot;, GROUP_CONCAT(REPLACE(STR(?wp), &quot;^&lt;[^&gt;]*&gt; *&quot;, &quot;&quot;); separator=&quot;, &quot;), &quot;)&quot;) AS ?gp) WHERE {
-      { SELECT DISTINCT ?k ?wp WHERE {   # nur Platten (ohne Dachvorsprünge)
+      { SELECT DISTINCT ?k ?wp WHERE {   # nur Platten der Geschossböden (ohne Dachvorsprünge)
           ?k a geo3d:Baukoerper ; geo3d:umriss ?ku2 .
           OPTIONAL { SELECT (CONCAT(&quot;GEOMETRYCOLLECTION Z (&quot;, GROUP_CONCAT(REPLACE(STR(?wz), &quot;^&lt;[^&gt;]*&gt; *&quot;, &quot;&quot;); separator=&quot;, &quot;), &quot;)&quot;) AS ?dga) WHERE { ?kz geo3d:dach ?dz . ?dz geo:hasGeometry/geo:asWKT ?wz } HAVING(COUNT(?dz) &gt; 0) }   # alle Dachkonstruktionen
-          { ?gb2 ivhba:gruppe ivhba:Geschossboeden . ?e2 ivhba:inGruppe ?gb2 ; geo:hasGeometry/geo:asWKT ?wp }
-          UNION { ?e2 a ivhba:Dachplatte ; geo:hasGeometry/geo:asWKT ?wp . FILTER NOT EXISTS { ?kx2 geo3d:dach ?e2 } BIND(?wp AS ?wv) }   # Vordach wie Platte
+          # Dachvorsprünge (Dachhaut, Vordach) nicht in der Breite: nach IVHB Anhang 1 Ziffer 3.4 gilt der Anteil nicht für sie, nur die Tiefe
+          { ?gb2 ivhba:gruppe ivhba:Geschossboeden . ?e2 ivhba:inGruppe ?gb2 ; geo:hasGeometry/geo:asWKT ?wp . FILTER NOT EXISTS { ?e2 geo3d:unterniveauTeil true } }
           ivhba:MP_Dach_Umriss_Abstand ivhb:wert ?tdu . FILTER(&lt;http://www.opengis.net/def/function/geosparql/distance&gt;(geo3d:grundriss(?wp), ?ku2, &lt;http://www.opengis.net/def/uom/OGC/1.0/metre&gt;) &lt;= ?tdu)
           ivhba:MP_Dachhaut_Ueberdeckung ivhb:wert ?ueb .
           FILTER(!BOUND(?wv) || !BOUND(?dga) || geo3d:flaeche2D(geo3d:schnitt(geo3d:grundriss(?wv), geo3d:grundriss(?dga))) &lt;= ?ueb * geo3d:flaeche2D(geo3d:grundriss(?wv))) } }   # Dachhaut: Dachvorsprung, nicht in der Breite
@@ -7115,11 +7368,19 @@ CONSTRUCT { ?s ivhba:vorsprung ?v ; ivhba:vorsprungBreite ?br ; geo3d:vorsprungT
   BIND(ROUND(?br0 * ?je) / ?je AS ?br)
   BIND(IF(?v &gt; ?vmax, ?va,
           IF(?br0 &gt; ?vant * geo3d:laenge2D(?sw), geo3d:vereinige(?pe), ?nichts)) AS ?vz)  # sonst kein Teil
+}</pre></details> ]<br>[ sh:construct <details><summary>CONSTRUCT { ?s ivhba:vorsprungElement ?e } WHERE {
+  ?k a geo3d:Baukoerper ; geo …</summary><pre>
+CONSTRUCT { ?s ivhba:vorsprungElement ?e } WHERE {
+  ?k a geo3d:Baukoerper ; geo3d:seite ?s . ?s geo3d:vorsprungTeil ?vz .
+  { ?k geo3d:dach ?e } UNION { ?gb ivhba:gruppe ivhba:Geschossboeden . ?e ivhba:inGruppe ?gb . FILTER NOT EXISTS { ?e geo3d:unterniveauTeil true } } UNION { ?e a ivhba:Dachplatte }
+  ?e geo:hasGeometry/geo:asWKT ?w .
+  ivhba:MP_Vorsprung_Flaeche_Min ivhb:wert ?tvf .
+  FILTER(geo3d:flaeche2D(geo3d:schnitt(geo3d:grundriss(?w), ?vz)) &gt; ?tvf)
 }</pre></details> ]</td></tr>
 </tbody></table></div>
 </section>
 <section id="wandBegrenztRaumRezept">
-<h3>6.194 ivhba:wandBegrenztRaumRezept</h3>
+<h3>6.199 ivhba:wandBegrenztRaumRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#wandBegrenztRaumRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -7138,7 +7399,7 @@ CONSTRUCT { ?w ivhba:wandBegrenztRaum ?r } WHERE {
 </tbody></table></div>
 </section>
 <section id="wandBegrenztRaum_A1">
-<h3>6.195 ivhba:wandBegrenztRaum_A1</h3>
+<h3>6.200 ivhba:wandBegrenztRaum_A1</h3>
 <p><code>https://w3id.org/ivhb/ableitung#wandBegrenztRaum_A1</code></p>
 <p class="typ">a <a href="../ableitung.html#Ableitung">ivhba:Ableitung</a></p>
 <div class="t"><table><tbody>
@@ -7149,7 +7410,7 @@ CONSTRUCT { ?w ivhba:wandBegrenztRaum ?r } WHERE {
 </tbody></table></div>
 </section>
 <section id="wandBegrenztRaum_B1">
-<h3>6.196 ivhba:wandBegrenztRaum_B1</h3>
+<h3>6.201 ivhba:wandBegrenztRaum_B1</h3>
 <p><code>https://w3id.org/ivhb/ableitung#wandBegrenztRaum_B1</code></p>
 <p class="typ">a <a href="../ableitung.html#Ableitung">ivhba:Ableitung</a></p>
 <div class="t"><table><tbody>
@@ -7158,7 +7419,7 @@ CONSTRUCT { ?w ivhba:wandBegrenztRaum ?r } WHERE {
 </tbody></table></div>
 </section>
 <section id="wandGrundflaecheRezept">
-<h3>6.197 ivhba:wandGrundflaecheRezept</h3>
+<h3>6.202 ivhba:wandGrundflaecheRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#wandGrundflaecheRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -7173,7 +7434,7 @@ CONSTRUCT { ?w ivhb:wandGrundflaeche ?a } WHERE {
 </tbody></table></div>
 </section>
 <section id="wandGrundflaeche_B1">
-<h3>6.198 ivhba:wandGrundflaeche_B1</h3>
+<h3>6.203 ivhba:wandGrundflaeche_B1</h3>
 <p><code>https://w3id.org/ivhb/ableitung#wandGrundflaeche_B1</code></p>
 <p class="typ">a <a href="../ableitung.html#Ableitung">ivhba:Ableitung</a></p>
 <div class="t"><table><tbody>
@@ -7182,7 +7443,7 @@ CONSTRUCT { ?w ivhb:wandGrundflaeche ?a } WHERE {
 </tbody></table></div>
 </section>
 <section id="zusammengebautRezept">
-<h3>6.199 ivhba:zusammengebautRezept</h3>
+<h3>6.204 ivhba:zusammengebautRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#zusammengebautRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
 <div class="t"><table><tbody>
@@ -7207,7 +7468,7 @@ CONSTRUCT { ?k geo3d:zusammengebautMit ?k2 . } WHERE {
 </tbody></table></div>
 </section>
 <section id="IVHB">
-<h3>6.200 erl:IVHB</h3>
+<h3>6.205 erl:IVHB</h3>
 <p><code>https://w3id.org/ivhb/erlasse#IVHB</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
 <p><em>Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe (IVHB), Anhang 1</em></p>
@@ -7218,7 +7479,7 @@ CONSTRUCT { ?k geo3d:zusammengebautMit ?k2 . } WHERE {
 </tbody></table></div>
 </section>
 <section id="IVHB_A1_Z2.4">
-<h3>6.201 erl:IVHB_A1_Z2.4</h3>
+<h3>6.206 erl:IVHB_A1_Z2.4</h3>
 <p><code>https://w3id.org/ivhb/erlasse#IVHB_A1_Z2.4</code></p>
 <p class="typ">a <a href="../ivhb.html#Gesetzesstelle">ivhb:Gesetzesstelle</a></p>
 <p><em>IVHB Anhang 1 Ziffer 2.4</em></p>
@@ -7229,7 +7490,7 @@ CONSTRUCT { ?k geo3d:zusammengebautMit ?k2 . } WHERE {
 </tbody></table></div>
 </section>
 <section id="IVHB_A1_Z2.5">
-<h3>6.202 erl:IVHB_A1_Z2.5</h3>
+<h3>6.207 erl:IVHB_A1_Z2.5</h3>
 <p><code>https://w3id.org/ivhb/erlasse#IVHB_A1_Z2.5</code></p>
 <p class="typ">a <a href="../ivhb.html#Gesetzesstelle">ivhb:Gesetzesstelle</a></p>
 <p><em>IVHB Anhang 1 Ziffer 2.5</em></p>
@@ -7240,7 +7501,7 @@ CONSTRUCT { ?k geo3d:zusammengebautMit ?k2 . } WHERE {
 </tbody></table></div>
 </section>
 <section id="IVHB_A1_Z6.3">
-<h3>6.203 erl:IVHB_A1_Z6.3</h3>
+<h3>6.208 erl:IVHB_A1_Z6.3</h3>
 <p><code>https://w3id.org/ivhb/erlasse#IVHB_A1_Z6.3</code></p>
 <p class="typ">a <a href="../ivhb.html#Gesetzesstelle">ivhb:Gesetzesstelle</a></p>
 <p><em>IVHB Anhang 1 Ziffer 6.3</em></p>
@@ -7251,7 +7512,7 @@ CONSTRUCT { ?k geo3d:zusammengebautMit ?k2 . } WHERE {
 </tbody></table></div>
 </section>
 <section id="IVHB_A1_Z6.4">
-<h3>6.204 erl:IVHB_A1_Z6.4</h3>
+<h3>6.209 erl:IVHB_A1_Z6.4</h3>
 <p><code>https://w3id.org/ivhb/erlasse#IVHB_A1_Z6.4</code></p>
 <p class="typ">a <a href="../ivhb.html#Gesetzesstelle">ivhb:Gesetzesstelle</a></p>
 <p><em>IVHB Anhang 1 Ziffer 6.4</em></p>
@@ -7752,10 +8013,10 @@ CONSTRUCT { ?p ivhb:ueberbauungsziffer ?uez } WHERE {
 <tr><th>dct:creator</th><td>Liane Keller, David Müller</td></tr>
 <tr><th>dct:bibliographicCitation</th><td>Masterarbeit MSc VDC, FHNW, HS 2026</td></tr>
 <tr><th>dct:title</th><td>IVHB-Grundontologie für die IFC-Prüfung (nicht amtlich), mit den Begriffen aus Anhang 1 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe</td></tr>
-<tr><th>owl:versionInfo</th><td>1.0</td></tr>
+<tr><th>owl:versionInfo</th><td>1.0.1</td></tr>
 <tr><th>dct:issued</th><td>2026-12-09</td></tr>
 <tr><th>skos:editorialNote</th><td>Grenze: Die französischen Bezeichnungen und Definitionen (@fr, AIHC Annexe 1) sind nicht gegen den amtlichen Text geprüft; massgebend ist der deutsche.<br>Grenze: Kern der IVHB (ivhb.ttl) und kantonale Begriffe (Datei des Kantons) teilen den Namensraum ivhb:; die Zugehörigkeit zeigt nur die Datei, nicht die IRI.</td></tr>
-<tr><th>owl:versionIRI</th><td><a href="https://w3id.org/ivhb/1.0/modul/ivhb">https://w3id.org/ivhb/1.0/modul/ivhb</a></td></tr>
+<tr><th>owl:versionIRI</th><td><a href="https://w3id.org/ivhb/1.0.1/modul/ivhb">https://w3id.org/ivhb/1.0.1/modul/ivhb</a></td></tr>
 <tr><th>owl:imports</th><td><a href="https://w3id.org/ivhb/modul/regelkern">https://w3id.org/ivhb/modul/regelkern</a><br><a href="https://w3id.org/ivhb/modul/geo3d">https://w3id.org/ivhb/modul/geo3d</a><br><a href="https://w3id.org/ivhb/modul/geo3d-funktionen">https://w3id.org/ivhb/modul/geo3d-funktionen</a><br><a href="https://w3id.org/ivhb/modul/merkmale">https://w3id.org/ivhb/modul/merkmale</a></td></tr>
 </tbody></table></div>
 </section>

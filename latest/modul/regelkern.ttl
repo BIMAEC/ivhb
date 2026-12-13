@@ -24,7 +24,7 @@
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   dct:creator "Liane Keller" , "David Müller" ;
   dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ; ;
-  owl:versionIRI <https://w3id.org/ivhb/1.0/modul/regelkern> ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0.1/modul/regelkern> ;
   owl:imports <https://w3id.org/ivhb/modul/ivhb> ;
   rdfs:label "Werkzeug: allgemeiner Regelkern und Vokabular der Messung"@de .
 
@@ -593,7 +593,8 @@ CONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?txt } WHERE {
   UNION
   { ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?h a ivhb:Hinweisart ; ivhb:hinweisTextKanton ?tk .
     FILTER NOT EXISTS { ?z ivhb:regelt ?h }
-    FILTER(NOT EXISTS { ?h ivhb:kantonNurWenn ?e } || EXISTS { ?h ivhb:kantonNurWenn ?e2 . ?g ?e2 true })
+    # die Eigenschaft am Gebäude oder am Grundstück, auf dem es steht (z. B. keine Gewässerabstandslinie in den Daten)
+    FILTER(NOT EXISTS { ?h ivhb:kantonNurWenn ?e } || EXISTS { ?h ivhb:kantonNurWenn ?e2 . ?g ?e2 true } || EXISTS { ?h ivhb:kantonNurWenn ?e3 . ?g ivhb:stehtAuf ?gp . ?gp ?e3 true })
     BIND(STR(?tk) AS ?txt) }
   FILTER NOT EXISTS { ?g a ivhb:Anbaute }
   FILTER NOT EXISTS { ?g ivhb:istKleinbaute true }
@@ -1101,6 +1102,14 @@ geo3d:zusammengebautMit ivhba:benoetigt geo3d:Baukoerper , ivhb:Anbaute ; ivhba:
 #    bekommt seinen Umriss aus der Dachprojektion. Erster Umriss = äussere Ringe aller Aussenwände (wie die Fassadenflucht).
 #    Der erste Umriss je Gebäude wie die Fassadenflucht (sonst ging in einer Reihe aus drei Häusern ein Haus verloren).
 geo3d:umriss ivhba:benoetigt geo3d:nebenbauWand .
+
+# Unterniveau (§ 2c ABV): der erste Umriss (alle Aussenwände) holt das Terrain; danach fallen die Wände weg, die
+#    höchstens ivhb:ZH_Unterniveaubaute_Ueberragen über das Terrain ragen, und erst dann entsteht geo3d:umriss.
+geo3d:umrissVorlaeufig ivhba:benoetigt geo3d:nebenbauWand ; ivhba:geo3d ivhba:umrissVorlaeufigRezept .
+
+geo3d:unterniveauTeil ivhba:benoetigt geo3d:umrissVorlaeufig , ivhb:MassgebendesTerrain ; ivhba:geo3d ivhba:unterniveauTeilRezept .
+
+geo3d:umriss ivhba:benoetigt geo3d:unterniveauTeil .
 
 geo3d:nebenbauWand ivhba:geo3d ivhba:nebenbauWandRezept .
 

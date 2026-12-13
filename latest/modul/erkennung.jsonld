@@ -31,7 +31,7 @@
   ],
   "http://www.w3.org/2002/07/owl#versionIRI": [
    {
-    "@id": "https://w3id.org/ivhb/1.0/modul/erkennung"
+    "@id": "https://w3id.org/ivhb/1.0.1/modul/erkennung"
    }
   ],
   "http://www.w3.org/2002/07/owl#imports": [
@@ -2214,7 +2214,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-186"
+    "@id": "_:n3-190"
    }
   ],
   "https://w3id.org/ivhb/ableitung#enthaltenIn": [
@@ -2224,7 +2224,7 @@
   ]
  },
  {
-  "@id": "_:n3-186",
+  "@id": "_:n3-190",
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_SIA416"
@@ -3450,7 +3450,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-187"
+    "@id": "_:n3-191"
    }
   ],
   "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
@@ -3463,7 +3463,7 @@
   ]
  },
  {
-  "@id": "_:n3-187",
+  "@id": "_:n3-191",
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Wand_IsExternal"
@@ -3521,12 +3521,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-188"
+    "@id": "_:n3-192"
    }
   ]
  },
  {
-  "@id": "_:n3-188",
+  "@id": "_:n3-192",
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Wand_IsExternal"
@@ -3725,7 +3725,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Dachelemente samt ihren Bauteilen der Dachkonstruktion (Platten, Stäbe, Träger, ohne Beläge; ivhba:teilKlasse). Es zählen die tragenden (LoadBearing = wahr); trägt keines die Angabe, zählen alle. Wände, Fenster und Türen im Dach zählen nicht (Lukarne = Dachaufbau, § 292 PBG).",
+    "@value": "Dachelemente samt Bauteilen der Dachkonstruktion (Platten, Stäbe, Träger, ohne Beläge) und freie geneigte Stäbe über dem Gebäude. Es zählen die tragenden (LoadBearing = wahr) über dem Gebäude; trägt keines die Angabe, alle. Wände, Fenster und Türen im Dach nicht (Lukarne = Dachaufbau, § 292 PBG).",
     "@language": "de"
    }
   ],
@@ -3979,7 +3979,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-189"
+    "@id": "_:n3-193"
    }
   ],
   "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
@@ -3989,7 +3989,7 @@
   ]
  },
  {
-  "@id": "_:n3-189",
+  "@id": "_:n3-193",
   "https://w3id.org/ivhb/ableitung#klasse": [
    {
     "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlabROOF"
@@ -4002,6 +4002,64 @@
    {
     "@value": "false",
     "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Stab",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Stab (Balken, Sparren)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Balken und Stäbe. Ein freier geneigter Stab über dem Gebäude zählt zur Dachkonstruktion, etwa Sparren ohne Dach.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb#Dachkonstruktion"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#schreibtTyp": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Stab"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMember"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBeam"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb#Dachkonstruktion"
    }
   ]
  },
@@ -4281,7 +4339,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-190"
+    "@id": "_:n3-194"
    }
   ],
   "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
@@ -4294,7 +4352,7 @@
   ]
  },
  {
-  "@id": "_:n3-190",
+  "@id": "_:n3-194",
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_PredefinedType"
@@ -4412,7 +4470,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
-    "@value": "Georeferenz (Kartenumrechnung)",
+    "@value": "Georeferenz",
     "@language": "de"
    }
   ],
@@ -4442,18 +4500,18 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-191"
+    "@id": "_:n3-195"
    },
    {
-    "@id": "_:n3-192"
+    "@id": "_:n3-196"
    },
    {
-    "@id": "_:n3-193"
+    "@id": "_:n3-197"
    }
   ]
  },
  {
-  "@id": "_:n3-191",
+  "@id": "_:n3-195",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4473,7 +4531,7 @@
   ]
  },
  {
-  "@id": "_:n3-192",
+  "@id": "_:n3-196",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "2",
@@ -4493,7 +4551,7 @@
   ]
  },
  {
-  "@id": "_:n3-193",
+  "@id": "_:n3-197",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "3",
@@ -4559,12 +4617,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-194"
+    "@id": "_:n3-198"
    }
   ]
  },
  {
-  "@id": "_:n3-194",
+  "@id": "_:n3-198",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4630,12 +4688,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-195"
+    "@id": "_:n3-199"
    }
   ]
  },
  {
-  "@id": "_:n3-195",
+  "@id": "_:n3-199",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4695,21 +4753,18 @@
   ],
   "https://w3id.org/ivhb/ableitung#anleitung": [
    {
-    "@value": "IfcBuildingStorey mit Elevation (Oberkante fertiger Boden, § 275 Abs. 3 PBG) im Gebäude.",
+    "@value": "IfcBuildingStorey im Gebäude, auf seiner Höhe platziert (Oberkante fertiger Boden, § 275 Abs. 3 PBG).",
     "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-196"
-   },
-   {
-    "@id": "_:n3-197"
+    "@id": "_:n3-200"
    }
   ]
  },
  {
-  "@id": "_:n3-196",
+  "@id": "_:n3-200",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4719,26 +4774,6 @@
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_imGebaeude"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#pflicht": [
-   {
-    "@value": "true",
-    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-   }
-  ]
- },
- {
-  "@id": "_:n3-197",
-  "https://w3id.org/ivhb/ableitung#reihe": [
-   {
-    "@value": "2",
-    "@type": "http://www.w3.org/2001/XMLSchema#integer"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#abbildung": [
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_Elevation"
    }
   ],
   "https://w3id.org/ivhb/ableitung#pflicht": [
@@ -4795,18 +4830,18 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-198"
+    "@id": "_:n3-201"
    },
    {
-    "@id": "_:n3-199"
+    "@id": "_:n3-202"
    },
    {
-    "@id": "_:n3-200"
+    "@id": "_:n3-203"
    }
   ]
  },
  {
-  "@id": "_:n3-198",
+  "@id": "_:n3-201",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4826,7 +4861,7 @@
   ]
  },
  {
-  "@id": "_:n3-199",
+  "@id": "_:n3-202",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "2",
@@ -4840,7 +4875,7 @@
   ]
  },
  {
-  "@id": "_:n3-200",
+  "@id": "_:n3-203",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "3",
@@ -4900,12 +4935,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-201"
+    "@id": "_:n3-204"
    }
   ]
  },
  {
-  "@id": "_:n3-201",
+  "@id": "_:n3-204",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4971,12 +5006,15 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-202"
+    "@id": "_:n3-205"
+   },
+   {
+    "@id": "_:n3-206"
    }
   ]
  },
  {
-  "@id": "_:n3-202",
+  "@id": "_:n3-205",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4986,6 +5024,26 @@
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Wand_IsExternal"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-206",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "2",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Vorhangfassade_IsExternal"
    }
   ],
   "https://w3id.org/ivhb/ableitung#pflicht": [
@@ -5007,77 +5065,6 @@
   ],
   "https://w3id.org/ivhb/ableitung#regel": [
    {
-    "@id": "https://w3id.org/ivhb/ableitung#erk_Aussenwand"
-   }
-  ],
-  "http://www.w3.org/2000/01/rdf-schema#label": [
-   {
-    "@value": "Vorhangfassade als Aussenwand gekennzeichnet",
-    "@language": "de"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#reihe": [
-   {
-    "@value": "8",
-    "@type": "http://www.w3.org/2001/XMLSchema#integer"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#pflicht": [
-   {
-    "@value": "false",
-    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-   }
-  ],
-  "http://www.w3.org/2000/01/rdf-schema#comment": [
-   {
-    "@value": "Eine Vorhangfassade mit IsExternal = wahr gehört wie eine Aussenwand zur Fassadenflucht und zählt für die Ausnützungsziffer; sie schliesst auch offene Gebäudeteile ab (Baumassenziffer). Nur bei Modellen mit Vorhangfassaden.",
-    "@language": "de"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#anleitung": [
-   {
-    "@value": "Pset_CurtainWallCommon.IsExternal an jeder Vorhangfassade.",
-    "@language": "de"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#anforderung": [
-   {
-    "@id": "_:n3-203"
-   }
-  ]
- },
- {
-  "@id": "_:n3-203",
-  "https://w3id.org/ivhb/ableitung#reihe": [
-   {
-    "@value": "1",
-    "@type": "http://www.w3.org/2001/XMLSchema#integer"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#abbildung": [
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#abb_Vorhangfassade_IsExternal"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#pflicht": [
-   {
-    "@value": "true",
-    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-   }
-  ]
- },
- {
-  "@id": "https://w3id.org/ivhb/ableitung#ids_09",
-  "@type": [
-   "https://w3id.org/ivhb/ableitung#IdsSpezifikation"
-  ],
-  "http://purl.org/dc/terms/identifier": [
-   {
-    "@value": "09"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#regel": [
-   {
     "@id": "https://w3id.org/ivhb/ableitung#erk_TragendesBauteil"
    }
   ],
@@ -5089,7 +5076,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
-    "@value": "9",
+    "@value": "8",
     "@type": "http://www.w3.org/2001/XMLSchema#integer"
    }
   ],
@@ -5113,12 +5100,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-204"
+    "@id": "_:n3-207"
    }
   ]
  },
  {
-  "@id": "_:n3-204",
+  "@id": "_:n3-207",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -5138,13 +5125,13 @@
   ]
  },
  {
-  "@id": "https://w3id.org/ivhb/ableitung#ids_10",
+  "@id": "https://w3id.org/ivhb/ableitung#ids_09",
   "@type": [
    "https://w3id.org/ivhb/ableitung#IdsSpezifikation"
   ],
   "http://purl.org/dc/terms/identifier": [
    {
-    "@value": "10"
+    "@value": "09"
    }
   ],
   "https://w3id.org/ivhb/ableitung#regel": [
@@ -5160,7 +5147,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
-    "@value": "10",
+    "@value": "9",
     "@type": "http://www.w3.org/2001/XMLSchema#integer"
    }
   ],
@@ -5184,21 +5171,21 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-205"
-   },
-   {
-    "@id": "_:n3-206"
-   },
-   {
-    "@id": "_:n3-207"
-   },
-   {
     "@id": "_:n3-208"
+   },
+   {
+    "@id": "_:n3-209"
+   },
+   {
+    "@id": "_:n3-210"
+   },
+   {
+    "@id": "_:n3-211"
    }
   ]
  },
  {
-  "@id": "_:n3-205",
+  "@id": "_:n3-208",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -5218,7 +5205,7 @@
   ]
  },
  {
-  "@id": "_:n3-206",
+  "@id": "_:n3-209",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "2",
@@ -5238,7 +5225,7 @@
   ]
  },
  {
-  "@id": "_:n3-207",
+  "@id": "_:n3-210",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "3",
@@ -5258,7 +5245,7 @@
   ]
  },
  {
-  "@id": "_:n3-208",
+  "@id": "_:n3-211",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "4",
@@ -5278,13 +5265,13 @@
   ]
  },
  {
-  "@id": "https://w3id.org/ivhb/ableitung#ids_11",
+  "@id": "https://w3id.org/ivhb/ableitung#ids_10",
   "@type": [
    "https://w3id.org/ivhb/ableitung#IdsSpezifikation"
   ],
   "http://purl.org/dc/terms/identifier": [
    {
-    "@value": "11"
+    "@value": "10"
    }
   ],
   "https://w3id.org/ivhb/ableitung#regel": [
@@ -5300,7 +5287,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
-    "@value": "11",
+    "@value": "10",
     "@type": "http://www.w3.org/2001/XMLSchema#integer"
    }
   ],
@@ -5324,12 +5311,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-209"
+    "@id": "_:n3-212"
    }
   ]
  },
  {
-  "@id": "_:n3-209",
+  "@id": "_:n3-212",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",

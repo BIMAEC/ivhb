@@ -71,7 +71,7 @@
   ],
   "http://www.w3.org/2002/07/owl#versionIRI": [
    {
-    "@id": "https://w3id.org/ivhb/1.0/modul/geo3d-funktionen"
+    "@id": "https://w3id.org/ivhb/1.0.1/modul/geo3d-funktionen"
    }
   ],
   "http://www.w3.org/2002/07/owl#imports": [
@@ -2661,6 +2661,80 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/geo3d#verlaengereBisFlucht",
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Firstlinie bis zur Fassadenflucht verlängern",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Die höchsten Punkte (bis zur Kantentoleranz unter dem höchsten) bilden die Firstlinie. Sie wird an beiden Enden waagrecht in ihrer Richtung bis zum Rand des Umrisses verlängert, mit Proben im Abstand und am Rand, auf der Höhe des Endpunkts. Ein Ende ausserhalb des Umrisses wird nicht verlängert.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#note": [
+   {
+    "@value": "Signatur: geo3d:verlaengereBisFlucht(punkte: MULTIPOINT Z, umriss: POLYGON, abstand: xsd:double m, kante: xsd:double m) → MULTIPOINT Z.",
+    "@language": "de"
+   },
+   {
+    "@value": "Einordnung (c): eigene Funktion.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IVHB Anhang 1, Ziffer 5.1",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Auslegung: Der höchste Punkt der Dachkonstruktion gilt über die ganze Firstlinie bis zur Fassadenflucht; massgebend ist das tiefste Terrain lotrecht darunter (IVHB Anhang 1 Ziffer 5.1).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#fuelleLuecken",
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Lücken einer Punktreihe füllen",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Ein Punkt ohne Höhe bekommt die Höhe linear zwischen dem vorigen und dem nächsten Punkt mit Höhe; am Anfang oder Ende die des nächsten Punkts mit Höhe. Nur bis zur Lücke vom nächsten Punkt mit Höhe.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#note": [
+   {
+    "@value": "Signatur: geo3d:fuelleLuecken(punkte: MULTIPOINT Z, luecke: xsd:double m) → MULTIPOINT Z.",
+    "@language": "de"
+   },
+   {
+    "@value": "Einordnung (c): eigene Funktion.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Eigene Festlegung: Oberkante der Dachkonstruktion zwischen Sparren.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/geo3d#probenEntlang",
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
@@ -2682,7 +2756,7 @@
   ],
   "http://www.w3.org/2004/02/skos/core#note": [
    {
-    "@value": "Signatur: geo3d:probenEntlang(linie: LINESTRING, a: xsd:double m) → MULTIPOINT.",
+    "@value": "Signatur: geo3d:probenEntlang(linie: LINESTRING, a: xsd:double m, rand: xsd:double m, optional) → MULTIPOINT.",
     "@language": "de"
    },
    {

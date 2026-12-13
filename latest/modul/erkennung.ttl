@@ -20,7 +20,7 @@
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   dct:creator "Liane Keller" , "David Müller" ;
   dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ; ;
-  owl:versionIRI <https://w3id.org/ivhb/1.0/modul/erkennung> ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0.1/modul/erkennung> ;
   owl:imports <https://w3id.org/ivhb/modul/ivhb> ;
   rdfs:label "Werkzeug: Erkennung der Begriffe im IFC"@de .
 
@@ -376,7 +376,7 @@ ivhba:erk_VorspringenderGebaeudeteil a ivhba:Erkennung ;
 ivhba:erk_Dachkonstruktion a ivhba:Erkennung ;
   rdfs:label "Dachkonstruktion"@de ; ivhba:gruppe "A" ;
   dct:source "IVHB Anhang 1, Ziffern 5.1–5.3 (Begriff im Text)" ;
-  rdfs:comment "Dachelemente samt ihren Bauteilen der Dachkonstruktion (Platten, Stäbe, Träger, ohne Beläge; ivhba:teilKlasse). Es zählen die tragenden (LoadBearing = wahr); trägt keines die Angabe, zählen alle. Wände, Fenster und Türen im Dach zählen nicht (Lukarne = Dachaufbau, § 292 PBG)."@de ; skos:editorialNote "Lukarne als Dachaufbau: Erläuterungen BPUK 2010 S. 11."@de ;
+  rdfs:comment "Dachelemente samt Bauteilen der Dachkonstruktion (Platten, Stäbe, Träger, ohne Beläge) und freie geneigte Stäbe über dem Gebäude. Es zählen die tragenden (LoadBearing = wahr) über dem Gebäude; trägt keines die Angabe, alle. Wände, Fenster und Türen im Dach nicht (Lukarne = Dachaufbau, § 292 PBG)."@de ; skos:editorialNote "Lukarne als Dachaufbau: Erläuterungen BPUK 2010 S. 11."@de ;
   ivhba:erkennt ivhb:Dachkonstruktion ; ivhba:klasse ifc43:IfcRoof , ifc43:IfcSlabROOF ;
   ivhba:abbildung ivhba:abb_Platte_LoadBearing ;
   ivhba:ausgewertetDurch ivhb:Dachkonstruktion , ivhba:giebelseiteRezept .
@@ -410,6 +410,13 @@ ivhba:erk_Geschossboden a ivhba:Erkennung ;
   rdfs:comment "Ohne ifc43:IfcSlabROOF und ifc43:IfcSlabLANDING."@de ;
   ivhba:bedingung [ ivhba:klasse ifc43:IfcSlabROOF , ifc43:IfcSlabLANDING ; ivhba:wert false ] ;
   ivhba:ausgewertetDurch ivhba:Geschossboeden .
+
+ivhba:erk_Stab a ivhba:Erkennung ;
+  rdfs:label "Stab (Balken, Sparren)"@de ; ivhba:gruppe "A" ;
+  rdfs:comment "Balken und Stäbe. Ein freier geneigter Stab über dem Gebäude zählt zur Dachkonstruktion, etwa Sparren ohne Dach."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff."@de ;
+  ivhba:erkennt ivhb:Dachkonstruktion ; ivhba:schreibtTyp ivhba:Stab ; ivhba:klasse ifc43:IfcMember , ifc43:IfcBeam ;
+  ivhba:ausgewertetDurch ivhb:Dachkonstruktion .
 
 ivhba:erk_Traeger a ivhba:Erkennung ;
   rdfs:label "Träger einer Dachkonstruktion"@de ; ivhba:gruppe "A" ;
@@ -460,7 +467,7 @@ ivhba:erk_Messbauteil a ivhba:Erkennung ;
 # IDS-Spezifikationen (Information Delivery Specification)
 # ---------------------------------------------------------------------------------------------------------------------------
 ivhba:ids_01 a ivhba:IdsSpezifikation ; dct:identifier "01" ; ivhba:regel ivhba:erk_Kartenumrechnung ;
-  rdfs:label "Georeferenz (Kartenumrechnung)"@de ; ivhba:reihe 1 ; ivhba:pflicht true ;
+  rdfs:label "Georeferenz"@de ; ivhba:reihe 1 ; ivhba:pflicht true ;
   rdfs:comment "Lage in Landeskoordinaten (LV95): Parzelle, Zone, Nachbarn, Terrain und alle Geometrie werden darin verglichen; die Höhen der Geschosse werden in Landeshöhe umgerechnet."@de ;
   ivhba:anleitung "Genau eine IfcMapConversion mit Eastings, Northings und OrthogonalHeight."@de ;
   ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Karte_Northings ; ivhba:pflicht true ] ,
@@ -482,9 +489,8 @@ ivhba:ids_03 a ivhba:IdsSpezifikation ; dct:identifier "03" ; ivhba:regel ivhba:
 ivhba:ids_04 a ivhba:IdsSpezifikation ; dct:identifier "04" ; ivhba:regel ivhba:erk_Geschoss ;
   rdfs:label "Geschosse"@de ; ivhba:reihe 4 ; ivhba:pflicht true ;
   rdfs:comment "Geschosse im Gebäude. Die Geschossart folgt aus der Geometrie (Ausragung, Dach, Rücksprung), die Höhe aus der Platzierung; der Name gibt nur einen Hinweis."@de ;
-  ivhba:anleitung "IfcBuildingStorey mit Elevation (Oberkante fertiger Boden, § 275 Abs. 3 PBG) im Gebäude."@de ;
-  ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Geschoss_imGebaeude ; ivhba:pflicht true ] ,
-    [ ivhba:reihe 2 ; ivhba:abbildung ivhba:abb_Geschoss_Elevation ; ivhba:pflicht true ] .
+  ivhba:anleitung "IfcBuildingStorey im Gebäude, auf seiner Höhe platziert (Oberkante fertiger Boden, § 275 Abs. 3 PBG)."@de ;
+  ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Geschoss_imGebaeude ; ivhba:pflicht true ] .
 
 ivhba:ids_05 a ivhba:IdsSpezifikation ; dct:identifier "05" ; ivhba:regel ivhba:erk_Raum ;
   rdfs:label "Räume im Geschoss"@de ; ivhba:reihe 5 ; ivhba:pflicht true ;
@@ -504,22 +510,17 @@ ivhba:ids_07 a ivhba:IdsSpezifikation ; dct:identifier "07" ; ivhba:regel ivhba:
   rdfs:label "Aussenwände gekennzeichnet"@de ; ivhba:reihe 7 ; ivhba:pflicht true ;
   rdfs:comment "Fassadenflucht und Fassadenlinie entstehen nur aus Wänden mit IsExternal = wahr; dieselbe Angabe trennt für die Ausnützungsziffer Aussen- und Innenwände. Ohne sie gibt es keine Fassade."@de ;
   ivhba:anleitung "Pset_WallCommon.IsExternal an jeder Wand: wahr für Aussenwände, falsch für Innenwände."@de ;
-  ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Wand_IsExternal ; ivhba:pflicht true ] .
+  ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Wand_IsExternal ; ivhba:pflicht true ] ,
+    [ ivhba:reihe 2 ; ivhba:abbildung ivhba:abb_Vorhangfassade_IsExternal ; ivhba:pflicht true ] .
 
-ivhba:ids_08 a ivhba:IdsSpezifikation ; dct:identifier "08" ; ivhba:regel ivhba:erk_Aussenwand ;
-  rdfs:label "Vorhangfassade als Aussenwand gekennzeichnet"@de ; ivhba:reihe 8 ; ivhba:pflicht false ;
-  rdfs:comment "Eine Vorhangfassade mit IsExternal = wahr gehört wie eine Aussenwand zur Fassadenflucht und zählt für die Ausnützungsziffer; sie schliesst auch offene Gebäudeteile ab (Baumassenziffer). Nur bei Modellen mit Vorhangfassaden."@de ;
-  ivhba:anleitung "Pset_CurtainWallCommon.IsExternal an jeder Vorhangfassade."@de ;
-  ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Vorhangfassade_IsExternal ; ivhba:pflicht true ] .
-
-ivhba:ids_09 a ivhba:IdsSpezifikation ; dct:identifier "09" ; ivhba:regel ivhba:erk_TragendesBauteil ;
-  rdfs:label "Dachkonstruktion tragend gekennzeichnet"@de ; ivhba:reihe 9 ; ivhba:pflicht false ;
+ivhba:ids_08 a ivhba:IdsSpezifikation ; dct:identifier "08" ; ivhba:regel ivhba:erk_TragendesBauteil ;
+  rdfs:label "Dachkonstruktion tragend gekennzeichnet"@de ; ivhba:reihe 8 ; ivhba:pflicht false ;
   rdfs:comment "Zur Dachkonstruktion zählen die höchsten tragenden Elemente (LoadBearing = wahr), für die Gesamthöhe und je Fassade. Das Dach ist als tragendes und nicht tragendes Element oder als einzelne Sparren modelliert. Trägt kein Dachelement die Angabe, zählen alle, mit Hinweis. Optional."@de ;
   ivhba:anleitung "Wenn möglich LoadBearing (wahr/falsch) an jeder Platte (Pset_SlabCommon) und jedem Träger (Pset_BeamCommon)."@de ;
   ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Platte_LoadBearing ; ivhba:pflicht true ] .
 
-ivhba:ids_10 a ivhba:IdsSpezifikation ; dct:identifier "10" ; ivhba:regel ivhba:erk_Fenster ;
-  rdfs:label "Fenster: Wand, Breite, Höhe"@de ; ivhba:reihe 10 ; ivhba:pflicht false ;
+ivhba:ids_09 a ivhba:IdsSpezifikation ; dct:identifier "09" ; ivhba:regel ivhba:erk_Fenster ;
+  rdfs:label "Fenster: Wand, Breite, Höhe"@de ; ivhba:reihe 9 ; ivhba:pflicht false ;
   rdfs:comment "Hauptwohnseite nach Fenstern: die Fensterfläche aus Breite und Höhe, die Seite über die Wand, die das Fenster trägt, der Raum über das Geschoss. Nur bei Modellen mit Fenstern."@de ;
   ivhba:anleitung "Jedes IfcWindow füllt eine Öffnung in seiner Wand, Vorhangfassade, Dachplatte oder seinem Dach, liegt im Geschoss und hat OverallWidth und OverallHeight."@de ;
   ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Bauteil_Oeffnung ; ivhba:pflicht true ] ,
@@ -527,8 +528,8 @@ ivhba:ids_10 a ivhba:IdsSpezifikation ; dct:identifier "10" ; ivhba:regel ivhba:
     [ ivhba:reihe 3 ; ivhba:abbildung ivhba:abb_Bauteil_OverallWidth ; ivhba:pflicht true ] ,
     [ ivhba:reihe 4 ; ivhba:abbildung ivhba:abb_Bauteil_OverallHeight ; ivhba:pflicht true ] .
 
-ivhba:ids_11 a ivhba:IdsSpezifikation ; dct:identifier "11" ; ivhba:regel ivhba:erk_Messbauteil ;
-  rdfs:label "Bauteile im Geschoss"@de ; ivhba:reihe 11 ; ivhba:pflicht true ;
+ivhba:ids_10 a ivhba:IdsSpezifikation ; dct:identifier "10" ; ivhba:regel ivhba:erk_Messbauteil ;
+  rdfs:label "Bauteile im Geschoss"@de ; ivhba:reihe 10 ; ivhba:pflicht true ;
   rdfs:comment "Alle Elementgruppen der Messungen laufen über die Geschosse; ein Bauteil, das in keinem Geschoss liegt, fehlt in jeder Messung."@de ;
   ivhba:anleitung "Jedes Bauteil liegt in einem IfcBuildingStorey (IfcRelContainedInSpatialStructure), direkt."@de ;
   ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Bauteil_imGeschoss ; ivhba:pflicht true ] .

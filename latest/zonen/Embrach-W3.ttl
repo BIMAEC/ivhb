@@ -12,7 +12,7 @@
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   dct:creator "Liane Keller" , "David Müller" ;
   dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
-  owl:versionIRI <https://w3id.org/ivhb/1.0/zonen/Embrach-W3> ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0.1/zonen/Embrach-W3> ;
   owl:imports <https://w3id.org/ivhb/modul/gemeinden> .
 
 # Regeldatei der Zone Embrach W3.

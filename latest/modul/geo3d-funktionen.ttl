@@ -24,7 +24,7 @@
   rdfs:seeAlso <https://github.com/BIMAEC/IVHB-IFC-Checker> , <https://docs.ogc.org/is/22-047r1/22-047r1.html> ;
   dct:source "Eigene Festlegung"@de ;
   skos:editorialNote "Eigene Festlegung: GeoSPARQL 1.1 rechnet Topologie und Masse in 2D; Höhen über Terrain, Fassadenlinien und Volumen brauchen eigene Funktionen. Offene Umsetzung im Repo IVHB-IFC-Checker."@de ;
-  owl:versionIRI <https://w3id.org/ivhb/1.0/modul/geo3d-funktionen> ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0.1/modul/geo3d-funktionen> ;
   owl:imports <https://w3id.org/ivhb/modul/geo3d> ;
   rdfs:label "Werkzeug: Beschreibung der geo3d-Funktionen"@de .
 
@@ -463,10 +463,21 @@ geo3d:probenUmriss rdfs:label "Proben entlang des Umrisses"@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Probepunkte für die Ausragung über das Terrain."@de .
 
+geo3d:verlaengereBisFlucht rdfs:label "Firstlinie bis zur Fassadenflucht verlängern"@de ;
+  skos:definition "Die höchsten Punkte (bis zur Kantentoleranz unter dem höchsten) bilden die Firstlinie. Sie wird an beiden Enden waagrecht in ihrer Richtung bis zum Rand des Umrisses verlängert, mit Proben im Abstand und am Rand, auf der Höhe des Endpunkts. Ein Ende ausserhalb des Umrisses wird nicht verlängert."@de ;
+  skos:note "Signatur: geo3d:verlaengereBisFlucht(punkte: MULTIPOINT Z, umriss: POLYGON, abstand: xsd:double m, kante: xsd:double m) → MULTIPOINT Z."@de ;
+  skos:note "Einordnung (c): eigene Funktion."@de ;
+  dct:source "IVHB Anhang 1, Ziffer 5.1"@de ; skos:editorialNote "Auslegung: Der höchste Punkt der Dachkonstruktion gilt über die ganze Firstlinie bis zur Fassadenflucht; massgebend ist das tiefste Terrain lotrecht darunter (IVHB Anhang 1 Ziffer 5.1)."@de .
+geo3d:fuelleLuecken rdfs:label "Lücken einer Punktreihe füllen"@de ;
+  skos:definition "Ein Punkt ohne Höhe bekommt die Höhe linear zwischen dem vorigen und dem nächsten Punkt mit Höhe; am Anfang oder Ende die des nächsten Punkts mit Höhe. Nur bis zur Lücke vom nächsten Punkt mit Höhe."@de ;
+  skos:note "Signatur: geo3d:fuelleLuecken(punkte: MULTIPOINT Z, luecke: xsd:double m) → MULTIPOINT Z."@de ;
+  skos:note "Einordnung (c): eigene Funktion."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Oberkante der Dachkonstruktion zwischen Sparren."@de .
+
 geo3d:probenEntlang rdfs:label "Proben entlang einer Strecke"@de ;
   skos:definition "k gleich verteilte Punkte auf der Strecke vom ersten zum letzten Punkt, beide Enden eingeschlossen, k = max(2, ⌈L/a⌉ + 1)."@de ;
   skos:scopeNote "L vor der Division auf mm gerundet. Zwischenpunkte der Linie zählen nicht."@de ;
-  skos:note "Signatur: geo3d:probenEntlang(linie: LINESTRING, a: xsd:double m) → MULTIPOINT."@de ;
+  skos:note "Signatur: geo3d:probenEntlang(linie: LINESTRING, a: xsd:double m, rand: xsd:double m, optional) → MULTIPOINT."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Probepunkte entlang einer Fassade."@de .
 

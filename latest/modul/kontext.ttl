@@ -18,7 +18,7 @@
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   dct:creator "Liane Keller" , "David Müller" ;
   dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ; ;
-  owl:versionIRI <https://w3id.org/ivhb/1.0/modul/kontext> ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0.1/modul/kontext> ;
   owl:imports <https://w3id.org/ivhb/modul/ivhb> , <https://w3id.org/ivhb/modul/quellen> ;
   rdfs:label "Werkzeug: Kontext der Parzelle (Tabelle Ebene → Rohfakt)"@de .
 

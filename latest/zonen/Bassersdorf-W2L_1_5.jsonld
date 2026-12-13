@@ -31,7 +31,7 @@
   ],
   "http://www.w3.org/2002/07/owl#versionIRI": [
    {
-    "@id": "https://w3id.org/ivhb/1.0/zonen/Bassersdorf-W2L_1_5"
+    "@id": "https://w3id.org/ivhb/1.0.1/zonen/Bassersdorf-W2L_1_5"
    }
   ],
   "http://www.w3.org/2002/07/owl#imports": [
@@ -77,21 +77,12 @@
   ],
   "https://w3id.org/ivhb#hinweisFundstelle": [
    {
-    "@id": "_:n3-243"
+    "@id": "_:n3-246"
    }
   ],
   "https://w3id.org/ivhb/regeldatei#nichtGeregelt": [
    {
-    "@id": "_:n3-244"
-   },
-   {
-    "@id": "_:n3-248"
-   },
-   {
-    "@id": "_:n3-249"
-   },
-   {
-    "@id": "_:n3-250"
+    "@id": "_:n3-247"
    },
    {
     "@id": "_:n3-251"
@@ -110,22 +101,31 @@
    },
    {
     "@id": "_:n3-256"
+   },
+   {
+    "@id": "_:n3-257"
+   },
+   {
+    "@id": "_:n3-258"
+   },
+   {
+    "@id": "_:n3-259"
    }
   ],
   "https://w3id.org/ivhb/regeldatei#nichtValidiert": [
    {
-    "@id": "_:n3-245"
+    "@id": "_:n3-248"
    },
    {
-    "@id": "_:n3-246"
+    "@id": "_:n3-249"
    },
    {
-    "@id": "_:n3-247"
+    "@id": "_:n3-250"
    }
   ]
  },
  {
-  "@id": "_:n3-243",
+  "@id": "_:n3-246",
   "https://w3id.org/ivhb#hinweisart": [
    {
     "@id": "https://w3id.org/ivhb#H23_HwsZweifel"
@@ -143,7 +143,7 @@
   ]
  },
  {
-  "@id": "_:n3-244",
+  "@id": "_:n3-247",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "gebaeudeabstand"
@@ -172,7 +172,7 @@
   ]
  },
  {
-  "@id": "_:n3-245",
+  "@id": "_:n3-248",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "breite_max"
@@ -191,7 +191,7 @@
   ]
  },
  {
-  "@id": "_:n3-246",
+  "@id": "_:n3-249",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "laenge_kleinbauten"
@@ -210,7 +210,7 @@
   ]
  },
  {
-  "@id": "_:n3-247",
+  "@id": "_:n3-250",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "zusammenrechnen_gebaeudelaenge"
@@ -229,7 +229,7 @@
   ]
  },
  {
-  "@id": "_:n3-248",
+  "@id": "_:n3-251",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "zusammenrechnen_mehrlaenge"
@@ -253,7 +253,7 @@
   ]
  },
  {
-  "@id": "_:n3-249",
+  "@id": "_:n3-252",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "gesamthoehe"
@@ -277,7 +277,7 @@
   ]
  },
  {
-  "@id": "_:n3-250",
+  "@id": "_:n3-253",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "dachgeschosse"
@@ -306,7 +306,7 @@
   ]
  },
  {
-  "@id": "_:n3-251",
+  "@id": "_:n3-254",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "attikageschosse"
@@ -335,7 +335,7 @@
   ]
  },
  {
-  "@id": "_:n3-252",
+  "@id": "_:n3-255",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "kniestock"
@@ -359,7 +359,7 @@
   ]
  },
  {
-  "@id": "_:n3-253",
+  "@id": "_:n3-256",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "raumhoehe"
@@ -388,7 +388,7 @@
   ]
  },
  {
-  "@id": "_:n3-254",
+  "@id": "_:n3-257",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "ausnuetzung"
@@ -412,7 +412,7 @@
   ]
  },
  {
-  "@id": "_:n3-255",
+  "@id": "_:n3-258",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "ueberbauung"
@@ -436,7 +436,7 @@
   ]
  },
  {
-  "@id": "_:n3-256",
+  "@id": "_:n3-259",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "strassenabstand"
@@ -680,7 +680,7 @@
   ],
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-257"
+    "@id": "_:n3-260"
    }
   ],
   "https://w3id.org/ivhb#jeEinheit": [
@@ -731,7 +731,7 @@
   ]
  },
  {
-  "@id": "_:n3-257",
+  "@id": "_:n3-260",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -1396,7 +1396,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-258"
+    "@id": "_:n3-261"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -1450,7 +1450,7 @@
   ]
  },
  {
-  "@id": "_:n3-258",
+  "@id": "_:n3-261",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
@@ -1670,7 +1670,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-259"
+    "@id": "_:n3-262"
    }
   ],
   "https://w3id.org/ivhb#vorrangVor": [
@@ -1726,7 +1726,7 @@
   ]
  },
  {
-  "@id": "_:n3-259",
+  "@id": "_:n3-262",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
@@ -1841,7 +1841,7 @@
   ],
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-260"
+    "@id": "_:n3-263"
    }
   ],
   "https://w3id.org/ivhb#fundstelle": [
@@ -1877,7 +1877,7 @@
   ]
  },
  {
-  "@id": "_:n3-260",
+  "@id": "_:n3-263",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -2045,7 +2045,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-261"
+    "@id": "_:n3-264"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -2093,7 +2093,7 @@
   ]
  },
  {
-  "@id": "_:n3-261",
+  "@id": "_:n3-264",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextInKlasse"
@@ -2127,7 +2127,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-262"
+    "@id": "_:n3-265"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -2175,7 +2175,7 @@
   ]
  },
  {
-  "@id": "_:n3-262",
+  "@id": "_:n3-265",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextInKlasse"

@@ -17,7 +17,7 @@
   dct:license <https://creativecommons.org/licenses/by/4.0/> ;
   dct:creator "Liane Keller" , "David Müller" ;
   dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ; ;
-  owl:versionIRI <https://w3id.org/ivhb/1.0/modul/erlasse-kontrolle> ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0.1/modul/erlasse-kontrolle> ;
   owl:imports <https://w3id.org/ivhb/modul/ivhb> ;
   rdfs:label "Werkzeug: Kontrolle der Gesetzesstellen"@de .
 
