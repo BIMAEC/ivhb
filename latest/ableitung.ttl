@@ -1453,7 +1453,6 @@ ivhba:waldAbstandRezept a ivhba:Rezept;
 _:n3-186 sh:construct "\nCONSTRUCT { ?s ivhb:waldAbstand ?a ; ivhba:waldAbstandMesslinie ?linie . } WHERE {\n  { SELECT ?s (MIN(?a1) AS ?amin) (MIN(?schl) AS ?min) WHERE {\n      ?k a geo3d:Baukoerper ; geo3d:seite ?s . ?s geo:asWKT ?sw .\n      ?l a ivhba:Waldgrenze ; geo:hasGeometry/geo:asWKT ?lw .\n      OPTIONAL { ?s geo3d:vorsprungTeil ?vt }\n      BIND(<http://www.opengis.net/def/function/geosparql/distance>(?sw, ?lw, <http://www.opengis.net/def/uom/OGC/1.0/metre>) AS ?a0)\n      BIND(IF(BOUND(?vt), <http://www.opengis.net/def/function/geosparql/distance>(?vt, ?lw, <http://www.opengis.net/def/uom/OGC/1.0/metre>), ?a0) AS ?av)\n      BIND(IF(?av < ?a0, ?av, ?a0) AS ?a1)\n      BIND(geo3d:kuerzesteLinie(IF(?av < ?a0, ?vt, ?sw), ?lw) AS ?li)\n      BIND(CONCAT(STR(xsd:integer(ROUND(?a1 * 1.0e6) + 5.0e12)), \"|\", COALESCE(STR(?li), \"\")) AS ?schl)   # Wert in µm (um 5e12 verschoben: immer 13 Stellen, auch negativ, als Text geordnet wie die Zahl), dann die Linie\n  } GROUP BY ?s }\n  FILTER(BOUND(?amin))\n  FILTER NOT EXISTS { ?w a ivhba:WaldabstandslinieGis }\n  ivhb:waldAbstand ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)\n  BIND(ROUND(?amin * ?je) / ?je AS ?a)\n  BIND(IF(STRLEN(STRAFTER(?min, \"|\")) > 0, STRDT(STRAFTER(?min, \"|\"), geo:wktLiteral), ?nichts) AS ?linie)   # die Linie der kleinsten Zeile\n}".
 ivhba:gewaesserabstandslinieAnzeige a owl:DatatypeProperty;
     rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral>;
-    ivhba:linieVon ivhb:gewaesserabstandslinienUeberschreitung;
     rdfs:label "Gewässerabstandslinie (Anzeige)"@de;
     rdfs:comment "An der Parzelle: die Gewässerabstandslinie selbst (LINESTRING, LV95, Gewässer links), wenn sie die Parzelle schneidet. Nur Anzeige."@de;
     dct:source "Eigene Festlegung"@de;
@@ -1471,7 +1470,6 @@ ivhba:gewaesserabstandslinieSperrflaecheRezept a ivhba:Rezept;
 _:n3-185 sh:construct "\nCONSTRUCT { ?pz ivhba:gewaesserabstandslinieSperrflaeche ?fl . ?pz ivhba:gewaesserabstandslinieAnzeige ?linie . } WHERE {\n  ?pz a ivhba:AVParzelle ; geo:hasGeometry/geo:asWKT ?pw .\n  ?l a ivhba:GewaesserabstandslinieGis ; geo:hasGeometry/geo:asWKT ?linie .\n  FILTER(geo3d:laenge2D(geo3d:schnitt(?linie, ?pw)) > 0)\n  BIND(geo3d:linksTeile(?pw, ?linie) AS ?fl)   # die Teile der Parzelle links der Linie\n  FILTER(geo3d:flaeche2D(?fl) > 0)\n}".
 ivhba:waldabstandslinieAnzeige a owl:DatatypeProperty;
     rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral>;
-    ivhba:linieVon ivhb:waldabstandslinienUeberschreitung;
     rdfs:label "Waldabstandslinie (Anzeige)"@de;
     rdfs:comment "An der Parzelle: die Waldabstandslinie selbst (LINESTRING, LV95, Wald links), wenn sie die Parzelle schneidet. Nur Anzeige."@de;
     dct:source "Eigene Festlegung"@de;
@@ -1713,7 +1711,7 @@ ivhba:erk_Innenwand dct:source "PBG ZH § 255 Abs. 2";
     ivhba:ausgewertetDurch ivhb:azGeschossflaeche.
 ivhba:erk_Aussenwand dct:source "PBG ZH § 255 Abs. 2".
 ivhba:erk_Wand ivhba:ausgewertetDurch ivhba:azGeschossflaeche_Regel.
-ivhba:abb_Raum_Nutzungsangabe ivhba:werteAus ivhba:MP_Nutzung_Wohnen, ivhba:MP_Nutzung_Gewerbe.
+ivhba:abb_Raum_Nutzungsangabe ivhba:werteAus ivhba:MP_Nutzung_Gewerbe, ivhba:MP_Nutzung_Wohnen.
 ivhba:erk_EnergiesparenderGebaeudeteil a ivhba:Erkennung;
     rdfs:label "Energiesparender Gebäudeteil"@de;
     ivhba:gruppe "A";
@@ -2248,7 +2246,7 @@ ivhba:ids_10 a ivhba:IdsSpezifikation;
     ivhba:reihe 10;
     ivhba:pflicht true;
     rdfs:comment "Alle Elementgruppen der Messungen laufen über die Geschosse; ein Bauteil, das in keinem Geschoss liegt, fehlt in jeder Messung."@de;
-    ivhba:anleitung "Jedes Bauteil liegt in einem IfcBuildingStorey (IfcRelContainedInSpatialStructure), direkt."@de;
+    ivhba:anleitung "Jedes Bauteil liegt in einem IfcBuildingStorey (IfcRelContainedInSpatialStructure)."@de;
     ivhba:anforderung _:n3-229.
 _:n3-229 ivhba:reihe 1;
     ivhba:abbildung ivhba:abb_Bauteil_imGeschoss;
@@ -2256,32 +2254,32 @@ _:n3-229 ivhba:reihe 1;
 ivhba:ids_09 a ivhba:IdsSpezifikation;
     dct:identifier "09";
     ivhba:regel ivhba:erk_Fenster;
-    rdfs:label "Fenster: Wand, Breite, Höhe"@de;
+    rdfs:label "Fenster"@de;
     ivhba:reihe 9;
     ivhba:pflicht false;
     rdfs:comment "Hauptwohnseite nach Fenstern: die Fensterfläche aus Breite und Höhe, die Seite über die Wand, die das Fenster trägt, der Raum über das Geschoss. Nur bei Modellen mit Fenstern."@de;
     ivhba:anleitung "Jedes IfcWindow füllt eine Öffnung in seiner Wand, Vorhangfassade, Dachplatte oder seinem Dach, liegt im Geschoss und hat OverallWidth und OverallHeight."@de;
     ivhba:anforderung _:n3-225, _:n3-226, _:n3-227, _:n3-228.
 _:n3-228 ivhba:reihe 4;
-    ivhba:abbildung ivhba:abb_Bauteil_OverallHeight;
-    ivhba:pflicht true.
-_:n3-227 ivhba:reihe 3;
     ivhba:abbildung ivhba:abb_Bauteil_OverallWidth;
     ivhba:pflicht true.
+_:n3-227 ivhba:reihe 3;
+    ivhba:abbildung ivhba:abb_Bauteil_OverallHeight;
+    ivhba:pflicht true.
 _:n3-226 ivhba:reihe 2;
-    ivhba:abbildung ivhba:abb_Bauteil_direktImGeschoss;
+    ivhba:abbildung ivhba:abb_Bauteil_Oeffnung;
     ivhba:pflicht true.
 _:n3-225 ivhba:reihe 1;
-    ivhba:abbildung ivhba:abb_Bauteil_Oeffnung;
+    ivhba:abbildung ivhba:abb_Bauteil_direktImGeschoss;
     ivhba:pflicht true.
 ivhba:ids_08 a ivhba:IdsSpezifikation;
     dct:identifier "08";
     ivhba:regel ivhba:erk_TragendesBauteil;
-    rdfs:label "Dachkonstruktion tragend gekennzeichnet"@de;
+    rdfs:label "Dachkonstruktion"@de;
     ivhba:reihe 8;
     ivhba:pflicht true;
-    rdfs:comment "Zur Dachkonstruktion zählen die tragenden Pfetten und Dachplatten (IfcBeam, IfcSlab mit LoadBearing = wahr) über dem Gebäude, für Gesamthöhe, Fassadenhöhe und Kniestock, bei Flach- und Schrägdach. Trägt keines die Angabe, zählen alle Dachelemente, mit Hinweis."@de;
-    ivhba:anleitung "LoadBearing (wahr/falsch) an jeder Pfette (IfcBeam, Pset_BeamCommon) und Dachplatte (IfcSlab, Pset_SlabCommon), tragend = wahr; ein PredefinedType ROOF ist nicht nötig."@de;
+    rdfs:comment "Zur Dachkonstruktion zählen die höchsten tragenden Elemente (LoadBearing = wahr), für die Gesamthöhe und je Fassade. Die Dachelemente sind als tragend oder nicht tragend modelliert."@de;
+    ivhba:anleitung "LoadBearing (wahr/falsch) an jeder Platte (Pset_SlabCommon) und jedem Träger (Pset_BeamCommon)."@de;
     ivhba:anforderung _:n3-224.
 _:n3-224 ivhba:reihe 1;
     ivhba:abbildung ivhba:abb_Platte_LoadBearing;
@@ -2289,11 +2287,11 @@ _:n3-224 ivhba:reihe 1;
 ivhba:ids_07 a ivhba:IdsSpezifikation;
     dct:identifier "07";
     ivhba:regel ivhba:erk_Aussenwand;
-    rdfs:label "Aussenwände gekennzeichnet"@de;
+    rdfs:label "Aussenwände"@de;
     ivhba:reihe 7;
     ivhba:pflicht true;
     rdfs:comment "Fassadenflucht und Fassadenlinie entstehen nur aus Wänden mit IsExternal = wahr; dieselbe Angabe trennt für die Ausnützungsziffer Aussen- und Innenwände. Ohne sie gibt es keine Fassade."@de;
-    ivhba:anleitung "Pset_WallCommon.IsExternal an jeder Wand: wahr für Aussenwände, falsch für Innenwände."@de;
+    ivhba:anleitung "IsExternal an jeder Wand: wahr für Aussenwände, falsch für Innenwände."@de;
     ivhba:anforderung _:n3-222, _:n3-223.
 _:n3-223 ivhba:reihe 2;
     ivhba:abbildung ivhba:abb_Vorhangfassade_IsExternal;
@@ -2307,8 +2305,8 @@ ivhba:ids_06 a ivhba:IdsSpezifikation;
     rdfs:label "Nutzungsangabe je HNF-Raum"@de;
     ivhba:reihe 6;
     ivhba:pflicht false;
-    rdfs:comment "Nutzung (Wohnen oder Gewerbe) der Räume mit Hauptnutzfläche, für Wohn- und Gewerbeanteil. Andere Werte zählen wie ein fehlender Wert; fehlt die Angabe und verlangt die Zone einen Anteil, ist er nicht prüfbar."@de;
-    ivhba:anleitung "Je Raum mit Flächenart HNF Pset_SpaceOccupancyRequirements.OccupancyType mit der Nutzung Wohnen oder Gewerbe (erlaubte Werte: siehe Anforderung; Gross- und Kleinschreibung egal)."@de;
+    rdfs:comment "Nutzung (Wohnen oder Gewerbe) der Räume mit Hauptnutzfläche, für Berechnung von Wohn- und Gewerbeanteil. Andere Werte zählen wie ein fehlender Wert; fehlt die Angabe und verlangt die Zone einen Anteil, ist er nicht prüfbar."@de;
+    ivhba:anleitung "Je Raum mit Flächenart HNF muss ein OccupancyType mit der Nutzung Wohnen oder Gewerbe zugeordnet sein (erlaubte Werte: GEWERBE, WOHNEN)."@de;
     ivhba:anforderung _:n3-221.
 _:n3-221 ivhba:reihe 1;
     ivhba:abbildung ivhba:abb_Raum_Nutzungsangabe;
@@ -2316,16 +2314,18 @@ _:n3-221 ivhba:reihe 1;
 ivhba:ids_05 a ivhba:IdsSpezifikation;
     dct:identifier "05";
     ivhba:regel ivhba:erk_Raum;
-    rdfs:label "Räume im Geschoss"@de;
+    rdfs:label "Räume"@de;
     ivhba:reihe 5;
     ivhba:pflicht true;
-    rdfs:comment "Jeder Raum gehört zu seinem Geschoss (Ausnützungsziffer je Geschoss, anrechenbare Räume im Untergeschoss). Allein die Flächenart nach SIA 416 bestimmt anrechenbare Räume, Wohn- und Gewerbeanteil und Hauptwohnräume. Dazu die Höhe bis Unterkante fertige Decke."@de;
-    ivhba:anleitung "Jeder Raum (IfcSpace) dem Geschoss untergeordnet, mit einer IfcClassificationReference HNF, NNF, VF oder FF im System «SIA 416» und mit Qto_SpaceBaseQuantities.FinishCeilingHeight."@de;
+    rdfs:comment "Jeder Raum gehört zu einem Geschoss. Die Flächenart nach SIA 416 ist die einzige Quelle der Flächenart: sie bestimmt die anrechenbaren Räume. Dazu braucht jeder Raum die lichte Höhe aus der modellierten Raumhöhe."@de;
+    ivhba:anleitung "Jeder Raum (IfcSpace) ist dem Geschoss untergeordnet, mit einer IfcClassificationReference HNF, NNF, VF oder FF im System «SIA 416» und mit dem Parameter FinishCeilingHeight."@de;
     ivhba:anforderung _:n3-218, _:n3-219, _:n3-220.
 _:n3-220 ivhba:reihe 3;
-    ivhba:abbildung ivhba:abb_Raum_FinishCeilingHeight.
+    ivhba:abbildung ivhba:abb_Raum_FinishCeilingHeight;
+    ivhba:pflicht true.
 _:n3-219 ivhba:reihe 2;
-    ivhba:abbildung ivhba:abb_Raum_SIA416.
+    ivhba:abbildung ivhba:abb_Raum_SIA416;
+    ivhba:pflicht true.
 _:n3-218 ivhba:reihe 1;
     ivhba:abbildung ivhba:abb_Raum_imGeschossAggregat;
     ivhba:pflicht true.
@@ -2336,7 +2336,7 @@ ivhba:ids_04 a ivhba:IdsSpezifikation;
     ivhba:reihe 4;
     ivhba:pflicht true;
     rdfs:comment "Geschosse im Gebäude. Die Geschossart folgt aus der Geometrie (Ausragung, Dach, Rücksprung), die Höhe aus der Platzierung; der Name gibt nur einen Hinweis."@de;
-    ivhba:anleitung "IfcBuildingStorey im Gebäude, auf seiner Höhe platziert (Oberkante fertiger Boden, § 275 Abs. 3 PBG)."@de;
+    ivhba:anleitung "IfcBuildingStorey mit Abhängigkeit zum Gebäude."@de;
     ivhba:anforderung _:n3-217.
 _:n3-217 ivhba:reihe 1;
     ivhba:abbildung ivhba:abb_Geschoss_imGebaeude;
@@ -2359,7 +2359,7 @@ ivhba:ids_02 a ivhba:IdsSpezifikation;
     rdfs:label "Koordinatensystem LV95"@de;
     ivhba:reihe 2;
     ivhba:pflicht true;
-    rdfs:comment "Zielsystem ist LV95 (EPSG:2056); alle Geometrie wird darin mit Parzelle und Nachbarumrissen der amtlichen Vermessung verglichen."@de;
+    rdfs:comment "Zielsystem ist LV95 (EPSG:2056); die gesamte Geometrie wird darin mit Parzelle und Nachbarumrissen der amtlichen Vermessung verglichen."@de;
     ivhba:anleitung "IfcProjectedCRS mit Name «EPSG:2056»."@de;
     ivhba:anforderung _:n3-215.
 _:n3-215 ivhba:reihe 1;
@@ -2375,10 +2375,10 @@ ivhba:ids_01 a ivhba:IdsSpezifikation;
     ivhba:anleitung "Genau eine IfcMapConversion mit Eastings, Northings und OrthogonalHeight."@de;
     ivhba:anforderung _:n3-212, _:n3-213, _:n3-214.
 _:n3-214 ivhba:reihe 3;
-    ivhba:abbildung ivhba:abb_Karte_Eastings;
+    ivhba:abbildung ivhba:abb_Karte_OrthogonalHeight;
     ivhba:pflicht true.
 _:n3-213 ivhba:reihe 2;
-    ivhba:abbildung ivhba:abb_Karte_OrthogonalHeight;
+    ivhba:abbildung ivhba:abb_Karte_Eastings;
     ivhba:pflicht true.
 _:n3-212 ivhba:reihe 1;
     ivhba:abbildung ivhba:abb_Karte_Northings;
@@ -2645,10 +2645,10 @@ ivhba:erk_Kartenumrechnung a ivhba:Erkennung;
     ivhba:berechnetDurch "Die erste Kartenumrechnung des Modells, die nicht die Identität ist."@de;
     ivhba:abbildung ivhba:abb_Karte_Eastings, ivhba:abb_Karte_Northings, ivhba:abb_Karte_OrthogonalHeight, ivhba:abb_Karte_XAxisAbscissa, ivhba:abb_Karte_XAxisOrdinate, ivhba:abb_Karte_Scale.
 ivhba:abb_Platte_LoadBearing a ivhba:Abbildung;
-    ivhba:nurFuer ifc43:IfcSlab, ifc43:IfcBeam;
+    ivhba:nurFuer ifc43:IfcBeam, ifc43:IfcSlab;
     ivhba:facette "property";
     ivhba:merkmal bsddp:LoadBearing;
-    ivhba:propertySet "Pset_SlabCommon", "Pset_BeamCommon";
+    ivhba:propertySet "Pset_BeamCommon", "Pset_SlabCommon";
     ivhba:datentyp "IFCBOOLEAN";
     ivhba:enthaltenIn ivhba:abb_Bauteil_Merkmale;
     skos:editorialNote "Grenze: nur an IfcSlab und IfcBeam gelesen. Sparren als IfcMember ohne Angabe fallen aus der Dachkonstruktion, sobald eine Platte tragend ist."@de.
@@ -2777,7 +2777,7 @@ _:n3-207 ivhba:abbildung ivhba:abb_Raum_SIA416;
 ivhba:abb_Raum_SIA416 a ivhba:Abbildung;
     ivhba:facette "classification";
     ivhba:system "SIA 416";
-    ivhba:wert "HNF", "NNF", "VF", "FF";
+    ivhba:wert "FF", "HNF", "NNF", "VF";
     ivhba:praedikat <https://w3id.org/ivhb/ifcp/Klassifikation.SIA%20416>;
     ivhba:enthaltenIn ivhba:abb_Raum_Klassifikationen.
 ivhba:abb_Raum_FinishCeilingHeight a ivhba:Abbildung;

@@ -8508,11 +8508,6 @@
     "@id": "http://www.opengis.net/ont/geosparql#wktLiteral"
    }
   ],
-  "https://w3id.org/ivhb/ableitung#linieVon": [
-   {
-    "@id": "https://w3id.org/ivhb#gewaesserabstandslinienUeberschreitung"
-   }
-  ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Gewässerabstandslinie (Anzeige)",
@@ -8610,11 +8605,6 @@
   "http://www.w3.org/2000/01/rdf-schema#range": [
    {
     "@id": "http://www.opengis.net/ont/geosparql#wktLiteral"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#linieVon": [
-   {
-    "@id": "https://w3id.org/ivhb#waldabstandslinienUeberschreitung"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -10203,10 +10193,10 @@
   "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_Nutzungsangabe",
   "https://w3id.org/ivhb/ableitung#werteAus": [
    {
-    "@id": "https://w3id.org/ivhb/ableitung#MP_Nutzung_Wohnen"
+    "@id": "https://w3id.org/ivhb/ableitung#MP_Nutzung_Gewerbe"
    },
    {
-    "@id": "https://w3id.org/ivhb/ableitung#MP_Nutzung_Gewerbe"
+    "@id": "https://w3id.org/ivhb/ableitung#MP_Nutzung_Wohnen"
    }
   ],
   "@type": [
@@ -13412,7 +13402,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#anleitung": [
    {
-    "@value": "Jedes Bauteil liegt in einem IfcBuildingStorey (IfcRelContainedInSpatialStructure), direkt.",
+    "@value": "Jedes Bauteil liegt in einem IfcBuildingStorey (IfcRelContainedInSpatialStructure).",
     "@language": "de"
    }
   ],
@@ -13459,7 +13449,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
-    "@value": "Fenster: Wand, Breite, Höhe",
+    "@value": "Fenster",
     "@language": "de"
    }
   ],
@@ -13512,7 +13502,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
-    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_OverallHeight"
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_OverallWidth"
    }
   ],
   "https://w3id.org/ivhb/ableitung#pflicht": [
@@ -13532,7 +13522,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
-    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_OverallWidth"
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_OverallHeight"
    }
   ],
   "https://w3id.org/ivhb/ableitung#pflicht": [
@@ -13552,7 +13542,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
-    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_direktImGeschoss"
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Oeffnung"
    }
   ],
   "https://w3id.org/ivhb/ableitung#pflicht": [
@@ -13572,7 +13562,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
-    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Oeffnung"
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_direktImGeschoss"
    }
   ],
   "https://w3id.org/ivhb/ableitung#pflicht": [
@@ -13599,7 +13589,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
-    "@value": "Dachkonstruktion tragend gekennzeichnet",
+    "@value": "Dachkonstruktion",
     "@language": "de"
    }
   ],
@@ -13617,13 +13607,13 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Zur Dachkonstruktion zählen die tragenden Pfetten und Dachplatten (IfcBeam, IfcSlab mit LoadBearing = wahr) über dem Gebäude, für Gesamthöhe, Fassadenhöhe und Kniestock, bei Flach- und Schrägdach. Trägt keines die Angabe, zählen alle Dachelemente, mit Hinweis.",
+    "@value": "Zur Dachkonstruktion zählen die höchsten tragenden Elemente (LoadBearing = wahr), für die Gesamthöhe und je Fassade. Die Dachelemente sind als tragend oder nicht tragend modelliert.",
     "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#anleitung": [
    {
-    "@value": "LoadBearing (wahr/falsch) an jeder Pfette (IfcBeam, Pset_BeamCommon) und Dachplatte (IfcSlab, Pset_SlabCommon), tragend = wahr; ein PredefinedType ROOF ist nicht nötig.",
+    "@value": "LoadBearing (wahr/falsch) an jeder Platte (Pset_SlabCommon) und jedem Träger (Pset_BeamCommon).",
     "@language": "de"
    }
   ],
@@ -13670,7 +13660,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
-    "@value": "Aussenwände gekennzeichnet",
+    "@value": "Aussenwände",
     "@language": "de"
    }
   ],
@@ -13694,7 +13684,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#anleitung": [
    {
-    "@value": "Pset_WallCommon.IsExternal an jeder Wand: wahr für Aussenwände, falsch für Innenwände.",
+    "@value": "IsExternal an jeder Wand: wahr für Aussenwände, falsch für Innenwände.",
     "@language": "de"
    }
   ],
@@ -13782,13 +13772,13 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Nutzung (Wohnen oder Gewerbe) der Räume mit Hauptnutzfläche, für Wohn- und Gewerbeanteil. Andere Werte zählen wie ein fehlender Wert; fehlt die Angabe und verlangt die Zone einen Anteil, ist er nicht prüfbar.",
+    "@value": "Nutzung (Wohnen oder Gewerbe) der Räume mit Hauptnutzfläche, für Berechnung von Wohn- und Gewerbeanteil. Andere Werte zählen wie ein fehlender Wert; fehlt die Angabe und verlangt die Zone einen Anteil, ist er nicht prüfbar.",
     "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#anleitung": [
    {
-    "@value": "Je Raum mit Flächenart HNF Pset_SpaceOccupancyRequirements.OccupancyType mit der Nutzung Wohnen oder Gewerbe (erlaubte Werte: siehe Anforderung; Gross- und Kleinschreibung egal).",
+    "@value": "Je Raum mit Flächenart HNF muss ein OccupancyType mit der Nutzung Wohnen oder Gewerbe zugeordnet sein (erlaubte Werte: GEWERBE, WOHNEN).",
     "@language": "de"
    }
   ],
@@ -13835,7 +13825,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
-    "@value": "Räume im Geschoss",
+    "@value": "Räume",
     "@language": "de"
    }
   ],
@@ -13853,13 +13843,13 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Jeder Raum gehört zu seinem Geschoss (Ausnützungsziffer je Geschoss, anrechenbare Räume im Untergeschoss). Allein die Flächenart nach SIA 416 bestimmt anrechenbare Räume, Wohn- und Gewerbeanteil und Hauptwohnräume. Dazu die Höhe bis Unterkante fertige Decke.",
+    "@value": "Jeder Raum gehört zu einem Geschoss. Die Flächenart nach SIA 416 ist die einzige Quelle der Flächenart: sie bestimmt die anrechenbaren Räume. Dazu braucht jeder Raum die lichte Höhe aus der modellierten Raumhöhe.",
     "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#anleitung": [
    {
-    "@value": "Jeder Raum (IfcSpace) dem Geschoss untergeordnet, mit einer IfcClassificationReference HNF, NNF, VF oder FF im System «SIA 416» und mit Qto_SpaceBaseQuantities.FinishCeilingHeight.",
+    "@value": "Jeder Raum (IfcSpace) ist dem Geschoss untergeordnet, mit einer IfcClassificationReference HNF, NNF, VF oder FF im System «SIA 416» und mit dem Parameter FinishCeilingHeight.",
     "@language": "de"
    }
   ],
@@ -13887,6 +13877,12 @@
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_FinishCeilingHeight"
    }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
   ]
  },
  {
@@ -13900,6 +13896,12 @@
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_SIA416"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
    }
   ]
  },
@@ -13964,7 +13966,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#anleitung": [
    {
-    "@value": "IfcBuildingStorey im Gebäude, auf seiner Höhe platziert (Oberkante fertiger Boden, § 275 Abs. 3 PBG).",
+    "@value": "IfcBuildingStorey mit Abhängigkeit zum Gebäude.",
     "@language": "de"
    }
   ],
@@ -14100,7 +14102,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Zielsystem ist LV95 (EPSG:2056); alle Geometrie wird darin mit Parzelle und Nachbarumrissen der amtlichen Vermessung verglichen.",
+    "@value": "Zielsystem ist LV95 (EPSG:2056); die gesamte Geometrie wird darin mit Parzelle und Nachbarumrissen der amtlichen Vermessung verglichen.",
     "@language": "de"
    }
   ],
@@ -14203,7 +14205,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
-    "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_Eastings"
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_OrthogonalHeight"
    }
   ],
   "https://w3id.org/ivhb/ableitung#pflicht": [
@@ -14223,7 +14225,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
-    "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_OrthogonalHeight"
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_Eastings"
    }
   ],
   "https://w3id.org/ivhb/ableitung#pflicht": [
@@ -15564,10 +15566,10 @@
   ],
   "https://w3id.org/ivhb/ableitung#nurFuer": [
    {
-    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab"
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBeam"
    },
    {
-    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBeam"
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab"
    }
   ],
   "https://w3id.org/ivhb/ableitung#facette": [
@@ -15582,10 +15584,10 @@
   ],
   "https://w3id.org/ivhb/ableitung#propertySet": [
    {
-    "@value": "Pset_SlabCommon"
+    "@value": "Pset_BeamCommon"
    },
    {
-    "@value": "Pset_BeamCommon"
+    "@value": "Pset_SlabCommon"
    }
   ],
   "https://w3id.org/ivhb/ableitung#datentyp": [
@@ -16318,6 +16320,9 @@
   ],
   "https://w3id.org/ivhb/ableitung#wert": [
    {
+    "@value": "FF"
+   },
+   {
     "@value": "HNF"
    },
    {
@@ -16325,9 +16330,6 @@
    },
    {
     "@value": "VF"
-   },
-   {
-    "@value": "FF"
    }
   ],
   "https://w3id.org/ivhb/ableitung#praedikat": [

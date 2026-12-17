@@ -3248,7 +3248,7 @@ ivhba:erk_EnergiesparenderGebaeudeteil a ivhba:Erkennung ;
   ivhba:ausgewertetDurch ivhb:Einstufen_EnergiesparenderTeil .
 
 # ---- Ergänzungen aus erkennung.ttl (einzelne Tripel zu Begriffen, die anderswo stehen)
-ivhba:abb_Raum_Nutzungsangabe ivhba:werteAus ivhba:MP_Nutzung_Wohnen , ivhba:MP_Nutzung_Gewerbe .
+ivhba:abb_Raum_Nutzungsangabe ivhba:werteAus ivhba:MP_Nutzung_Gewerbe , ivhba:MP_Nutzung_Wohnen .
 ivhba:erk_Wand ivhba:ausgewertetDurch ivhba:azGeschossflaeche_Regel .
 ivhba:erk_Aussenwand dct:source "PBG ZH § 255 Abs. 2" .
 ivhba:erk_Innenwand dct:source "PBG ZH § 255 Abs. 2" ;
@@ -3681,7 +3681,7 @@ ivhba:waldabstandslinieSperrflaeche a owl:DatatypeProperty ; rdfs:range <http://
   rdfs:comment "An der Parzelle: der Teil der Parzelle zwischen der Waldabstandslinie und dem Wald (POLYGON oder MULTIPOLYGON, LV95), je Linie, die die Parzelle schneidet. Nur Anzeige."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: zeigt im 3D, wo nach der Linie nicht gebaut werden darf. Kein Erlass regelt sie."@de .
 
-ivhba:waldabstandslinieAnzeige a owl:DatatypeProperty ; rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral> ; ivhba:linieVon ivhb:waldabstandslinienUeberschreitung ;
+ivhba:waldabstandslinieAnzeige a owl:DatatypeProperty ; rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral> ;
   rdfs:label "Waldabstandslinie (Anzeige)"@de ;
   rdfs:comment "An der Parzelle: die Waldabstandslinie selbst (LINESTRING, LV95, Wald links), wenn sie die Parzelle schneidet. Nur Anzeige."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: zeigt die Linie im 3D zur nicht bebaubaren Fläche. Kein Erlass regelt sie."@de .
@@ -3702,7 +3702,7 @@ ivhba:gewaesserabstandslinieSperrflaeche a owl:DatatypeProperty ; rdfs:range <ht
   rdfs:comment "An der Parzelle: der Teil der Parzelle zwischen der Gewässerabstandslinie und dem Gewässer (POLYGON oder MULTIPOLYGON, LV95), je Linie, die die Parzelle schneidet. Nur Anzeige."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: zeigt im 3D, wo nach der Linie nicht gebaut werden darf. Kein Erlass regelt sie."@de .
 
-ivhba:gewaesserabstandslinieAnzeige a owl:DatatypeProperty ; rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral> ; ivhba:linieVon ivhb:gewaesserabstandslinienUeberschreitung ;
+ivhba:gewaesserabstandslinieAnzeige a owl:DatatypeProperty ; rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral> ;
   rdfs:label "Gewässerabstandslinie (Anzeige)"@de ;
   rdfs:comment "An der Parzelle: die Gewässerabstandslinie selbst (LINESTRING, LV95, Gewässer links), wenn sie die Parzelle schneidet. Nur Anzeige."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: zeigt die Linie im 3D zur nicht bebaubaren Fläche. Kein Erlass regelt sie."@de .

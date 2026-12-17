@@ -14883,10 +14883,10 @@
   "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_Nutzungsangabe",
   "https://w3id.org/ivhb/ableitung#werteAus": [
    {
-    "@id": "https://w3id.org/ivhb/ableitung#MP_Nutzung_Wohnen"
+    "@id": "https://w3id.org/ivhb/ableitung#MP_Nutzung_Gewerbe"
    },
    {
-    "@id": "https://w3id.org/ivhb/ableitung#MP_Nutzung_Gewerbe"
+    "@id": "https://w3id.org/ivhb/ableitung#MP_Nutzung_Wohnen"
    }
   ]
  },
@@ -16286,11 +16286,6 @@
     "@id": "http://www.opengis.net/ont/geosparql#wktLiteral"
    }
   ],
-  "https://w3id.org/ivhb/ableitung#linieVon": [
-   {
-    "@id": "https://w3id.org/ivhb#waldabstandslinienUeberschreitung"
-   }
-  ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Waldabstandslinie (Anzeige)",
@@ -16388,11 +16383,6 @@
   "http://www.w3.org/2000/01/rdf-schema#range": [
    {
     "@id": "http://www.opengis.net/ont/geosparql#wktLiteral"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#linieVon": [
-   {
-    "@id": "https://w3id.org/ivhb#gewaesserabstandslinienUeberschreitung"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
