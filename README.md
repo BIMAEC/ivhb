@@ -66,6 +66,20 @@ Die Angaben zum Zitieren stehen auch in `CITATION.cff`. GitHub zeigt sie über �
 Genauer beschreibt die Grenzen der Ontologie und ihrer Anwendung das README des
 [IVHB-IFC-Checkers](https://github.com/BIMAEC/IVHB-IFC-Checker).
 
+## Neue Zone beitragen
+Die Ontologie enthält sechs Zürcher Zonen. Eine weitere Zone kommt so dazu:
+
+1. **Erzeugen.** Im Viewer die Funktion «Neue Zone erkunden» öffnen. Sie fragt den Baurechtsbot Atlas dreimal.
+   Jeden Wert mit der Bau- und Zonenordnung (BZO), dem kantonalen Recht und der IVHB vergleichen.
+   Mit «Freigeben» entsteht die Zonendatei mit dem Prüfstand «durchgesehen». Auf dem eigenen Rechner ist sie sofort nutzbar (im Browser gespeichert, gekennzeichnet als lokal).
+   Dafür braucht es eine Anmeldung bei Atlas im Viewer.
+2. **Einreichen.** Ein [Issue](https://github.com/BIMAEC/ivhb/issues) in diesem Repository eröffnen,
+   die Zonendatei (`.ttl`) anhängen und die Links zur BZO angeben.
+3. **Aufnahme.** Die Werte werden noch einmal gegen die Rechtstexte gelesen. Danach kommt die Zone in die Ontologie und
+   erscheint mit der nächsten Version unter `latest/zonen/`.
+
+Bis zur Aufnahme ist die Zone nur eine lokale Datei und nicht Teil der Ontologie.
+
 ## Lizenz
 Die Ontologie steht unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) (Namensnennung), siehe `LICENSE`.
 Die zitierten Rechtstexte (IVHB, PBG, ABV, BZO der Gemeinden) sind amtliche Erlasse. Normtexte wie die SIA 416 sind nur mit Begriff

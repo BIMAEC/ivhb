@@ -48,6 +48,9 @@
     "@id": "https://w3id.org/ivhb/quelle/giszh-ogd-0156"
    },
    {
+    "@id": "https://w3id.org/ivhb/quelle/giszh-ogd-0185"
+   },
+   {
     "@id": "https://w3id.org/ivhb/quelle/swissalti3d"
    },
    {
@@ -133,12 +136,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-245"
+    "@id": "_:n3-252"
    }
   ]
  },
  {
-  "@id": "_:n3-245",
+  "@id": "_:n3-252",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -187,12 +190,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-244"
+    "@id": "_:n3-251"
    }
   ]
  },
  {
-  "@id": "_:n3-244",
+  "@id": "_:n3-251",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -235,12 +238,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-243"
+    "@id": "_:n3-250"
    }
   ]
  },
  {
-  "@id": "_:n3-243",
+  "@id": "_:n3-250",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -289,12 +292,66 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-242"
+    "@id": "_:n3-249"
    }
   ]
  },
  {
-  "@id": "_:n3-242",
+  "@id": "_:n3-249",
+  "@type": [
+   "http://www.w3.org/ns/dcat#Distribution"
+  ],
+  "http://www.w3.org/ns/dcat#accessService": [
+   {
+    "@id": "https://w3id.org/ivhb/quelle/dienst-giszh-wfs"
+   }
+  ],
+  "http://www.w3.org/ns/dcat#mediaType": [
+   {
+    "@value": "application/json"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/quelle/giszh-ogd-0185",
+  "@type": [
+   "http://www.w3.org/ns/dcat#Dataset"
+  ],
+  "http://purl.org/dc/terms/title": [
+   {
+    "@value": "Gewässerraum Kanton Zürich",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/identifier": [
+   {
+    "@value": "ms:ogd-0185_arv_basis_gewaesserraum_f"
+   }
+  ],
+  "http://purl.org/dc/terms/publisher": [
+   {
+    "@value": "Kanton Zürich"
+   }
+  ],
+  "http://purl.org/dc/terms/spatial": [
+   {
+    "@value": "Kanton Zürich"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Gewässerraum (Flächen), rechtsstatus inKraft; die projektierten Flächen in ms:ogd-0185_arv_basis_gewaesserraum_proj_f.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/ns/dcat#distribution": [
+   {
+    "@id": "_:n3-248"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-248",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -343,12 +400,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-241"
+    "@id": "_:n3-247"
    }
   ]
  },
  {
-  "@id": "_:n3-241",
+  "@id": "_:n3-247",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -397,12 +454,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-240"
+    "@id": "_:n3-246"
    }
   ]
  },
  {
-  "@id": "_:n3-240",
+  "@id": "_:n3-246",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -451,12 +508,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-239"
+    "@id": "_:n3-245"
    }
   ]
  },
  {
-  "@id": "_:n3-239",
+  "@id": "_:n3-245",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -505,12 +562,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-238"
+    "@id": "_:n3-244"
    }
   ]
  },
  {
-  "@id": "_:n3-238",
+  "@id": "_:n3-244",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -559,12 +616,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-237"
+    "@id": "_:n3-243"
    }
   ]
  },
  {
-  "@id": "_:n3-237",
+  "@id": "_:n3-243",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -613,12 +670,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-236"
+    "@id": "_:n3-242"
    }
   ]
  },
  {
-  "@id": "_:n3-236",
+  "@id": "_:n3-242",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -667,12 +724,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-235"
+    "@id": "_:n3-241"
    }
   ]
  },
  {
-  "@id": "_:n3-235",
+  "@id": "_:n3-241",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -721,12 +778,12 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-234"
+    "@id": "_:n3-240"
    }
   ]
  },
  {
-  "@id": "_:n3-234",
+  "@id": "_:n3-240",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -818,6 +875,9 @@
    },
    {
     "@id": "https://w3id.org/ivhb/quelle/giszh-ogd-0156"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/quelle/giszh-ogd-0185"
    }
   ]
  },
@@ -888,10 +948,10 @@
   ],
   "http://www.w3.org/ns/dcat#distribution": [
    {
-    "@id": "_:n3-230"
+    "@id": "_:n3-236"
    },
    {
-    "@id": "_:n3-232"
+    "@id": "_:n3-238"
    }
   ],
   "http://purl.org/dc/terms/rights": [
@@ -902,7 +962,7 @@
   ]
  },
  {
-  "@id": "_:n3-232",
+  "@id": "_:n3-238",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -923,12 +983,12 @@
   ],
   "http://spdx.org/rdf/terms#checksum": [
    {
-    "@id": "_:n3-233"
+    "@id": "_:n3-239"
    }
   ]
  },
  {
-  "@id": "_:n3-233",
+  "@id": "_:n3-239",
   "@type": [
    "http://spdx.org/rdf/terms#Checksum"
   ],
@@ -944,7 +1004,7 @@
   ]
  },
  {
-  "@id": "_:n3-230",
+  "@id": "_:n3-236",
   "@type": [
    "http://www.w3.org/ns/dcat#Distribution"
   ],
@@ -965,12 +1025,12 @@
   ],
   "http://spdx.org/rdf/terms#checksum": [
    {
-    "@id": "_:n3-231"
+    "@id": "_:n3-237"
    }
   ]
  },
  {
-  "@id": "_:n3-231",
+  "@id": "_:n3-237",
   "@type": [
    "http://spdx.org/rdf/terms#Checksum"
   ],

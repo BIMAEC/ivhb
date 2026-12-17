@@ -312,6 +312,13 @@ geo3d:differenz rdfs:label "Differenz im Grundriss"@de ;
   skos:note "Einordnung (a): gleich wie geof:difference, im Grundriss und nur für Flächen."@de ;
   dct:source "GeoSPARQL 1.1 (OGC 22-047r1)"@de ; rdfs:seeAlso geof:difference .
 
+geo3d:restTeile rdfs:label "Restteile im Grundriss"@de ;
+  skos:definition "Die Teile von Fläche a, die Fläche b nicht überdeckt, im Grundriss, als Sammlung einzelner Polygone ab einer Mindestfläche."@de ;
+  skos:scopeNote "Wie geo3d:differenz, dann zerlegt in die einzelnen Polygone; Teile unter der Mindestfläche fallen weg. Ohne Rest: GEOMETRYCOLLECTION EMPTY."@de ;
+  skos:note "Signatur: geo3d:restTeile(a: Fläche, b: Fläche, mindestflaeche: xsd:double) → GEOMETRYCOLLECTION von POLYGON."@de ;
+  skos:note "Einordnung (b): geof:difference, gefolgt von der Zerlegung in Teile und einem Flächenfilter; kein eigener Begriff in GeoSPARQL 1.1."@de ;
+  dct:source "Eigene Festlegung"@de ; rdfs:seeAlso geof:difference .
+
 geo3d:schnitt rdfs:label "Schnitt im Grundriss"@de ;
   skos:definition "Schnittmenge von a und b im Grundriss: Fläche, sonst gemeinsamer Rand, sonst Berührpunkte; bei Linie und Fläche die Linienstücke innen oder auf dem Rand."@de ;
   skos:scopeNote "Splitter mit mittlerer Breite unter 1e-7 m fallen weg. Kein Schnitt ergibt POLYGON EMPTY, ohne Flächen LINESTRING EMPTY. Punkte als Eingabe ergeben leer."@de ;
@@ -407,6 +414,12 @@ geo3d:getragen rdfs:label "getragen"@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Dach oder Decke auf Wänden erkennen, für Nebenbauten."@de .
 
 # ---- Umriss, Seiten, Richtung -------------------------------------------------
+geo3d:aussenRingeVerbunden rdfs:label "Fassadenflucht, verbundene Teile vereinigt"@de ;
+  skos:definition "Wie geo3d:aussenRinge; Ringe, deren Bauteile sich im 3D berühren oder überschneiden (über die Bauteile e, auch unter dem Terrain), werden ein Ring: vereinigt, die Lücke mit der halben grössten Entfernung einer Ecke von den übrigen Ringen geschlossen."@de ;
+  skos:scopeNote "Berühren: Höhenbereiche und Grundrisse höchstens 1 mm auseinander. Zerfällt der vereinigte Ring, bleiben die Ringe getrennt. Ohne TIN in e wie geo3d:aussenRinge."@de ;
+  skos:note "Signatur: geo3d:aussenRingeVerbunden(netze: GEOMETRYCOLLECTION von TIN Z, e: GEOMETRYCOLLECTION von TIN Z, s: m, v: m, m: m², b: m) → GEOMETRYCOLLECTION von POLYGON."@de ;
+  skos:note "Einordnung (c): eigene Funktion."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Ein Baukörper umfasst alle verbundenen Teile über dem massgebenden Terrain (IVHB Anhang 1, Ziffer 3.1, «äusserste Punkte des Baukörpers über dem massgebenden Terrain»)."@de .
 geo3d:aussenRinge rdfs:label "Fassadenflucht"@de ;
   skos:definition "Äussere Ringe der vereinigten Grundrisse der Netze: Spalten bis s schliessen (Puffer +s, dann −s), mit Toleranz v vereinfachen, Ringe ab Fläche m; optional offene Wandzüge bis b zu Ringen verbinden."@de ;
   skos:scopeNote "Gehrung mit Grenze 5. Zerfällt ein Polygon beim Schliessen, fällt es weg. Ring im Uhrzeigersinn ab kleinstem E, dann N. Löcher werden nicht ausgegeben. Leer ergibt GEOMETRYCOLLECTION EMPTY."@de ;
@@ -468,6 +481,11 @@ geo3d:verlaengereBisFlucht rdfs:label "Firstlinie bis zur Fassadenflucht verlän
   skos:note "Signatur: geo3d:verlaengereBisFlucht(punkte: MULTIPOINT Z, umriss: POLYGON, abstand: xsd:double m, kante: xsd:double m) → MULTIPOINT Z."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "IVHB Anhang 1, Ziffer 5.1"@de ; skos:editorialNote "Auslegung: Der höchste Punkt der Dachkonstruktion gilt über die ganze Firstlinie bis zur Fassadenflucht; massgebend ist das tiefste Terrain lotrecht darunter (IVHB Anhang 1 Ziffer 5.1)."@de .
+geo3d:traufTeil rdfs:label "Traufteile einer Seite"@de ;
+  skos:definition "Strecken einer Seite ab der Mindestlänge, in denen die Oberkante flacher als die Neigung verläuft (beide Schritte an einer Probe flach). Ein Ende an der ersten oder letzten Probe reicht bis zur Ecke, sonst bis zum Schnitt der geneigten Nachbarstrecke mit der Höhe der Endprobe."@de ;
+  skos:note "Signatur: geo3d:traufTeil(punkte: MULTIPOINT Z, seite: LINESTRING, neigung: xsd:double Grad, mindestlaenge: xsd:double m) → MULTILINESTRING Z."@de ;
+  skos:note "Einordnung (c): eigene Funktion."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Trauf- und Giebelteil einer Seite (Annahme nach BPUK 2010, Erläuterungen zu Ziffer 5.1 und 6.1)."@de .
 geo3d:fuelleLuecken rdfs:label "Lücken einer Punktreihe füllen"@de ;
   skos:definition "Ein Punkt ohne Höhe bekommt die Höhe linear zwischen dem vorigen und dem nächsten Punkt mit Höhe; am Anfang oder Ende die des nächsten Punkts mit Höhe. Nur bis zur Lücke vom nächsten Punkt mit Höhe."@de ;
   skos:note "Signatur: geo3d:fuelleLuecken(punkte: MULTIPOINT Z, luecke: xsd:double m) → MULTIPOINT Z."@de ;
@@ -560,8 +578,8 @@ geo3d:projektionsLaenge rdfs:label "projizierte Länge"@de ;
 
 geo3d:baulinienAbstand rdfs:label "Abstand zur Baulinie, mit Vorzeichen"@de ;
   skos:definition "Kürzester Grundrissabstand der Geometrie zur Linie; liegt ein Teil links der gerichteten Linie, negativ die grösste Eindringtiefe."@de ;
-  skos:scopeNote "Links heisst im einseitigen Puffer von 500 m. Nur die erste Linie zählt. Mit Umriss, der die Linie nicht berührt: nur der kürzeste Abstand. Stücke unter 1e-9 m fallen weg."@de ;
-  skos:note "Signatur: geo3d:baulinienAbstand(f: geo:wktLiteral, linie: LINESTRING, u: geo:wktLiteral optional) → xsd:double, m."@de ;
+  skos:scopeNote "Links heisst im einseitigen Puffer von 500 m. Nur die erste Linie zählt. Ein Umriss, der die Linie nicht berührt, zählt nur ganz links und wenn die Linie die Parzelle p berührt; dann negativ die grösste Entfernung eines Punkts, sonst der kürzeste Abstand. Stücke unter 1e-9 m fallen weg."@de ;
+  skos:note "Signatur: geo3d:baulinienAbstand(f: geo:wktLiteral, linie: LINESTRING, u: geo:wktLiteral optional, p: eigene Parzelle, optional) → xsd:double, m."@de ;
   skos:note "Einordnung (c): eigene Funktion; vorzeichenbehafteter Abstand, verwandt mit geof:distance."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: Abstand zur Baulinie, IVHB Anhang 1, Ziffer 7.3; die Strasse liegt links der Linie."@de ;
   rdfs:seeAlso geof:distance .
@@ -569,7 +587,7 @@ geo3d:baulinienAbstand rdfs:label "Abstand zur Baulinie, mit Vorzeichen"@de ;
 geo3d:baulinienLinie rdfs:label "Messlinie zur Baulinie"@de ;
   skos:definition "Die Strecke, auf der geo3d:baulinienAbstand misst: ohne Eindringen die kürzeste Strecke zur Linie, sonst vom am weitesten eingedrungenen Punkt lotrecht zur Linie."@de ;
   skos:scopeNote "Wie geo3d:baulinienAbstand. Gleich tiefe Punkte innerhalb 1e-6 m: kleinstes E, dann N."@de ;
-  skos:note "Signatur: geo3d:baulinienLinie(f: geo:wktLiteral, linie: LINESTRING, u: geo:wktLiteral optional) → LINESTRING."@de ;
+  skos:note "Signatur: geo3d:baulinienLinie(f: geo:wktLiteral, linie: LINESTRING, u: geo:wktLiteral optional, p: eigene Parzelle, optional) → LINESTRING."@de ;
   skos:note "Einordnung (c): eigene Funktion."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Eigene Festlegung: sichtbare Messlinie zur Baulinie, IVHB Anhang 1, Ziffer 7.3."@de .
 

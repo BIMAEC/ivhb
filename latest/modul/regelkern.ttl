@@ -138,7 +138,9 @@ CONSTRUCT { ?f ivhb:kontext ?t } WHERE {
   #   auf die gesetzte Klasse (ivhb:setztKlasse) zeigt. Das gilt für alle Einstufungsregeln, nicht nur für das Dachgeschoss.
   { SELECT DISTINCT ?f WHERE { ?pp a ivhb:Pruefgroesse ; ivhb:gemessenAn ?k .
       { ?f a ?k } UNION { ?r a ivhb:Einstufungsregel ; ivhb:setztKlasse ?k ; ivhb:anKlasse ?ak . ?f a ?ak } } }
-  ?f (ivhb:seiteVon|ivhb:geschossVon|^bot:hasSpace|ivhb:messGrundstueck)* ?t .
+  { ?f (ivhb:seiteVon|ivhb:geschossVon|^bot:hasSpace|ivhb:messGrundstueck)* ?t }
+  # der Traufteil einer Seite: dazu das Gebäude seiner Seite, ohne die Seite (deren Giebelseite gilt nicht für ihn)
+  UNION { ?f ivhb:traufteilVon/ivhb:seiteVon ?tg . ?tg (ivhb:seiteVon|ivhb:geschossVon|^bot:hasSpace|ivhb:messGrundstueck)* ?t }
 }""" .
 
 ivhb:Regeln
@@ -224,6 +226,22 @@ CONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
   ?st ivhb:geschossVon ?g ; a ?kz . FILTER NOT EXISTS { ?st bot:hasSpace ?r }
   OPTIONAL { ?st rdfs:label ?sn }
   BIND(CONCAT(STR(?l), ": Geschoss ", COALESCE(CONCAT("«", STR(?sn), "» (", STR(?st), ")"), STR(?st)), " ohne Räume, nicht gezählt") AS ?h)
+}""" .
+
+ivhb:Regeln
+
+  # Hinweis_RaumUnterDecke: reicht ein Raumkörper nicht bis zur Decke (ivhba:raumUnterDecke, über ivhba:LH_RaumUnterDecke), ein Hinweis
+  #   am Raum mit Name und Abstand. Die lichte Höhe misst bis zur Decke, das Urteil bleibt; der Hinweis betrifft die Modellierung. Kein Urteil.
+  sh:rule ivhb:Hinweis_RaumUnterDecke .
+
+ivhb:Hinweis_RaumUnterDecke a sh:SPARQLRule ;
+  sh:order 412 ; rdfs:label "Hinweis · Raum nicht bis zur Decke modelliert"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
+CONSTRUCT { ?r <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
+  ?r <https://w3id.org/ivhb/ableitung#raumUnterDecke> ?d .
+  OPTIONAL { ?r ivhb:raumName ?n }
+  BIND(xsd:integer(ROUND(xsd:decimal(?d) * 100)) AS ?dc) BIND(xsd:integer(FLOOR(?dc / 100)) AS ?de) BIND(?dc - ?de * 100 AS ?dr)
+  BIND(CONCAT("Raum", IF(BOUND(?n), CONCAT(" «", STR(?n), "»"), ""), " endet ", STR(?de), ",", IF(?dr < 10, "0", ""), STR(?dr),
+              " m unter der Decke. Die lichte Höhe ist bis zur Decke gemessen; Raumhöhe und Raumvolumen im Modell sind zu klein. Raum bis Unterkante Decke modellieren.") AS ?h)
 }""" .
 
 ivhb:Regeln
@@ -370,7 +388,7 @@ ivhb:Grenze_MitZuschlaegen a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_NachEi
   sh:order 1101 ; rdfs:label "Grenze · mit Zuschlägen"@de ; ivhba:regelart ivhba:Grenze ; sh:prefixes ivhb:Regeln ; sh:construct """
 CONSTRUCT { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp ; ivhb:grundwert ?gw ; ivhb:basis ?basis ;
               ivhb:zuschlagSumme ?zsg ; ivhb:grenze ?grenze ; ivhb:operator ?op ; ivhb:ist ?ist ;
-              ivhb:grenzeOben ?hoechst ; ivhb:grenzeUnten ?mindest .
+              ivhb:grenzeOben ?hoechst ; ivhb:grenzeUnten ?mindest ; <https://w3id.org/ivhb/ableitung#grenzeEcke> ?eckg .
             ?mga ivhb:bezugGrenze ?grenze } WHERE {
   # Kein eigener Prüfknoten für den Bezug: ?gr ivhb:gilt gibt die Prüfung (Urteil). ivhb:giltAlsBezug (Grenze_Anwendbar, Grenze_BesterRang) gibt keinen
   #   Knoten, nur die Grenze als ivhb:bezugGrenze an der Prüfung des Masses, das sie über ivhb:GrenzeVonMass nennt (IRI wie Grenze_AusAnderemMass)
@@ -444,6 +462,8 @@ CONSTRUCT { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp ; ivhb:grundw
   OPTIONAL { ?f <https://w3id.org/ivhb/ableitung#grenzAbstandLotrecht> ?lot }
   BIND(COALESCE(?gr = ivhb:gilt && ?pp = ivhb:grenzAbstand && NOT EXISTS { ?gw ivhb:istAus ?iqx } && ?zml > 0 && ?ist < ?lot && ?lot >= ?roh, false) AS ?ecke)
   BIND(IF(?ecke, ?roh - ?zml, ?roh) AS ?roh2)
+  # Grenze über die Gebäudeecke (ohne Zuschläge mit ivhb:entfaelltUeberEcke) für Grenze_GrenzabstandEcke
+  BIND(IF(?pp = ivhb:grenzAbstand && !?bezugFehlt, ?roh - ?zml, ?ohne) AS ?eckg)
   BIND(IF(?bezugFehlt, ?ohne, IF(BOUND(?unter) && ?zsg < 0 && ?roh < ?unter, IF(?basis < ?unter, ?basis, ?unter), ?roh2)) AS ?grenze)
   BIND(IF(?op = ivhb:Hoechstens, ?grenze, ?ohne) AS ?hoechst)
   BIND(IF(?op = ivhb:Mindestens, ?grenze, ?ohne) AS ?mindest)
@@ -515,6 +535,27 @@ CONSTRUCT { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp ; ivhb:grundw
   BIND(IF(?op = ivhb:Hoechstens, ?grenze, ?ohne) AS ?hoechst)
   BIND(IF(?op = ivhb:Mindestens, ?grenze, ?ohne) AS ?mindest)
   BIND(IRI(CONCAT(STR(?f), "__", STRAFTER(STR(?pp), "#"), "__", MD5(STR(?gw)))) AS ?m)
+}""" .
+
+ivhb:Regeln
+
+  # Grenze_GrenzabstandEcke (eigene Festlegung): an jeder Seite mit geprüftem Grenzabstand eine Prüfung von
+  #   ivhb:grenzAbstandEcke: Istwert = kürzester Abstand ihrer aussenliegenden Ecken zum Parzellenrand ausserhalb der lotrechten Streifen;
+  #   Grenze = kleinste ivhba:grenzeEcke (Grenze ohne Mehrlänge, Grenze_MitZuschlaegen) der Seiten desselben Gebäudes, d. h. der kleine
+  #   Grenzabstand (Erläuterungen BPUK 2010 zu IVHB 7.1; § 22 Abs. 2, § 23 Abs. 2 ABV). Vereinfachung: der kleinste Wert am Gebäude, nicht nur der
+  #   zwei Seiten an der Ecke; gleich, solange sich die Grenzen nur durch die Hauptwohnseite unterscheiden. Grundwert: der dieser Seite.
+  sh:rule ivhb:Grenze_GrenzabstandEcke .
+
+ivhb:Grenze_GrenzabstandEcke a sh:SPARQLRule ; ivhba:braucht ivhb:Grenze_MitZuschlaegen ;
+  sh:order 1104 ; rdfs:label "Grenze · Grenzabstand über die Gebäudeecke"@de ; ivhba:regelart ivhba:Grenze ; sh:prefixes ivhb:Regeln ; sh:construct """
+CONSTRUCT { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ivhb:grenzAbstandEcke ; ivhb:grundwert ?gw ; ivhb:grenze ?g ;
+              ivhb:operator ivhb:Mindestens ; ivhb:ist ?ist ; ivhb:grenzeUnten ?g } WHERE {
+  { SELECT ?b (MIN(?ge0) AS ?g) WHERE {
+      ?m0 a ivhb:Pruefung ; ivhb:fuerMass ivhb:grenzAbstand ; ivhb:fokus ?f0 ; <https://w3id.org/ivhb/ableitung#grenzeEcke> ?ge0 . ?f0 ivhb:seiteVon ?b
+  } GROUP BY ?b }
+  ?f ivhb:seiteVon ?b ; ivhb:grenzAbstandEcke ?ist .
+  ?mf a ivhb:Pruefung ; ivhb:fuerMass ivhb:grenzAbstand ; ivhb:fokus ?f ; ivhb:ist ?if ; ivhb:grundwert ?gw .
+  BIND(IRI(CONCAT(STR(?f), "__grenzAbstandEcke")) AS ?m)
 }""" .
 
 ivhb:Regeln
@@ -1111,6 +1152,11 @@ geo3d:unterniveauTeil ivhba:benoetigt geo3d:umrissVorlaeufig , ivhb:Massgebendes
 
 geo3d:umriss ivhba:benoetigt geo3d:unterniveauTeil .
 
+# Anbaute im gemeinsamen Umriss (ivhba:anbauWandRezept): braucht die Flächenart der Räume; die Fassadenflucht braucht die Anbauwände.
+geo3d:anbauWand ivhba:benoetigt ivhba:azAnrechenbar ; ivhba:geo3d ivhba:anbauWandRezept .
+
+geo3d:umriss ivhba:benoetigt geo3d:anbauWand .
+
 geo3d:nebenbauWand ivhba:geo3d ivhba:nebenbauWandRezept .
 
 # Die äusseren Ringe der Fassadenflucht je Gebäude (Gruppenknoten ivhba:von),
@@ -1170,6 +1216,10 @@ ivhba:wandBegrenztRaum a owl:AnnotationProperty ; rdfs:label "begrenzt den Raum"
   ivhba:ableitung ivhba:wandBegrenztRaum_A1 , ivhba:wandBegrenztRaum_B1 .
 
 # 5.4 Fläche innerhalb der Aussenwände je Geschoss (Deckel gegen Doppelzählung bei brutto gezeichneten Räumen).
+ivhba:flaecheInnerhalbAussenwaendeGeometrisch a owl:AnnotationProperty ; rdfs:label "Fläche innerhalb der Aussenwände, geometrisch (Gegencheck)"@de ;
+  rdfs:comment "Wie ivhba:flaecheInnerhalbAussenwaende, aber mit allen Aussenwänden des Gebäudes, die auf halber Geschosshöhe stehen, gleich welchem Geschoss sie zugeordnet sind. Weichen beide ab, gilt für die Geschossfläche der grössere Wert (ivhba:azGeschossflaeche_Regel)."@de ;
+  ivhb:gemessenAn bot:Storey ; ivhba:aufloesung 0.001 ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Gegencheck zur Geschosszuordnung: Wände über mehrere Geschosse sind in Autorenwerkzeugen üblich; ohne sie schliesst der Umriss eines Geschosses nicht und seine Fläche wird 0."@de .
 ivhba:flaecheInnerhalbAussenwaende a owl:AnnotationProperty ; rdfs:label "Fläche innerhalb der Aussenwände"@de ;
   ivhb:gemessenAn bot:Storey ; ivhba:benoetigt ivhb:istAussenwand ; ivhba:aufloesung 0.001 ;
   ivhba:ableitung [ a ivhba:Ableitung ; ivhba:stufe 2 ; ivhba:verfahren ivhba:InnenflaecheHuelle ] .

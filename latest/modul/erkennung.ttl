@@ -418,6 +418,13 @@ ivhba:erk_Stab a ivhba:Erkennung ;
   ivhba:erkennt ivhb:Dachkonstruktion ; ivhba:schreibtTyp ivhba:Stab ; ivhba:klasse ifc43:IfcMember , ifc43:IfcBeam ;
   ivhba:ausgewertetDurch ivhb:Dachkonstruktion .
 
+ivhba:erk_Vorhangfassade a ivhba:Erkennung ;
+  rdfs:label "Vorhangfassade (Glasfassade)"@de ; ivhba:gruppe "A" ;
+  rdfs:comment "Vorhangfassade, etwa die Glaswand eines Wintergartens. Ein Raum nur hinter Vorhangfassaden wird nicht als angebauter Teil vom Gebäude getrennt."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff."@de ;
+  ivhba:erkennt ivhba:Wand ; ivhba:schreibtTyp ivhba:Vorhangfassade ; ivhba:klasse ifc43:IfcCurtainWall ;
+  ivhba:ausgewertetDurch ivhba:anbauWandRezept .
+
 ivhba:erk_Traeger a ivhba:Erkennung ;
   rdfs:label "Träger einer Dachkonstruktion"@de ; ivhba:gruppe "A" ;
   rdfs:comment "Stützen und Wände, die eine Dachkonstruktion ohne Wandumriss tragen."@de ;

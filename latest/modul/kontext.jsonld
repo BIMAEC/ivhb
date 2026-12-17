@@ -568,12 +568,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#verweis": [
    {
-    "@id": "_:n3-213"
+    "@id": "_:n3-219"
    }
   ]
  },
  {
-  "@id": "_:n3-213",
+  "@id": "_:n3-219",
   "https://w3id.org/ivhb/ableitung#verweisMerkmal": [
    {
     "@value": "bfs"

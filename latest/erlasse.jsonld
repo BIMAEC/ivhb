@@ -169,6 +169,46 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/erlasse#GSchV_41c_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "GSchV Art. 41c Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#GSchV"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://www.fedlex.admin.ch/eli/cc/1998/2863_2863_2863/de#art_41_c"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2025-12-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "1 Im Gewässerraum dürfen nur standortgebundene, im öffentlichen Interesse liegende Anlagen wie Fuss- und Wanderwege, Flusskraftwerke oder Brücken erstellt werden. Sofern keine überwiegenden Interessen entgegenstehen, kann die Behörde ausserdem die Erstellung folgender Anlagen bewilligen: a. zonenkonforme Anlagen in dicht überbauten Gebieten; abis. zonenkonforme Anlagen ausserhalb von dicht überbauten Gebieten auf einzelnen unüberbauten Parzellen innerhalb einer Reihe von mehreren überbauten Parzellen; b. land- und forstwirtschaftliche Spur- und Kieswege mit einem Abstand von mindestens 3 m von der Uferlinie des Gewässers, wenn topografisch beschränkte Platzverhältnisse vorliegen; c. standortgebundene Teile von Anlagen, die der Wasserentnahme oder ‑einleitung dienen; d. der Gewässernutzung dienende Kleinanlagen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2025-12-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/erlasse#PBG_304_Abs3",
   "@type": [
    "https://w3id.org/ivhb#Gesetzesstelle"
@@ -1844,6 +1884,41 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/erlasse#GSchV",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#NamedIndividual"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Gewässerschutzverordnung (GSchV), SR 814.201",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://www.fedlex.admin.ch/eli/cc/1998/2863_2863_2863/de"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2025-12-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wortlaut aus Fedlex, Fassung Stand am 1. Dezember 2025.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "gesehen 15.12.2026 auf Fedlex",
+    "@language": "de"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/erlasse#ABV",
   "@type": [
    "http://www.w3.org/2002/07/owl#NamedIndividual"
@@ -2521,6 +2596,86 @@
   "https://w3id.org/ivhb#wortlaut": [
    {
     "@value": "Kleinbauten, die nicht für den dauernden Aufenthalt von Menschen bestimmt sind und deren Gesamthöhe 4 m, bei Schrägdächern 5 m, nicht übersteigt, können in einem Abstand von 3.5 m von Grenzen und Gebäuden erstellt werden, sofern ihre Grundfläche je 50 m² nicht übersteigt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art31_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Neftenbach Art. 31 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Der Grenzbau ist zulässig, wenn an ein bereits auf der Grenze stehendes Hauptgebäude angebaut wird oder der Nachbar schriftlich zustimmt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art31_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Neftenbach Art. 31 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Die geschlossene Bauweise ist bis zur zonengemässen Gebäudelänge gestattet.",
     "@language": "de"
    }
   ],
@@ -4698,12 +4853,12 @@
   ],
   "http://www.w3.org/ns/shacl#property": [
    {
-    "@id": "_:n3-229"
+    "@id": "_:n3-235"
    }
   ]
  },
  {
-  "@id": "_:n3-229",
+  "@id": "_:n3-235",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "http://www.w3.org/2000/01/rdf-schema#label"
@@ -4740,45 +4895,45 @@
   ],
   "http://www.w3.org/ns/shacl#property": [
    {
-    "@id": "_:n3-220"
+    "@id": "_:n3-226"
    },
    {
-    "@id": "_:n3-221"
+    "@id": "_:n3-227"
    },
    {
-    "@id": "_:n3-222"
+    "@id": "_:n3-228"
    },
    {
-    "@id": "_:n3-223"
+    "@id": "_:n3-229"
    },
    {
-    "@id": "_:n3-224"
+    "@id": "_:n3-230"
    }
   ],
   "http://www.w3.org/ns/shacl#or": [
    {
-    "@id": "_:n3-225"
+    "@id": "_:n3-231"
    }
   ]
  },
  {
-  "@id": "_:n3-225",
+  "@id": "_:n3-231",
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
    {
-    "@id": "_:n3-226"
+    "@id": "_:n3-232"
    }
   ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
    {
-    "@id": "_:n3-227"
+    "@id": "_:n3-233"
    }
   ]
  },
  {
-  "@id": "_:n3-227",
+  "@id": "_:n3-233",
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
    {
-    "@id": "_:n3-228"
+    "@id": "_:n3-234"
    }
   ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
@@ -4788,7 +4943,7 @@
   ]
  },
  {
-  "@id": "_:n3-228",
+  "@id": "_:n3-234",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#wortlautStand"
@@ -4802,7 +4957,7 @@
   ]
  },
  {
-  "@id": "_:n3-226",
+  "@id": "_:n3-232",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#wortlaut"
@@ -4816,7 +4971,7 @@
   ]
  },
  {
-  "@id": "_:n3-224",
+  "@id": "_:n3-230",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#wortlautStand"
@@ -4835,7 +4990,7 @@
   ]
  },
  {
-  "@id": "_:n3-223",
+  "@id": "_:n3-229",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#wortlaut"
@@ -4854,7 +5009,7 @@
   ]
  },
  {
-  "@id": "_:n3-222",
+  "@id": "_:n3-228",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "http://purl.org/dc/terms/date"
@@ -4873,7 +5028,7 @@
   ]
  },
  {
-  "@id": "_:n3-221",
+  "@id": "_:n3-227",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "http://purl.org/dc/terms/isPartOf"
@@ -4898,7 +5053,7 @@
   ]
  },
  {
-  "@id": "_:n3-220",
+  "@id": "_:n3-226",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "http://www.w3.org/2000/01/rdf-schema#label"
@@ -4941,20 +5096,20 @@
   ],
   "http://www.w3.org/ns/shacl#or": [
    {
-    "@id": "_:n3-214"
+    "@id": "_:n3-220"
    }
   ],
   "http://www.w3.org/ns/shacl#property": [
    {
-    "@id": "_:n3-218"
+    "@id": "_:n3-224"
    },
    {
-    "@id": "_:n3-219"
+    "@id": "_:n3-225"
    }
   ]
  },
  {
-  "@id": "_:n3-219",
+  "@id": "_:n3-225",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#rechtsgrundlage"
@@ -4967,7 +5122,7 @@
   ]
  },
  {
-  "@id": "_:n3-218",
+  "@id": "_:n3-224",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#begruendung"
@@ -4986,23 +5141,23 @@
   ]
  },
  {
-  "@id": "_:n3-214",
+  "@id": "_:n3-220",
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
    {
-    "@id": "_:n3-215"
+    "@id": "_:n3-221"
    }
   ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
    {
-    "@id": "_:n3-216"
+    "@id": "_:n3-222"
    }
   ]
  },
  {
-  "@id": "_:n3-216",
+  "@id": "_:n3-222",
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#first": [
    {
-    "@id": "_:n3-217"
+    "@id": "_:n3-223"
    }
   ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#rest": [
@@ -5012,7 +5167,7 @@
   ]
  },
  {
-  "@id": "_:n3-217",
+  "@id": "_:n3-223",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#begruendung"
@@ -5026,7 +5181,7 @@
   ]
  },
  {
-  "@id": "_:n3-215",
+  "@id": "_:n3-221",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#rechtsgrundlage"

@@ -51,6 +51,13 @@ erl:WsG_ganz a ivhb:Gesetzesstelle;
     dct:isPartOf erl:WsG;
     rdfs:seeAlso <http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=724.1>;
     dct:date "2026-06-01"^^xsd:date.
+erl:GSchV_41c_Abs1 a ivhb:Gesetzesstelle;
+    rdfs:label "GSchV Art. 41c Abs. 1"@de;
+    dct:isPartOf erl:GSchV;
+    rdfs:seeAlso <https://www.fedlex.admin.ch/eli/cc/1998/2863_2863_2863/de#art_41_c>;
+    dct:date "2025-12-01"^^xsd:date;
+    ivhb:wortlaut "1 Im Gewässerraum dürfen nur standortgebundene, im öffentlichen Interesse liegende Anlagen wie Fuss- und Wanderwege, Flusskraftwerke oder Brücken erstellt werden. Sofern keine überwiegenden Interessen entgegenstehen, kann die Behörde ausserdem die Erstellung folgender Anlagen bewilligen: a. zonenkonforme Anlagen in dicht überbauten Gebieten; abis. zonenkonforme Anlagen ausserhalb von dicht überbauten Gebieten auf einzelnen unüberbauten Parzellen innerhalb einer Reihe von mehreren überbauten Parzellen; b. land- und forstwirtschaftliche Spur- und Kieswege mit einem Abstand von mindestens 3 m von der Uferlinie des Gewässers, wenn topografisch beschränkte Platzverhältnisse vorliegen; c. standortgebundene Teile von Anlagen, die der Wasserentnahme oder ‑einleitung dienen; d. der Gewässernutzung dienende Kleinanlagen."@de;
+    ivhb:wortlautStand "2025-12-01"^^xsd:date.
 erl:PBG_304_Abs3 a ivhb:Gesetzesstelle;
     rdfs:label "PBG § 304 Abs. 3"@de;
     dct:isPartOf erl:PBG;
@@ -344,6 +351,12 @@ erl:WsG a owl:NamedIndividual;
     dct:date "2026-06-01"^^xsd:date;
     rdfs:comment "In Kraft seit 01.06.2026 (Nachtrag 133). Ersetzt das WWG; § 21 WWG ist aufgehoben."@de;
     skos:editorialNote "gesehen 03.12.2026"@de.
+erl:GSchV a owl:NamedIndividual;
+    rdfs:label "Gewässerschutzverordnung (GSchV), SR 814.201"@de;
+    rdfs:seeAlso <https://www.fedlex.admin.ch/eli/cc/1998/2863_2863_2863/de>;
+    dct:date "2025-12-01"^^xsd:date;
+    rdfs:comment "Wortlaut aus Fedlex, Fassung Stand am 1. Dezember 2025."@de;
+    skos:editorialNote "gesehen 15.12.2026 auf Fedlex"@de.
 erl:ABV a owl:NamedIndividual;
     rdfs:label "Allgemeine Bauverordnung (ABV), LS 700.2"@de;
     rdfs:seeAlso <http://www.zhlex.zh.ch/Erlass.html?Open&Ordnr=700.2>;
@@ -463,6 +476,20 @@ erl:BZO_Neftenbach_Art37_Abs1 a ivhb:Gesetzesstelle;
     rdfs:seeAlso <https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249>;
     dct:date "2020-06-28"^^xsd:date;
     ivhb:wortlaut "Kleinbauten, die nicht für den dauernden Aufenthalt von Menschen bestimmt sind und deren Gesamthöhe 4 m, bei Schrägdächern 5 m, nicht übersteigt, können in einem Abstand von 3.5 m von Grenzen und Gebäuden erstellt werden, sofern ihre Grundfläche je 50 m² nicht übersteigt."@de;
+    ivhb:wortlautStand "2020-06-28"^^xsd:date.
+erl:BZO_Neftenbach_Art31_Abs2 a ivhb:Gesetzesstelle;
+    rdfs:label "BZO Neftenbach Art. 31 Abs. 2"@de;
+    dct:isPartOf erl:BZO_Neftenbach;
+    rdfs:seeAlso <https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249>;
+    dct:date "2020-06-28"^^xsd:date;
+    ivhb:wortlaut "Der Grenzbau ist zulässig, wenn an ein bereits auf der Grenze stehendes Hauptgebäude angebaut wird oder der Nachbar schriftlich zustimmt."@de;
+    ivhb:wortlautStand "2020-06-28"^^xsd:date.
+erl:BZO_Neftenbach_Art31_Abs1 a ivhb:Gesetzesstelle;
+    rdfs:label "BZO Neftenbach Art. 31 Abs. 1"@de;
+    dct:isPartOf erl:BZO_Neftenbach;
+    rdfs:seeAlso <https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249>;
+    dct:date "2020-06-28"^^xsd:date;
+    ivhb:wortlaut "Die geschlossene Bauweise ist bis zur zonengemässen Gebäudelänge gestattet."@de;
     ivhb:wortlautStand "2020-06-28"^^xsd:date.
 erl:BZO_Neftenbach_Art18 a ivhb:Gesetzesstelle;
     rdfs:label "BZO Neftenbach Art. 18"@de;
@@ -842,54 +869,54 @@ erl:BZO_Bassersdorf a owl:NamedIndividual;
     rdfs:comment "Fassung vom 20. Juni 2022, genehmigt mit BDV Nr. 0145/2023 vom 8. Mai 2023 (teilweise Nichtgenehmigung). Der Link führt zur ÖREB-Dokumentensammlung der Zone (enthält die BZO), keine Einzeldatei. Stand des Wortlauts: Festsetzung 20. Juni 2022 (Titelblatt)."@de;
     skos:editorialNote "Herkunft: Link aus der Antwort des Baurechtsbots Atlas, Feld «normDokument» der Zone «BZO 2-geschossige Wohnzone, locker 1.5»; Wortlaut aus 01_Literatur/01_Baureglemente/52_NP_Bauordnung_Bassersdorf.pdf."@de.
 erl:ErlassForm a sh:NodeShape;
-    sh:property _:n3-229.
-_:n3-229 sh:path rdfs:label;
+    sh:property _:n3-235.
+_:n3-235 sh:path rdfs:label;
     sh:minCount 1;
     sh:maxCount 1.
 erl:GesetzesstelleForm a sh:NodeShape;
     rdfs:comment "Jede Gesetzesstelle hat eine Bezeichnung und gehört zu genau einem Erlass mit Bezeichnung; ein Wortlaut steht nur mit seinem Stand."@de;
     sh:targetClass ivhb:Gesetzesstelle;
-    sh:property _:n3-220, _:n3-221, _:n3-222, _:n3-223, _:n3-224;
-    sh:or _:n3-225.
-_:n3-225 rdf:first _:n3-226;
-    rdf:rest _:n3-227.
-_:n3-227 rdf:first _:n3-228;
+    sh:property _:n3-226, _:n3-227, _:n3-228, _:n3-229, _:n3-230;
+    sh:or _:n3-231.
+_:n3-231 rdf:first _:n3-232;
+    rdf:rest _:n3-233.
+_:n3-233 rdf:first _:n3-234;
     rdf:rest rdf:nil.
-_:n3-228 sh:path ivhb:wortlautStand;
+_:n3-234 sh:path ivhb:wortlautStand;
     sh:minCount 1.
-_:n3-226 sh:path ivhb:wortlaut;
+_:n3-232 sh:path ivhb:wortlaut;
     sh:maxCount 0.
-_:n3-224 sh:path ivhb:wortlautStand;
+_:n3-230 sh:path ivhb:wortlautStand;
     sh:maxCount 1;
     sh:datatype xsd:date.
-_:n3-223 sh:path ivhb:wortlaut;
+_:n3-229 sh:path ivhb:wortlaut;
     sh:maxCount 1;
     sh:datatype rdf:langString.
-_:n3-222 sh:path dct:date;
+_:n3-228 sh:path dct:date;
     sh:maxCount 1;
     sh:datatype xsd:date.
-_:n3-221 sh:path dct:isPartOf;
+_:n3-227 sh:path dct:isPartOf;
     sh:minCount 1;
     sh:maxCount 1;
     sh:node erl:ErlassForm.
-_:n3-220 sh:path rdfs:label;
+_:n3-226 sh:path rdfs:label;
     sh:minCount 1;
     sh:maxCount 1.
 erl:RechtsgrundlageForm a sh:NodeShape;
     rdfs:comment "Jeder Grenzwert, Zuschlag und jede Vorlage zeigt auf mindestens eine Gesetzesstelle oder trägt eine Begründung (höchstens eine)."@de;
     sh:targetClass ivhb:Grenzwert, ivhb:Zuschlag, ivhb:Vorlage;
-    sh:or _:n3-214;
-    sh:property _:n3-218, _:n3-219.
-_:n3-219 sh:path ivhb:rechtsgrundlage;
+    sh:or _:n3-220;
+    sh:property _:n3-224, _:n3-225.
+_:n3-225 sh:path ivhb:rechtsgrundlage;
     sh:class ivhb:Gesetzesstelle.
-_:n3-218 sh:path ivhb:begruendung;
+_:n3-224 sh:path ivhb:begruendung;
     sh:maxCount 1;
     sh:datatype rdf:langString.
-_:n3-214 rdf:first _:n3-215;
-    rdf:rest _:n3-216.
-_:n3-216 rdf:first _:n3-217;
+_:n3-220 rdf:first _:n3-221;
+    rdf:rest _:n3-222.
+_:n3-222 rdf:first _:n3-223;
     rdf:rest rdf:nil.
-_:n3-217 sh:path ivhb:begruendung;
+_:n3-223 sh:path ivhb:begruendung;
     sh:minCount 1.
-_:n3-215 sh:path ivhb:rechtsgrundlage;
+_:n3-221 sh:path ivhb:rechtsgrundlage;
     sh:minCount 1.

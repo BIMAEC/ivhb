@@ -2214,7 +2214,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-190"
+    "@id": "_:n3-196"
    }
   ],
   "https://w3id.org/ivhb/ableitung#enthaltenIn": [
@@ -2224,7 +2224,7 @@
   ]
  },
  {
-  "@id": "_:n3-190",
+  "@id": "_:n3-196",
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_SIA416"
@@ -3450,7 +3450,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-191"
+    "@id": "_:n3-197"
    }
   ],
   "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
@@ -3463,7 +3463,7 @@
   ]
  },
  {
-  "@id": "_:n3-191",
+  "@id": "_:n3-197",
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Wand_IsExternal"
@@ -3521,12 +3521,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-192"
+    "@id": "_:n3-198"
    }
   ]
  },
  {
-  "@id": "_:n3-192",
+  "@id": "_:n3-198",
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Wand_IsExternal"
@@ -3979,7 +3979,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-193"
+    "@id": "_:n3-199"
    }
   ],
   "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
@@ -3989,7 +3989,7 @@
   ]
  },
  {
-  "@id": "_:n3-193",
+  "@id": "_:n3-199",
   "https://w3id.org/ivhb/ableitung#klasse": [
    {
     "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlabROOF"
@@ -4060,6 +4060,61 @@
   "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
    {
     "@id": "https://w3id.org/ivhb#Dachkonstruktion"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Vorhangfassade",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Vorhangfassade (Glasfassade)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Vorhangfassade, etwa die Glaswand eines Wintergartens. Ein Raum nur hinter Vorhangfassaden wird nicht als angebauter Teil vom Gebäude getrennt.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Wand"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#schreibtTyp": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Vorhangfassade"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCurtainWall"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#anbauWandRezept"
    }
   ]
  },
@@ -4339,7 +4394,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-194"
+    "@id": "_:n3-200"
    }
   ],
   "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
@@ -4352,7 +4407,7 @@
   ]
  },
  {
-  "@id": "_:n3-194",
+  "@id": "_:n3-200",
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_PredefinedType"
@@ -4500,18 +4555,18 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-195"
+    "@id": "_:n3-201"
    },
    {
-    "@id": "_:n3-196"
+    "@id": "_:n3-202"
    },
    {
-    "@id": "_:n3-197"
+    "@id": "_:n3-203"
    }
   ]
  },
  {
-  "@id": "_:n3-195",
+  "@id": "_:n3-201",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4531,7 +4586,7 @@
   ]
  },
  {
-  "@id": "_:n3-196",
+  "@id": "_:n3-202",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "2",
@@ -4551,7 +4606,7 @@
   ]
  },
  {
-  "@id": "_:n3-197",
+  "@id": "_:n3-203",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "3",
@@ -4617,12 +4672,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-198"
+    "@id": "_:n3-204"
    }
   ]
  },
  {
-  "@id": "_:n3-198",
+  "@id": "_:n3-204",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4688,12 +4743,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-199"
+    "@id": "_:n3-205"
    }
   ]
  },
  {
-  "@id": "_:n3-199",
+  "@id": "_:n3-205",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4759,12 +4814,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-200"
+    "@id": "_:n3-206"
    }
   ]
  },
  {
-  "@id": "_:n3-200",
+  "@id": "_:n3-206",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4830,18 +4885,18 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-201"
+    "@id": "_:n3-207"
    },
    {
-    "@id": "_:n3-202"
+    "@id": "_:n3-208"
    },
    {
-    "@id": "_:n3-203"
+    "@id": "_:n3-209"
    }
   ]
  },
  {
-  "@id": "_:n3-201",
+  "@id": "_:n3-207",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4861,7 +4916,7 @@
   ]
  },
  {
-  "@id": "_:n3-202",
+  "@id": "_:n3-208",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "2",
@@ -4875,7 +4930,7 @@
   ]
  },
  {
-  "@id": "_:n3-203",
+  "@id": "_:n3-209",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "3",
@@ -4935,12 +4990,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-204"
+    "@id": "_:n3-210"
    }
   ]
  },
  {
-  "@id": "_:n3-204",
+  "@id": "_:n3-210",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -5006,15 +5061,15 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-205"
+    "@id": "_:n3-211"
    },
    {
-    "@id": "_:n3-206"
+    "@id": "_:n3-212"
    }
   ]
  },
  {
-  "@id": "_:n3-205",
+  "@id": "_:n3-211",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -5034,7 +5089,7 @@
   ]
  },
  {
-  "@id": "_:n3-206",
+  "@id": "_:n3-212",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "2",
@@ -5100,12 +5155,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-207"
+    "@id": "_:n3-213"
    }
   ]
  },
  {
-  "@id": "_:n3-207",
+  "@id": "_:n3-213",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -5171,21 +5226,21 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-208"
+    "@id": "_:n3-214"
    },
    {
-    "@id": "_:n3-209"
+    "@id": "_:n3-215"
    },
    {
-    "@id": "_:n3-210"
+    "@id": "_:n3-216"
    },
    {
-    "@id": "_:n3-211"
+    "@id": "_:n3-217"
    }
   ]
  },
  {
-  "@id": "_:n3-208",
+  "@id": "_:n3-214",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -5205,7 +5260,7 @@
   ]
  },
  {
-  "@id": "_:n3-209",
+  "@id": "_:n3-215",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "2",
@@ -5225,7 +5280,7 @@
   ]
  },
  {
-  "@id": "_:n3-210",
+  "@id": "_:n3-216",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "3",
@@ -5245,7 +5300,7 @@
   ]
  },
  {
-  "@id": "_:n3-211",
+  "@id": "_:n3-217",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "4",
@@ -5311,12 +5366,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-212"
+    "@id": "_:n3-218"
    }
   ]
  },
  {
-  "@id": "_:n3-212",
+  "@id": "_:n3-218",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",

@@ -781,6 +781,68 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/geo3d#aussenRingeVerbunden",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TINs der Aussenwände (GEOMETRYCOLLECTION), TINs der Aussenwände und Geschossböden desselben Gebäudes, auch unter dem Terrain, dann wie geo3d:aussenRinge"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "äussere Ringe wie geo3d:aussenRinge; Ringe, die im 3D über Bauteile verbunden sind, als ein Ring"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Fassadenflucht je Baukörper; was sich im 3D berührt, ist ein Baukörper. Einheit: Abstände in m, Mindestfläche in m²; Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Fassadenflucht, verbundene Teile vereinigt",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Wie geo3d:aussenRinge; Ringe, deren Bauteile sich im 3D berühren oder überschneiden (über die Bauteile e, auch unter dem Terrain), werden ein Ring: vereinigt, die Lücke mit der halben grössten Entfernung einer Ecke von den übrigen Ringen geschlossen.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#scopeNote": [
+   {
+    "@value": "Berühren: Höhenbereiche und Grundrisse höchstens 1 mm auseinander. Zerfällt der vereinigte Ring, bleiben die Ringe getrennt. Ohne TIN in e wie geo3d:aussenRinge.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#note": [
+   {
+    "@value": "Signatur: geo3d:aussenRingeVerbunden(netze: GEOMETRYCOLLECTION von TIN Z, e: GEOMETRYCOLLECTION von TIN Z, s: m, v: m, m: m², b: m) → GEOMETRYCOLLECTION von POLYGON.",
+    "@language": "de"
+   },
+   {
+    "@value": "Einordnung (c): eigene Funktion.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Eigene Festlegung: Ein Baukörper umfasst alle verbundenen Teile über dem massgebenden Terrain (IVHB Anhang 1, Ziffer 3.1, «äusserste Punkte des Baukörpers über dem massgebenden Terrain»).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/geo3d#aussenRinge",
   "@type": [
    "https://w3id.org/ivhb/geo3d#Funktion"
@@ -2103,6 +2165,67 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/geo3d#restTeile",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Geometrie a, Geometrie b, Mindestfläche"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "GEOMETRYCOLLECTION der Polygone von a ohne b, je ab der Mindestfläche"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: die Teile von a, die b nicht überdeckt, im Grundriss, als einzelne Polygone; kleinere Teile fallen weg (Rechenreste an gemeinsamen Wänden). Einheit: Koordinaten in m (EPSG:2056), Fläche in m².",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Restteile im Grundriss",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Die Teile von Fläche a, die Fläche b nicht überdeckt, im Grundriss, als Sammlung einzelner Polygone ab einer Mindestfläche.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#scopeNote": [
+   {
+    "@value": "Wie geo3d:differenz, dann zerlegt in die einzelnen Polygone; Teile unter der Mindestfläche fallen weg. Ohne Rest: GEOMETRYCOLLECTION EMPTY.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#note": [
+   {
+    "@value": "Signatur: geo3d:restTeile(a: Fläche, b: Fläche, mindestflaeche: xsd:double) → GEOMETRYCOLLECTION von POLYGON.",
+    "@language": "de"
+   },
+   {
+    "@value": "Einordnung (b): geof:difference, gefolgt von der Zerlegung in Teile und einem Flächenfilter; kein eigener Begriff in GeoSPARQL 1.1.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.opengis.net/def/function/geosparql/difference"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/geo3d#ohneVorspruenge",
   "@type": [
    "https://w3id.org/ivhb/geo3d#Funktion"
@@ -2295,7 +2418,7 @@
   ],
   "https://w3id.org/ivhb/geo3d#eingang": [
    {
-    "@value": "Fläche oder Linie (Seite, Teil), Verkehrsbaulinie (Linie, Strasse links), Umriss (optional: negativ nur, wenn er die Linie schneidet)"
+    "@value": "Fläche oder Linie (Seite, Teil), Verkehrsbaulinie (Linie, Strasse links), Umriss (optional: negativ, wenn er die Linie schneidet oder ganz links liegt), eigene Parzelle (optional: ganz links zählt nur, wenn die Linie sie berührt)"
    }
   ],
   "https://w3id.org/ivhb/geo3d#ergebnis": [
@@ -2323,13 +2446,13 @@
   ],
   "http://www.w3.org/2004/02/skos/core#scopeNote": [
    {
-    "@value": "Links heisst im einseitigen Puffer von 500 m. Nur die erste Linie zählt. Mit Umriss, der die Linie nicht berührt: nur der kürzeste Abstand. Stücke unter 1e-9 m fallen weg.",
+    "@value": "Links heisst im einseitigen Puffer von 500 m. Nur die erste Linie zählt. Ein Umriss, der die Linie nicht berührt, zählt nur ganz links und wenn die Linie die Parzelle p berührt; dann negativ die grösste Entfernung eines Punkts, sonst der kürzeste Abstand. Stücke unter 1e-9 m fallen weg.",
     "@language": "de"
    }
   ],
   "http://www.w3.org/2004/02/skos/core#note": [
    {
-    "@value": "Signatur: geo3d:baulinienAbstand(f: geo:wktLiteral, linie: LINESTRING, u: geo:wktLiteral optional) → xsd:double, m.",
+    "@value": "Signatur: geo3d:baulinienAbstand(f: geo:wktLiteral, linie: LINESTRING, u: geo:wktLiteral optional, p: eigene Parzelle, optional) → xsd:double, m.",
     "@language": "de"
    },
    {
@@ -3401,7 +3524,7 @@
   ],
   "https://w3id.org/ivhb/geo3d#eingang": [
    {
-    "@value": "Fläche oder Linie (Seite, Teil), Abstandslinie (Strasse links), Umriss (optional, wie geo3d:baulinienAbstand)"
+    "@value": "Fläche oder Linie (Seite, Teil), Abstandslinie (Strasse links), Umriss und Parzelle (optional, wie geo3d:baulinienAbstand)"
    }
   ],
   "https://w3id.org/ivhb/geo3d#ergebnis": [
@@ -3435,7 +3558,7 @@
   ],
   "http://www.w3.org/2004/02/skos/core#note": [
    {
-    "@value": "Signatur: geo3d:baulinienLinie(f: geo:wktLiteral, linie: LINESTRING, u: geo:wktLiteral optional) → LINESTRING.",
+    "@value": "Signatur: geo3d:baulinienLinie(f: geo:wktLiteral, linie: LINESTRING, u: geo:wktLiteral optional, p: eigene Parzelle, optional) → LINESTRING.",
     "@language": "de"
    },
    {
@@ -4455,6 +4578,62 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/geo3d#traufTeil",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punkte MULTIPOINT Z in Reihe entlang der Seite, Seite LINESTRING, Neigung (Grad), Mindestlänge (m)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTILINESTRING Z"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: die Strecken, in denen die Oberkante waagrecht läuft (flacher als die Neigung), ab der Mindestlänge; Enden an der Ecke oder am Schnitt mit der geneigten Nachbarstrecke, Höhen der Proben. Einheit: m; Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Traufteile einer Seite",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Strecken einer Seite ab der Mindestlänge, in denen die Oberkante flacher als die Neigung verläuft (beide Schritte an einer Probe flach). Ein Ende an der ersten oder letzten Probe reicht bis zur Ecke, sonst bis zum Schnitt der geneigten Nachbarstrecke mit der Höhe der Endprobe.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#note": [
+   {
+    "@value": "Signatur: geo3d:traufTeil(punkte: MULTIPOINT Z, seite: LINESTRING, neigung: xsd:double Grad, mindestlaenge: xsd:double m) → MULTILINESTRING Z.",
+    "@language": "de"
+   },
+   {
+    "@value": "Einordnung (c): eigene Funktion.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Eigene Festlegung: Trauf- und Giebelteil einer Seite (Annahme nach BPUK 2010, Erläuterungen zu Ziffer 5.1 und 6.1).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/geo3d#fuelleLuecken",
   "@type": [
    "https://w3id.org/ivhb/geo3d#Funktion"
@@ -5024,7 +5203,7 @@
   ],
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
-    "@value": "Grenze: angebaute Teile im gemeinsamen Umriss werden nicht als Anbaute getrennt (z. B. ein Wintergarten am Hauptbau); sie zählen zum Hauptgebäude.",
+    "@value": "Grenze: angebaute Teile im gemeinsamen Umriss werden nur getrennt, wenn ihre Aussenwände an einem Raum mit nur Nebennutzfläche innerhalb der Masse der Kleinbauten und Anbauten liegen (geo3d:anbauWand); sonst zählen sie zum Hauptgebäude (z. B. ein Wintergarten am Hauptbau).",
     "@language": "de"
    },
    {
@@ -5112,6 +5291,9 @@
    },
    {
     "@id": "https://w3id.org/ivhb/geo3d#unterniveauTeil"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#anbauWand"
    }
   ],
   "https://w3id.org/ivhb/ableitung#geo3d": [
@@ -5614,6 +5796,41 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/geo3d#oberkanteTrauf",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.opengis.net/ont/geosparql#wktLiteral"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Oberkante über den Traufteilen einer giebelseitigen Seite (MULTILINESTRING Z)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Die Strecken einer giebelseitigen Seite, über denen die Oberkante der Dachkonstruktion waagrecht läuft (geo3d:traufTeil), mit der Höhe der Proben.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/geo3d#bodenTreffer",
   "@type": [
    "http://www.w3.org/2002/07/owl#DatatypeProperty"
@@ -5818,6 +6035,68 @@
   "https://w3id.org/ivhb/ableitung#geo3d": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#nebenbauWandRezept"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#anbauWand",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Aussenwand eines angebauten Teils im gemeinsamen Umriss (Anbaute, nicht in der Fassadenflucht des Hauptgebäudes)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wahr für eine Aussenwand an einem Raum mit nur Nebennutzfläche, innerhalb der Masse der Kleinbauten und Anbauten; der Teil wird ein eigener Baukörper (ivhba:anbauWandRezept).",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "IVHB Anhang 1, Ziffer 2.3; § 2a Abs. 2 ABV",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#benoetigt": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#azAnrechenbar"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#geo3d": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#anbauWandRezept"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#anbauRaum",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#ObjectProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb#Aussenwand"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Raum mit nur Nebennutzfläche, an dem eine Anbauwand liegt",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet eine geo3d:anbauWand mit ihrem Raum; Wände und Räume ergeben zusammen den Grundriss des angebauten Teils.",
+    "@language": "de"
    }
   ]
  },

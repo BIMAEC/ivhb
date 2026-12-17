@@ -55,6 +55,21 @@
     "@value": "Neftenbach"
    }
   ],
+  "https://w3id.org/ivhb#ueberbauungsart": [
+   {
+    "@id": "https://w3id.org/ivhb#GeschlosseneUeberbauung"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#fundstelle_ueberbauungsart": [
+   {
+    "@value": "BZO Neftenbach, Art. 31 Abs. 1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#anmerkung_ueberbauungsart": [
+   {
+    "@value": "Nur wenn an ein bereits auf der Grenze stehendes Hauptgebäude angebaut wird oder der Nachbar schriftlich zustimmt (Art. 31 Abs. 2): Bedingung nicht abgebildet. Gesamtlänge bis zur zonengemässen Gebäudelänge: als Grenzwert gesamtlaenge."
+   }
+  ],
   "https://w3id.org/ivhb#regelt": [
    {
     "@id": "https://w3id.org/ivhb#H10_Bautypen"
@@ -62,22 +77,10 @@
   ],
   "https://w3id.org/ivhb#hinweisFundstelle": [
    {
-    "@id": "_:n3-338"
+    "@id": "_:n3-345"
    }
   ],
   "https://w3id.org/ivhb/regeldatei#nichtGeregelt": [
-   {
-    "@id": "_:n3-339"
-   },
-   {
-    "@id": "_:n3-340"
-   },
-   {
-    "@id": "_:n3-341"
-   },
-   {
-    "@id": "_:n3-345"
-   },
    {
     "@id": "_:n3-346"
    },
@@ -88,26 +91,38 @@
     "@id": "_:n3-348"
    },
    {
-    "@id": "_:n3-349"
+    "@id": "_:n3-352"
    },
    {
-    "@id": "_:n3-350"
+    "@id": "_:n3-353"
+   },
+   {
+    "@id": "_:n3-354"
+   },
+   {
+    "@id": "_:n3-355"
+   },
+   {
+    "@id": "_:n3-356"
+   },
+   {
+    "@id": "_:n3-357"
    }
   ],
   "https://w3id.org/ivhb/regeldatei#nichtValidiert": [
    {
-    "@id": "_:n3-342"
+    "@id": "_:n3-349"
    },
    {
-    "@id": "_:n3-343"
+    "@id": "_:n3-350"
    },
    {
-    "@id": "_:n3-344"
+    "@id": "_:n3-351"
    }
   ]
  },
  {
-  "@id": "_:n3-338",
+  "@id": "_:n3-345",
   "https://w3id.org/ivhb#hinweisart": [
    {
     "@id": "https://w3id.org/ivhb#H10_Bautypen"
@@ -130,7 +145,7 @@
   ]
  },
  {
-  "@id": "_:n3-339",
+  "@id": "_:n3-346",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "grundabstand_herabsetzung"
@@ -154,7 +169,7 @@
   ]
  },
  {
-  "@id": "_:n3-340",
+  "@id": "_:n3-347",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "grundabstand_herabsetzung_grenze"
@@ -178,7 +193,7 @@
   ]
  },
  {
-  "@id": "_:n3-341",
+  "@id": "_:n3-348",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "gebaeudeabstand"
@@ -207,7 +222,7 @@
   ]
  },
  {
-  "@id": "_:n3-342",
+  "@id": "_:n3-349",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "hws_zweifel"
@@ -226,7 +241,7 @@
   ]
  },
  {
-  "@id": "_:n3-343",
+  "@id": "_:n3-350",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "breite_max"
@@ -245,7 +260,7 @@
   ]
  },
  {
-  "@id": "_:n3-344",
+  "@id": "_:n3-351",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "zusammenrechnen_mehrlaenge"
@@ -264,7 +279,7 @@
   ]
  },
  {
-  "@id": "_:n3-345",
+  "@id": "_:n3-352",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "gesamthoehe"
@@ -288,7 +303,7 @@
   ]
  },
  {
-  "@id": "_:n3-346",
+  "@id": "_:n3-353",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "kniestock"
@@ -312,7 +327,7 @@
   ]
  },
  {
-  "@id": "_:n3-347",
+  "@id": "_:n3-354",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "raumhoehe"
@@ -341,7 +356,7 @@
   ]
  },
  {
-  "@id": "_:n3-348",
+  "@id": "_:n3-355",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "baumasse"
@@ -365,7 +380,7 @@
   ]
  },
  {
-  "@id": "_:n3-349",
+  "@id": "_:n3-356",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "ueberbauung"
@@ -389,7 +404,7 @@
   ]
  },
  {
-  "@id": "_:n3-350",
+  "@id": "_:n3-357",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "gruenflaeche"
@@ -811,6 +826,70 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__gesamtlaenge",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#BauUndZonenordnung"
+   }
+  ],
+  "https://w3id.org/ivhb#inZone": [
+   {
+    "@id": "https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gesamtLaenge"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "40.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "BZO Neftenbach, Art. 31 Abs. 1 (geschlossene Bauweise bis zur zonengemässen Gebäudelänge, Art. 12 Abs. 1)"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art31_Abs1"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art31_Abs2"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art12_Abs1"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#punkt": [
+   {
+    "@value": "gesamtlaenge"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#pruefstand": [
+   {
+    "@value": "durchgesehen"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftVon": [
+   {
+    "@value": "Verfasser der Arbeit"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#geprueftAm": [
+   {
+    "@value": "2026-12-15",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/regeldatei#Zone_Neftenbach_WG2_45__laenge_max",
   "@type": [
    "https://w3id.org/ivhb#Grenzwert"
@@ -1202,10 +1281,10 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-351"
+    "@id": "_:n3-358"
    },
    {
-    "@id": "_:n3-352"
+    "@id": "_:n3-359"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -1259,7 +1338,7 @@
   ]
  },
  {
-  "@id": "_:n3-351",
+  "@id": "_:n3-358",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
@@ -1278,7 +1357,7 @@
   ]
  },
  {
-  "@id": "_:n3-352",
+  "@id": "_:n3-359",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -1623,7 +1702,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-353"
+    "@id": "_:n3-360"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -1685,7 +1764,7 @@
   ]
  },
  {
-  "@id": "_:n3-353",
+  "@id": "_:n3-360",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
@@ -1789,7 +1868,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-354"
+    "@id": "_:n3-361"
    }
   ],
   "https://w3id.org/ivhb#vorrangVor": [
@@ -1842,7 +1921,7 @@
   ]
  },
  {
-  "@id": "_:n3-354",
+  "@id": "_:n3-361",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextInKlasse"
@@ -1876,7 +1955,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-355"
+    "@id": "_:n3-362"
    }
   ],
   "https://w3id.org/ivhb#vorrangVor": [
@@ -1929,7 +2008,7 @@
   ]
  },
  {
-  "@id": "_:n3-355",
+  "@id": "_:n3-362",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextInKlasse"

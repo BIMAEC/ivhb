@@ -224,7 +224,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#ableitung": [
    {
-    "@id": "_:n3-123"
+    "@id": "_:n3-128"
    }
   ]
  },
@@ -299,10 +299,10 @@
   ],
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-77"
+    "@id": "_:n3-81"
    },
    {
-    "@id": "_:n3-78"
+    "@id": "_:n3-82"
    }
   ]
  },
@@ -337,93 +337,6 @@
   ]
  },
  {
-  "@id": "_:n3-77",
-  "https://w3id.org/ivhb#art": [
-   {
-    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
-   }
-  ],
-  "https://w3id.org/ivhb#eigenschaft": [
-   {
-    "@id": "https://w3id.org/ivhb#istKleinbaute"
-   }
-  ],
-  "http://purl.org/dc/terms/source": [
-   {
-    "@value": "Eigene Festlegung",
-    "@language": "de"
-   }
-  ]
- },
- {
-  "@id": "_:n3-78",
-  "https://w3id.org/ivhb#art": [
-   {
-    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
-   }
-  ],
-  "https://w3id.org/ivhb#eigenschaft": [
-   {
-    "@id": "https://w3id.org/ivhb#zuHochFuerKleinbaute"
-   }
-  ],
-  "http://purl.org/dc/terms/source": [
-   {
-    "@value": "Eigene Festlegung",
-    "@language": "de"
-   }
-  ]
- },
- {
-  "@id": "_:n3-79",
-  "https://w3id.org/ivhb#art": [
-   {
-    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
-   }
-  ],
-  "https://w3id.org/ivhb#eigenschaft": [
-   {
-    "@id": "https://w3id.org/ivhb#istKleinbaute"
-   }
-  ],
-  "http://purl.org/dc/terms/source": [
-   {
-    "@value": "Eigene Festlegung",
-    "@language": "de"
-   }
-  ]
- },
- {
-  "@id": "https://w3id.org/ivhb#untergeschossZahl",
-  "https://w3id.org/ivhb#ausnahme": [
-   {
-    "@id": "_:n3-79"
-   },
-   {
-    "@id": "_:n3-80"
-   }
-  ]
- },
- {
-  "@id": "_:n3-80",
-  "https://w3id.org/ivhb#art": [
-   {
-    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
-   }
-  ],
-  "https://w3id.org/ivhb#eigenschaft": [
-   {
-    "@id": "https://w3id.org/ivhb#zuHochFuerKleinbaute"
-   }
-  ],
-  "http://purl.org/dc/terms/source": [
-   {
-    "@value": "Eigene Festlegung",
-    "@language": "de"
-   }
-  ]
- },
- {
   "@id": "_:n3-81",
   "https://w3id.org/ivhb#art": [
    {
@@ -439,17 +352,6 @@
    {
     "@value": "Eigene Festlegung",
     "@language": "de"
-   }
-  ]
- },
- {
-  "@id": "https://w3id.org/ivhb#dachgeschossZahl",
-  "https://w3id.org/ivhb#ausnahme": [
-   {
-    "@id": "_:n3-81"
-   },
-   {
-    "@id": "_:n3-82"
    }
   ]
  },
@@ -492,7 +394,7 @@
   ]
  },
  {
-  "@id": "https://w3id.org/ivhb#attikageschossZahl",
+  "@id": "https://w3id.org/ivhb#untergeschossZahl",
   "https://w3id.org/ivhb#ausnahme": [
    {
     "@id": "_:n3-83"
@@ -541,21 +443,13 @@
   ]
  },
  {
-  "@id": "https://w3id.org/ivhb#dachUndAttikageschossZahl",
+  "@id": "https://w3id.org/ivhb#dachgeschossZahl",
   "https://w3id.org/ivhb#ausnahme": [
    {
     "@id": "_:n3-85"
    },
    {
     "@id": "_:n3-86"
-   }
-  ],
-  "https://w3id.org/ivhb#ersetzt": [
-   {
-    "@id": "https://w3id.org/ivhb#dachgeschossZahl"
-   },
-   {
-    "@id": "https://w3id.org/ivhb#attikageschossZahl"
    }
   ]
  },
@@ -587,21 +481,24 @@
   ],
   "https://w3id.org/ivhb#eigenschaft": [
    {
-    "@id": "https://w3id.org/ivhb#abstandsfrei"
+    "@id": "https://w3id.org/ivhb#istKleinbaute"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
    }
   ]
  },
  {
-  "@id": "https://w3id.org/ivhb#grenzAbstand",
+  "@id": "https://w3id.org/ivhb#attikageschossZahl",
   "https://w3id.org/ivhb#ausnahme": [
    {
     "@id": "_:n3-87"
    },
    {
     "@id": "_:n3-88"
-   },
-   {
-    "@id": "_:n3-89"
    }
   ]
  },
@@ -614,12 +511,115 @@
   ],
   "https://w3id.org/ivhb#eigenschaft": [
    {
-    "@id": "https://w3id.org/ivhb#geschlossenUeberbaut"
+    "@id": "https://w3id.org/ivhb#zuHochFuerKleinbaute"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
    }
   ]
  },
  {
   "@id": "_:n3-89",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#istKleinbaute"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#dachUndAttikageschossZahl",
+  "https://w3id.org/ivhb#ausnahme": [
+   {
+    "@id": "_:n3-89"
+   },
+   {
+    "@id": "_:n3-90"
+   }
+  ],
+  "https://w3id.org/ivhb#ersetzt": [
+   {
+    "@id": "https://w3id.org/ivhb#dachgeschossZahl"
+   },
+   {
+    "@id": "https://w3id.org/ivhb#attikageschossZahl"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-90",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#zuHochFuerKleinbaute"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-91",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#abstandsfrei"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#grenzAbstand",
+  "https://w3id.org/ivhb#ausnahme": [
+   {
+    "@id": "_:n3-91"
+   },
+   {
+    "@id": "_:n3-92"
+   },
+   {
+    "@id": "_:n3-93"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-92",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#geschlossenUeberbaut"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-93",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -638,7 +638,7 @@
   ]
  },
  {
-  "@id": "_:n3-90",
+  "@id": "_:n3-94",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -654,15 +654,15 @@
   "@id": "https://w3id.org/ivhb#gebaeudeAbstand",
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-90"
+    "@id": "_:n3-94"
    },
    {
-    "@id": "_:n3-91"
+    "@id": "_:n3-95"
    }
   ]
  },
  {
-  "@id": "_:n3-91",
+  "@id": "_:n3-95",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -675,7 +675,7 @@
   ]
  },
  {
-  "@id": "_:n3-92",
+  "@id": "_:n3-96",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -691,91 +691,19 @@
   "@id": "https://w3id.org/ivhb#gebaeudeAbstandGebaeude",
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-92"
+    "@id": "_:n3-96"
    },
    {
-    "@id": "_:n3-93"
+    "@id": "_:n3-97"
    },
    {
-    "@id": "_:n3-94"
+    "@id": "_:n3-98"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
     "@value": "§ 271 PBG prüft diesen Wert.",
     "@language": "de"
-   }
-  ]
- },
- {
-  "@id": "_:n3-93",
-  "https://w3id.org/ivhb#art": [
-   {
-    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
-   }
-  ],
-  "https://w3id.org/ivhb#eigenschaft": [
-   {
-    "@id": "https://w3id.org/ivhb#geschlossenUeberbaut"
-   }
-  ]
- },
- {
-  "@id": "_:n3-94",
-  "https://w3id.org/ivhb#art": [
-   {
-    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
-   }
-  ],
-  "https://w3id.org/ivhb#eigenschaft": [
-   {
-    "@id": "https://w3id.org/ivhb#baulinieVorSeite"
-   }
-  ]
- },
- {
-  "@id": "_:n3-95",
-  "https://w3id.org/ivhb#art": [
-   {
-    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
-   }
-  ],
-  "https://w3id.org/ivhb#eigenschaft": [
-   {
-    "@id": "https://w3id.org/ivhb#baulinieVorSeite"
-   }
-  ]
- },
- {
-  "@id": "https://w3id.org/ivhb#gebaeudeAbstandKleinbaute",
-  "https://w3id.org/ivhb#ausnahme": [
-   {
-    "@id": "_:n3-95"
-   },
-   {
-    "@id": "_:n3-96"
-   },
-   {
-    "@id": "_:n3-97"
-   }
-  ],
-  "http://www.w3.org/2000/01/rdf-schema#comment": [
-   {
-    "@value": "§ 273 PBG prüft diesen Wert.",
-    "@language": "de"
-   }
-  ]
- },
- {
-  "@id": "_:n3-96",
-  "https://w3id.org/ivhb#art": [
-   {
-    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
-   }
-  ],
-  "https://w3id.org/ivhb#eigenschaft": [
-   {
-    "@id": "https://w3id.org/ivhb#abstandsfrei"
    }
   ]
  },
@@ -801,6 +729,78 @@
   ],
   "https://w3id.org/ivhb#eigenschaft": [
    {
+    "@id": "https://w3id.org/ivhb#baulinieVorSeite"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-99",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#baulinieVorSeite"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#gebaeudeAbstandKleinbaute",
+  "https://w3id.org/ivhb#ausnahme": [
+   {
+    "@id": "_:n3-99"
+   },
+   {
+    "@id": "_:n3-100"
+   },
+   {
+    "@id": "_:n3-101"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "§ 273 PBG prüft diesen Wert.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-100",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#abstandsfrei"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-101",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
+    "@id": "https://w3id.org/ivhb#geschlossenUeberbaut"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-102",
+  "https://w3id.org/ivhb#art": [
+   {
+    "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
+   }
+  ],
+  "https://w3id.org/ivhb#eigenschaft": [
+   {
     "@id": "https://w3id.org/ivhb#flachdach"
    }
   ],
@@ -815,7 +815,7 @@
   "@id": "https://w3id.org/ivhb#kniestockHoehe",
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-98"
+    "@id": "_:n3-102"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -826,7 +826,7 @@
   ]
  },
  {
-  "@id": "_:n3-99",
+  "@id": "_:n3-103",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -848,7 +848,7 @@
   "@id": "https://w3id.org/ivhb#dachNeigung",
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-99"
+    "@id": "_:n3-103"
    }
   ],
   "https://w3id.org/ivhb/ableitung#ddKategorie": [
@@ -858,7 +858,7 @@
   ]
  },
  {
-  "@id": "_:n3-100",
+  "@id": "_:n3-104",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -874,7 +874,7 @@
   "@id": "https://w3id.org/ivhb#dachaufbautenAnteil",
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-100"
+    "@id": "_:n3-104"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -963,7 +963,7 @@
   ]
  },
  {
-  "@id": "_:n3-101",
+  "@id": "_:n3-105",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextNichtInKlasse"
@@ -979,12 +979,12 @@
   "@id": "https://w3id.org/ivhb#lichteHoehe",
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-101"
+    "@id": "_:n3-105"
    }
   ]
  },
  {
-  "@id": "_:n3-102",
+  "@id": "_:n3-106",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextInKlasse"
@@ -1000,7 +1000,7 @@
   "@id": "https://w3id.org/ivhb#lichteHoeheHalbeFlaeche",
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-102"
+    "@id": "_:n3-106"
    }
   ],
   "https://w3id.org/ivhb#ersetzt": [
@@ -1091,7 +1091,7 @@
   ]
  },
  {
-  "@id": "_:n3-103",
+  "@id": "_:n3-107",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
@@ -1125,7 +1125,7 @@
   "@id": "https://w3id.org/ivhb#flachdachAufbautenAnteil",
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-103"
+    "@id": "_:n3-107"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -1318,7 +1318,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-104"
+    "@id": "_:n3-108"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -1340,7 +1340,7 @@
   ]
  },
  {
-  "@id": "_:n3-104",
+  "@id": "_:n3-108",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -1380,7 +1380,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-105"
+    "@id": "_:n3-109"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -1402,7 +1402,7 @@
   ]
  },
  {
-  "@id": "_:n3-105",
+  "@id": "_:n3-109",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftWahr"
@@ -1437,7 +1437,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-106"
+    "@id": "_:n3-110"
    }
   ],
   "https://w3id.org/ivhb#vorrangVor": [
@@ -1468,7 +1468,7 @@
   ]
  },
  {
-  "@id": "_:n3-106",
+  "@id": "_:n3-110",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftWahr"
@@ -1549,12 +1549,12 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-107"
+    "@id": "_:n3-111"
    }
   ],
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-108"
+    "@id": "_:n3-112"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -1585,7 +1585,7 @@
   ]
  },
  {
-  "@id": "_:n3-107",
+  "@id": "_:n3-111",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -1598,7 +1598,7 @@
   ]
  },
  {
-  "@id": "_:n3-108",
+  "@id": "_:n3-112",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -1650,12 +1650,12 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-109"
+    "@id": "_:n3-113"
    }
   ],
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-110"
+    "@id": "_:n3-114"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -1686,7 +1686,7 @@
   ]
  },
  {
-  "@id": "_:n3-109",
+  "@id": "_:n3-113",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftWahr"
@@ -1699,7 +1699,7 @@
   ]
  },
  {
-  "@id": "_:n3-110",
+  "@id": "_:n3-114",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -1789,17 +1789,17 @@
   ],
   "https://w3id.org/ivhb#mass": [
    {
-    "@id": "https://w3id.org/ivhb#fassadenLaenge"
+    "@id": "https://w3id.org/ivhb#giebelBreite"
    }
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-111"
+    "@id": "_:n3-115"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Höhe aus 45° Dachneigung = halbe Giebelbreite (Anteil 0.5 der Fassadenlänge der Giebelseite). Den Höchstwert nennt der Kanton (7 m) oder die BZO.",
+    "@value": "Höhe aus 45° Dachneigung = halbe Giebelbreite (Anteil 0.5 der Giebelbreite der Seite, ohne ihre Traufteile). Den Höchstwert nennt der Kanton (7 m) oder die BZO.",
     "@language": "de"
    }
   ],
@@ -1828,7 +1828,7 @@
   ]
  },
  {
-  "@id": "_:n3-111",
+  "@id": "_:n3-115",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftWahr"
@@ -1858,10 +1858,10 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-112"
+    "@id": "_:n3-116"
    },
    {
-    "@id": "_:n3-113"
+    "@id": "_:n3-117"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -1877,7 +1877,7 @@
   ]
  },
  {
-  "@id": "_:n3-112",
+  "@id": "_:n3-116",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftWahr"
@@ -1890,7 +1890,7 @@
   ]
  },
  {
-  "@id": "_:n3-113",
+  "@id": "_:n3-117",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
@@ -1926,7 +1926,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-114"
+    "@id": "_:n3-118"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -1960,7 +1960,7 @@
   ]
  },
  {
-  "@id": "_:n3-114",
+  "@id": "_:n3-118",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftWahr"
@@ -2675,10 +2675,10 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-115"
+    "@id": "_:n3-119"
    },
    {
-    "@id": "_:n3-116"
+    "@id": "_:n3-120"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -2701,7 +2701,7 @@
   ]
  },
  {
-  "@id": "_:n3-115",
+  "@id": "_:n3-119",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftWahr"
@@ -2714,7 +2714,7 @@
   ]
  },
  {
-  "@id": "_:n3-116",
+  "@id": "_:n3-120",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -2817,10 +2817,10 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-117"
+    "@id": "_:n3-121"
    },
    {
-    "@id": "_:n3-118"
+    "@id": "_:n3-122"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
@@ -2843,7 +2843,7 @@
   ]
  },
  {
-  "@id": "_:n3-117",
+  "@id": "_:n3-121",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftWahr"
@@ -2856,7 +2856,7 @@
   ]
  },
  {
-  "@id": "_:n3-118",
+  "@id": "_:n3-122",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -3046,16 +3046,19 @@
    },
    {
     "@id": "https://w3id.org/ivhb/ableitung#flaecheInnerhalbAussenwaende"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#flaecheInnerhalbAussenwaendeGeometrisch"
    }
   ],
   "https://w3id.org/ivhb/ableitung#ableitung": [
    {
-    "@id": "_:n3-121"
+    "@id": "_:n3-126"
    }
   ],
   "https://w3id.org/ivhb/ableitung#hinweis": [
    {
-    "@id": "_:n3-122"
+    "@id": "_:n3-127"
    }
   ],
   "https://w3id.org/ivhb/ableitung#aufloesung": [
@@ -3201,7 +3204,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-119"
+    "@id": "_:n3-123"
    }
   ],
   "https://w3id.org/ivhb/ableitung#brauchtNutzungsangabe": [
@@ -3243,7 +3246,7 @@
   ]
  },
  {
-  "@id": "_:n3-119",
+  "@id": "_:n3-123",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftWahr"
@@ -3763,12 +3766,15 @@
   ],
   "https://w3id.org/ivhb/ableitung#regel": [
    {
-    "@id": "_:n3-120"
+    "@id": "_:n3-124"
+   },
+   {
+    "@id": "_:n3-125"
    }
   ]
  },
  {
-  "@id": "_:n3-120",
+  "@id": "_:n3-124",
   "http://www.w3.org/ns/shacl#construct": [
    {
     "@value": "\nCONSTRUCT { ?s a ivhb:Fassadenabschnitt ; geo3d:fassadenHoeheRoh ?hs ; ivhb:fassadenHoehe ?h1mm ; ivhba:fassadenHoeheMesslinie ?linie ; ivhb:fassadenLaenge ?len ; ivhb:azimut ?az . } WHERE {\n  ?k a geo3d:Baukoerper ; geo3d:umriss ?u ; geo3d:seite ?s . ?s ivhb:giebelseite ?gs ; geo3d:oberkante ?ok ; geo:asWKT ?sw ; geo3d:laenge ?len .\n  ?ter a ivhba:Terrainquelle ; geo:hasGeometry/geo:asWKT ?tw .\n  ivhba:MP_Fassadenlinie_Probe ivhb:wert ?probe .\n  ivhb:fassadenHoehe ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)\n  OPTIONAL { SELECT ?s (MAX(?hb0) AS ?hb) WHERE {\n      ?e ivhb:absturzsicherungAn ?s ; ivhb:rueckversatz ?rv ; ivhb:oberkanteUeberFassadenlinie ?hb0 .\n      ivhb:ZH_MP_Bruestung_Rueckversatz ivhb:wert ?rvmax . FILTER(?rv < ?rvmax) } GROUP BY ?s }\n  BIND(geo3d:aufTerrain(?sw, ?tw, ?probe) AS ?fl)\n  BIND(geo3d:maxUeberLinie(?ok, ?fl) AS ?hs0)\n  FILTER(BOUND(?hs0))\n  BIND(IF(BOUND(?hb) && ?hb > ?hs0 && NOT EXISTS { ?k ivhb:schraegdach true }, ?hb, ?hs0) AS ?hs)\n  BIND(ROUND(?hs * ?je) / ?je AS ?h1mm)\n  BIND(geo3d:azimut(?sw, ?u) AS ?az)\n  BIND(IF(?hs = ?hs0, geo3d:lotlinie(?ok, ?fl), ?nichts) AS ?linie)   # nicht, wo die Absturzsicherung gilt\n}"
@@ -3776,7 +3782,15 @@
   ]
  },
  {
-  "@id": "_:n3-121",
+  "@id": "_:n3-125",
+  "http://www.w3.org/ns/shacl#construct": [
+   {
+    "@value": "\nCONSTRUCT { ?t a ivhb:Fassadenabschnitt ; ivhb:traufteilVon ?s ; ivhb:giebelseite false ; geo3d:fassadenHoeheRoh ?hs ; ivhb:fassadenHoehe ?h1mm ;\n            ivhba:fassadenHoeheMesslinie ?linie ; ivhb:azimut ?az . } WHERE {\n  # der Traufteil einer giebelseitigen Seite (ivhb:traufteilVon) mit der Höhe über seinen Strecken (geo3d:oberkanteTrauf)\n  ?k a geo3d:Baukoerper ; geo3d:umriss ?u ; geo3d:seite ?s . ?s ivhb:giebelseite true ; geo3d:oberkanteTrauf ?tt ; geo:asWKT ?sw .\n  ?ter a ivhba:Terrainquelle ; geo:hasGeometry/geo:asWKT ?tw .\n  ivhba:MP_Fassadenlinie_Probe ivhb:wert ?probe .\n  ivhb:fassadenHoehe ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)\n  BIND(IRI(CONCAT(STR(?s), \":trauf\")) AS ?t)\n  BIND(geo3d:aufTerrain(?sw, ?tw, ?probe) AS ?fl)\n  BIND(geo3d:maxUeberLinie(?tt, ?fl) AS ?hs)\n  FILTER(BOUND(?hs))\n  BIND(ROUND(?hs * ?je) / ?je AS ?h1mm)\n  BIND(geo3d:azimut(?sw, ?u) AS ?az)\n  BIND(geo3d:lotlinie(?tt, ?fl) AS ?linie)\n}"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-126",
   "@type": [
    "https://w3id.org/ivhb/ableitung#Ableitung"
   ],
@@ -3798,7 +3812,7 @@
   ]
  },
  {
-  "@id": "_:n3-122",
+  "@id": "_:n3-127",
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Raum-Wand-Grenzen fehlen im Geschoss: alle Innenwände zählen",
@@ -3818,12 +3832,12 @@
   ],
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\n      CONSTRUCT { $this ivhb:azGeschossflaeche ?s } WHERE {\n        $this a bot:Storey .\n        # Hat ein anrechenbarer Raum keine Raumfläche (ohne Geometrie), ist die Fläche des Geschosses unbekannt, nicht kleiner\n        FILTER NOT EXISTS { $this bot:hasSpace ?rx . ?rx ivhba:azAnrechenbar true . FILTER NOT EXISTS { ?rx ivhba:raumflaeche ?fx } }\n        OPTIONAL { SELECT $this (SUM(?f) AS ?roh0) WHERE {\n            $this a bot:Storey .\n            { $this bot:hasSpace ?r . ?r ivhba:azAnrechenbar true ; ivhba:raumflaeche ?f }\n            UNION\n            { SELECT $this ?w (SAMPLE(?fw) AS ?f) WHERE {\n                $this bot:containsElement ?w . ?w a ivhba:Wand .\n                ?w ivhb:istAussenwand false ; ivhb:wandGrundflaeche ?fw .\n                { ?w ivhba:wandBegrenztRaum ?r2 . ?r2 ivhba:azAnrechenbar true }\n                UNION\n                { FILTER NOT EXISTS { $this bot:containsElement ?x . ?x ivhba:wandBegrenztRaum ?y } } } GROUP BY $this ?w }\n          } GROUP BY $this }\n        # Ohne anrechenbaren Raum und ohne Innenwand ist die Fläche 0 (nach SPARQL-Standard ergibt die leere\n        # Gruppe keine Zeile; rdflib lieferte 0, Oxigraph nichts)\n        BIND(COALESCE(?roh0, 0) AS ?roh)\n        OPTIONAL { $this ivhba:flaecheInnerhalbAussenwaende ?deckel }\n        BIND(IF(BOUND(?deckel) && ?roh > ?deckel, ?deckel, ?roh) AS ?s) }"
+    "@value": "\n      CONSTRUCT { $this ivhb:azGeschossflaeche ?s } WHERE {\n        $this a bot:Storey .\n        # Hat ein anrechenbarer Raum keine Raumfläche (ohne Geometrie), ist die Fläche des Geschosses unbekannt, nicht kleiner\n        FILTER NOT EXISTS { $this bot:hasSpace ?rx . ?rx ivhba:azAnrechenbar true . FILTER NOT EXISTS { ?rx ivhba:raumflaeche ?fx } }\n        OPTIONAL { SELECT $this (SUM(?f) AS ?roh0) WHERE {\n            $this a bot:Storey .\n            { $this bot:hasSpace ?r . ?r ivhba:azAnrechenbar true ; ivhba:raumflaeche ?f }\n            UNION\n            { SELECT $this ?w (SAMPLE(?fw) AS ?f) WHERE {\n                $this bot:containsElement ?w . ?w a ivhba:Wand .\n                ?w ivhb:istAussenwand false ; ivhb:wandGrundflaeche ?fw .\n                { ?w ivhba:wandBegrenztRaum ?r2 . ?r2 ivhba:azAnrechenbar true }\n                UNION\n                { FILTER NOT EXISTS { $this bot:containsElement ?x . ?x ivhba:wandBegrenztRaum ?y } } } GROUP BY $this ?w }\n          } GROUP BY $this }\n        # Ohne anrechenbaren Raum und ohne Innenwand ist die Fläche 0 (nach SPARQL-Standard ergibt die leere\n        # Gruppe keine Zeile; rdflib lieferte 0, Oxigraph nichts)\n        BIND(COALESCE(?roh0, 0) AS ?roh)\n        # Weicht der Schnitt auf halber Geschosshöhe ab, gilt der grössere Deckel (Hinweis mit beiden Werten)\n        OPTIONAL { $this ivhba:flaecheInnerhalbAussenwaende ?deckelZ }\n        OPTIONAL { $this ivhba:flaecheInnerhalbAussenwaendeGeometrisch ?deckelG }\n        BIND(IF(BOUND(?deckelZ) && BOUND(?deckelG) && ?deckelG > ?deckelZ, ?deckelG, ?deckelZ) AS ?deckel)\n        BIND(IF(BOUND(?deckel) && ?roh > ?deckel, ?deckel, ?roh) AS ?s) }"
    }
   ]
  },
  {
-  "@id": "_:n3-123",
+  "@id": "_:n3-128",
   "@type": [
    "https://w3id.org/ivhb/ableitung#Ableitung"
   ],
@@ -3845,12 +3859,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#regel": [
    {
-    "@id": "_:n3-124"
+    "@id": "_:n3-129"
    }
   ]
  },
  {
-  "@id": "_:n3-124",
+  "@id": "_:n3-129",
   "@type": [
    "http://www.w3.org/ns/shacl#SPARQLRule"
   ],
@@ -4108,13 +4122,13 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-125"
+    "@id": "_:n3-130"
    },
    {
-    "@id": "_:n3-126"
+    "@id": "_:n3-131"
    },
    {
-    "@id": "_:n3-127"
+    "@id": "_:n3-132"
    }
   ],
   "https://w3id.org/ivhb#fundstelle": [
@@ -4133,7 +4147,7 @@
   ]
  },
  {
-  "@id": "_:n3-125",
+  "@id": "_:n3-130",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
@@ -4152,7 +4166,7 @@
   ]
  },
  {
-  "@id": "_:n3-126",
+  "@id": "_:n3-131",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
@@ -4171,7 +4185,7 @@
   ]
  },
  {
-  "@id": "_:n3-127",
+  "@id": "_:n3-132",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -4211,16 +4225,16 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-128"
+    "@id": "_:n3-133"
    },
    {
-    "@id": "_:n3-129"
+    "@id": "_:n3-134"
    },
    {
-    "@id": "_:n3-130"
+    "@id": "_:n3-135"
    },
    {
-    "@id": "_:n3-131"
+    "@id": "_:n3-136"
    }
   ],
   "https://w3id.org/ivhb#fundstelle": [
@@ -4239,7 +4253,7 @@
   ]
  },
  {
-  "@id": "_:n3-128",
+  "@id": "_:n3-133",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
@@ -4258,7 +4272,7 @@
   ]
  },
  {
-  "@id": "_:n3-129",
+  "@id": "_:n3-134",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
@@ -4277,7 +4291,7 @@
   ]
  },
  {
-  "@id": "_:n3-130",
+  "@id": "_:n3-135",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftWahr"
@@ -4290,7 +4304,7 @@
   ]
  },
  {
-  "@id": "_:n3-131",
+  "@id": "_:n3-136",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -4353,16 +4367,16 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-132"
+    "@id": "_:n3-137"
    },
    {
-    "@id": "_:n3-133"
+    "@id": "_:n3-138"
    },
    {
-    "@id": "_:n3-134"
+    "@id": "_:n3-139"
    },
    {
-    "@id": "_:n3-135"
+    "@id": "_:n3-140"
    }
   ],
   "https://w3id.org/ivhb#fundstelle": [
@@ -4381,7 +4395,7 @@
   ]
  },
  {
-  "@id": "_:n3-132",
+  "@id": "_:n3-137",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
@@ -4400,7 +4414,7 @@
   ]
  },
  {
-  "@id": "_:n3-133",
+  "@id": "_:n3-138",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
@@ -4419,7 +4433,7 @@
   ]
  },
  {
-  "@id": "_:n3-134",
+  "@id": "_:n3-139",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -4432,7 +4446,7 @@
   ]
  },
  {
-  "@id": "_:n3-135",
+  "@id": "_:n3-140",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -4472,16 +4486,16 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-136"
+    "@id": "_:n3-141"
    },
    {
-    "@id": "_:n3-137"
+    "@id": "_:n3-142"
    },
    {
-    "@id": "_:n3-138"
+    "@id": "_:n3-143"
    },
    {
-    "@id": "_:n3-139"
+    "@id": "_:n3-144"
    }
   ],
   "https://w3id.org/ivhb#fundstelle": [
@@ -4500,7 +4514,7 @@
   ]
  },
  {
-  "@id": "_:n3-136",
+  "@id": "_:n3-141",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
@@ -4519,7 +4533,7 @@
   ]
  },
  {
-  "@id": "_:n3-137",
+  "@id": "_:n3-142",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
@@ -4538,7 +4552,7 @@
   ]
  },
  {
-  "@id": "_:n3-138",
+  "@id": "_:n3-143",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftWahr"
@@ -4551,7 +4565,7 @@
   ]
  },
  {
-  "@id": "_:n3-139",
+  "@id": "_:n3-144",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -4591,10 +4605,10 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-140"
+    "@id": "_:n3-145"
    },
    {
-    "@id": "_:n3-141"
+    "@id": "_:n3-146"
    }
   ],
   "https://w3id.org/ivhb#namenshinweis": [
@@ -4624,7 +4638,7 @@
   ]
  },
  {
-  "@id": "_:n3-140",
+  "@id": "_:n3-145",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
@@ -4642,7 +4656,7 @@
   ]
  },
  {
-  "@id": "_:n3-141",
+  "@id": "_:n3-146",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
@@ -4687,10 +4701,10 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-142"
+    "@id": "_:n3-147"
    },
    {
-    "@id": "_:n3-143"
+    "@id": "_:n3-148"
    }
   ],
   "https://w3id.org/ivhb#namenshinweis": [
@@ -4729,7 +4743,7 @@
   ]
  },
  {
-  "@id": "_:n3-142",
+  "@id": "_:n3-147",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
@@ -4748,7 +4762,7 @@
   ]
  },
  {
-  "@id": "_:n3-143",
+  "@id": "_:n3-148",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassHoechstensGrenzwert"
@@ -4793,10 +4807,10 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-144"
+    "@id": "_:n3-149"
    },
    {
-    "@id": "_:n3-145"
+    "@id": "_:n3-150"
    }
   ],
   "https://w3id.org/ivhb#namenshinweis": [
@@ -4832,7 +4846,7 @@
   ]
  },
  {
-  "@id": "_:n3-144",
+  "@id": "_:n3-149",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftWahr"
@@ -4845,7 +4859,7 @@
   ]
  },
  {
-  "@id": "_:n3-145",
+  "@id": "_:n3-150",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassMindestensAnteilVon"
@@ -4895,10 +4909,10 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-146"
+    "@id": "_:n3-151"
    },
    {
-    "@id": "_:n3-147"
+    "@id": "_:n3-152"
    }
   ],
   "https://w3id.org/ivhb#fundstelle": [
@@ -4920,7 +4934,7 @@
   ]
  },
  {
-  "@id": "_:n3-146",
+  "@id": "_:n3-151",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#WertPasst"
@@ -4938,7 +4952,7 @@
   ]
  },
  {
-  "@id": "_:n3-147",
+  "@id": "_:n3-152",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#HatElementInKlasse"
@@ -5026,7 +5040,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-148"
+    "@id": "_:n3-153"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -5057,7 +5071,7 @@
   ]
  },
  {
-  "@id": "_:n3-148",
+  "@id": "_:n3-153",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
@@ -5103,10 +5117,10 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-149"
+    "@id": "_:n3-154"
    },
    {
-    "@id": "_:n3-150"
+    "@id": "_:n3-155"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -5137,7 +5151,7 @@
   ]
  },
  {
-  "@id": "_:n3-149",
+  "@id": "_:n3-154",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
@@ -5156,7 +5170,7 @@
   ]
  },
  {
-  "@id": "_:n3-150",
+  "@id": "_:n3-155",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"
@@ -5760,7 +5774,7 @@
   ],
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-151"
+    "@id": "_:n3-156"
    }
   ],
   "https://w3id.org/ivhb#fundstelle": [
@@ -5782,7 +5796,7 @@
   ]
  },
  {
-  "@id": "_:n3-151",
+  "@id": "_:n3-156",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -5912,7 +5926,7 @@
   ],
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-152"
+    "@id": "_:n3-157"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -5929,7 +5943,7 @@
   ]
  },
  {
-  "@id": "_:n3-152",
+  "@id": "_:n3-157",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextNichtInKlasse"
@@ -6155,7 +6169,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Kleinster Abstand der projizierten Fassadenlinie der Seite zu einem öffentlichen Oberflächengewässer. Geprüft nur, wo die BZO einen Wert nennt; eine Gewässerabstandslinie (§ 67 PBG) gilt zusätzlich. Ohne Messung. Ohne Gewässerabstandslinie in den Daten nur ein Hinweis (ivhb:H24_Gewaesserabstand).",
+    "@value": "Kleinster Abstand der projizierten Fassadenlinie der Seite zu einem öffentlichen Oberflächengewässer. Geprüft nur, wo die BZO einen Wert nennt; eine Gewässerabstandslinie (§ 67 PBG) gilt zusätzlich. Ohne Messung.",
     "@language": "de"
    }
   ],
@@ -6261,7 +6275,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Gebäude dürfen die Gewässerabstandslinie nicht überschreiten: Überschreitung je Gebäude höchstens 0, wie die Baulinie (§ 67 Abs. 1 PBG). Die Linie geht über den Gewässerraum hinaus; liegt sie in den Daten, entfällt der Hinweis ivhb:H24_Gewaesserabstand.",
+    "@value": "Gebäude dürfen die Gewässerabstandslinie nicht überschreiten: Überschreitung je Gebäude höchstens 0, wie die Baulinie (§ 67 Abs. 1 PBG). Die Linie geht über den Gewässerraum hinaus.",
     "@language": "de"
    }
   ],
@@ -6269,6 +6283,56 @@
    {
     "@value": "Auslegung, nicht amtlich bestätigt: «nicht überschreiten» wie § 262 Abs. 1 für die Waldabstandslinie gelesen.",
     "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#BUND_Gewaesserraum",
+  "@type": [
+   "https://w3id.org/ivhb#Grenzwert"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Gewässerraum",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#fuerMass": [
+   {
+    "@id": "https://w3id.org/ivhb#gewaesserraumUeberschneidung"
+   }
+  ],
+  "https://w3id.org/ivhb#festgelegtIn": [
+   {
+    "@id": "https://w3id.org/ivhb#Bundesrecht"
+   }
+  ],
+  "https://w3id.org/ivhb#wert": [
+   {
+    "@value": "0.0",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb#fundstelle": [
+   {
+    "@value": "Art. 41c Abs. 1 GSchV",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#rechtsgrundlage": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#GSchV_41c_Abs1"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Gebäude dürfen den Gewässerraum nicht überschneiden. Ausnahmen nach Art. 41c Abs. 1 lit. a–d GSchV (z. B. dicht überbaute Gebiete) und der Bestandesschutz nach Abs. 2 werden nicht geprüft; dazu ein Hinweis.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://www.fedlex.admin.ch/eli/cc/1998/2863_2863_2863/de#art_41_c"
    }
   ]
  },
@@ -6359,7 +6423,7 @@
   ],
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-153"
+    "@id": "_:n3-158"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -6370,7 +6434,7 @@
   ]
  },
  {
-  "@id": "_:n3-153",
+  "@id": "_:n3-158",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -6416,7 +6480,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-154"
+    "@id": "_:n3-159"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -6427,7 +6491,7 @@
   ]
  },
  {
-  "@id": "_:n3-154",
+  "@id": "_:n3-159",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftWahr"
@@ -6473,7 +6537,7 @@
   ],
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-155"
+    "@id": "_:n3-160"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -6484,7 +6548,7 @@
   ]
  },
  {
-  "@id": "_:n3-155",
+  "@id": "_:n3-160",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -6533,7 +6597,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-156"
+    "@id": "_:n3-161"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -6544,7 +6608,7 @@
   ]
  },
  {
-  "@id": "_:n3-156",
+  "@id": "_:n3-161",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftWahr"
@@ -7466,65 +7530,6 @@
   ]
  },
  {
-  "@id": "https://w3id.org/ivhb#H24_Gewaesserabstand",
-  "@type": [
-   "https://w3id.org/ivhb#Hinweisart"
-  ],
-  "http://www.w3.org/2000/01/rdf-schema#label": [
-   {
-    "@value": "Gewässerabstand",
-    "@language": "de"
-   }
-  ],
-  "https://w3id.org/ivhb#kantonNurWenn": [
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#ohneGewaesserabstandslinie"
-   }
-  ],
-  "https://w3id.org/ivhb#festgelegtIn": [
-   {
-    "@id": "https://w3id.org/ivhb#KantonalesRecht"
-   }
-  ],
-  "https://w3id.org/ivhb#merkmalArt": [
-   {
-    "@id": "https://w3id.org/ivhb#MA_NurHinweis"
-   }
-  ],
-  "https://w3id.org/ivhb#hinweisTextKanton": [
-   {
-    "@value": "Gewässerabstand: nicht geprüft. Massgebend ist der Gewässerraum (GSchV) bzw. eine Gewässerabstandslinie (§ 67 PBG); beide sind im Modell nicht enthalten. Bitte am Plan bzw. im ÖREB-Kataster prüfen.",
-    "@language": "de"
-   }
-  ],
-  "https://w3id.org/ivhb#fundstelle": [
-   {
-    "@value": "§ 67 PBG; WsG, LS 724.1 (gelesen 01.12.2026, ZH-Lex)",
-    "@language": "de"
-   }
-  ],
-  "https://w3id.org/ivhb#rechtsgrundlage": [
-   {
-    "@id": "https://w3id.org/ivhb/erlasse#WsG_ganz"
-   },
-   {
-    "@id": "https://w3id.org/ivhb/erlasse#PBG_67"
-   }
-  ],
-  "https://w3id.org/ivhb#begruendung": [
-   {
-    "@value": "§ 21 Abs. 1 WWG (aufgehoben; amtlicher Text nicht geprüft)",
-    "@language": "de"
-   }
-  ],
-  "http://www.w3.org/2000/01/rdf-schema#comment": [
-   {
-    "@value": "WsG und WsV (LS 724.11) nennen keinen festen Abstand von 5 m; sie regeln den Gewässerraum (§§ 17–21 WsG), bis dahin Uferstreifen (§ 130 WsG; § 213 WsV: 8 m bei stehenden Gewässern bis 0,5 ha). Wortlaut der GSchV nicht gelesen. Der Hinweis steht an jedem Hauptgebäude.",
-    "@language": "de"
-   }
-  ]
- },
- {
   "@id": "https://w3id.org/ivhb#ugAusragungMaximum",
   "@type": [
    "http://www.w3.org/2002/07/owl#DatatypeProperty"
@@ -8208,7 +8213,7 @@
   ],
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-166"
+    "@id": "_:n3-171"
    }
   ],
   "https://w3id.org/ivhb#operator": [
@@ -8527,6 +8532,130 @@
    {
     "@value": "Rohfakt: Gewässerabstandslinie in Kraft aus der Umgebung der Parzelle (GIS-ZH OGDZHWFS), LINESTRING in EPSG:2056, das Gewässer (Seite der Wirksamkeit) links («rechts» umgedreht). Laden, nicht Messen.",
     "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#gewaesserraumUeberschneidung",
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Art. 41c Abs. 1 GSchV",
+    "@language": "de"
+   }
+  ],
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty",
+   "https://w3id.org/ivhb#Pruefgroesse"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://qudt.org/schema/qudt/hasUnit": [
+   {
+    "@id": "http://qudt.org/vocab/unit/M2"
+   }
+  ],
+  "https://w3id.org/ivhb#gemessenAn": [
+   {
+    "@id": "https://w3id.org/bot#Building"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Fläche des projizierten Gebäudeumrisses, die im Gewässerraum liegt; 0, wenn das Gebäude den Gewässerraum nicht überschneidet.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#nurGemessen": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Überschneidung mit dem Gewässerraum",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Je Gebäude: Fläche seines Umrisses (projizierte Fassadenlinie) im Gewässerraum; reines Berühren gibt 0. Ohne Gewässerraum in den Daten: kein Wert, keine Prüfung.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://www.fedlex.admin.ch/eli/cc/1998/2863_2863_2863/de#art_41_c"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#aufloesung": [
+   {
+    "@value": "0.01",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#benoetigt": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#Baukoerper"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#geo3d": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#gewaesserraumUeberschneidungRezept"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#imPruefeingang": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "https://w3id.org/ivhb#operator": [
+   {
+    "@id": "https://w3id.org/ivhb#Hoechstens"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ddKategorie": [
+   {
+    "@value": "IVHB_Abstaende"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#Gewaesserraum",
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Art. 41a–41c GSchV",
+    "@language": "de"
+   }
+  ],
+  "@type": [
+   "http://www.w3.org/2002/07/owl#Class"
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Vom Kanton festgelegte Fläche entlang eines Gewässers; darin dürfen nur standortgebundene, im öffentlichen Interesse liegende Anlagen erstellt werden, andere nur mit Ausnahmebewilligung (Art. 41a–41c GSchV).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Gewässerraum",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Rohfakt: Gewässerraum in Kraft aus der Umgebung der Parzelle (GIS-ZH OGDZHWFS), Fläche in EPSG:2056. Ebene nach ivhba:Kontext_gewaesserraum. Begriff des Bundesrechts (kein Begriff der IVHB).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://www.fedlex.admin.ch/eli/cc/1998/2863_2863_2863/de#art_41_c"
    }
   ]
  },
@@ -8932,7 +9061,7 @@
   ],
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-167"
+    "@id": "_:n3-173"
    }
   ],
   "https://w3id.org/ivhb#operator": [
@@ -9014,7 +9143,7 @@
     "@language": "de"
    },
    {
-    "@value": "Grenze: Kleinere technisch bedingte Aufbauten (§ 292 PBG, etwa Lüftung oder Liftüberfahrt) erkennt die Prüfung nicht; sie zählen als Dachaufbau, wenn sie als Aussenwand über dem Dach stehen. Der Hinweis nennt die gezählten und die ausgenommenen Wände.",
+    "@value": "Grenze: Kleinere technisch bedingte Aufbauten (§ 292 PBG, etwa Lüftung oder Liftüberfahrt) erkennt die Prüfung nicht; sie zählen als Dachaufbau, wenn sie als Aussenwand über dem Dach stehen. Der Hinweis nennt die ausgenommenen Elemente.",
     "@language": "de"
    }
   ]
@@ -9069,12 +9198,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#regel": [
    {
-    "@id": "_:n3-157"
+    "@id": "_:n3-162"
    }
   ]
  },
  {
-  "@id": "_:n3-157",
+  "@id": "_:n3-162",
   "http://www.w3.org/ns/shacl#construct": [
    {
     "@value": "\nCONSTRUCT { ?r ivhba:azAnrechenbar ?w } WHERE {\n  ?r a ivhba:Nutzungsraum ; ifcp:Klassifikation.SIA%20416 ?t .\n  OPTIONAL { ?st bot:hasSpace ?r . }\n  BIND(UCASE(STR(?t)) AS ?tu)\n  BIND(?tu = \"HNF\" || (?tu = \"VF\" && BOUND(?st) && EXISTS { ?st bot:hasSpace ?h . ?h ifcp:Klassifikation.SIA%20416 ?th .\n         FILTER(UCASE(STR(?th)) = \"HNF\") }) AS ?w) }"
@@ -9419,6 +9548,41 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "gesehen 09.12.2026; Druck in 01_Literatur/01_Baureglemente",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#GSchV",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#NamedIndividual"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Gewässerschutzverordnung (GSchV), SR 814.201",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://www.fedlex.admin.ch/eli/cc/1998/2863_2863_2863/de"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2025-12-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wortlaut aus Fedlex, Fassung Stand am 1. Dezember 2025.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "gesehen 15.12.2026 auf Fedlex",
     "@language": "de"
    }
   ]
@@ -11099,6 +11263,46 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/erlasse#GSchV_41c_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "GSchV Art. 41c Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#GSchV"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://www.fedlex.admin.ch/eli/cc/1998/2863_2863_2863/de#art_41_c"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2025-12-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "1 Im Gewässerraum dürfen nur standortgebundene, im öffentlichen Interesse liegende Anlagen wie Fuss- und Wanderwege, Flusskraftwerke oder Brücken erstellt werden. Sofern keine überwiegenden Interessen entgegenstehen, kann die Behörde ausserdem die Erstellung folgender Anlagen bewilligen: a. zonenkonforme Anlagen in dicht überbauten Gebieten; abis. zonenkonforme Anlagen ausserhalb von dicht überbauten Gebieten auf einzelnen unüberbauten Parzellen innerhalb einer Reihe von mehreren überbauten Parzellen; b. land- und forstwirtschaftliche Spur- und Kieswege mit einem Abstand von mindestens 3 m von der Uferlinie des Gewässers, wenn topografisch beschränkte Platzverhältnisse vorliegen; c. standortgebundene Teile von Anlagen, die der Wasserentnahme oder ‑einleitung dienen; d. der Gewässernutzung dienende Kleinanlagen.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2025-12-01",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/erlasse#WsG_ganz",
   "@type": [
    "https://w3id.org/ivhb#Gesetzesstelle"
@@ -11816,6 +12020,9 @@
    },
    {
     "@id": "https://w3id.org/ivhb#Grenze_AusAnderemMass"
+   },
+   {
+    "@id": "https://w3id.org/ivhb#Grenze_GrenzabstandEcke"
    }
   ],
   "http://www.w3.org/ns/shacl#order": [
@@ -11842,7 +12049,7 @@
   ],
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\nCONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {\n  ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ivhb:grenzAbstand ; ivhb:ist ?ist ; ivhb:grenzeUnten ?min . FILTER(?ist < ?min)\n  FILTER NOT EXISTS { ?f ivhb:grenzeAnStrasse true }   # nur gegen Nachbarparzellen (ohne Angabe: Hinweis bleibt)\n  BIND(xsd:integer(ROUND(xsd:decimal(?ist) * 100)) AS ?ic) BIND(xsd:integer(FLOOR(?ic / 100)) AS ?ie) BIND(?ic - ?ie * 100 AS ?ir)\n  BIND(xsd:integer(ROUND(xsd:decimal(?min) * 100)) AS ?mc) BIND(xsd:integer(FLOOR(?mc / 100)) AS ?me) BIND(?mc - ?me * 100 AS ?mr)\n  BIND(CONCAT(\"Grenzabstand \", STR(?ie), \",\", IF(?ir < 10, \"0\", \"\"), STR(?ir), \" m (min \", STR(?me), \",\", IF(?mr < 10, \"0\", \"\"), STR(?mr),\n              \" m). Eventuell möglich mit Näherbaurecht (§ 270 Abs. 3 PBG); genauer prüfen.\") AS ?h)\n}"
+    "@value": "\nCONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {\n  VALUES (?pm ?wo) { (ivhb:grenzAbstand \"\") (ivhb:grenzAbstandEcke \" über die Gebäudeecke\") }\n  ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pm ; ivhb:ist ?ist ; ivhb:grenzeUnten ?min . FILTER(?ist < ?min)\n  FILTER NOT EXISTS { ?f ivhb:grenzeAnStrasse true }   # nur gegen Nachbarparzellen (ohne Angabe: Hinweis bleibt)\n  BIND(xsd:integer(ROUND(xsd:decimal(?ist) * 100)) AS ?ic) BIND(xsd:integer(FLOOR(?ic / 100)) AS ?ie) BIND(?ic - ?ie * 100 AS ?ir)\n  BIND(xsd:integer(ROUND(xsd:decimal(?min) * 100)) AS ?mc) BIND(xsd:integer(FLOOR(?mc / 100)) AS ?me) BIND(?mc - ?me * 100 AS ?mr)\n  BIND(CONCAT(\"Grenzabstand\", ?wo, \" \", STR(?ie), \",\", IF(?ir < 10, \"0\", \"\"), STR(?ir), \" m (min \", STR(?me), \",\", IF(?mr < 10, \"0\", \"\"), STR(?mr),\n              \" m). Eventuell möglich mit Näherbaurecht (§ 270 Abs. 3 PBG); genauer prüfen.\") AS ?h)\n}"
    }
   ]
  },
@@ -11870,7 +12077,7 @@
   ],
   "http://www.w3.org/ns/shacl#property": [
    {
-    "@id": "_:n3-158"
+    "@id": "_:n3-163"
    }
   ],
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
@@ -11881,7 +12088,7 @@
   ]
  },
  {
-  "@id": "_:n3-158",
+  "@id": "_:n3-163",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#hatSeite"
@@ -11889,7 +12096,7 @@
   ],
   "http://www.w3.org/ns/shacl#qualifiedValueShape": [
    {
-    "@id": "_:n3-159"
+    "@id": "_:n3-164"
    }
   ],
   "http://www.w3.org/ns/shacl#qualifiedMinCount": [
@@ -11912,7 +12119,7 @@
   ]
  },
  {
-  "@id": "_:n3-160",
+  "@id": "_:n3-165",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#istHauptwohnseite"
@@ -11926,10 +12133,10 @@
   ]
  },
  {
-  "@id": "_:n3-159",
+  "@id": "_:n3-164",
   "http://www.w3.org/ns/shacl#property": [
    {
-    "@id": "_:n3-160"
+    "@id": "_:n3-165"
    }
   ]
  },
@@ -13262,7 +13469,7 @@
   ],
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\nCONSTRUCT { ?s <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {\n  # zwei Hinweise, je mit den GlobalIds (der Viewer macht sie klickbar): die gezählten Wände zusammengefasst, die ausgenommenen mit kurzem Namen\n  { { SELECT ?s (COUNT(DISTINCT ?z) AS ?n) (GROUP_CONCAT(DISTINCT STR(?z); separator=\", \") AS ?ids) WHERE {\n        ?s <https://w3id.org/ivhb/ableitung#dachaufbauWand> ?z } GROUP BY ?s }\n    BIND(CONCAT(\"Dachaufbauten (§ 292 PBG): gezählt Dachaufbau (\", STR(?n), IF(?n = 1, \" Wand\", \" Wände\"), \") (\", ?ids, \")\") AS ?h) }\n  UNION\n  { { SELECT ?s (GROUP_CONCAT(DISTINCT ?kurz; separator=\", \") AS ?namen) (GROUP_CONCAT(DISTINCT STR(?x); separator=\", \") AS ?ids) WHERE {\n        ?s <https://w3id.org/ivhb/ableitung#dachaufbauAusgenommen> ?x . OPTIONAL { ?x rdfs:label ?xl }\n        BIND(COALESCE(STR(?xl), \"ohne Name\") AS ?l0) BIND(IF(CONTAINS(?l0, \":\"), STRBEFORE(?l0, \":\"), ?l0) AS ?kurz) } GROUP BY ?s }\n    BIND(CONCAT(\"Dachaufbauten (§ 292 PBG): ausgenommen \", ?namen, \" (\", ?ids, \")\") AS ?h) }\n}"
+    "@value": "\nCONSTRUCT { ?s <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {\n  # die ausgenommenen Elemente mit kurzem Namen und GlobalId (der Viewer macht sie klickbar); die gezählten Wände hebt der Viewer hervor\n  { SELECT ?s (GROUP_CONCAT(DISTINCT ?kurz; separator=\", \") AS ?namen) (GROUP_CONCAT(DISTINCT STR(?x); separator=\", \") AS ?ids) WHERE {\n      ?s <https://w3id.org/ivhb/ableitung#dachaufbauAusgenommen> ?x . OPTIONAL { ?x rdfs:label ?xl }\n      BIND(COALESCE(STR(?xl), \"ohne Name\") AS ?l0) BIND(IF(CONTAINS(?l0, \":\"), STRBEFORE(?l0, \":\"), ?l0) AS ?kurz) } GROUP BY ?s }\n  BIND(CONCAT(\"Dachaufbauten (§ 292 PBG): ausgenommen \", ?namen, \" (\", ?ids, \")\") AS ?h)\n}"
    }
   ]
  },
@@ -13476,7 +13683,7 @@
   ]
  },
  {
-  "@id": "_:n3-161",
+  "@id": "_:n3-166",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "ueberbauung"
@@ -13487,12 +13694,12 @@
   "@id": "https://w3id.org/ivhb#ueberbauungsziffer",
   "https://w3id.org/ivhb/regeldatei#nichtValidiert": [
    {
-    "@id": "_:n3-161"
+    "@id": "_:n3-166"
    }
   ]
  },
  {
-  "@id": "_:n3-162",
+  "@id": "_:n3-167",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "gruenflaeche"
@@ -13503,7 +13710,7 @@
   "@id": "https://w3id.org/ivhb#gruenflaechenziffer",
   "https://w3id.org/ivhb/regeldatei#nichtValidiert": [
    {
-    "@id": "_:n3-162"
+    "@id": "_:n3-167"
    }
   ]
  },
@@ -13882,15 +14089,15 @@
   ],
   "https://w3id.org/ivhb/ableitung#verweis": [
    {
-    "@id": "_:n3-163"
+    "@id": "_:n3-168"
    },
    {
-    "@id": "_:n3-164"
+    "@id": "_:n3-169"
    }
   ]
  },
  {
-  "@id": "_:n3-163",
+  "@id": "_:n3-168",
   "https://w3id.org/ivhb/ableitung#verweisMerkmal": [
    {
     "@value": "bfs"
@@ -13908,7 +14115,7 @@
   ]
  },
  {
-  "@id": "_:n3-164",
+  "@id": "_:n3-169",
   "https://w3id.org/ivhb/ableitung#verweisMerkmal": [
    {
     "@value": "adresse"
@@ -14133,6 +14340,54 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/ableitung#Kontext_gewaesserraum",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Kontextebene"
+  ],
+  "https://w3id.org/ivhb/ableitung#schluessel": [
+   {
+    "@value": "gewaesserraum"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@id": "https://w3id.org/ivhb/quelle/giszh-ogd-0185"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#reihenfolge": [
+   {
+    "@value": "8",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#rohfakt": [
+   {
+    "@id": "https://w3id.org/ivhb#Gewaesserraum"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#iriStamm": [
+   {
+    "@value": "gewaesserraum"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#kennung": [
+   {
+    "@value": "objid"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ebene": [
+   {
+    "@value": "ms:ogd-0185_arv_basis_gewaesserraum_f"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#auswahl": [
+   {
+    "@value": "rechtsstatus inKraft, Flächen",
+    "@language": "de"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/ableitung#Kontext_strassengebiet",
   "@type": [
    "https://w3id.org/ivhb/ableitung#Kontextebene"
@@ -14181,12 +14436,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#verweis": [
    {
-    "@id": "_:n3-165"
+    "@id": "_:n3-170"
    }
   ]
  },
  {
-  "@id": "_:n3-165",
+  "@id": "_:n3-170",
   "https://w3id.org/ivhb/ableitung#verweisMerkmal": [
    {
     "@value": "strasse"
@@ -14287,7 +14542,7 @@
   ]
  },
  {
-  "@id": "_:n3-166",
+  "@id": "_:n3-171",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextNichtInKlasse"
@@ -14300,7 +14555,31 @@
   ]
  },
  {
-  "@id": "_:n3-167",
+  "@id": "https://w3id.org/ivhb/ableitung#gewaesserraumUeberschneidungRezept",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Rezept"
+  ],
+  "https://w3id.org/ivhb/ableitung#verfahren": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Geo3dAbfrage"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#regel": [
+   {
+    "@id": "_:n3-172"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-172",
+  "http://www.w3.org/ns/shacl#select": [
+   {
+    "@value": "\nSELECT ?k (ROUND(geo3d:flaeche2D(geo3d:schnitt(?u, ?gr)) * ?je) / ?je AS ?h) WHERE {\n  { SELECT (CONCAT(\"GEOMETRYCOLLECTION (\", GROUP_CONCAT(REPLACE(STR(?gw), \"^<[^>]*> *\", \"\"); separator=\", \"), \")\") AS ?alle) (COUNT(?g) AS ?n) WHERE {\n      ?g a ivhb:Gewaesserraum ; geo:hasGeometry/geo:asWKT ?gw } }\n  FILTER(?n > 0)   # ohne Gewässerraum in den Daten: kein Wert\n  BIND(geo3d:vereinige(?alle) AS ?gr)\n  ?k a geo3d:Baukoerper ; geo3d:umriss ?u .\n  ivhb:gewaesserraumUeberschneidung ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)\n} ORDER BY ?k"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-173",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextNichtInKlasse"
@@ -14663,15 +14942,15 @@
   ],
   "https://w3id.org/ivhb/ableitung#regel": [
    {
-    "@id": "_:n3-168"
+    "@id": "_:n3-174"
    }
   ]
  },
  {
-  "@id": "_:n3-168",
+  "@id": "_:n3-174",
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\nCONSTRUCT { ?s ivhb:baulinienAbstand ?a ; ivhba:baulinienAbstandMesslinie ?linie . } WHERE {\n  { SELECT ?s (MIN(?a1) AS ?amin) (MIN(?schl) AS ?min) WHERE {\n      { SELECT (CONCAT(\"GEOMETRYCOLLECTION (\", GROUP_CONCAT(REPLACE(STR(?u2), \"^<[^>]*> *\", \"\"); separator=\", \"), \")\") AS ?alle) WHERE {\n          ?k2 a geo3d:Baukoerper ; geo3d:umriss ?u2 } }\n      ?k a geo3d:Baukoerper ; geo3d:seite ?s . ?s geo:asWKT ?sw .\n      ?l a ivhba:Verkehrsbaulinie ; geo:hasGeometry/geo:asWKT ?lw .\n      OPTIONAL { ?s geo3d:vorsprungTeil ?vt }\n      BIND(geo3d:vereinige(?alle) AS ?bau)\n      BIND(geo3d:baulinienAbstand(?sw, ?lw, ?bau) AS ?a0)   # negativ nur, wenn die Baukörper zusammen die Linie schneiden (nicht hinter der Gegenseite)\n      BIND(IF(BOUND(?vt), geo3d:baulinienAbstand(?vt, ?lw, geo3d:vereinige(CONCAT(\"GEOMETRYCOLLECTION (\", REPLACE(STR(?bau), \"^<[^>]*> *\", \"\"), \", \", REPLACE(STR(?vt), \"^<[^>]*> *\", \"\"), \")\"))), ?a0) AS ?av)\n      BIND(IF(?av < ?a0, ?av, ?a0) AS ?a1)\n      BIND(IF(?av < ?a0, geo3d:baulinienLinie(?vt, ?lw, geo3d:vereinige(CONCAT(\"GEOMETRYCOLLECTION (\", REPLACE(STR(?bau), \"^<[^>]*> *\", \"\"), \", \", REPLACE(STR(?vt), \"^<[^>]*> *\", \"\"), \")\"))),\n              geo3d:baulinienLinie(?sw, ?lw, ?bau)) AS ?li)\n      BIND(CONCAT(STR(xsd:integer(ROUND(?a1 * 1.0e6) + 5.0e12)), \"|\", COALESCE(STR(?li), \"\")) AS ?schl)   # Wert in µm (um 5e12 verschoben: immer 13 Stellen, auch negativ, als Text geordnet wie die Zahl), dann die Linie\n  } GROUP BY ?s }\n  FILTER(BOUND(?amin))\n  ivhb:baulinienAbstand ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)\n  BIND(ROUND(?amin * ?je) / ?je AS ?a)\n  BIND(IF(STRLEN(STRAFTER(?min, \"|\")) > 0, STRDT(STRAFTER(?min, \"|\"), geo:wktLiteral), ?nichts) AS ?linie)   # die Linie der kleinsten Zeile\n}"
+    "@value": "\nCONSTRUCT { ?s ivhb:baulinienAbstand ?a ; ivhba:baulinienAbstandMesslinie ?linie . } WHERE {\n  { SELECT ?s (MIN(?a1) AS ?amin) (MIN(?schl) AS ?min) WHERE {\n      { SELECT (CONCAT(\"GEOMETRYCOLLECTION (\", GROUP_CONCAT(REPLACE(STR(?u2), \"^<[^>]*> *\", \"\"); separator=\", \"), \")\") AS ?alle) WHERE {\n          ?k2 a geo3d:Baukoerper ; geo3d:umriss ?u2 } }\n      { SELECT (CONCAT(\"GEOMETRYCOLLECTION (\", GROUP_CONCAT(REPLACE(STR(?pw2), \"^<[^>]*> *\", \"\"); separator=\", \"), \")\") AS ?parz) WHERE {\n          ?p2 a ivhba:AVParzelle ; geo:hasGeometry/geo:asWKT ?pw2 } }   # die eigene Parzelle (Gegenseite erkennen)\n      ?k a geo3d:Baukoerper ; geo3d:seite ?s . ?s geo:asWKT ?sw .\n      ?l a ivhba:Verkehrsbaulinie ; geo:hasGeometry/geo:asWKT ?lw .\n      OPTIONAL { ?s geo3d:vorsprungTeil ?vt }\n      BIND(geo3d:vereinige(?alle) AS ?bau)\n      BIND(geo3d:baulinienAbstand(?sw, ?lw, ?bau, ?parz) AS ?a0)   # negativ, wenn die Baukörper zusammen die Linie schneiden oder ganz dahinter liegen (nicht hinter der Gegenseite)\n      BIND(IF(BOUND(?vt), geo3d:baulinienAbstand(?vt, ?lw, geo3d:vereinige(CONCAT(\"GEOMETRYCOLLECTION (\", REPLACE(STR(?bau), \"^<[^>]*> *\", \"\"), \", \", REPLACE(STR(?vt), \"^<[^>]*> *\", \"\"), \")\")), ?parz), ?a0) AS ?av)\n      BIND(IF(?av < ?a0, ?av, ?a0) AS ?a1)\n      BIND(IF(?av < ?a0, geo3d:baulinienLinie(?vt, ?lw, geo3d:vereinige(CONCAT(\"GEOMETRYCOLLECTION (\", REPLACE(STR(?bau), \"^<[^>]*> *\", \"\"), \", \", REPLACE(STR(?vt), \"^<[^>]*> *\", \"\"), \")\")), ?parz),\n              geo3d:baulinienLinie(?sw, ?lw, ?bau, ?parz)) AS ?li)\n      BIND(CONCAT(STR(xsd:integer(ROUND(?a1 * 1.0e6) + 5.0e12)), \"|\", COALESCE(STR(?li), \"\")) AS ?schl)   # Wert in µm (um 5e12 verschoben: immer 13 Stellen, auch negativ, als Text geordnet wie die Zahl), dann die Linie\n  } GROUP BY ?s }\n  FILTER(BOUND(?amin))\n  ivhb:baulinienAbstand ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)\n  BIND(ROUND(?amin * ?je) / ?je AS ?a)\n  BIND(IF(STRLEN(STRAFTER(?min, \"|\")) > 0, STRDT(STRAFTER(?min, \"|\"), geo:wktLiteral), ?nichts) AS ?linie)   # die Linie der kleinsten Zeile\n}"
    }
   ]
  },
@@ -14687,15 +14966,15 @@
   ],
   "https://w3id.org/ivhb/ableitung#regel": [
    {
-    "@id": "_:n3-169"
+    "@id": "_:n3-175"
    }
   ]
  },
  {
-  "@id": "_:n3-169",
+  "@id": "_:n3-175",
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\nCONSTRUCT { ?s ivhb:waldabstandslinienAbstand ?a ; ivhba:waldabstandslinienAbstandMesslinie ?linie . } WHERE {\n  { SELECT ?s (MIN(?a1) AS ?amin) (MIN(?schl) AS ?min) WHERE {\n      { SELECT (CONCAT(\"GEOMETRYCOLLECTION (\", GROUP_CONCAT(REPLACE(STR(?u2), \"^<[^>]*> *\", \"\"); separator=\", \"), \")\") AS ?alle) WHERE {\n          ?k2 a geo3d:Baukoerper ; geo3d:umriss ?u2 } }\n      ?k a geo3d:Baukoerper ; geo3d:seite ?s . ?s geo:asWKT ?sw .\n      ?l a ivhba:WaldabstandslinieGis ; geo:hasGeometry/geo:asWKT ?lw .\n      OPTIONAL { ?s geo3d:vorsprungTeil ?vt }\n      BIND(geo3d:vereinige(?alle) AS ?bau)\n      BIND(geo3d:baulinienAbstand(?sw, ?lw, ?bau) AS ?a0)   # negativ nur, wenn die Baukörper zusammen die Linie schneiden\n      BIND(IF(BOUND(?vt), geo3d:baulinienAbstand(?vt, ?lw, geo3d:vereinige(CONCAT(\"GEOMETRYCOLLECTION (\", REPLACE(STR(?bau), \"^<[^>]*> *\", \"\"), \", \", REPLACE(STR(?vt), \"^<[^>]*> *\", \"\"), \")\"))), ?a0) AS ?av)\n      BIND(IF(?av < ?a0, ?av, ?a0) AS ?a1)\n      BIND(IF(?av < ?a0, geo3d:baulinienLinie(?vt, ?lw, geo3d:vereinige(CONCAT(\"GEOMETRYCOLLECTION (\", REPLACE(STR(?bau), \"^<[^>]*> *\", \"\"), \", \", REPLACE(STR(?vt), \"^<[^>]*> *\", \"\"), \")\"))),\n              geo3d:baulinienLinie(?sw, ?lw, ?bau)) AS ?li)\n      BIND(CONCAT(STR(xsd:integer(ROUND(?a1 * 1.0e6) + 5.0e12)), \"|\", COALESCE(STR(?li), \"\")) AS ?schl)   # Wert in µm (um 5e12 verschoben: immer 13 Stellen, auch negativ, als Text geordnet wie die Zahl), dann die Linie\n  } GROUP BY ?s }\n  FILTER(BOUND(?amin))\n  ivhb:waldabstandslinienAbstand ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)\n  BIND(ROUND(?amin * ?je) / ?je AS ?a)\n  BIND(IF(STRLEN(STRAFTER(?min, \"|\")) > 0, STRDT(STRAFTER(?min, \"|\"), geo:wktLiteral), ?nichts) AS ?linie)   # die Linie der kleinsten Zeile\n}"
+    "@value": "\nCONSTRUCT { ?s ivhb:waldabstandslinienAbstand ?a ; ivhba:waldabstandslinienAbstandMesslinie ?linie . } WHERE {\n  { SELECT ?s (MIN(?a1) AS ?amin) (MIN(?schl) AS ?min) WHERE {\n      { SELECT (CONCAT(\"GEOMETRYCOLLECTION (\", GROUP_CONCAT(REPLACE(STR(?u2), \"^<[^>]*> *\", \"\"); separator=\", \"), \")\") AS ?alle) WHERE {\n          ?k2 a geo3d:Baukoerper ; geo3d:umriss ?u2 } }\n      { SELECT (CONCAT(\"GEOMETRYCOLLECTION (\", GROUP_CONCAT(REPLACE(STR(?pw2), \"^<[^>]*> *\", \"\"); separator=\", \"), \")\") AS ?parz) WHERE {\n          ?p2 a ivhba:AVParzelle ; geo:hasGeometry/geo:asWKT ?pw2 } }   # die eigene Parzelle (Gegenseite erkennen)\n      ?k a geo3d:Baukoerper ; geo3d:seite ?s . ?s geo:asWKT ?sw .\n      ?l a ivhba:WaldabstandslinieGis ; geo:hasGeometry/geo:asWKT ?lw .\n      OPTIONAL { ?s geo3d:vorsprungTeil ?vt }\n      BIND(geo3d:vereinige(?alle) AS ?bau)\n      BIND(geo3d:baulinienAbstand(?sw, ?lw, ?bau, ?parz) AS ?a0)   # negativ wie bei der Verkehrsbaulinie\n      BIND(IF(BOUND(?vt), geo3d:baulinienAbstand(?vt, ?lw, geo3d:vereinige(CONCAT(\"GEOMETRYCOLLECTION (\", REPLACE(STR(?bau), \"^<[^>]*> *\", \"\"), \", \", REPLACE(STR(?vt), \"^<[^>]*> *\", \"\"), \")\")), ?parz), ?a0) AS ?av)\n      BIND(IF(?av < ?a0, ?av, ?a0) AS ?a1)\n      BIND(IF(?av < ?a0, geo3d:baulinienLinie(?vt, ?lw, geo3d:vereinige(CONCAT(\"GEOMETRYCOLLECTION (\", REPLACE(STR(?bau), \"^<[^>]*> *\", \"\"), \", \", REPLACE(STR(?vt), \"^<[^>]*> *\", \"\"), \")\")), ?parz),\n              geo3d:baulinienLinie(?sw, ?lw, ?bau, ?parz)) AS ?li)\n      BIND(CONCAT(STR(xsd:integer(ROUND(?a1 * 1.0e6) + 5.0e12)), \"|\", COALESCE(STR(?li), \"\")) AS ?schl)   # Wert in µm (um 5e12 verschoben: immer 13 Stellen, auch negativ, als Text geordnet wie die Zahl), dann die Linie\n  } GROUP BY ?s }\n  FILTER(BOUND(?amin))\n  ivhb:waldabstandslinienAbstand ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)\n  BIND(ROUND(?amin * ?je) / ?je AS ?a)\n  BIND(IF(STRLEN(STRAFTER(?min, \"|\")) > 0, STRDT(STRAFTER(?min, \"|\"), geo:wktLiteral), ?nichts) AS ?linie)   # die Linie der kleinsten Zeile\n}"
    }
   ]
  },
@@ -14711,15 +14990,15 @@
   ],
   "https://w3id.org/ivhb/ableitung#regel": [
    {
-    "@id": "_:n3-170"
+    "@id": "_:n3-176"
    }
   ]
  },
  {
-  "@id": "_:n3-170",
+  "@id": "_:n3-176",
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\nCONSTRUCT { ?s ivhb:gewaesserabstandslinienAbstand ?a ; ivhba:gewaesserabstandslinienAbstandMesslinie ?linie . } WHERE {\n  { SELECT ?s (MIN(?a1) AS ?amin) (MIN(?schl) AS ?min) WHERE {\n      { SELECT (CONCAT(\"GEOMETRYCOLLECTION (\", GROUP_CONCAT(REPLACE(STR(?u2), \"^<[^>]*> *\", \"\"); separator=\", \"), \")\") AS ?alle) WHERE {\n          ?k2 a geo3d:Baukoerper ; geo3d:umriss ?u2 } }\n      ?k a geo3d:Baukoerper ; geo3d:seite ?s . ?s geo:asWKT ?sw .\n      ?l a ivhba:GewaesserabstandslinieGis ; geo:hasGeometry/geo:asWKT ?lw .\n      OPTIONAL { ?s geo3d:vorsprungTeil ?vt }\n      BIND(geo3d:vereinige(?alle) AS ?bau)\n      BIND(geo3d:baulinienAbstand(?sw, ?lw, ?bau) AS ?a0)   # negativ nur, wenn die Baukörper zusammen die Linie schneiden\n      BIND(IF(BOUND(?vt), geo3d:baulinienAbstand(?vt, ?lw, geo3d:vereinige(CONCAT(\"GEOMETRYCOLLECTION (\", REPLACE(STR(?bau), \"^<[^>]*> *\", \"\"), \", \", REPLACE(STR(?vt), \"^<[^>]*> *\", \"\"), \")\"))), ?a0) AS ?av)\n      BIND(IF(?av < ?a0, ?av, ?a0) AS ?a1)\n      BIND(IF(?av < ?a0, geo3d:baulinienLinie(?vt, ?lw, geo3d:vereinige(CONCAT(\"GEOMETRYCOLLECTION (\", REPLACE(STR(?bau), \"^<[^>]*> *\", \"\"), \", \", REPLACE(STR(?vt), \"^<[^>]*> *\", \"\"), \")\"))),\n              geo3d:baulinienLinie(?sw, ?lw, ?bau)) AS ?li)\n      BIND(CONCAT(STR(xsd:integer(ROUND(?a1 * 1.0e6) + 5.0e12)), \"|\", COALESCE(STR(?li), \"\")) AS ?schl)   # Wert in µm (um 5e12 verschoben: immer 13 Stellen, auch negativ, als Text geordnet wie die Zahl), dann die Linie\n  } GROUP BY ?s }\n  FILTER(BOUND(?amin))\n  ivhb:gewaesserabstandslinienAbstand ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)\n  BIND(ROUND(?amin * ?je) / ?je AS ?a)\n  BIND(IF(STRLEN(STRAFTER(?min, \"|\")) > 0, STRDT(STRAFTER(?min, \"|\"), geo:wktLiteral), ?nichts) AS ?linie)   # die Linie der kleinsten Zeile\n}"
+    "@value": "\nCONSTRUCT { ?s ivhb:gewaesserabstandslinienAbstand ?a ; ivhba:gewaesserabstandslinienAbstandMesslinie ?linie . } WHERE {\n  { SELECT ?s (MIN(?a1) AS ?amin) (MIN(?schl) AS ?min) WHERE {\n      { SELECT (CONCAT(\"GEOMETRYCOLLECTION (\", GROUP_CONCAT(REPLACE(STR(?u2), \"^<[^>]*> *\", \"\"); separator=\", \"), \")\") AS ?alle) WHERE {\n          ?k2 a geo3d:Baukoerper ; geo3d:umriss ?u2 } }\n      { SELECT (CONCAT(\"GEOMETRYCOLLECTION (\", GROUP_CONCAT(REPLACE(STR(?pw2), \"^<[^>]*> *\", \"\"); separator=\", \"), \")\") AS ?parz) WHERE {\n          ?p2 a ivhba:AVParzelle ; geo:hasGeometry/geo:asWKT ?pw2 } }   # die eigene Parzelle (Gegenseite erkennen)\n      ?k a geo3d:Baukoerper ; geo3d:seite ?s . ?s geo:asWKT ?sw .\n      ?l a ivhba:GewaesserabstandslinieGis ; geo:hasGeometry/geo:asWKT ?lw .\n      OPTIONAL { ?s geo3d:vorsprungTeil ?vt }\n      BIND(geo3d:vereinige(?alle) AS ?bau)\n      BIND(geo3d:baulinienAbstand(?sw, ?lw, ?bau, ?parz) AS ?a0)   # negativ wie bei der Verkehrsbaulinie\n      BIND(IF(BOUND(?vt), geo3d:baulinienAbstand(?vt, ?lw, geo3d:vereinige(CONCAT(\"GEOMETRYCOLLECTION (\", REPLACE(STR(?bau), \"^<[^>]*> *\", \"\"), \", \", REPLACE(STR(?vt), \"^<[^>]*> *\", \"\"), \")\")), ?parz), ?a0) AS ?av)\n      BIND(IF(?av < ?a0, ?av, ?a0) AS ?a1)\n      BIND(IF(?av < ?a0, geo3d:baulinienLinie(?vt, ?lw, geo3d:vereinige(CONCAT(\"GEOMETRYCOLLECTION (\", REPLACE(STR(?bau), \"^<[^>]*> *\", \"\"), \", \", REPLACE(STR(?vt), \"^<[^>]*> *\", \"\"), \")\")), ?parz),\n              geo3d:baulinienLinie(?sw, ?lw, ?bau, ?parz)) AS ?li)\n      BIND(CONCAT(STR(xsd:integer(ROUND(?a1 * 1.0e6) + 5.0e12)), \"|\", COALESCE(STR(?li), \"\")) AS ?schl)   # Wert in µm (um 5e12 verschoben: immer 13 Stellen, auch negativ, als Text geordnet wie die Zahl), dann die Linie\n  } GROUP BY ?s }\n  FILTER(BOUND(?amin))\n  ivhb:gewaesserabstandslinienAbstand ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)\n  BIND(ROUND(?amin * ?je) / ?je AS ?a)\n  BIND(IF(STRLEN(STRAFTER(?min, \"|\")) > 0, STRDT(STRAFTER(?min, \"|\"), geo:wktLiteral), ?nichts) AS ?linie)   # die Linie der kleinsten Zeile\n}"
    }
   ]
  },
@@ -14735,12 +15014,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#regel": [
    {
-    "@id": "_:n3-171"
+    "@id": "_:n3-177"
    }
   ]
  },
  {
-  "@id": "_:n3-171",
+  "@id": "_:n3-177",
   "http://www.w3.org/ns/shacl#construct": [
    {
     "@value": "\nCONSTRUCT { ?s ivhb:waldAbstand ?a ; ivhba:waldAbstandMesslinie ?linie . } WHERE {\n  { SELECT ?s (MIN(?a1) AS ?amin) (MIN(?schl) AS ?min) WHERE {\n      ?k a geo3d:Baukoerper ; geo3d:seite ?s . ?s geo:asWKT ?sw .\n      ?l a ivhba:Waldgrenze ; geo:hasGeometry/geo:asWKT ?lw .\n      OPTIONAL { ?s geo3d:vorsprungTeil ?vt }\n      BIND(<http://www.opengis.net/def/function/geosparql/distance>(?sw, ?lw, <http://www.opengis.net/def/uom/OGC/1.0/metre>) AS ?a0)\n      BIND(IF(BOUND(?vt), <http://www.opengis.net/def/function/geosparql/distance>(?vt, ?lw, <http://www.opengis.net/def/uom/OGC/1.0/metre>), ?a0) AS ?av)\n      BIND(IF(?av < ?a0, ?av, ?a0) AS ?a1)\n      BIND(geo3d:kuerzesteLinie(IF(?av < ?a0, ?vt, ?sw), ?lw) AS ?li)\n      BIND(CONCAT(STR(xsd:integer(ROUND(?a1 * 1.0e6) + 5.0e12)), \"|\", COALESCE(STR(?li), \"\")) AS ?schl)   # Wert in µm (um 5e12 verschoben: immer 13 Stellen, auch negativ, als Text geordnet wie die Zahl), dann die Linie\n  } GROUP BY ?s }\n  FILTER(BOUND(?amin))\n  FILTER NOT EXISTS { ?w a ivhba:WaldabstandslinieGis }\n  ivhb:waldAbstand ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)\n  BIND(ROUND(?amin * ?je) / ?je AS ?a)\n  BIND(IF(STRLEN(STRAFTER(?min, \"|\")) > 0, STRDT(STRAFTER(?min, \"|\"), geo:wktLiteral), ?nichts) AS ?linie)   # die Linie der kleinsten Zeile\n}"
@@ -14759,12 +15038,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#regel": [
    {
-    "@id": "_:n3-172"
+    "@id": "_:n3-178"
    }
   ]
  },
  {
-  "@id": "_:n3-172",
+  "@id": "_:n3-178",
   "http://www.w3.org/ns/shacl#select": [
    {
     "@value": "\nSELECT ?s ?an WHERE {\n  { SELECT (CONCAT(\"GEOMETRYCOLLECTION (\", GROUP_CONCAT(REPLACE(STR(?gw), \"^<[^>]*> *\", \"\"); separator=\", \"), \")\") AS ?strassen) WHERE {\n      ?g a ivhba:Strassengebiet ; geo:hasGeometry/geo:asWKT ?gw } }\n  { SELECT (CONCAT(\"GEOMETRYCOLLECTION (\", GROUP_CONCAT(REPLACE(STR(?lw), \"^<[^>]*> *\", \"\"); separator=\", \"), \")\") AS ?linien) WHERE {\n      ?l a ivhba:Verkehrsbaulinie ; geo:hasGeometry/geo:asWKT ?lw } }\n  ?k a geo3d:Baukoerper ; geo3d:umriss ?u ; geo3d:seite ?s . ?s geo:asWKT ?sw .\n  ?p a ivhba:AVParzelle ; geo:hasGeometry/geo:asWKT ?pw .\n  ivhba:MP_Grenzabstand_Streifentiefe ivhb:wert ?t . ivhba:MP_Strassengebiet_Angrenzend ivhb:wert ?ang . ivhba:MP_Grenze_Vorne_Spiel ivhb:wert ?sp .\n  BIND(geo3d:anStrasse(?sw, ?u, ?pw, ?t, ?ang, ?sp, ?strassen, ?linien) AS ?an)\n  FILTER(BOUND(?an))\n} ORDER BY ?s"
@@ -14783,12 +15062,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#regel": [
    {
-    "@id": "_:n3-173"
+    "@id": "_:n3-179"
    }
   ]
  },
  {
-  "@id": "_:n3-173",
+  "@id": "_:n3-179",
   "http://www.w3.org/ns/shacl#select": [
    {
     "@value": "\nSELECT ?s ?an WHERE {\n  { SELECT (CONCAT(\"GEOMETRYCOLLECTION (\", GROUP_CONCAT(REPLACE(STR(?lw), \"^<[^>]*> *\", \"\"); separator=\", \"), \")\") AS ?linien) (COUNT(?l) AS ?n) WHERE {\n      ?l a ivhba:Verkehrsbaulinie ; geo:hasGeometry/geo:asWKT ?lw } }\n  FILTER(?n > 0)\n  ?k a geo3d:Baukoerper ; geo3d:umriss ?u ; geo3d:seite ?s . ?s geo:asWKT ?sw .\n  ?p a ivhba:AVParzelle ; geo:hasGeometry/geo:asWKT ?pw .\n  ivhba:MP_Grenzabstand_Streifentiefe ivhb:wert ?t . ivhba:MP_Strassengebiet_Angrenzend ivhb:wert ?ang . ivhba:MP_Grenze_Vorne_Spiel ivhb:wert ?sp .\n  BIND(geo3d:anStrasse(?sw, ?u, ?pw, ?t, ?ang, ?sp, \"GEOMETRYCOLLECTION EMPTY\", ?linien) AS ?an)\n  FILTER(BOUND(?an) && ?an)\n} ORDER BY ?s"
@@ -14807,12 +15086,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#regel": [
    {
-    "@id": "_:n3-174"
+    "@id": "_:n3-180"
    }
   ]
  },
  {
-  "@id": "_:n3-174",
+  "@id": "_:n3-180",
   "http://www.w3.org/ns/shacl#construct": [
    {
     "@value": "\nCONSTRUCT { ?s ivhb:strassenAbstand ?a ; ivhba:strassenAbstandMesslinie ?linie . } WHERE {\n  { SELECT ?s (MIN(?a1) AS ?amin) (MIN(?schl) AS ?min) WHERE {\n      ?k a geo3d:Baukoerper ; geo3d:seite ?s . ?s geo:asWKT ?sw .\n      ?p a ivhba:AVParzelle ; geo:hasGeometry/geo:asWKT ?pw .\n      ?g a ivhba:Strassengebiet ; geo:hasGeometry/geo:asWKT ?gw .\n      ivhba:MP_Strassengebiet_Angrenzend ivhb:wert ?ang .\n      FILTER(<http://www.opengis.net/def/function/geosparql/distance>(?gw, ?pw, <http://www.opengis.net/def/uom/OGC/1.0/metre>) <= ?ang)\n      OPTIONAL { ?s geo3d:vorsprungTeil ?vt }\n      BIND(<http://www.opengis.net/def/function/geosparql/distance>(?sw, ?gw, <http://www.opengis.net/def/uom/OGC/1.0/metre>) AS ?a0)\n      BIND(IF(BOUND(?vt), <http://www.opengis.net/def/function/geosparql/distance>(?vt, ?gw, <http://www.opengis.net/def/uom/OGC/1.0/metre>), ?a0) AS ?av)\n      BIND(IF(?av < ?a0, ?av, ?a0) AS ?a1)\n      BIND(geo3d:kuerzesteLinie(IF(?av < ?a0, ?vt, ?sw), ?gw) AS ?li)\n      BIND(CONCAT(STR(xsd:integer(ROUND(?a1 * 1.0e6) + 5.0e12)), \"|\", COALESCE(STR(?li), \"\")) AS ?schl)   # Wert in µm (um 5e12 verschoben: immer 13 Stellen, auch negativ, als Text geordnet wie die Zahl), dann die Linie\n  } GROUP BY ?s }\n  FILTER(BOUND(?amin))\n  FILTER NOT EXISTS { ?l a ivhba:Verkehrsbaulinie }\n  ivhb:strassenAbstand ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)\n  BIND(ROUND(?amin * ?je) / ?je AS ?a)\n  BIND(IF(STRLEN(STRAFTER(?min, \"|\")) > 0, STRDT(STRAFTER(?min, \"|\"), geo:wktLiteral), ?nichts) AS ?linie)   # die Linie der kleinsten Zeile\n}"
@@ -14831,37 +15110,37 @@
   ],
   "https://w3id.org/ivhb/ableitung#regel": [
    {
-    "@id": "_:n3-175"
+    "@id": "_:n3-181"
    },
    {
-    "@id": "_:n3-176"
+    "@id": "_:n3-182"
    },
    {
-    "@id": "_:n3-177"
+    "@id": "_:n3-183"
    }
   ]
  },
  {
-  "@id": "_:n3-175",
+  "@id": "_:n3-181",
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\nCONSTRUCT { ?s ivhba:dachaufbautenBreite ?b ; ivhb:dachaufbautenAnteil ?a ; ivhba:dachaufbautenMessflaeche ?fl . } WHERE {\n  ?k a geo3d:Baukoerper ; ivhb:schraegdach true ; geo3d:seite ?s . ?s ivhb:giebelseite false ; geo:asWKT ?sw ; geo3d:laenge ?len .\n  OPTIONAL { SELECT ?s (CONCAT(\"GEOMETRYCOLLECTION Z (\", GROUP_CONCAT(STR(?ew); separator=\", \"), \")\") AS ?auf) WHERE {\n      { SELECT ?e ?ew ?k_u (MIN(?d) AS ?r) WHERE {\n          ?ga ivhba:gruppe ivhba:Aussenwaende . ?e ivhba:inGruppe ?ga ; geo:hasGeometry/geo:asWKT ?ew .\n          FILTER NOT EXISTS { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) }\n          ?k_u a geo3d:Baukoerper ; ivhb:schraegdach true ; geo3d:umriss ?u ; geo3d:seite ?s0 . ?s0 geo:asWKT ?sw0 .\n          FILTER(geo3d:enthaelt2D(?u, geo3d:mitte2D(?ew)))\n          BIND(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw0) AS ?d)\n        } GROUP BY ?e ?ew ?k_u }\n      { SELECT ?k_u (CONCAT(\"GEOMETRYCOLLECTION Z (\", GROUP_CONCAT(STR(?dw); separator=\", \"), \")\") AS ?dach) WHERE {\n          ?k_u geo3d:dach ?de . ?de geo:hasGeometry/geo:asWKT ?dw } GROUP BY ?k_u }\n      ?k_u geo3d:umriss ?u2 ; geo3d:seite ?s . ?s ivhb:giebelseite false ; geo:asWKT ?sw2 ; geo3d:oberkante ?ok .\n      FILTER(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw2) = ?r)\n      ivhba:MP_Dachaufbau_Ueber ivhb:wert ?ueber . ivhba:MP_Hauptdach_Anteil ivhb:wert ?anteil .\n      FILTER(geo3d:ueberDach(?ew, geo3d:hauptdach(?dach, ?u2, ?anteil), geo3d:maxZ(?ok) + ?ueber, ?ueber))\n    } GROUP BY ?s }\n  BIND(IF(BOUND(?auf), geo3d:grundriss(?auf), ?nichts) AS ?fl)   # die gemessene Fläche, nur zur Anzeige\n  BIND(IF(BOUND(?auf), geo3d:projektionsLaenge(?fl, ?sw), 0.0) AS ?b)\n  ivhb:dachaufbautenAnteil ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)\n  BIND(ROUND(?b / ?len * ?je) / ?je AS ?a)\n}"
+    "@value": "\nCONSTRUCT { ?s ivhba:dachaufbautenBreite ?b ; ivhb:dachaufbautenAnteil ?a ; ivhba:dachaufbautenMessflaeche ?fl . } WHERE {\n  ?k a geo3d:Baukoerper ; ivhb:schraegdach true ; geo3d:seite ?s0 . ?s0 geo:asWKT ?sw ; geo3d:laenge ?len0 .\n  { ?s0 ivhb:giebelseite false . BIND(?s0 AS ?s) }\n  UNION { ?s0 ivhb:giebelseite true ; geo3d:oberkanteTrauf ?tt0 . BIND(IRI(CONCAT(STR(?s0), \":trauf\")) AS ?s) BIND(geo3d:laenge2D(?tt0) AS ?lt) }   # Traufteil\n  BIND(COALESCE(?lt, ?len0) AS ?len)\n  OPTIONAL { SELECT ?s (CONCAT(\"GEOMETRYCOLLECTION Z (\", GROUP_CONCAT(STR(?ew); separator=\", \"), \")\") AS ?auf) WHERE {\n      { SELECT ?e ?ew ?k_u (MIN(?d) AS ?r) WHERE {\n          ?ga ivhba:gruppe ivhba:Aussenwaende . ?e ivhba:inGruppe ?ga ; geo:hasGeometry/geo:asWKT ?ew .\n          FILTER NOT EXISTS { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) }\n          ?k_u a geo3d:Baukoerper ; ivhb:schraegdach true ; geo3d:umriss ?u ; geo3d:seite ?s0 . ?s0 geo:asWKT ?sw0 .\n          FILTER(geo3d:enthaelt2D(?u, geo3d:mitte2D(?ew)))\n          BIND(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw0) AS ?d)\n        } GROUP BY ?e ?ew ?k_u }\n      { SELECT ?k_u (CONCAT(\"GEOMETRYCOLLECTION Z (\", GROUP_CONCAT(STR(?dw); separator=\", \"), \")\") AS ?dach) WHERE {\n          ?k_u geo3d:dach ?de . ?de geo:hasGeometry/geo:asWKT ?dw } GROUP BY ?k_u }\n      ?k_u geo3d:umriss ?u2 ; geo3d:seite ?s1 . ?s1 geo:asWKT ?sw2 .\n      { ?s1 ivhb:giebelseite false ; geo3d:oberkante ?ok . BIND(?s1 AS ?s) }\n      UNION { ?s1 ivhb:giebelseite true ; geo3d:oberkanteTrauf ?ok . BIND(IRI(CONCAT(STR(?s1), \":trauf\")) AS ?s) BIND(?ok AS ?tl) }   # Traufteil\n      BIND(COALESCE(?tl, ?sw2) AS ?swt)\n      FILTER(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw2) = ?r && geo3d:abstand2D(geo3d:mitte2D(?ew), ?swt) <= ?r + 1.0e-5)\n      ivhba:MP_Dachaufbau_Ueber ivhb:wert ?ueber . ivhba:MP_Hauptdach_Anteil ivhb:wert ?anteil .\n      FILTER(geo3d:ueberDach(?ew, geo3d:hauptdach(?dach, ?u2, ?anteil), geo3d:maxZ(?ok) + ?ueber, ?ueber))\n    } GROUP BY ?s }\n  BIND(IF(BOUND(?auf), geo3d:grundriss(?auf), ?nichts) AS ?fl)   # die gemessene Fläche, nur zur Anzeige\n  BIND(IF(BOUND(?auf), geo3d:projektionsLaenge(?fl, ?sw), 0.0) AS ?b)\n  ivhb:dachaufbautenAnteil ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)\n  BIND(ROUND(?b / ?len * ?je) / ?je AS ?a)\n}"
    }
   ]
  },
  {
-  "@id": "_:n3-176",
+  "@id": "_:n3-182",
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\nCONSTRUCT { ?s ivhba:dachaufbauWand ?e } WHERE {\n  { SELECT ?e ?ew ?k_u (MIN(?d) AS ?r) WHERE {\n      ?ga ivhba:gruppe ivhba:Aussenwaende . ?e ivhba:inGruppe ?ga ; geo:hasGeometry/geo:asWKT ?ew .\n      FILTER NOT EXISTS { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) }\n      ?k_u a geo3d:Baukoerper ; ivhb:schraegdach true ; geo3d:umriss ?u ; geo3d:seite ?s0 . ?s0 geo:asWKT ?sw0 .\n      FILTER(geo3d:enthaelt2D(?u, geo3d:mitte2D(?ew)))\n      BIND(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw0) AS ?d)\n    } GROUP BY ?e ?ew ?k_u }\n  { SELECT ?k_u (CONCAT(\"GEOMETRYCOLLECTION Z (\", GROUP_CONCAT(STR(?dw); separator=\", \"), \")\") AS ?dach) WHERE {\n      ?k_u geo3d:dach ?de . ?de geo:hasGeometry/geo:asWKT ?dw } GROUP BY ?k_u }\n  ?k_u geo3d:umriss ?u2 ; geo3d:seite ?s . ?s ivhb:giebelseite false ; geo:asWKT ?sw2 ; geo3d:oberkante ?ok .\n  FILTER(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw2) = ?r)\n  ivhba:MP_Dachaufbau_Ueber ivhb:wert ?ueber . ivhba:MP_Hauptdach_Anteil ivhb:wert ?anteil .\n  FILTER(geo3d:ueberDach(?ew, geo3d:hauptdach(?dach, ?u2, ?anteil), geo3d:maxZ(?ok) + ?ueber, ?ueber))\n}"
+    "@value": "\nCONSTRUCT { ?s ivhba:dachaufbauWand ?e } WHERE {\n  { SELECT ?e ?ew ?k_u (MIN(?d) AS ?r) WHERE {\n      ?ga ivhba:gruppe ivhba:Aussenwaende . ?e ivhba:inGruppe ?ga ; geo:hasGeometry/geo:asWKT ?ew .\n      FILTER NOT EXISTS { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) }\n      ?k_u a geo3d:Baukoerper ; ivhb:schraegdach true ; geo3d:umriss ?u ; geo3d:seite ?s0 . ?s0 geo:asWKT ?sw0 .\n      FILTER(geo3d:enthaelt2D(?u, geo3d:mitte2D(?ew)))\n      BIND(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw0) AS ?d)\n    } GROUP BY ?e ?ew ?k_u }\n  { SELECT ?k_u (CONCAT(\"GEOMETRYCOLLECTION Z (\", GROUP_CONCAT(STR(?dw); separator=\", \"), \")\") AS ?dach) WHERE {\n      ?k_u geo3d:dach ?de . ?de geo:hasGeometry/geo:asWKT ?dw } GROUP BY ?k_u }\n  ?k_u geo3d:umriss ?u2 ; geo3d:seite ?s1 . ?s1 geo:asWKT ?sw2 .\n  { ?s1 ivhb:giebelseite false ; geo3d:oberkante ?ok . BIND(?s1 AS ?s) }\n  UNION { ?s1 ivhb:giebelseite true ; geo3d:oberkanteTrauf ?ok . BIND(IRI(CONCAT(STR(?s1), \":trauf\")) AS ?s) BIND(?ok AS ?tl) }   # Traufteil\n  BIND(COALESCE(?tl, ?sw2) AS ?swt)\n  FILTER(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw2) = ?r && geo3d:abstand2D(geo3d:mitte2D(?ew), ?swt) <= ?r + 1.0e-5)\n  ivhba:MP_Dachaufbau_Ueber ivhb:wert ?ueber . ivhba:MP_Hauptdach_Anteil ivhb:wert ?anteil .\n  FILTER(geo3d:ueberDach(?ew, geo3d:hauptdach(?dach, ?u2, ?anteil), geo3d:maxZ(?ok) + ?ueber, ?ueber))\n}"
    }
   ]
  },
  {
-  "@id": "_:n3-177",
+  "@id": "_:n3-183",
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\nCONSTRUCT { ?s ivhba:dachaufbauAusgenommen ?e } WHERE {\n  { SELECT ?e ?ew ?k_u (MIN(?d) AS ?r) WHERE {\n      { ?ga ivhba:gruppe ivhba:Aussenwaende . ?e ivhba:inGruppe ?ga ; geo:hasGeometry/geo:asWKT ?ew .\n        FILTER EXISTS { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) } }\n      UNION { ?gx ivhba:gruppe ivhba:Dachaufbauausnahmen . ?e ivhba:inGruppe ?gx ; geo:hasGeometry/geo:asWKT ?ew . }\n      ?k_u a geo3d:Baukoerper ; ivhb:schraegdach true ; geo3d:umriss ?u ; geo3d:seite ?s0 . ?s0 geo:asWKT ?sw0 ; ivhb:giebelseite false .\n      FILTER(geo3d:enthaelt2D(?u, geo3d:mitte2D(?ew)))\n      BIND(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw0) AS ?d)\n    } GROUP BY ?e ?ew ?k_u }\n  { SELECT ?k_u (CONCAT(\"GEOMETRYCOLLECTION Z (\", GROUP_CONCAT(STR(?dw); separator=\", \"), \")\") AS ?dach) WHERE {\n      ?k_u geo3d:dach ?de . ?de geo:hasGeometry/geo:asWKT ?dw } GROUP BY ?k_u }\n  ?k_u geo3d:umriss ?u2 ; geo3d:seite ?s . ?s ivhb:giebelseite false ; geo:asWKT ?sw2 ; geo3d:oberkante ?ok .\n  FILTER(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw2) = ?r)\n  ivhba:MP_Dachaufbau_Ueber ivhb:wert ?ueber . ivhba:MP_Hauptdach_Anteil ivhb:wert ?anteil .\n  FILTER(geo3d:ueberDach(?ew, geo3d:hauptdach(?dach, ?u2, ?anteil), geo3d:maxZ(?ok) + ?ueber, ?ueber))\n}"
+    "@value": "\nCONSTRUCT { ?s ivhba:dachaufbauAusgenommen ?e } WHERE {\n  { SELECT ?e ?ew ?k_u (MIN(?d) AS ?r) WHERE {\n      { ?ga ivhba:gruppe ivhba:Aussenwaende . ?e ivhba:inGruppe ?ga ; geo:hasGeometry/geo:asWKT ?ew .\n        FILTER EXISTS { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) } }\n      UNION { ?gx ivhba:gruppe ivhba:Dachaufbauausnahmen . ?e ivhba:inGruppe ?gx ; geo:hasGeometry/geo:asWKT ?ew . }\n      ?k_u a geo3d:Baukoerper ; ivhb:schraegdach true ; geo3d:umriss ?u ; geo3d:seite ?s0 . ?s0 geo:asWKT ?sw0 . FILTER(EXISTS { ?s0 ivhb:giebelseite false } || EXISTS { ?s0 geo3d:oberkanteTrauf ?tx0 })   # auch mit Traufteil\n      FILTER(geo3d:enthaelt2D(?u, geo3d:mitte2D(?ew)))\n      BIND(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw0) AS ?d)\n    } GROUP BY ?e ?ew ?k_u }\n  { SELECT ?k_u (CONCAT(\"GEOMETRYCOLLECTION Z (\", GROUP_CONCAT(STR(?dw); separator=\", \"), \")\") AS ?dach) WHERE {\n      ?k_u geo3d:dach ?de . ?de geo:hasGeometry/geo:asWKT ?dw } GROUP BY ?k_u }\n  ?k_u geo3d:umriss ?u2 ; geo3d:seite ?s1 . ?s1 geo:asWKT ?sw2 .\n  { ?s1 ivhb:giebelseite false ; geo3d:oberkante ?ok . BIND(?s1 AS ?s) }\n  UNION { ?s1 ivhb:giebelseite true ; geo3d:oberkanteTrauf ?ok . BIND(IRI(CONCAT(STR(?s1), \":trauf\")) AS ?s) BIND(?ok AS ?tl) }   # Traufteil\n  BIND(COALESCE(?tl, ?sw2) AS ?swt)\n  FILTER(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw2) = ?r && geo3d:abstand2D(geo3d:mitte2D(?ew), ?swt) <= ?r + 1.0e-5)\n  ivhba:MP_Dachaufbau_Ueber ivhb:wert ?ueber . ivhba:MP_Hauptdach_Anteil ivhb:wert ?anteil .\n  FILTER(geo3d:ueberDach(?ew, geo3d:hauptdach(?dach, ?u2, ?anteil), geo3d:maxZ(?ok) + ?ueber, ?ueber))\n}"
    }
   ]
  },
@@ -14877,26 +15156,26 @@
   ],
   "https://w3id.org/ivhb/ableitung#regel": [
    {
-    "@id": "_:n3-178"
+    "@id": "_:n3-184"
    },
    {
-    "@id": "_:n3-179"
+    "@id": "_:n3-185"
    }
   ]
  },
  {
-  "@id": "_:n3-178",
+  "@id": "_:n3-184",
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\nCONSTRUCT { ?s ivhba:flachdachAufbautenBreite ?b ; ivhb:flachdachAufbautenAnteil ?a . } WHERE {\n  ?k a geo3d:Baukoerper ; ivhb:schraegdach false ; geo3d:seite ?s . ?s geo:asWKT ?sw ; geo3d:laenge ?len ; geo3d:oberkante ?ok0 .\n  OPTIONAL { SELECT ?s (CONCAT(\"GEOMETRYCOLLECTION Z (\", GROUP_CONCAT(STR(?ew); separator=\", \"), \")\") AS ?auf) WHERE {\n      { SELECT ?e ?ew ?k_u (MIN(?d) AS ?r) WHERE {\n          ?ga ivhba:gruppe ivhba:Aussenwaende . ?e ivhba:inGruppe ?ga ; geo:hasGeometry/geo:asWKT ?ew .\n          FILTER NOT EXISTS { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) }\n          ?k_u a geo3d:Baukoerper ; ivhb:schraegdach false ; geo3d:umriss ?u ; geo3d:seite ?s0 . ?s0 geo:asWKT ?sw0 .\n          FILTER(geo3d:enthaelt2D(?u, geo3d:mitte2D(?ew)))\n          BIND(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw0) AS ?d)\n        } GROUP BY ?e ?ew ?k_u }\n      ?k_u geo3d:seite ?s . ?s geo:asWKT ?sw2 ; geo3d:oberkante ?ok .\n      FILTER(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw2) = ?r)\n      ivhba:MP_Dachaufbau_Ueber ivhb:wert ?ueber . ivhba:MP_Attika_Rueckversetzung ivhb:wert ?fak .\n      FILTER(geo3d:minZ(?ew) >= geo3d:minZ(?ok) - ?ueber && geo3d:maxZ(?ew) > geo3d:maxZ(?ok) + ?ueber)\n      FILTER(?r < ?fak * (geo3d:maxZ(?ew) - geo3d:minZ(?ew)))\n    } GROUP BY ?s }\n  BIND(IF(BOUND(?auf), geo3d:projektionsLaenge(geo3d:grundriss(?auf), ?sw), 0.0) AS ?b)\n  ivhb:flachdachAufbautenAnteil ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)\n  BIND(ROUND(?b / ?len * ?je) / ?je AS ?a)\n}"
+    "@value": "\nCONSTRUCT { ?s ivhba:flachdachAufbautenBreite ?b ; ivhb:flachdachAufbautenAnteil ?a . } WHERE {\n  ?k a geo3d:Baukoerper ; ivhb:schraegdach false ; geo3d:seite ?s . ?s geo:asWKT ?sw ; geo3d:laenge ?len ; geo3d:oberkante ?ok0 .\n  OPTIONAL { SELECT ?s (CONCAT(\"GEOMETRYCOLLECTION Z (\", GROUP_CONCAT(STR(?ew); separator=\", \"), \")\") AS ?auf) WHERE {\n      { SELECT ?e ?ew ?k_u (MIN(?d) AS ?r) WHERE {\n          ?ga ivhba:gruppe ivhba:Aussenwaende . ?e ivhba:inGruppe ?ga ; geo:hasGeometry/geo:asWKT ?ew .\n          FILTER NOT EXISTS { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) }\n          # steht die Wand auf einer Aussenwand darunter (ihre Mitte in deren Grundriss), setzt sie die Fassade fort: kein Aufbau\n          FILTER NOT EXISTS { ?e2 ivhba:inGruppe/ivhba:gruppe ivhba:Aussenwaende ; geo:hasGeometry/geo:asWKT ?ew2 . FILTER(?e2 != ?e)\n            ivhba:MP_Dachaufbau_Ueber ivhb:wert ?ue2 . FILTER(ABS(geo3d:maxZ(?ew2) - geo3d:minZ(?ew)) <= ?ue2)\n            FILTER(geo3d:enthaelt2D(geo3d:grundriss(?ew2), geo3d:mitte2D(?ew))) }\n          ?k_u a geo3d:Baukoerper ; ivhb:schraegdach false ; geo3d:umriss ?u ; geo3d:seite ?s0 . ?s0 geo:asWKT ?sw0 .\n          FILTER(geo3d:enthaelt2D(?u, geo3d:mitte2D(?ew)))\n          BIND(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw0) AS ?d)\n        } GROUP BY ?e ?ew ?k_u }\n      ?k_u geo3d:seite ?s . ?s geo:asWKT ?sw2 ; geo3d:oberkante ?ok .\n      FILTER(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw2) = ?r)\n      ivhba:MP_Dachaufbau_Ueber ivhb:wert ?ueber . ivhba:MP_Attika_Rueckversetzung ivhb:wert ?fak .\n      FILTER(geo3d:minZ(?ew) >= geo3d:minZ(?ok) - ?ueber && geo3d:maxZ(?ew) > geo3d:maxZ(?ok) + ?ueber)\n      FILTER(?r < ?fak * (geo3d:maxZ(?ew) - geo3d:minZ(?ew)))\n    } GROUP BY ?s }\n  BIND(IF(BOUND(?auf), geo3d:projektionsLaenge(geo3d:grundriss(?auf), ?sw), 0.0) AS ?b)\n  ivhb:flachdachAufbautenAnteil ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)\n  BIND(ROUND(?b / ?len * ?je) / ?je AS ?a)\n}"
    }
   ]
  },
  {
-  "@id": "_:n3-179",
+  "@id": "_:n3-185",
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\n# die gezählten Wände der Aufbauten je Seite (dieselbe Auswahl wie oben), damit der Bericht sie zeigt\nCONSTRUCT { ?s ivhba:dachaufbauWand ?e } WHERE {\n  { SELECT ?e ?ew ?k_u (MIN(?d) AS ?r) WHERE {\n      ?ga ivhba:gruppe ivhba:Aussenwaende . ?e ivhba:inGruppe ?ga ; geo:hasGeometry/geo:asWKT ?ew .\n      FILTER NOT EXISTS { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) }\n      ?k_u a geo3d:Baukoerper ; ivhb:schraegdach false ; geo3d:umriss ?u ; geo3d:seite ?s0 . ?s0 geo:asWKT ?sw0 .\n      FILTER(geo3d:enthaelt2D(?u, geo3d:mitte2D(?ew)))\n      BIND(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw0) AS ?d)\n    } GROUP BY ?e ?ew ?k_u }\n  ?k_u geo3d:seite ?s . ?s geo:asWKT ?sw2 ; geo3d:oberkante ?ok .\n  FILTER(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw2) = ?r)\n  ivhba:MP_Dachaufbau_Ueber ivhb:wert ?ueber . ivhba:MP_Attika_Rueckversetzung ivhb:wert ?fak .\n  FILTER(geo3d:minZ(?ew) >= geo3d:minZ(?ok) - ?ueber && geo3d:maxZ(?ew) > geo3d:maxZ(?ok) + ?ueber)\n  FILTER(?r < ?fak * (geo3d:maxZ(?ew) - geo3d:minZ(?ew)))\n}"
+    "@value": "\n# die gezählten Wände der Aufbauten je Seite (dieselbe Auswahl wie oben), damit der Bericht sie zeigt\nCONSTRUCT { ?s ivhba:dachaufbauWand ?e } WHERE {\n  { SELECT ?e ?ew ?k_u (MIN(?d) AS ?r) WHERE {\n      ?ga ivhba:gruppe ivhba:Aussenwaende . ?e ivhba:inGruppe ?ga ; geo:hasGeometry/geo:asWKT ?ew .\n      FILTER NOT EXISTS { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) }\n      # steht die Wand auf einer Aussenwand darunter (ihre Mitte in deren Grundriss), setzt sie die Fassade fort: kein Aufbau\n      FILTER NOT EXISTS { ?e2 ivhba:inGruppe/ivhba:gruppe ivhba:Aussenwaende ; geo:hasGeometry/geo:asWKT ?ew2 . FILTER(?e2 != ?e)\n        ivhba:MP_Dachaufbau_Ueber ivhb:wert ?ue2 . FILTER(ABS(geo3d:maxZ(?ew2) - geo3d:minZ(?ew)) <= ?ue2)\n        FILTER(geo3d:enthaelt2D(geo3d:grundriss(?ew2), geo3d:mitte2D(?ew))) }\n      ?k_u a geo3d:Baukoerper ; ivhb:schraegdach false ; geo3d:umriss ?u ; geo3d:seite ?s0 . ?s0 geo:asWKT ?sw0 .\n      FILTER(geo3d:enthaelt2D(?u, geo3d:mitte2D(?ew)))\n      BIND(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw0) AS ?d)\n    } GROUP BY ?e ?ew ?k_u }\n  ?k_u geo3d:seite ?s . ?s geo:asWKT ?sw2 ; geo3d:oberkante ?ok .\n  FILTER(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw2) = ?r)\n  ivhba:MP_Dachaufbau_Ueber ivhb:wert ?ueber . ivhba:MP_Attika_Rueckversetzung ivhb:wert ?fak .\n  FILTER(geo3d:minZ(?ew) >= geo3d:minZ(?ok) - ?ueber && geo3d:maxZ(?ew) > geo3d:maxZ(?ok) + ?ueber)\n  FILTER(?r < ?fak * (geo3d:maxZ(?ew) - geo3d:minZ(?ew)))\n}"
    }
   ]
  },

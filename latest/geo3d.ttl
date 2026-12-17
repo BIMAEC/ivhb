@@ -79,6 +79,9 @@ geo3d:maxUeberLinie a geo3d:Funktion ; geo3d:eingang "Punkte MULTIPOINT Z, Linie
   rdfs:comment "Misst: grösste Höhe der Punkte über der Fassadenlinie lotrecht darunter (Fassadenhöhe). Einheit: m."@de .
 
 # ---- Bausteine der Baukörper ----
+geo3d:aussenRingeVerbunden a geo3d:Funktion ; geo3d:eingang "TINs der Aussenwände (GEOMETRYCOLLECTION), TINs der Aussenwände und Geschossböden desselben Gebäudes, auch unter dem Terrain, dann wie geo3d:aussenRinge" ;
+  geo3d:ergebnis "äussere Ringe wie geo3d:aussenRinge; Ringe, die im 3D über Bauteile verbunden sind, als ein Ring" ;
+  rdfs:comment "Misst: Fassadenflucht je Baukörper; was sich im 3D berührt, ist ein Baukörper. Einheit: Abstände in m, Mindestfläche in m²; Koordinaten in m (EPSG:2056)."@de .
 geo3d:aussenRinge a geo3d:Funktion ; geo3d:eingang "TINs (GEOMETRYCOLLECTION), schliessen, vereinfachen, Mindestfläche, Berührung (offene Wandzüge bis dahin zum Ring verbinden; 0 = nicht)" ;
   geo3d:ergebnis "äussere Ringe der Vereinigung im Grundriss (GEOMETRYCOLLECTION, bk:Fassadenflucht)" ;
   rdfs:comment "Misst: Fassadenflucht, die äusseren Ringe der vereinigten Grundrisse. Einheit: Abstände in m, Mindestfläche in m²; Koordinaten in m (EPSG:2056)."@de .
@@ -154,6 +157,9 @@ geo3d:grundriss a geo3d:Funktion ; geo3d:eingang "TINs (GEOMETRYCOLLECTION)" ; g
 geo3d:differenz a geo3d:Funktion ; geo3d:eingang "Geometrie a, Geometrie b" ; geo3d:ergebnis "a ohne b im Grundriss" ;
   rdfs:comment "Misst: Geometrie a ohne Geometrie b, im Grundriss. Einheit: Koordinaten in m (EPSG:2056)."@de .
 
+geo3d:restTeile a geo3d:Funktion ; geo3d:eingang "Geometrie a, Geometrie b, Mindestfläche" ; geo3d:ergebnis "GEOMETRYCOLLECTION der Polygone von a ohne b, je ab der Mindestfläche" ;
+  rdfs:comment "Misst: die Teile von a, die b nicht überdeckt, im Grundriss, als einzelne Polygone; kleinere Teile fallen weg (Rechenreste an gemeinsamen Wänden). Einheit: Koordinaten in m (EPSG:2056), Fläche in m²."@de .
+
 geo3d:ohneVorspruenge a geo3d:Funktion ; geo3d:eingang "Umriss (Polygon), Tiefe (m), Anteil (Hälfte des Abschnitts)" ;
   geo3d:ergebnis "Umriss ohne rechteckige Vorsprünge (Erker) bis zu dieser Tiefe; tiefere bleiben (§ 6 Abs. 2 und § 6c Abs. 1 ABV)" ;
   rdfs:comment "Misst: Umriss ohne rechteckige Vorsprünge (Erker) bis zu einer Tiefe (§ 6 Abs. 2, § 6c Abs. 1 ABV). Einheit: Tiefe in m, Anteil 0 bis 1; Koordinaten in m."@de .
@@ -166,7 +172,7 @@ geo3d:ohneRuecksprunge a geo3d:Funktion ; geo3d:eingang "Umriss (Polygon), Tiefe
   geo3d:ergebnis "Umriss mit geschlossenen rechteckigen Rücksprüngen (Nischen) bis zu dieser Tiefe und diesem Anteil; tiefere oder breitere bleiben (§ 6d Abs. 2 ABV)" ;
   rdfs:comment "Misst: Umriss mit geschlossenen unbedeutenden Rücksprüngen (§ 6d Abs. 2 ABV). Einheit: Tiefe in m, Anteil 0 bis 1; Koordinaten in m."@de .
 
-geo3d:baulinienAbstand a geo3d:Funktion ; geo3d:eingang "Fläche oder Linie (Seite, Teil), Verkehrsbaulinie (Linie, Strasse links), Umriss (optional: negativ nur, wenn er die Linie schneidet)" ;
+geo3d:baulinienAbstand a geo3d:Funktion ; geo3d:eingang "Fläche oder Linie (Seite, Teil), Verkehrsbaulinie (Linie, Strasse links), Umriss (optional: negativ, wenn er die Linie schneidet oder ganz links liegt), eigene Parzelle (optional: ganz links zählt nur, wenn die Linie sie berührt)" ;
   geo3d:ergebnis "Kürzester Abstand zur Linie; liegt ein Teil links der Linie (Strassenseite), negativ der grösste Abstand dieses Teils zur Linie (Eindringtiefe; Auslegung, nicht amtlich bestätigt)" ;
   rdfs:comment "Misst: Abstand zur Verkehrsbaulinie; ragt ein Teil über die Linie, negativ als Eindringtiefe. Einheit: m im Grundriss."@de .
 
@@ -236,7 +242,7 @@ geo3d:kuerzesteLinie a geo3d:Funktion ; geo3d:eingang "Geometrie a, Geometrie b"
   geo3d:ergebnis "LINESTRING: Punkt auf a, Punkt auf b; liegt eine Geometrie in der anderen, Fehler (kein Wert)" ;
   rdfs:comment "Misst: die kürzeste Linie von a nach b im Grundriss; ihre Länge ist der Abstand (geof:distance). Einheit: Koordinaten in m (LV95)."@de .
 
-geo3d:baulinienLinie a geo3d:Funktion ; geo3d:eingang "Fläche oder Linie (Seite, Teil), Abstandslinie (Strasse links), Umriss (optional, wie geo3d:baulinienAbstand)" ;
+geo3d:baulinienLinie a geo3d:Funktion ; geo3d:eingang "Fläche oder Linie (Seite, Teil), Abstandslinie (Strasse links), Umriss und Parzelle (optional, wie geo3d:baulinienAbstand)" ;
   geo3d:ergebnis "LINESTRING: Punkt auf der Fläche, Punkt auf der Abstandslinie; keine Linie: Fehler (kein Wert)" ;
   rdfs:comment "Misst: die Linie, auf der geo3d:baulinienAbstand misst; ihre Länge ist der Betrag dieses Abstands. Einheit: Koordinaten in m (LV95)."@de .
 
@@ -303,6 +309,9 @@ geo3d:ohneLeer a geo3d:Funktion ; geo3d:eingang "Punkte (MULTIPOINT Z)" ;
 geo3d:verlaengereBisFlucht a geo3d:Funktion ; geo3d:eingang "Punkte MULTIPOINT Z, Umriss POLYGON, Abstand (m), Kantentoleranz (m)" ;
   geo3d:ergebnis "MULTIPOINT Z" ;
   rdfs:comment "Misst: verlängert die Firstlinie (höchste Punkte) waagrecht bis zur Fassadenflucht, Proben im Abstand und am Rand auf der Höhe des Endpunkts. Einheit: m; Koordinaten in m (EPSG:2056)."@de .
+geo3d:traufTeil a geo3d:Funktion ; geo3d:eingang "Punkte MULTIPOINT Z in Reihe entlang der Seite, Seite LINESTRING, Neigung (Grad), Mindestlänge (m)" ;
+  geo3d:ergebnis "MULTILINESTRING Z" ;
+  rdfs:comment "Misst: die Strecken, in denen die Oberkante waagrecht läuft (flacher als die Neigung), ab der Mindestlänge; Enden an der Ecke oder am Schnitt mit der geneigten Nachbarstrecke, Höhen der Proben. Einheit: m; Koordinaten in m (EPSG:2056)."@de .
 geo3d:fuelleLuecken a geo3d:Funktion ; geo3d:eingang "Punkte MULTIPOINT Z in Reihe, Lücke (m)" ;
   geo3d:ergebnis "MULTIPOINT Z" ;
   rdfs:comment "Misst: Punkte ohne Höhe bekommen sie linear aus den Nachbarn mit Höhe (am Ende die des nächsten), wenn einer höchstens die Lücke entfernt ist. Einheit: m; Koordinaten in m (EPSG:2056)."@de .
@@ -342,7 +351,7 @@ geo3d:versetzeOberseite a geo3d:Funktion ; geo3d:eingang "TIN Z, Abstand d" ;
 # ---- Baukörper (einmal je Modell geschrieben) ---------------------------------
 geo3d:Baukoerper a owl:Class ; rdfs:label "Baukörper"@de ;
   rdfs:comment "Teil eines Gebäudes mit eigener Fassadenflucht aus den Aussenwänden; als Aussenwand gilt ein Element mit IsExternal."@de ;
-  skos:editorialNote "Grenze: angebaute Teile im gemeinsamen Umriss werden nicht als Anbaute getrennt (z. B. ein Wintergarten am Hauptbau); sie zählen zum Hauptgebäude."@de .
+  skos:editorialNote "Grenze: angebaute Teile im gemeinsamen Umriss werden nur getrennt, wenn ihre Aussenwände an einem Raum mit nur Nebennutzfläche innerhalb der Masse der Kleinbauten und Anbauten liegen (geo3d:anbauWand); sonst zählen sie zum Hauptgebäude (z. B. ein Wintergarten am Hauptbau)."@de .
 
 geo3d:nr a owl:DatatypeProperty ; rdfs:label "Nummer des Baukörpers oder der Seite"@de .
 
@@ -382,6 +391,8 @@ geo3d:kroneWand a owl:ObjectProperty ; rdfs:domain geo3d:Baukoerper ; rdfs:label
 
 geo3d:oberkante a owl:DatatypeProperty ; rdfs:range geo:wktLiteral ; rdfs:label "Oberkante der Dachkonstruktion entlang der Seite (MULTIPOINT Z)"@de ;
   rdfs:comment "Oberkante der Dachkonstruktion entlang einer Seite, nur an Seiten, die für die Höhe zählen."@de .
+geo3d:oberkanteTrauf a owl:DatatypeProperty ; rdfs:range geo:wktLiteral ; rdfs:label "Oberkante über den Traufteilen einer giebelseitigen Seite (MULTILINESTRING Z)"@de ;
+  rdfs:comment "Die Strecken einer giebelseitigen Seite, über denen die Oberkante der Dachkonstruktion waagrecht läuft (geo3d:traufTeil), mit der Höhe der Proben."@de .
 
 geo3d:bodenTreffer a owl:DatatypeProperty ; rdfs:range geo:wktLiteral ; rdfs:label "Bodentreffer je Rasterpunkt eines Raums (MULTIPOINT Z)"@de ;
   rdfs:comment "Höhe des Bodens je Rasterpunkt eines Raums, für die lichte Höhe."@de .
@@ -401,6 +412,14 @@ geo3d:unterniveauTeil a owl:DatatypeProperty ; rdfs:range xsd:boolean ;
 geo3d:nebenbauWand a owl:DatatypeProperty ; rdfs:range xsd:boolean ;
   rdfs:label "Aussenwand, die ein Dach ausserhalb des ersten Wandumrisses trägt (Wand eines Anbaus, nicht in der Fassadenflucht)"@de ;
   rdfs:comment "Wahr für eine Aussenwand eines Anbaus, die ein Dach ausserhalb des ersten Wandumrisses trägt."@de .
+
+geo3d:anbauWand a owl:DatatypeProperty ; rdfs:range xsd:boolean ;
+  rdfs:label "Aussenwand eines angebauten Teils im gemeinsamen Umriss (Anbaute, nicht in der Fassadenflucht des Hauptgebäudes)"@de ;
+  rdfs:comment "Wahr für eine Aussenwand an einem Raum mit nur Nebennutzfläche, innerhalb der Masse der Kleinbauten und Anbauten; der Teil wird ein eigener Baukörper (ivhba:anbauWandRezept)."@de ;
+  dct:source "IVHB Anhang 1, Ziffer 2.3; § 2a Abs. 2 ABV"@de .
+
+geo3d:anbauRaum a owl:ObjectProperty ; rdfs:domain ivhb:Aussenwand ; rdfs:label "Raum mit nur Nebennutzfläche, an dem eine Anbauwand liegt"@de ;
+  rdfs:comment "Verbindet eine geo3d:anbauWand mit ihrem Raum; Wände und Räume ergeben zusammen den Grundriss des angebauten Teils."@de .
 
 geo3d:nebenbauKandidat a owl:DatatypeProperty ; rdfs:range xsd:boolean ; rdfs:label "Dachelement ausserhalb der Fassadenflucht, Projektion berührt die Flucht nicht (oder Dach einer Anbauwand)"@de ;
   rdfs:comment "Wahr für ein Dachelement ausserhalb der Fassadenflucht, dessen Projektion die Flucht nicht berührt, oder für das Dach einer Anbauwand."@de .
@@ -514,6 +533,7 @@ geo3d:dach dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: 
 
 geo3d:kroneWand dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn."@de .
 
+geo3d:oberkanteTrauf dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn."@de .
 geo3d:oberkante dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn."@de .
 
 geo3d:bodenTreffer dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn."@de .
@@ -587,11 +607,13 @@ geo3d:umrissQuelle ivhba:benoetigt geo3d:nebenbauKandidat;
 geo3d:nebenbauKandidat ivhba:benoetigt geo3d:umriss;
     ivhba:geo3d ivhba:nebenbauKandidatRezept.
 geo3d:nebenbauWand ivhba:geo3d ivhba:nebenbauWandRezept.
+geo3d:anbauWand ivhba:benoetigt ivhba:azAnrechenbar;
+    ivhba:geo3d ivhba:anbauWandRezept.
 geo3d:unterniveauTeil ivhba:benoetigt geo3d:umrissVorlaeufig, ivhb:MassgebendesTerrain;
     ivhba:geo3d ivhba:unterniveauTeilRezept.
 geo3d:umrissVorlaeufig ivhba:benoetigt geo3d:nebenbauWand;
     ivhba:geo3d ivhba:umrissVorlaeufigRezept.
-geo3d:umriss ivhba:benoetigt geo3d:nebenbauWand, geo3d:unterniveauTeil;
+geo3d:umriss ivhba:benoetigt geo3d:nebenbauWand, geo3d:unterniveauTeil, geo3d:anbauWand;
     ivhba:geo3d ivhba:fassadenfluchtRezept.
 geo3d:zusammengebautMit ivhba:benoetigt geo3d:Baukoerper, ivhb:Anbaute;
     ivhba:geo3d ivhba:zusammengebautRezept.
@@ -653,13 +675,13 @@ geo3d:anStrasse rdfs:label "Seite an der Strasse"@de;
 geo3d:baulinienLinie rdfs:label "Messlinie zur Baulinie"@de;
     skos:definition "Die Strecke, auf der geo3d:baulinienAbstand misst: ohne Eindringen die kürzeste Strecke zur Linie, sonst vom am weitesten eingedrungenen Punkt lotrecht zur Linie."@de;
     skos:scopeNote "Wie geo3d:baulinienAbstand. Gleich tiefe Punkte innerhalb 1e-6 m: kleinstes E, dann N."@de;
-    skos:note "Signatur: geo3d:baulinienLinie(f: geo:wktLiteral, linie: LINESTRING, u: geo:wktLiteral optional) → LINESTRING."@de, "Einordnung (c): eigene Funktion."@de;
+    skos:note "Signatur: geo3d:baulinienLinie(f: geo:wktLiteral, linie: LINESTRING, u: geo:wktLiteral optional, p: eigene Parzelle, optional) → LINESTRING."@de, "Einordnung (c): eigene Funktion."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Eigene Festlegung: sichtbare Messlinie zur Baulinie, IVHB Anhang 1, Ziffer 7.3."@de.
 geo3d:baulinienAbstand rdfs:label "Abstand zur Baulinie, mit Vorzeichen"@de;
     skos:definition "Kürzester Grundrissabstand der Geometrie zur Linie; liegt ein Teil links der gerichteten Linie, negativ die grösste Eindringtiefe."@de;
-    skos:scopeNote "Links heisst im einseitigen Puffer von 500 m. Nur die erste Linie zählt. Mit Umriss, der die Linie nicht berührt: nur der kürzeste Abstand. Stücke unter 1e-9 m fallen weg."@de;
-    skos:note "Signatur: geo3d:baulinienAbstand(f: geo:wktLiteral, linie: LINESTRING, u: geo:wktLiteral optional) → xsd:double, m."@de, "Einordnung (c): eigene Funktion; vorzeichenbehafteter Abstand, verwandt mit geof:distance."@de;
+    skos:scopeNote "Links heisst im einseitigen Puffer von 500 m. Nur die erste Linie zählt. Ein Umriss, der die Linie nicht berührt, zählt nur ganz links und wenn die Linie die Parzelle p berührt; dann negativ die grösste Entfernung eines Punkts, sonst der kürzeste Abstand. Stücke unter 1e-9 m fallen weg."@de;
+    skos:note "Signatur: geo3d:baulinienAbstand(f: geo:wktLiteral, linie: LINESTRING, u: geo:wktLiteral optional, p: eigene Parzelle, optional) → xsd:double, m."@de, "Einordnung (c): eigene Funktion; vorzeichenbehafteter Abstand, verwandt mit geof:distance."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Eigene Festlegung: Abstand zur Baulinie, IVHB Anhang 1, Ziffer 7.3; die Strasse liegt links der Linie."@de;
     rdfs:seeAlso <http://www.opengis.net/def/function/geosparql/distance>.
@@ -740,6 +762,11 @@ geo3d:fuelleLuecken rdfs:label "Lücken einer Punktreihe füllen"@de;
     skos:note "Signatur: geo3d:fuelleLuecken(punkte: MULTIPOINT Z, luecke: xsd:double m) → MULTIPOINT Z."@de, "Einordnung (c): eigene Funktion."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Eigene Festlegung: Oberkante der Dachkonstruktion zwischen Sparren."@de.
+geo3d:traufTeil rdfs:label "Traufteile einer Seite"@de;
+    skos:definition "Strecken einer Seite ab der Mindestlänge, in denen die Oberkante flacher als die Neigung verläuft (beide Schritte an einer Probe flach). Ein Ende an der ersten oder letzten Probe reicht bis zur Ecke, sonst bis zum Schnitt der geneigten Nachbarstrecke mit der Höhe der Endprobe."@de;
+    skos:note "Signatur: geo3d:traufTeil(punkte: MULTIPOINT Z, seite: LINESTRING, neigung: xsd:double Grad, mindestlaenge: xsd:double m) → MULTILINESTRING Z."@de, "Einordnung (c): eigene Funktion."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Eigene Festlegung: Trauf- und Giebelteil einer Seite (Annahme nach BPUK 2010, Erläuterungen zu Ziffer 5.1 und 6.1)."@de.
 geo3d:verlaengereBisFlucht rdfs:label "Firstlinie bis zur Fassadenflucht verlängern"@de;
     skos:definition "Die höchsten Punkte (bis zur Kantentoleranz unter dem höchsten) bilden die Firstlinie. Sie wird an beiden Enden waagrecht in ihrer Richtung bis zum Rand des Umrisses verlängert, mit Proben im Abstand und am Rand, auf der Höhe des Endpunkts. Ein Ende ausserhalb des Umrisses wird nicht verlängert."@de;
     skos:note "Signatur: geo3d:verlaengereBisFlucht(punkte: MULTIPOINT Z, umriss: POLYGON, abstand: xsd:double m, kante: xsd:double m) → MULTIPOINT Z."@de, "Einordnung (c): eigene Funktion."@de;
@@ -793,6 +820,12 @@ geo3d:aussenRinge rdfs:label "Fassadenflucht"@de;
     skos:note "Signatur: geo3d:aussenRinge(netze: GEOMETRYCOLLECTION von TIN Z, s: m, v: m, m: m², b: m) → GEOMETRYCOLLECTION von POLYGON."@de, "Einordnung (c): eigene Funktion, zusammengesetzt aus Vereinigung, Puffer und Vereinfachung."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Eigene Festlegung: Fassadenflucht nach IVHB Anhang 1, Ziffer 3.1."@de.
+geo3d:aussenRingeVerbunden rdfs:label "Fassadenflucht, verbundene Teile vereinigt"@de;
+    skos:definition "Wie geo3d:aussenRinge; Ringe, deren Bauteile sich im 3D berühren oder überschneiden (über die Bauteile e, auch unter dem Terrain), werden ein Ring: vereinigt, die Lücke mit der halben grössten Entfernung einer Ecke von den übrigen Ringen geschlossen."@de;
+    skos:scopeNote "Berühren: Höhenbereiche und Grundrisse höchstens 1 mm auseinander. Zerfällt der vereinigte Ring, bleiben die Ringe getrennt. Ohne TIN in e wie geo3d:aussenRinge."@de;
+    skos:note "Signatur: geo3d:aussenRingeVerbunden(netze: GEOMETRYCOLLECTION von TIN Z, e: GEOMETRYCOLLECTION von TIN Z, s: m, v: m, m: m², b: m) → GEOMETRYCOLLECTION von POLYGON."@de, "Einordnung (c): eigene Funktion."@de;
+    dct:source "Eigene Festlegung"@de;
+    skos:editorialNote "Eigene Festlegung: Ein Baukörper umfasst alle verbundenen Teile über dem massgebenden Terrain (IVHB Anhang 1, Ziffer 3.1, «äusserste Punkte des Baukörpers über dem massgebenden Terrain»)."@de.
 geo3d:getragen rdfs:label "getragen"@de;
     skos:definition "Wahr, wenn ein Träger mit der Mitte seiner Ecken echt im um den Abstand gepufferten Grundriss des Netzes liegt und seine höchste z höchstens die Toleranz von der tiefsten z des Netzes abweicht."@de;
     skos:scopeNote "Nur das erste TIN des Netzes. Leere Projektion ergibt falsch. Abweichung als Betrag."@de;
@@ -874,6 +907,12 @@ geo3d:schnitt rdfs:label "Schnitt im Grundriss"@de;
     skos:note "Signatur: geo3d:schnitt(a: geo:wktLiteral, b: geo:wktLiteral) → geo:wktLiteral."@de, "Einordnung (a): gleich wie geof:intersection, im Grundriss."@de;
     dct:source "GeoSPARQL 1.1 (OGC 22-047r1)"@de;
     rdfs:seeAlso <http://www.opengis.net/def/function/geosparql/intersection>.
+geo3d:restTeile rdfs:label "Restteile im Grundriss"@de;
+    skos:definition "Die Teile von Fläche a, die Fläche b nicht überdeckt, im Grundriss, als Sammlung einzelner Polygone ab einer Mindestfläche."@de;
+    skos:scopeNote "Wie geo3d:differenz, dann zerlegt in die einzelnen Polygone; Teile unter der Mindestfläche fallen weg. Ohne Rest: GEOMETRYCOLLECTION EMPTY."@de;
+    skos:note "Signatur: geo3d:restTeile(a: Fläche, b: Fläche, mindestflaeche: xsd:double) → GEOMETRYCOLLECTION von POLYGON."@de, "Einordnung (b): geof:difference, gefolgt von der Zerlegung in Teile und einem Flächenfilter; kein eigener Begriff in GeoSPARQL 1.1."@de;
+    dct:source "Eigene Festlegung"@de;
+    rdfs:seeAlso <http://www.opengis.net/def/function/geosparql/difference>.
 geo3d:differenz rdfs:label "Differenz im Grundriss"@de;
     skos:definition "Fläche a ohne Fläche b im Grundriss."@de;
     skos:scopeNote "Nur Flächenanteile zählen. a ohne Fläche ergibt POLYGON EMPTY; b ohne Fläche ergibt a vereinigt."@de;

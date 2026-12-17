@@ -1739,6 +1739,48 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/geo3d#restTeile",
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Restteile im Grundriss",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Die Teile von Fläche a, die Fläche b nicht überdeckt, im Grundriss, als Sammlung einzelner Polygone ab einer Mindestfläche.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#scopeNote": [
+   {
+    "@value": "Wie geo3d:differenz, dann zerlegt in die einzelnen Polygone; Teile unter der Mindestfläche fallen weg. Ohne Rest: GEOMETRYCOLLECTION EMPTY.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#note": [
+   {
+    "@value": "Signatur: geo3d:restTeile(a: Fläche, b: Fläche, mindestflaeche: xsd:double) → GEOMETRYCOLLECTION von POLYGON.",
+    "@language": "de"
+   },
+   {
+    "@value": "Einordnung (b): geof:difference, gefolgt von der Zerlegung in Teile und einem Flächenfilter; kein eigener Begriff in GeoSPARQL 1.1.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.opengis.net/def/function/geosparql/difference"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/geo3d#schnitt",
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
@@ -2317,6 +2359,49 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/geo3d#aussenRingeVerbunden",
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Fassadenflucht, verbundene Teile vereinigt",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Wie geo3d:aussenRinge; Ringe, deren Bauteile sich im 3D berühren oder überschneiden (über die Bauteile e, auch unter dem Terrain), werden ein Ring: vereinigt, die Lücke mit der halben grössten Entfernung einer Ecke von den übrigen Ringen geschlossen.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#scopeNote": [
+   {
+    "@value": "Berühren: Höhenbereiche und Grundrisse höchstens 1 mm auseinander. Zerfällt der vereinigte Ring, bleiben die Ringe getrennt. Ohne TIN in e wie geo3d:aussenRinge.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#note": [
+   {
+    "@value": "Signatur: geo3d:aussenRingeVerbunden(netze: GEOMETRYCOLLECTION von TIN Z, e: GEOMETRYCOLLECTION von TIN Z, s: m, v: m, m: m², b: m) → GEOMETRYCOLLECTION von POLYGON.",
+    "@language": "de"
+   },
+   {
+    "@value": "Einordnung (c): eigene Funktion.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Eigene Festlegung: Ein Baukörper umfasst alle verbundenen Teile über dem massgebenden Terrain (IVHB Anhang 1, Ziffer 3.1, «äusserste Punkte des Baukörpers über dem massgebenden Terrain»).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/geo3d#aussenRinge",
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
@@ -2693,6 +2778,43 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Auslegung: Der höchste Punkt der Dachkonstruktion gilt über die ganze Firstlinie bis zur Fassadenflucht; massgebend ist das tiefste Terrain lotrecht darunter (IVHB Anhang 1 Ziffer 5.1).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#traufTeil",
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Traufteile einer Seite",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Strecken einer Seite ab der Mindestlänge, in denen die Oberkante flacher als die Neigung verläuft (beide Schritte an einer Probe flach). Ein Ende an der ersten oder letzten Probe reicht bis zur Ecke, sonst bis zum Schnitt der geneigten Nachbarstrecke mit der Höhe der Endprobe.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#note": [
+   {
+    "@value": "Signatur: geo3d:traufTeil(punkte: MULTIPOINT Z, seite: LINESTRING, neigung: xsd:double Grad, mindestlaenge: xsd:double m) → MULTILINESTRING Z.",
+    "@language": "de"
+   },
+   {
+    "@value": "Einordnung (c): eigene Funktion.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Eigene Festlegung: Trauf- und Giebelteil einer Seite (Annahme nach BPUK 2010, Erläuterungen zu Ziffer 5.1 und 6.1).",
     "@language": "de"
    }
   ]
@@ -3266,13 +3388,13 @@
   ],
   "http://www.w3.org/2004/02/skos/core#scopeNote": [
    {
-    "@value": "Links heisst im einseitigen Puffer von 500 m. Nur die erste Linie zählt. Mit Umriss, der die Linie nicht berührt: nur der kürzeste Abstand. Stücke unter 1e-9 m fallen weg.",
+    "@value": "Links heisst im einseitigen Puffer von 500 m. Nur die erste Linie zählt. Ein Umriss, der die Linie nicht berührt, zählt nur ganz links und wenn die Linie die Parzelle p berührt; dann negativ die grösste Entfernung eines Punkts, sonst der kürzeste Abstand. Stücke unter 1e-9 m fallen weg.",
     "@language": "de"
    }
   ],
   "http://www.w3.org/2004/02/skos/core#note": [
    {
-    "@value": "Signatur: geo3d:baulinienAbstand(f: geo:wktLiteral, linie: LINESTRING, u: geo:wktLiteral optional) → xsd:double, m.",
+    "@value": "Signatur: geo3d:baulinienAbstand(f: geo:wktLiteral, linie: LINESTRING, u: geo:wktLiteral optional, p: eigene Parzelle, optional) → xsd:double, m.",
     "@language": "de"
    },
    {
@@ -3320,7 +3442,7 @@
   ],
   "http://www.w3.org/2004/02/skos/core#note": [
    {
-    "@value": "Signatur: geo3d:baulinienLinie(f: geo:wktLiteral, linie: LINESTRING, u: geo:wktLiteral optional) → LINESTRING.",
+    "@value": "Signatur: geo3d:baulinienLinie(f: geo:wktLiteral, linie: LINESTRING, u: geo:wktLiteral optional, p: eigene Parzelle, optional) → LINESTRING.",
     "@language": "de"
    },
    {

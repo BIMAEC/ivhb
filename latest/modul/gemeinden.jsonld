@@ -2752,6 +2752,86 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art31_Abs1",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Neftenbach Art. 31 Abs. 1",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Die geschlossene Bauweise ist bis zur zonengemässen Gebäudelänge gestattet.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art31_Abs2",
+  "@type": [
+   "https://w3id.org/ivhb#Gesetzesstelle"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "BZO Neftenbach Art. 31 Abs. 2",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/isPartOf": [
+   {
+    "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249"
+   }
+  ],
+  "http://purl.org/dc/terms/date": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlaut": [
+   {
+    "@value": "Der Grenzbau ist zulässig, wenn an ein bereits auf der Grenze stehendes Hauptgebäude angebaut wird oder der Nachbar schriftlich zustimmt.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#wortlautStand": [
+   {
+    "@value": "2020-06-28",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art37_Abs1",
   "@type": [
    "https://w3id.org/ivhb#Gesetzesstelle"

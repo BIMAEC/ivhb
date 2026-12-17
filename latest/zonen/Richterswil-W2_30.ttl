@@ -34,6 +34,7 @@ rd:Zone_Richterswil_W2_30 a ivhb:Bauzone ;
   rd:nichtGeregelt [ rd:punkt "grundabstand_herabsetzung" ; rd:quelle "BZO Richterswil, Art. 3 Abs. 1 Grundmasse" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
   rd:nichtGeregelt [ rd:punkt "grundabstand_herabsetzung_grenze" ; rd:quelle "BZO Richterswil, Art. 3 Abs. 1 Grundmasse" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
   rd:nichtGeregelt [ rd:punkt "gebaeudeabstand" ; rd:quelle "BZO Richterswil, Art. 3 Abs. 1 (Grundmasse der Zone) ohne Gebäudeabstand" ; rd:folge "es gilt der Kanton (§ 271 PBG)" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
+  rd:nichtGeregelt [ rd:punkt "mehrlaenge_klein_hoechst" ; rd:quelle "BZO Richterswil, Art. 5 Abs. 1: kein Höchstwert für den Zuschlag allein; die 10 m begrenzen den Grundabstand samt Zuschlag (grundabstand_klein_hoechst)" ; rd:pruefstand "entwurf" ] ;
   rd:nichtGeregelt [ rd:punkt "mehrlaenge_gross_schwelle" ; rd:quelle "Art. 5 Abs. 1: «der kleine Grundabstand» ausdrücklich; gross nicht geregelt" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
   rd:nichtGeregelt [ rd:punkt "mehrlaenge_gross_anteil" ; rd:quelle "Art. 5 Abs. 1: «der kleine Grundabstand» ausdrücklich; gross nicht geregelt" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
   rd:nichtGeregelt [ rd:punkt "mehrlaenge_gross_hoechst" ; rd:quelle "Art. 5 Abs. 1: «der kleine Grundabstand» ausdrücklich; gross nicht geregelt" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
@@ -80,7 +81,7 @@ rd:Zone_Richterswil_W2_30__mehrlaenge_klein a ivhb:Zuschlag ;
   ivhb:anteil "0.5"^^xsd:decimal ;
   ivhb:grenzeNichtUeber "10.0"^^xsd:decimal ;
   ivhb:fundstelle "BZO Richterswil, Art. 5 Abs. 1" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Richterswil_Art5_Abs1> ;
-  rd:punkt "mehrlaenge_klein_schwelle" , "mehrlaenge_klein_anteil" , "mehrlaenge_klein_hoechst" ;
+  rd:punkt "mehrlaenge_klein_schwelle" , "mehrlaenge_klein_anteil" , "grundabstand_klein_hoechst" ;
   rd:pruefstand "durchgesehen" ;
   rd:geprueftVon "Verfasser der Arbeit" ;
   rd:geprueftAm "2026-12-08"^^xsd:date .
