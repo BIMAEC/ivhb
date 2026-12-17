@@ -41,11 +41,11 @@ svg{max-width:100%;height:auto}
 <li><a href="#abschnitt-1">1. Status</a></li>
 <li><a href="#abschnitt-2">2. Übersicht</a></li>
 <li><a href="#abschnitt-3">3. Klassen (1)</a></li>
-<li><a href="#abschnitt-4">4. Objekteigenschaften (2)</a></li>
-<li><a href="#abschnitt-5">5. Datentyp-Eigenschaften (2)</a></li>
+<li><a href="#abschnitt-4">4. Objekteigenschaften (5)</a></li>
+<li><a href="#abschnitt-5">5. Datentyp-Eigenschaften (8)</a></li>
 <li><a href="#abschnitt-6">6. Werte (14)</a></li>
 <li><a href="#abschnitt-7">7. Weitere Eigenschaften (62)</a></li>
-<li><a href="#abschnitt-8">8. Regeln und Formen (32)</a></li>
+<li><a href="#abschnitt-8">8. Regeln und Formen (33)</a></li>
 <li><a href="#abschnitt-9">9. Weitere Begriffe (12)</a></li>
 <li><a href="#abschnitt-10">10. Angaben zur Datei (1)</a></li>
 <li><a href="#abschnitt-11">11. Lizenz</a></li>
@@ -71,14 +71,14 @@ svg{max-width:100%;height:auto}
 <p>Die Version 1.0.1 ist ein eingefrorener Stand. Spätere Änderungen erscheinen unter einer neuen Version.</p>
 <p>Status in der Ontologie: Vorschlag</p>
 <h2 id="abschnitt-2">2. Übersicht</h2>
-<p>Diese Seite führt 127 Begriffe.</p>
+<p>Diese Seite führt 137 Begriffe.</p>
 <div class="t"><table><thead><tr><th>Art</th><th>Abschnitte</th></tr></thead><tbody>
 <tr><td>Klassen</td><td>1</td></tr>
-<tr><td>Objekteigenschaften</td><td>2</td></tr>
-<tr><td>Datentyp-Eigenschaften</td><td>2</td></tr>
+<tr><td>Objekteigenschaften</td><td>5</td></tr>
+<tr><td>Datentyp-Eigenschaften</td><td>8</td></tr>
 <tr><td>Werte</td><td>14</td></tr>
 <tr><td>Weitere Eigenschaften</td><td>62</td></tr>
-<tr><td>Regeln und Formen</td><td>32</td></tr>
+<tr><td>Regeln und Formen</td><td>33</td></tr>
 <tr><td>Weitere Begriffe</td><td>12</td></tr>
 <tr><td>Angaben zur Datei</td><td>1</td></tr>
 </tbody></table></div>
@@ -94,8 +94,8 @@ svg{max-width:100%;height:auto}
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
-<h2 id="abschnitt-4">4. Objekteigenschaften (2)</h2>
-<p class="kurz"><strong>Objekteigenschaften:</strong> <a href="#hinweisFundstelle">ivhb:hinweisFundstelle</a>, <a href="#angerechnet">ivhba:angerechnet</a></p>
+<h2 id="abschnitt-4">4. Objekteigenschaften (5)</h2>
+<p class="kurz"><strong>Objekteigenschaften:</strong> <a href="#hinweisFundstelle">ivhb:hinweisFundstelle</a>, <a href="#angerechnet">ivhba:angerechnet</a>, <a href="#hinweisElement">ivhba:hinweisElement</a>, <a href="#hinweisFokus">ivhba:hinweisFokus</a>, <a href="#hinweisZu">ivhba:hinweisZu</a></p>
 <section id="hinweisFundstelle">
 <h3>4.1 ivhb:hinweisFundstelle</h3>
 <p><code>https://w3id.org/ivhb#hinweisFundstelle</code></p>
@@ -120,8 +120,42 @@ svg{max-width:100%;height:auto}
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar.</td></tr>
 </tbody></table></div>
 </section>
-<h2 id="abschnitt-5">5. Datentyp-Eigenschaften (2)</h2>
-<p class="kurz"><strong>Datentyp-Eigenschaften:</strong> <a href="#artikel">ivhb:artikel</a>, <a href="#randtitel">ivhb:randtitel</a></p>
+<section id="hinweisElement">
+<h3>4.3 ivhba:hinweisElement</h3>
+<p><code>https://w3id.org/ivhb/ableitung#hinweisElement</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
+<p><em>Bauteil des Hinweises</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Am Knoten eines Hinweises: ein Bauteil oder Raum, den der Hinweis nennt. Der Text nennt nur den Namen; die Anzeige verlinkt das Bauteil.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Texte ohne Kennungen; das Bauteil steht als eigene Angabe beim Hinweis. Kein Erlass regelt sie.</td></tr>
+</tbody></table></div>
+</section>
+<section id="hinweisFokus">
+<h3>4.4 ivhba:hinweisFokus</h3>
+<p><code>https://w3id.org/ivhb/ableitung#hinweisFokus</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
+<p><em>Fokus des Hinweises</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Am Knoten eines Hinweises: der Fokus, an dem der Hinweis (ivhba:hinweis) steht.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff, der einen Hinweis mit seiner Zuordnung verbindet. Kein Erlass regelt sie.</td></tr>
+</tbody></table></div>
+</section>
+<section id="hinweisZu">
+<h3>4.5 ivhba:hinweisZu</h3>
+<p><code>https://w3id.org/ivhb/ableitung#hinweisZu</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
+<p><em>Hinweis gehört zu</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="../ivhb.html#Pruefgroesse">ivhb:Pruefgroesse</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>An einer Hinweisregel, einer Hinweisart oder einer Fundstelle eines Hinweises: bei welcher Prüfgrösse die Anzeige den Hinweis zeigt. Am Knoten eines Hinweises (ivhba:hinweisFokus, ivhba:hinweisText): die Zuordnung dieses Hinweises. Ohne sie steht der Hinweis in der allgemeinen Liste.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: zeigt einen Hinweis beim Prüfpunkt, zu dem er gehört, ohne dass die Anzeige selbst zuordnet. Kein Erlass regelt sie.</td></tr>
+</tbody></table></div>
+</section>
+<h2 id="abschnitt-5">5. Datentyp-Eigenschaften (8)</h2>
+<p class="kurz"><strong>Datentyp-Eigenschaften:</strong> <a href="#artikel">ivhb:artikel</a>, <a href="#hinweisInhalt">ivhb:hinweisInhalt</a>, <a href="#nurMitKleinbauten">ivhb:nurMitKleinbauten</a>, <a href="#randtitel">ivhb:randtitel</a>, <a href="#einstufungGrund">ivhba:einstufungGrund</a>, <a href="#hinweisDetail">ivhba:hinweisDetail</a>, <a href="#hinweisKurz">ivhba:hinweisKurz</a>, <a href="#hinweisText">ivhba:hinweisText</a></p>
 <section id="artikel">
 <h3>5.1 ivhb:artikel</h3>
 <p><code>https://w3id.org/ivhb#artikel</code></p>
@@ -132,14 +166,83 @@ svg{max-width:100%;height:auto}
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe zu Fundstellen und Rechtswerten (Artikel, Randtitel, Status); macht die Herkunft eines Werts im Bericht lesbar.</td></tr>
 </tbody></table></div>
 </section>
+<section id="hinweisInhalt">
+<h3>5.2 ivhb:hinweisInhalt</h3>
+<p><code>https://w3id.org/ivhb#hinweisInhalt</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>Inhalt eines Hinweises</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>An der Fundstelle eines Hinweises: was die BZO dort regelt und was die Prüfung davon tut, als ganzer Satz. Ersetzt im Hinweis den allgemeinen Text der Hinweisart.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: ein Hinweis soll sagen, was gilt und was nicht geprüft ist, nicht nur, dass etwas anders ist.</td></tr>
+</tbody></table></div>
+</section>
+<section id="nurMitKleinbauten">
+<h3>5.3 ivhb:nurMitKleinbauten</h3>
+<p><code>https://w3id.org/ivhb#nurMitKleinbauten</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>Hinweis nur mit mehreren Kleinbauten oder Anbauten</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>An der Fundstelle eines Hinweises: wahr, wenn der Hinweis nur erscheint, wo das Modell mindestens zwei Kleinbauten oder Anbauten hat.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: ein Hinweis zu Kleinbauten ist ohne Kleinbaute nicht hilfreich.</td></tr>
+</tbody></table></div>
+</section>
 <section id="randtitel">
-<h3>5.2 ivhb:randtitel</h3>
+<h3>5.4 ivhb:randtitel</h3>
 <p><code>https://w3id.org/ivhb#randtitel</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
 <p><em>Randtitel des Artikels</em> – <em>Definition fehlt</em></p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe zu Fundstellen und Rechtswerten (Artikel, Randtitel, Status); macht die Herkunft eines Werts im Bericht lesbar.</td></tr>
+</tbody></table></div>
+</section>
+<section id="einstufungGrund">
+<h3>5.5 ivhba:einstufungGrund</h3>
+<p><code>https://w3id.org/ivhb/ableitung#einstufungGrund</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>Grund der Einstufung (Anzeige)</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Am Träger einer Einstufung: warum die Geometrie die Einstufung nicht erfüllt, mit Zahlen und Fundstelle; der Namenshinweis hängt ihn an. Nur Anzeige.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: nennt im Hinweis den Grund der Einstufung. Kein Erlass regelt sie.</td></tr>
+</tbody></table></div>
+</section>
+<section id="hinweisDetail">
+<h3>5.6 ivhba:hinweisDetail</h3>
+<p><code>https://w3id.org/ivhb/ableitung#hinweisDetail</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>Einzelheit des Hinweises</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Am Knoten eines Hinweises: ein längerer Text, den die Anzeige aufklappt (z. B. der ganze Text einer gesammelten Hinweisart).</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: hält den Hinweis kurz und die Einzelheiten erreichbar. Kein Erlass regelt sie.</td></tr>
+</tbody></table></div>
+</section>
+<section id="hinweisKurz">
+<h3>5.7 ivhba:hinweisKurz</h3>
+<p><code>https://w3id.org/ivhb/ableitung#hinweisKurz</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>kurze Angabe der Hinweisart</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Domain</th><td><a href="../ivhb.html#Hinweisart">ivhb:Hinweisart</a></td></tr>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>An einer Hinweisart, die nicht geprüft wird: die kurze Angabe mit Fundstelle. Gilt der Kantonstext, sammelt ein Hinweis je Gebäude diese Angaben («Nicht geprüft: …»).</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: mehrere allgemeine Hinweise in einem kurzen Satz. Kein Erlass regelt sie.</td></tr>
+</tbody></table></div>
+</section>
+<section id="hinweisText">
+<h3>5.8 ivhba:hinweisText</h3>
+<p><code>https://w3id.org/ivhb/ableitung#hinweisText</code></p>
+<p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
+<p><em>Text des Hinweises</em> – <em>Definition fehlt</em></p>
+<div class="t"><table><tbody>
+<tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
+<tr><th>rdfs:comment</th><td>Am Knoten eines Hinweises: der Text, wie er an ivhba:hinweis steht.</td></tr>
+<tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff, der einen Hinweis mit seiner Zuordnung verbindet. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
 <h2 id="abschnitt-6">6. Werte (14)</h2>
@@ -945,8 +1048,8 @@ svg{max-width:100%;height:auto}
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist.</td></tr>
 </tbody></table></div>
 </section>
-<h2 id="abschnitt-8">8. Regeln und Formen (32)</h2>
-<p class="kurz"><strong>Regeln und Formen:</strong> <a href="#Einstufen_NachEinstufungsregel">ivhb:Einstufen_NachEinstufungsregel</a>, <a href="#Einstufen_NameWidersprichtKlasse">ivhb:Einstufen_NameWidersprichtKlasse</a>, <a href="#Einstufen_Restklasse">ivhb:Einstufen_Restklasse</a>, <a href="#Ermitteln_GeschosseZaehlen">ivhb:Ermitteln_GeschosseZaehlen</a>, <a href="#Ermitteln_Kontext">ivhb:Ermitteln_Kontext</a>, <a href="#Ermitteln_Messgrundstueck">ivhb:Ermitteln_Messgrundstueck</a>, <a href="#Ermitteln_UeberschreitungJeGebaeude">ivhb:Ermitteln_UeberschreitungJeGebaeude</a>, <a href="#Grenze_Anwendbar">ivhb:Grenze_Anwendbar</a>, <a href="#Grenze_AusAnderemMass">ivhb:Grenze_AusAnderemMass</a>, <a href="#Grenze_BedingungVomMass">ivhb:Grenze_BedingungVomMass</a>, <a href="#Grenze_BesterRang">ivhb:Grenze_BesterRang</a>, <a href="#Grenze_GrenzabstandEcke">ivhb:Grenze_GrenzabstandEcke</a>, <a href="#Grenze_Gruppieren">ivhb:Grenze_Gruppieren</a>, <a href="#Grenze_MitZuschlaegen">ivhb:Grenze_MitZuschlaegen</a>, <a href="#Grenze_OperatorVomMass">ivhb:Grenze_OperatorVomMass</a>, <a href="#Grenze_VorlageErben">ivhb:Grenze_VorlageErben</a>, <a href="#Hinweis_Ausblick">ivhb:Hinweis_Ausblick</a>, <a href="#Hinweis_BedingungsmassFehlt">ivhb:Hinweis_BedingungsmassFehlt</a>, <a href="#Hinweis_GeschossOhneRaeume">ivhb:Hinweis_GeschossOhneRaeume</a>, <a href="#Hinweis_KeineLinie">ivhb:Hinweis_KeineLinie</a>, <a href="#Hinweis_RaumUnterDecke">ivhb:Hinweis_RaumUnterDecke</a>, <a href="#Hinweis_ZoneOderKanton">ivhb:Hinweis_ZoneOderKanton</a>, <a href="#Regeln">ivhb:Regeln</a>, <a href="#Urteil_NichtAnwendbar">ivhb:Urteil_NichtAnwendbar</a>, <a href="#Urteil_NichtGeregelt">ivhb:Urteil_NichtGeregelt</a>, <a href="#Urteil_NichtPruefbar">ivhb:Urteil_NichtPruefbar</a>, <a href="#Urteil_NichtPruefbarGruende">ivhb:Urteil_NichtPruefbarGruende</a>, <a href="#Urteil_Vergleichen">ivhb:Urteil_Vergleichen</a>, <a href="#Urteil_ZustandGrund">ivhb:Urteil_ZustandGrund</a>, <a href="#DQ_DachVorhanden">ivhba:DQ_DachVorhanden</a>, <a href="#DQ_GrundstuecksflaecheAusAV">ivhba:DQ_GrundstuecksflaecheAusAV</a>, <a href="#DQ_IsExternalImModell">ivhba:DQ_IsExternalImModell</a></p>
+<h2 id="abschnitt-8">8. Regeln und Formen (33)</h2>
+<p class="kurz"><strong>Regeln und Formen:</strong> <a href="#Einstufen_NachEinstufungsregel">ivhb:Einstufen_NachEinstufungsregel</a>, <a href="#Einstufen_NameWidersprichtKlasse">ivhb:Einstufen_NameWidersprichtKlasse</a>, <a href="#Einstufen_Restklasse">ivhb:Einstufen_Restklasse</a>, <a href="#Ermitteln_GeschosseZaehlen">ivhb:Ermitteln_GeschosseZaehlen</a>, <a href="#Ermitteln_Kontext">ivhb:Ermitteln_Kontext</a>, <a href="#Ermitteln_Messgrundstueck">ivhb:Ermitteln_Messgrundstueck</a>, <a href="#Ermitteln_UeberschreitungJeGebaeude">ivhb:Ermitteln_UeberschreitungJeGebaeude</a>, <a href="#Grenze_Anwendbar">ivhb:Grenze_Anwendbar</a>, <a href="#Grenze_AusAnderemMass">ivhb:Grenze_AusAnderemMass</a>, <a href="#Grenze_BedingungVomMass">ivhb:Grenze_BedingungVomMass</a>, <a href="#Grenze_BesterRang">ivhb:Grenze_BesterRang</a>, <a href="#Grenze_GrenzabstandEcke">ivhb:Grenze_GrenzabstandEcke</a>, <a href="#Grenze_Gruppieren">ivhb:Grenze_Gruppieren</a>, <a href="#Grenze_MitZuschlaegen">ivhb:Grenze_MitZuschlaegen</a>, <a href="#Grenze_OperatorVomMass">ivhb:Grenze_OperatorVomMass</a>, <a href="#Grenze_VorlageErben">ivhb:Grenze_VorlageErben</a>, <a href="#Hinweis_Ausblick">ivhb:Hinweis_Ausblick</a>, <a href="#Hinweis_BedingungsmassFehlt">ivhb:Hinweis_BedingungsmassFehlt</a>, <a href="#Hinweis_GeschossOhneRaeume">ivhb:Hinweis_GeschossOhneRaeume</a>, <a href="#Hinweis_KeineLinie">ivhb:Hinweis_KeineLinie</a>, <a href="#Hinweis_NichtGeprueft">ivhb:Hinweis_NichtGeprueft</a>, <a href="#Hinweis_RaumUnterDecke">ivhb:Hinweis_RaumUnterDecke</a>, <a href="#Hinweis_ZoneOderKanton">ivhb:Hinweis_ZoneOderKanton</a>, <a href="#Regeln">ivhb:Regeln</a>, <a href="#Urteil_NichtAnwendbar">ivhb:Urteil_NichtAnwendbar</a>, <a href="#Urteil_NichtGeregelt">ivhb:Urteil_NichtGeregelt</a>, <a href="#Urteil_NichtPruefbar">ivhb:Urteil_NichtPruefbar</a>, <a href="#Urteil_NichtPruefbarGruende">ivhb:Urteil_NichtPruefbarGruende</a>, <a href="#Urteil_Vergleichen">ivhb:Urteil_Vergleichen</a>, <a href="#Urteil_ZustandGrund">ivhb:Urteil_ZustandGrund</a>, <a href="#DQ_DachVorhanden">ivhba:DQ_DachVorhanden</a>, <a href="#DQ_GrundstuecksflaecheAusAV">ivhba:DQ_GrundstuecksflaecheAusAV</a>, <a href="#DQ_IsExternalImModell">ivhba:DQ_IsExternalImModell</a></p>
 <section id="Einstufen_NachEinstufungsregel">
 <h3>8.1 ivhb:Einstufen_NachEinstufungsregel</h3>
 <p><code>https://w3id.org/ivhb#Einstufen_NachEinstufungsregel</code></p>
@@ -1021,14 +1124,21 @@ CONSTRUCT { ?t ?e true . ?t a ?kl } WHERE {
 <tr><th>sh:order</th><td>404</td></tr>
 <tr><th>ivhba:regelart</th><td><a href="../ableitung.html#Einstufen">ivhba:Einstufen</a></td></tr>
 <tr><th>sh:prefixes</th><td><a href="../ivhb.html#Regeln">ivhb:Regeln</a></td></tr>
-<tr><th>sh:construct</th><td><details><summary>CONSTRUCT { ?t &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?txt } WHERE {
-  ?r a i …</summary><pre>
-CONSTRUCT { ?t &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?txt } WHERE {
+<tr><th>sh:construct</th><td><details><summary>CONSTRUCT { ?t &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?txt . ?hz &lt;https://w3i …</summary><pre>
+CONSTRUCT { ?t &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?txt . ?hz &lt;https://w3id.org/ivhb/ableitung#hinweisFokus&gt; ?t ; &lt;https://w3id.org/ivhb/ableitung#hinweisText&gt; ?txt ; &lt;https://w3id.org/ivhb/ableitung#hinweisZu&gt; ?zm } WHERE {
   ?r a ivhb:Einstufungsregel ; ivhb:setztKlasse ?kl ; ivhb:anKlasse ?k ; ivhb:namenshinweis ?mu .
   ?t a ?k ; rdfs:label ?nm . FILTER(REGEX(STR(?nm), ?mu, &quot;i&quot;))
   FILTER NOT EXISTS { ?t a ?kl }
+  # steht am Geschoss schon der Grund der Einstufung (ivhba:geschossAnzeige, sh:order 403), entfällt der Namenshinweis
+  FILTER NOT EXISTS { ?t &lt;https://w3id.org/ivhb/ableitung#geschossAnzeige&gt; ?ga }
   ?kl rdfs:label ?kn . FILTER(LANG(?kn) = &quot;de&quot;)
-  BIND(CONCAT(&quot;Name «&quot;, STR(?nm), &quot;» deutet auf &quot;, STR(?kn), &quot;, die Geometrie erfüllt die Einstufung nicht&quot;) AS ?txt)
+  # der Grund, wo eine frühere Regel ihn am Träger nennt (ivhba:einstufungGrund, Anzeige); er betrifft eine Bedingung «Mass ≥ Anteil
+  #   × Bezugsmass», darum nur am Hinweis einer Einstufungsregel mit einer solchen Bedingung
+  OPTIONAL { ?t &lt;https://w3id.org/ivhb/ableitung#einstufungGrund&gt; ?gr . FILTER EXISTS { ?r (ivhb:auswahl|ivhb:ausnahme)/ivhb:art ivhb:MassMindestensAnteilVon } }
+  BIND(CONCAT(&quot;Name «&quot;, STR(?nm), &quot;» deutet auf &quot;, STR(?kn), &quot;, die Geometrie erfüllt die Einstufung nicht&quot;, IF(BOUND(?gr), CONCAT(&quot;. &quot;, STR(?gr)), &quot;&quot;)) AS ?txt)
+  # Zuordnung (Anzeige): die Masse, die die genannte Klasse oder eine Klasse des Trägers zählen (z. B. Untergeschoss- und Vollgeschosszahl)
+  OPTIONAL { { ?zm ivhb:zaehlt ?kl } UNION { ?t a ?kt . ?zm ivhb:zaehlt ?kt } ?zm a ivhb:Pruefgroesse }
+  BIND(IF(BOUND(?zm), IRI(CONCAT(&quot;urn:hinweiszu:&quot;, MD5(CONCAT(STR(?t), &quot;|&quot;, ?txt)))), ?ohne) AS ?hz)
 }</pre></details></td></tr>
 </tbody></table></div>
 </section>
@@ -1483,15 +1593,15 @@ CONSTRUCT { ?w ?p ?o } WHERE {
 <tr><th>sh:order</th><td>1202</td></tr>
 <tr><th>ivhba:regelart</th><td><a href="../ableitung.html#Hinweis">ivhba:Hinweis</a></td></tr>
 <tr><th>sh:prefixes</th><td><a href="../ivhb.html#Regeln">ivhb:Regeln</a></td></tr>
-<tr><th>sh:construct</th><td><details><summary>CONSTRUCT { ?f &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?h } WHERE {
-  ?p a ivh …</summary><pre>
-CONSTRUCT { ?f &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?h } WHERE {
+<tr><th>sh:construct</th><td><details><summary>CONSTRUCT { ?f &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?h . ?hz &lt;https://w3id. …</summary><pre>
+CONSTRUCT { ?f &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?h . ?hz &lt;https://w3id.org/ivhb/ableitung#hinweisFokus&gt; ?f ; &lt;https://w3id.org/ivhb/ableitung#hinweisText&gt; ?h ; &lt;https://w3id.org/ivhb/ableitung#hinweisZu&gt; ?p } WHERE {
   ?p a ivhb:Pruefgroesse ; &lt;https://w3id.org/ivhb/regeldatei#nichtValidiert&gt; ?nv ; ivhb:gemessenAn ?k ; rdfs:label ?l . FILTER(LANG(?l) = &quot;de&quot;)
   ?f a ?k . ?w a ivhb:Grenzwert ; ivhb:fuerMass ?p . FILTER NOT EXISTS { ?w ivhb:entfaellt true }   # die BZO nennt ausdrücklich keinen Wert
   FILTER(NOT EXISTS { ?w ivhb:inZone ?zx } || EXISTS { ?w ivhb:inZone ?zone . ?f ivhb:kontext ?t .
          { ?t ivhb:massgebendeZone ?zone } UNION { ?t ivhb:stehtAuf/ivhb:massgebendeZone ?zone } })
   OPTIONAL { ?w ivhb:fundstelle ?fs }
   BIND(CONCAT(STR(?l), IF(BOUND(?fs), CONCAT(&quot; nach &quot;, STR(?fs)), &quot;&quot;), &quot; nicht geprüft (Ausblick)&quot;) AS ?h)
+  BIND(IRI(CONCAT(&quot;urn:hinweiszu:&quot;, MD5(CONCAT(STR(?f), &quot;|&quot;, ?h)))) AS ?hz)   # Zuordnung zur Prüfgrösse (Anzeige)
 }</pre></details></td></tr>
 </tbody></table></div>
 </section>
@@ -1505,9 +1615,8 @@ CONSTRUCT { ?f &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?h } WHERE {
 <tr><th>sh:order</th><td>1208</td></tr>
 <tr><th>ivhba:regelart</th><td><a href="../ableitung.html#Hinweis">ivhba:Hinweis</a></td></tr>
 <tr><th>sh:prefixes</th><td><a href="../ivhb.html#Regeln">ivhb:Regeln</a></td></tr>
-<tr><th>sh:construct</th><td><details><summary>CONSTRUCT { ?f &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?h } WHERE {
-  { SELECT …</summary><pre>
-CONSTRUCT { ?f &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?h } WHERE {
+<tr><th>sh:construct</th><td><details><summary>CONSTRUCT { ?f &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?h . ?hz &lt;https://w3id. …</summary><pre>
+CONSTRUCT { ?f &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?h . ?hz &lt;https://w3id.org/ivhb/ableitung#hinweisFokus&gt; ?f ; &lt;https://w3id.org/ivhb/ableitung#hinweisText&gt; ?h ; &lt;https://w3id.org/ivhb/ableitung#hinweisZu&gt; ?pp } WHERE {
   { SELECT DISTINCT ?f ?pp ?w ?bm WHERE {
       ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp .
       ?w a ivhb:Grenzwert ; ivhb:fuerMass ?pp ; ivhb:gruppe ?wg ; (ivhb:auswahl|ivhb:ausnahme) ?b . FILTER NOT EXISTS { ?w ivhb:entfaellt true }
@@ -1519,6 +1628,7 @@ CONSTRUCT { ?f &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?h } WHERE {
   ?pp rdfs:label ?l . FILTER(LANG(?l) = &quot;de&quot;) ?bm rdfs:label ?bl . FILTER(LANG(?bl) = &quot;de&quot;)
   OPTIONAL { ?w ivhb:fundstelle ?fs }
   BIND(CONCAT(STR(?l), &quot;: Wert &quot;, COALESCE(CONCAT(&quot;nach &quot;, STR(?fs)), STR(?w)), &quot; nicht angewandt, weil &quot;, STR(?bl), &quot; fehlt (Bedingung des Werts); geprüft ist ein anderer Wert&quot;) AS ?h)
+  BIND(IRI(CONCAT(&quot;urn:hinweiszu:&quot;, MD5(CONCAT(STR(?f), &quot;|&quot;, ?h)))) AS ?hz)   # Zuordnung zur Prüfgrösse (Anzeige)
 }</pre></details></td></tr>
 </tbody></table></div>
 </section>
@@ -1532,14 +1642,14 @@ CONSTRUCT { ?f &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?h } WHERE {
 <tr><th>sh:order</th><td>411</td></tr>
 <tr><th>ivhba:regelart</th><td><a href="../ableitung.html#Hinweis">ivhba:Hinweis</a></td></tr>
 <tr><th>sh:prefixes</th><td><a href="../ivhb.html#Regeln">ivhb:Regeln</a></td></tr>
-<tr><th>sh:construct</th><td><details><summary>CONSTRUCT { ?g &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?h } WHERE {
-  ?m ivhb: …</summary><pre>
-CONSTRUCT { ?g &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?h } WHERE {
+<tr><th>sh:construct</th><td><details><summary>CONSTRUCT { ?g &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?h . ?hz &lt;https://w3id. …</summary><pre>
+CONSTRUCT { ?g &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?h . ?hz &lt;https://w3id.org/ivhb/ableitung#hinweisFokus&gt; ?g ; &lt;https://w3id.org/ivhb/ableitung#hinweisText&gt; ?h ; &lt;https://w3id.org/ivhb/ableitung#hinweisElement&gt; ?st } WHERE {
   ?m ivhb:zaehltNurMit ?q ; ivhb:zaehlt ?kz ; rdfs:label ?l . FILTER(LANG(?l) = &quot;de&quot;)
   ?g ?m ?n .
   ?st ivhb:geschossVon ?g ; a ?kz . FILTER NOT EXISTS { ?st bot:hasSpace ?r }
   OPTIONAL { ?st rdfs:label ?sn }
-  BIND(CONCAT(STR(?l), &quot;: Geschoss &quot;, COALESCE(CONCAT(&quot;«&quot;, STR(?sn), &quot;» (&quot;, STR(?st), &quot;)&quot;), STR(?st)), &quot; ohne Räume, nicht gezählt&quot;) AS ?h)
+  BIND(CONCAT(STR(?l), &quot;: Geschoss &quot;, COALESCE(CONCAT(&quot;«&quot;, STR(?sn), &quot;»&quot;), &quot;ohne Namen&quot;), &quot; ohne Räume, nicht gezählt&quot;) AS ?h)
+  BIND(IRI(CONCAT(&quot;urn:hinweiszu:&quot;, MD5(CONCAT(STR(?g), &quot;|&quot;, ?h)))) AS ?hz)
 }</pre></details></td></tr>
 </tbody></table></div>
 </section>
@@ -1561,8 +1671,38 @@ CONSTRUCT { ?f ivhb:keineLinie ?p } WHERE {
 }</pre></details></td></tr>
 </tbody></table></div>
 </section>
+<section id="Hinweis_NichtGeprueft">
+<h3>8.21 ivhb:Hinweis_NichtGeprueft</h3>
+<p><code>https://w3id.org/ivhb#Hinweis_NichtGeprueft</code></p>
+<p class="typ">a <a href="http://www.w3.org/ns/shacl#SPARQLRule">sh:SPARQLRule</a></p>
+<p><em>Hinweis · nicht geprüft (gesammelt)</em></p>
+<div class="t"><table><tbody>
+<tr><th>ivhba:braucht</th><td><a href="../ivhb.html#Hinweis_ZoneOderKanton">ivhb:Hinweis_ZoneOderKanton</a></td></tr>
+<tr><th>sh:order</th><td>1207</td></tr>
+<tr><th>ivhba:regelart</th><td><a href="../ableitung.html#Hinweis">ivhba:Hinweis</a></td></tr>
+<tr><th>sh:prefixes</th><td><a href="../ivhb.html#Regeln">ivhb:Regeln</a></td></tr>
+<tr><th>sh:construct</th><td><details><summary>CONSTRUCT { ?g &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?txt . ?hz &lt;https://w3i …</summary><pre>
+CONSTRUCT { ?g &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?txt . ?hz &lt;https://w3id.org/ivhb/ableitung#hinweisFokus&gt; ?g ; &lt;https://w3id.org/ivhb/ableitung#hinweisText&gt; ?txt ; &lt;https://w3id.org/ivhb/ableitung#hinweisDetail&gt; ?tk2 } WHERE {
+  { SELECT ?g (GROUP_CONCAT(?kurz; separator=&quot;, &quot;) AS ?liste) WHERE {
+      { SELECT DISTINCT ?g ?h ?kurz WHERE {
+          ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?h a ivhb:Hinweisart ; ivhb:hinweisTextKanton ?tk ; &lt;https://w3id.org/ivhb/ableitung#hinweisKurz&gt; ?k .
+          FILTER NOT EXISTS { ?z ivhb:regelt ?h }
+          FILTER(NOT EXISTS { ?h ivhb:kantonNurWenn ?e } || EXISTS { ?h ivhb:kantonNurWenn ?e2 . ?g ?e2 true } || EXISTS { ?h ivhb:kantonNurWenn ?e3 . ?g ivhb:stehtAuf ?gp . ?gp ?e3 true })
+          FILTER NOT EXISTS { ?g a ivhb:Anbaute } FILTER NOT EXISTS { ?g ivhb:istKleinbaute true }
+          BIND(STR(?k) AS ?kurz) } ORDER BY ?g ?h } } GROUP BY ?g }
+  BIND(CONCAT(&quot;Nicht geprüft: &quot;, ?liste, &quot;.&quot;) AS ?txt)
+  BIND(IRI(CONCAT(&quot;urn:hinweiszu:&quot;, MD5(CONCAT(STR(?g), &quot;|&quot;, ?txt)))) AS ?hz)
+  { SELECT ?g ?tk2 WHERE {
+      ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?h a ivhb:Hinweisart ; ivhb:hinweisTextKanton ?tk ; &lt;https://w3id.org/ivhb/ableitung#hinweisKurz&gt; ?k .
+          FILTER NOT EXISTS { ?z ivhb:regelt ?h }
+          FILTER(NOT EXISTS { ?h ivhb:kantonNurWenn ?e } || EXISTS { ?h ivhb:kantonNurWenn ?e2 . ?g ?e2 true } || EXISTS { ?h ivhb:kantonNurWenn ?e3 . ?g ivhb:stehtAuf ?gp . ?gp ?e3 true })
+          FILTER NOT EXISTS { ?g a ivhb:Anbaute } FILTER NOT EXISTS { ?g ivhb:istKleinbaute true }
+      BIND(STR(?tk) AS ?tk2) } }
+}</pre></details></td></tr>
+</tbody></table></div>
+</section>
 <section id="Hinweis_RaumUnterDecke">
-<h3>8.21 ivhb:Hinweis_RaumUnterDecke</h3>
+<h3>8.22 ivhb:Hinweis_RaumUnterDecke</h3>
 <p><code>https://w3id.org/ivhb#Hinweis_RaumUnterDecke</code></p>
 <p class="typ">a <a href="http://www.w3.org/ns/shacl#SPARQLRule">sh:SPARQLRule</a></p>
 <p><em>Hinweis · Raum nicht bis zur Decke modelliert</em></p>
@@ -1582,7 +1722,7 @@ CONSTRUCT { ?r &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?h } WHERE {
 </tbody></table></div>
 </section>
 <section id="Hinweis_ZoneOderKanton">
-<h3>8.22 ivhb:Hinweis_ZoneOderKanton</h3>
+<h3>8.23 ivhb:Hinweis_ZoneOderKanton</h3>
 <p><code>https://w3id.org/ivhb#Hinweis_ZoneOderKanton</code></p>
 <p class="typ">a <a href="http://www.w3.org/ns/shacl#SPARQLRule">sh:SPARQLRule</a></p>
 <p><em>Hinweis · Zone oder Kanton</em></p>
@@ -1591,43 +1731,53 @@ CONSTRUCT { ?r &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?h } WHERE {
 <tr><th>sh:order</th><td>1206</td></tr>
 <tr><th>ivhba:regelart</th><td><a href="../ableitung.html#Hinweis">ivhba:Hinweis</a></td></tr>
 <tr><th>sh:prefixes</th><td><a href="../ivhb.html#Regeln">ivhb:Regeln</a></td></tr>
-<tr><th>sh:construct</th><td><details><summary>CONSTRUCT { ?g &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?txt } WHERE {
-  { ?g a …</summary><pre>
-CONSTRUCT { ?g &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?txt } WHERE {
+<tr><th>sh:construct</th><td><details><summary>CONSTRUCT { ?g &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?txt . ?hz &lt;https://w3i …</summary><pre>
+CONSTRUCT { ?g &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?txt . ?hz &lt;https://w3id.org/ivhb/ableitung#hinweisFokus&gt; ?g ; &lt;https://w3id.org/ivhb/ableitung#hinweisText&gt; ?txt ; &lt;https://w3id.org/ivhb/ableitung#hinweisZu&gt; ?zu } WHERE {
   { ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?z ivhb:regelt ?h . ?h ivhb:hinweisText ?t .
-    OPTIONAL { ?z ivhb:hinweisFundstelle ?f . ?f ivhb:hinweisart ?h ; ivhb:artikel ?a . OPTIONAL { ?f ivhb:randtitel ?rt } }
-    BIND(IF(BOUND(?a), CONCAT(STR(?t), &quot; (&quot;, STR(?a), IF(BOUND(?rt), CONCAT(&quot; «&quot;, STR(?rt), &quot;»&quot;), &quot;&quot;), &quot;)&quot;), STR(?t)) AS ?txt)
+    OPTIONAL { ?z ivhb:hinweisFundstelle ?f . ?f ivhb:hinweisart ?h ; ivhb:artikel ?a . OPTIONAL { ?f ivhb:randtitel ?rt } OPTIONAL { ?f ivhb:hinweisInhalt ?inh }
+               OPTIONAL { ?f &lt;https://w3id.org/ivhb/ableitung#hinweisZu&gt; ?zf } }
+    # mit ivhb:hinweisInhalt sagt der Hinweis, was die BZO regelt und was die Prüfung tut, statt des allgemeinen Texts der Hinweisart
+    BIND(IF(BOUND(?inh), CONCAT(STR(?inh), &quot; (&quot;, STR(?a), &quot;)&quot;),
+         IF(BOUND(?a), CONCAT(STR(?t), &quot; (&quot;, STR(?a), IF(BOUND(?rt), CONCAT(&quot; «&quot;, STR(?rt), &quot;»&quot;), &quot;&quot;), &quot;)&quot;), STR(?t))) AS ?txt)
+    # eine Fundstelle mit ivhb:nurMitKleinbauten gilt nur, wenn das Modell mindestens zwei Kleinbauten oder Anbauten hat
+    FILTER(!BOUND(?f) || NOT EXISTS { ?f ivhb:nurMitKleinbauten true } || EXISTS { ?gk a bot:Building . { ?gk a ivhb:Anbaute } UNION { ?gk ivhb:istKleinbaute true }
+                                                                                    ?gk2 a bot:Building . { ?gk2 a ivhb:Anbaute } UNION { ?gk2 ivhb:istKleinbaute true } FILTER(?gk2 != ?gk) })
     # Auslegung, nicht amtlich bestätigt: Zweifelsregel nur, wenn das Gebäude eine Hauptwohnseite braucht (Einstufen_HauptwohnseitePflicht) und nicht genau eine hat
     FILTER(NOT EXISTS { ?h ivhb:nurBeiUnklarerHauptwohnseite true } || (EXISTS { ?g ivhb:hauptwohnseitePflicht true } &amp;&amp;
       (NOT EXISTS { ?s0 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true } ||
-       EXISTS { ?s1 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true . ?s2 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true . FILTER(?s1 != ?s2) })))
+       EXISTS { ?s1 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true . ?s2 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true . FILTER NOT EXISTS { ?s1 ivhb:hausseiteMit ?s2 } })))
     # Auslegung, nicht amtlich bestätigt: eine Fundstelle mit ivhb:mass gilt nur, wenn das Grundstück des Gebäudes dieses Mass nicht trägt (z. B. Hangneigung nicht gemessen)
     FILTER(!BOUND(?f) || NOT EXISTS { ?f ivhb:mass ?fm } || NOT EXISTS { ?f ivhb:mass ?fm2 . ?g ivhb:stehtAuf ?gp . ?gp ?fm2 ?fv }) }
   UNION
   { ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?h a ivhb:Hinweisart ; ivhb:hinweisTextKanton ?tk .
     FILTER NOT EXISTS { ?z ivhb:regelt ?h }
+    FILTER NOT EXISTS { ?h &lt;https://w3id.org/ivhb/ableitung#hinweisKurz&gt; ?hk }   # gesammelt in einem Hinweis (Hinweis_NichtGeprueft)
     # die Eigenschaft am Gebäude oder am Grundstück, auf dem es steht (z. B. keine Gewässerabstandslinie in den Daten)
     FILTER(NOT EXISTS { ?h ivhb:kantonNurWenn ?e } || EXISTS { ?h ivhb:kantonNurWenn ?e2 . ?g ?e2 true } || EXISTS { ?h ivhb:kantonNurWenn ?e3 . ?g ivhb:stehtAuf ?gp . ?gp ?e3 true })
     BIND(STR(?tk) AS ?txt) }
   FILTER NOT EXISTS { ?g a ivhb:Anbaute }
   FILTER NOT EXISTS { ?g ivhb:istKleinbaute true }
+  # Zuordnung zur Prüfgrösse (Anzeige): von der Fundstelle, sonst von der Hinweisart; ohne beide keine (allgemeine Liste)
+  OPTIONAL { ?h &lt;https://w3id.org/ivhb/ableitung#hinweisZu&gt; ?zh }
+  BIND(IF(BOUND(?zf), ?zf, ?zh) AS ?zu)
+  BIND(IF(BOUND(?zu), IRI(CONCAT(&quot;urn:hinweiszu:&quot;, MD5(CONCAT(STR(?g), &quot;|&quot;, ?txt)))), ?ohne) AS ?hz)
 }</pre></details></td></tr>
 </tbody></table></div>
 </section>
 <section id="Regeln">
-<h3>8.23 ivhb:Regeln</h3>
+<h3>8.24 ivhb:Regeln</h3>
 <p><code>https://w3id.org/ivhb#Regeln</code></p>
 <p class="typ">a <a href="http://www.w3.org/ns/shacl#NodeShape">sh:NodeShape</a></p>
 <p><em>Allgemeine Regeln</em></p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>sh:declare</th><td>[ sh:prefix ivhb ; sh:namespace https://w3id.org/ivhb# ]<br>[ sh:prefix bot ; sh:namespace https://w3id.org/bot# ]<br>[ sh:prefix rdfs ; sh:namespace http://www.w3.org/2000/01/rdf-schema# ]</td></tr>
-<tr><th>sh:rule</th><td><a href="../ivhb.html#Grenze_VorlageErben">ivhb:Grenze_VorlageErben</a><br><a href="../ivhb.html#Grenze_OperatorVomMass">ivhb:Grenze_OperatorVomMass</a><br><a href="../ivhb.html#Grenze_BedingungVomMass">ivhb:Grenze_BedingungVomMass</a><br><a href="../ivhb.html#Grenze_Gruppieren">ivhb:Grenze_Gruppieren</a><br><a href="../ivhb.html#Ermitteln_Messgrundstueck">ivhb:Ermitteln_Messgrundstueck</a><br><a href="../ivhb.html#Ermitteln_Kontext">ivhb:Ermitteln_Kontext</a><br><a href="../ivhb.html#Einstufen_NachEinstufungsregel">ivhb:Einstufen_NachEinstufungsregel</a><br><a href="../ivhb.html#Einstufen_Restklasse">ivhb:Einstufen_Restklasse</a><br><a href="../ivhb.html#Hinweis_GeschossOhneRaeume">ivhb:Hinweis_GeschossOhneRaeume</a><br><a href="../ivhb.html#Hinweis_RaumUnterDecke">ivhb:Hinweis_RaumUnterDecke</a><br><a href="../ivhb.html#Einstufen_NameWidersprichtKlasse">ivhb:Einstufen_NameWidersprichtKlasse</a><br><a href="../ivhb.html#Ermitteln_UeberschreitungJeGebaeude">ivhb:Ermitteln_UeberschreitungJeGebaeude</a><br><a href="../ivhb.html#Ermitteln_GeschosseZaehlen">ivhb:Ermitteln_GeschosseZaehlen</a><br><a href="../ivhb.html#Grenze_Anwendbar">ivhb:Grenze_Anwendbar</a><br><a href="../ivhb.html#Grenze_BesterRang">ivhb:Grenze_BesterRang</a><br><a href="../ivhb.html#Grenze_MitZuschlaegen">ivhb:Grenze_MitZuschlaegen</a><br><a href="../ivhb.html#Grenze_AusAnderemMass">ivhb:Grenze_AusAnderemMass</a><br><a href="../ivhb.html#Grenze_GrenzabstandEcke">ivhb:Grenze_GrenzabstandEcke</a><br><a href="../ivhb.html#Hinweis_BedingungsmassFehlt">ivhb:Hinweis_BedingungsmassFehlt</a><br><a href="../ivhb.html#Hinweis_Ausblick">ivhb:Hinweis_Ausblick</a><br><a href="../ivhb.html#Urteil_NichtAnwendbar">ivhb:Urteil_NichtAnwendbar</a><br><a href="../ivhb.html#Hinweis_ZoneOderKanton">ivhb:Hinweis_ZoneOderKanton</a><br><a href="../ivhb.html#Hinweis_KeineLinie">ivhb:Hinweis_KeineLinie</a><br><a href="../ivhb.html#Urteil_NichtGeregelt">ivhb:Urteil_NichtGeregelt</a><br><a href="../ivhb.html#Urteil_ZustandGrund">ivhb:Urteil_ZustandGrund</a><br><a href="../ivhb.html#Urteil_NichtPruefbarGruende">ivhb:Urteil_NichtPruefbarGruende</a></td></tr>
+<tr><th>sh:rule</th><td><a href="../ivhb.html#Grenze_VorlageErben">ivhb:Grenze_VorlageErben</a><br><a href="../ivhb.html#Grenze_OperatorVomMass">ivhb:Grenze_OperatorVomMass</a><br><a href="../ivhb.html#Grenze_BedingungVomMass">ivhb:Grenze_BedingungVomMass</a><br><a href="../ivhb.html#Grenze_Gruppieren">ivhb:Grenze_Gruppieren</a><br><a href="../ivhb.html#Ermitteln_Messgrundstueck">ivhb:Ermitteln_Messgrundstueck</a><br><a href="../ivhb.html#Ermitteln_Kontext">ivhb:Ermitteln_Kontext</a><br><a href="../ivhb.html#Einstufen_NachEinstufungsregel">ivhb:Einstufen_NachEinstufungsregel</a><br><a href="../ivhb.html#Einstufen_Restklasse">ivhb:Einstufen_Restklasse</a><br><a href="../ivhb.html#Hinweis_GeschossOhneRaeume">ivhb:Hinweis_GeschossOhneRaeume</a><br><a href="../ivhb.html#Hinweis_RaumUnterDecke">ivhb:Hinweis_RaumUnterDecke</a><br><a href="../ivhb.html#Einstufen_NameWidersprichtKlasse">ivhb:Einstufen_NameWidersprichtKlasse</a><br><a href="../ivhb.html#Ermitteln_UeberschreitungJeGebaeude">ivhb:Ermitteln_UeberschreitungJeGebaeude</a><br><a href="../ivhb.html#Ermitteln_GeschosseZaehlen">ivhb:Ermitteln_GeschosseZaehlen</a><br><a href="../ivhb.html#Grenze_Anwendbar">ivhb:Grenze_Anwendbar</a><br><a href="../ivhb.html#Grenze_BesterRang">ivhb:Grenze_BesterRang</a><br><a href="../ivhb.html#Grenze_MitZuschlaegen">ivhb:Grenze_MitZuschlaegen</a><br><a href="../ivhb.html#Grenze_AusAnderemMass">ivhb:Grenze_AusAnderemMass</a><br><a href="../ivhb.html#Grenze_GrenzabstandEcke">ivhb:Grenze_GrenzabstandEcke</a><br><a href="../ivhb.html#Hinweis_BedingungsmassFehlt">ivhb:Hinweis_BedingungsmassFehlt</a><br><a href="../ivhb.html#Hinweis_Ausblick">ivhb:Hinweis_Ausblick</a><br><a href="../ivhb.html#Urteil_NichtAnwendbar">ivhb:Urteil_NichtAnwendbar</a><br><a href="../ivhb.html#Hinweis_ZoneOderKanton">ivhb:Hinweis_ZoneOderKanton</a><br><a href="../ivhb.html#Hinweis_NichtGeprueft">ivhb:Hinweis_NichtGeprueft</a><br><a href="../ivhb.html#Hinweis_KeineLinie">ivhb:Hinweis_KeineLinie</a><br><a href="../ivhb.html#Urteil_NichtGeregelt">ivhb:Urteil_NichtGeregelt</a><br><a href="../ivhb.html#Urteil_ZustandGrund">ivhb:Urteil_ZustandGrund</a><br><a href="../ivhb.html#Urteil_NichtPruefbarGruende">ivhb:Urteil_NichtPruefbarGruende</a></td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Sammelknoten der Regeln des Regelkerns; das Recht kennt ihn nicht.</td></tr>
 </tbody></table></div>
 </section>
 <section id="Urteil_NichtAnwendbar">
-<h3>8.24 ivhb:Urteil_NichtAnwendbar</h3>
+<h3>8.25 ivhb:Urteil_NichtAnwendbar</h3>
 <p><code>https://w3id.org/ivhb#Urteil_NichtAnwendbar</code></p>
 <p class="typ">a <a href="http://www.w3.org/ns/shacl#SPARQLRule">sh:SPARQLRule</a></p>
 <p><em>Urteil · nicht anwendbar</em></p>
@@ -1646,7 +1796,7 @@ CONSTRUCT { ?f ivhb:nichtAnwendbar ?q } WHERE {
 </tbody></table></div>
 </section>
 <section id="Urteil_NichtGeregelt">
-<h3>8.25 ivhb:Urteil_NichtGeregelt</h3>
+<h3>8.26 ivhb:Urteil_NichtGeregelt</h3>
 <p><code>https://w3id.org/ivhb#Urteil_NichtGeregelt</code></p>
 <p class="typ">a <a href="http://www.w3.org/ns/shacl#SPARQLRule">sh:SPARQLRule</a></p>
 <p><em>Urteil · nicht geregelt oder nicht anwendbar</em></p>
@@ -1676,7 +1826,7 @@ CONSTRUCT { ?f ?zustand ?p } WHERE {
 </tbody></table></div>
 </section>
 <section id="Urteil_NichtPruefbar">
-<h3>8.26 ivhb:Urteil_NichtPruefbar</h3>
+<h3>8.27 ivhb:Urteil_NichtPruefbar</h3>
 <p><code>https://w3id.org/ivhb#Urteil_NichtPruefbar</code></p>
 <p class="typ">a <a href="http://www.w3.org/ns/shacl#NodeShape">sh:NodeShape</a></p>
 <p><em>Urteil · nicht prüfbar</em></p>
@@ -1689,7 +1839,7 @@ CONSTRUCT { ?f ?zustand ?p } WHERE {
 </tbody></table></div>
 </section>
 <section id="Urteil_NichtPruefbarGruende">
-<h3>8.27 ivhb:Urteil_NichtPruefbarGruende</h3>
+<h3>8.28 ivhb:Urteil_NichtPruefbarGruende</h3>
 <p><code>https://w3id.org/ivhb#Urteil_NichtPruefbarGruende</code></p>
 <p class="typ">a <a href="http://www.w3.org/ns/shacl#SPARQLRule">sh:SPARQLRule</a></p>
 <p><em>Urteil · Gründe für «nicht prüfbar»</em></p>
@@ -1798,7 +1948,9 @@ CONSTRUCT { ?f ivhb:nichtPruefbar ?grund } WHERE {
     FILTER NOT EXISTS { ?mx a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?bx }
     FILTER NOT EXISTS { ?mbg ivhb:bezugGrenze ?bgx . FILTER(STRSTARTS(STR(?mbg), CONCAT(STR(?f), &quot;__&quot;, STRAFTER(STR(?pp), &quot;#&quot;), &quot;__&quot;))) }  # Grenze_MitZuschlaegen
     ?pp rdfs:label ?l . FILTER(LANG(?l) = &quot;de&quot;) ?bx rdfs:label ?lb . FILTER(LANG(?lb) = &quot;de&quot;)
-    BIND(CONCAT(STR(?l), &quot;: Grenze fehlt, weil &quot;, STR(?lb), &quot; an diesem Fokus nicht geprüft ist&quot;) AS ?grund) }
+    BIND(IF(?bx = ivhb:grenzAbstand &amp;&amp; EXISTS { ?f ivhb:baulinienAbstand ?blx . FILTER(?blx &lt; 0) },   # Seite über der Verkehrsbaulinie (§ 264 Abs. 1 PBG)
+         CONCAT(STR(?l), &quot; nicht beurteilt: die Seite liegt über der Verkehrsbaulinie, dort gilt die Baulinie (kein Grenzabstand)&quot;),
+         CONCAT(STR(?l), &quot;: Grenze fehlt, weil &quot;, STR(?lb), &quot; an diesem Fokus nicht geprüft ist&quot;)) AS ?grund) }
   UNION
   # Ein gezähltes Geschoss, dessen Räume die nötige Angabe nicht tragen (Ermitteln_GeschosseZaehlen zählt dann nicht)
   { ?mp a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?m . FILTER NOT EXISTS { ?mp ivhb:ist ?ix } BIND(?f AS ?g)
@@ -1834,7 +1986,7 @@ CONSTRUCT { ?f ivhb:nichtPruefbar ?grund } WHERE {
 </tbody></table></div>
 </section>
 <section id="Urteil_Vergleichen">
-<h3>8.28 ivhb:Urteil_Vergleichen</h3>
+<h3>8.29 ivhb:Urteil_Vergleichen</h3>
 <p><code>https://w3id.org/ivhb#Urteil_Vergleichen</code></p>
 <p class="typ">a <a href="http://www.w3.org/ns/shacl#NodeShape">sh:NodeShape</a></p>
 <p><em>Urteil · Vergleichen</em></p>
@@ -1847,7 +1999,7 @@ CONSTRUCT { ?f ivhb:nichtPruefbar ?grund } WHERE {
 </tbody></table></div>
 </section>
 <section id="Urteil_ZustandGrund">
-<h3>8.29 ivhb:Urteil_ZustandGrund</h3>
+<h3>8.30 ivhb:Urteil_ZustandGrund</h3>
 <p><code>https://w3id.org/ivhb#Urteil_ZustandGrund</code></p>
 <p class="typ">a <a href="http://www.w3.org/ns/shacl#SPARQLRule">sh:SPARQLRule</a></p>
 <p><em>Urteil · Grund des Zustands</em></p>
@@ -1919,7 +2071,7 @@ CONSTRUCT { ?n a ivhb:Zustandsgrund ; ivhb:grundFokus ?f ; ivhb:grundMass ?p ; i
 </tbody></table></div>
 </section>
 <section id="DQ_DachVorhanden">
-<h3>8.30 ivhba:DQ_DachVorhanden</h3>
+<h3>8.31 ivhba:DQ_DachVorhanden</h3>
 <p><code>https://w3id.org/ivhb/ableitung#DQ_DachVorhanden</code></p>
 <p class="typ">a <a href="http://www.w3.org/ns/shacl#NodeShape">sh:NodeShape</a></p>
 <div class="t"><table><tbody>
@@ -1930,7 +2082,7 @@ CONSTRUCT { ?n a ivhb:Zustandsgrund ; ivhb:grundFokus ?f ; ivhb:grundMass ?p ; i
 </tbody></table></div>
 </section>
 <section id="DQ_GrundstuecksflaecheAusAV">
-<h3>8.31 ivhba:DQ_GrundstuecksflaecheAusAV</h3>
+<h3>8.32 ivhba:DQ_GrundstuecksflaecheAusAV</h3>
 <p><code>https://w3id.org/ivhb/ableitung#DQ_GrundstuecksflaecheAusAV</code></p>
 <p class="typ">a <a href="http://www.w3.org/ns/shacl#NodeShape">sh:NodeShape</a></p>
 <div class="t"><table><tbody>
@@ -1938,7 +2090,7 @@ CONSTRUCT { ?n a ivhb:Zustandsgrund ; ivhb:grundFokus ?f ; ivhb:grundMass ?p ; i
 </tbody></table></div>
 </section>
 <section id="DQ_IsExternalImModell">
-<h3>8.32 ivhba:DQ_IsExternalImModell</h3>
+<h3>8.33 ivhba:DQ_IsExternalImModell</h3>
 <p><code>https://w3id.org/ivhb/ableitung#DQ_IsExternalImModell</code></p>
 <p class="typ">a <a href="http://www.w3.org/ns/shacl#NodeShape">sh:NodeShape</a></p>
 <div class="t"><table><tbody>

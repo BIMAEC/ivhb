@@ -1789,6 +1789,68 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/geo3d#lotLinien",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "MULTIPOINT ZM aus geo3d:ueberEbene"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTILINESTRING Z: je Punkt mit M über 0 eine lotrechte Linie vom Terrain bis zur Ebene; ohne solchen Punkt leer"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Zeigt: wo und wie weit eine Ebene über dem Terrain liegt, als Linien zum Darstellen. Einheit: Koordinaten in m (EPSG:2056), Höhe in m ü. M. (LN02).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Lotrechte Linien über Terrain",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Je Punkt (e, n, h, m) mit m > 0 die Strecke von (e, n, h) nach (e, n, h + m).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#scopeNote": [
+   {
+    "@value": "Ohne Punkt mit m > 0: MULTILINESTRING Z EMPTY. Nur zum Darstellen; kein Mass.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#note": [
+   {
+    "@value": "Signatur: geo3d:lotLinien(p: MULTIPOINT ZM) → MULTILINESTRING Z.",
+    "@language": "de"
+   },
+   {
+    "@value": "Einordnung (c): eigene Funktion.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Eigene Festlegung: zeigt die Ausragung eines Geschosses über das Terrain, IVHB Anhang 1, Ziffer 6.2.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/geo3d#ueberEbene",
   "@type": [
    "https://w3id.org/ivhb/geo3d#Funktion"
@@ -1913,6 +1975,68 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/geo3d#traufRuecksprungLinie",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Umriss oben, Umriss unten, Schwelle eindeutige Längsachse, Höhe z"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Messlinie zu geo3d:traufRuecksprung: lotrecht von der Fassade oben bis zur Flucht unten, an der massgebenden Traufseite"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Zeigt: wo der Rücksprung der Traufseiten gemessen ist (Anzeige). Einheit: LINESTRING Z in LV95, Höhe z in m ü. M.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Messlinie des Rücksprungs an der Traufe",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Dieselbe Wahl wie geo3d:traufRuecksprung (Achse mit dem grössten Wert, Richtung mit dem kleineren Rücksprung). Die Linie beginnt in der Mitte der Fassade oben (Ecken des oberen Umrisses bis 1 cm hinter der äussersten) und läuft lotrecht zur Fassade so weit wie der Rücksprung, auf der Höhe z.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#scopeNote": [
+   {
+    "@value": "Ohne Rücksprung (0): LINESTRING EMPTY. Leer oder entartet: ungebunden.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#note": [
+   {
+    "@value": "Signatur: geo3d:traufRuecksprungLinie(oben: geo:wktLiteral, unten: geo:wktLiteral, e: xsd:double, z: xsd:double) → LINESTRING Z.",
+    "@language": "de"
+   },
+   {
+    "@value": "Einordnung (c): eigene Funktion.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Eigene Festlegung: Anzeige des Rücksprungs eines Attikageschosses, IVHB Anhang 1, Ziffer 6.4.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/geo3d#dachNeigung",
   "@type": [
    "https://w3id.org/ivhb/geo3d#Funktion"
@@ -1970,6 +2094,192 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Eigene Festlegung: Neigung eines Dachs für Dachgeschoss und Dachaufbauten.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#strassenAbschnitt",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Parzelle, Strassengebiet (GEOMETRYCOLLECTION), Angrenzend (m), Länge (m), Knick (Grad), Nummer"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "LINESTRING: der Abschnitt mit dieser Nummer (ab 0) der Parzellengrenze an der Strasse; ohne ihn Fehler (kein Wert)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Teile der Parzellengrenze an der Strasse, geteilt an einem Knick der Sehnen über die Länge und wo die Strassenparzelle wechselt; eine Kurve bleibt ein Abschnitt. Einheit: Koordinaten in m (LV95).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Strassenabschnitt der Parzellengrenze",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Kanten des äusseren Rings höchstens Angrenzend vom Strassengebiet, aufeinanderfolgend zu Zügen; ein Zug wird geteilt, wo die Sehnen über die Länge vor und nach einem Punkt um mehr als den Knick abweichen (je Knick der stärkste Punkt), und wo die nächste Strassenparzelle wechselt.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#scopeNote": [
+   {
+    "@value": "Knickpunkte höchstens die Länge auseinander zählen als ein Knick. Liegt der ganze Ring an Strassen, beginnt er an der stärksten Ecke.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#note": [
+   {
+    "@value": "Signatur: geo3d:strassenAbschnitt(parzelle: geo:wktLiteral, strassen: xsd:string, ang: xsd:double, laenge: xsd:double, knick: xsd:double, i: xsd:integer) → LINESTRING.",
+    "@language": "de"
+   },
+   {
+    "@value": "Einordnung (c): eigene Funktion.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Eigene Festlegung: ein Strassenabstand je Strassenabschnitt, nicht je Seite.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#dachJePunkt",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punkte MULTIPOINT, TINs (GEOMETRYCOLLECTION), Lücke (m)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT Z: je Punkt die Höhe der Dachoberseite als durchgehende Fläche (Auslegung, nicht amtlich bestätigt)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: je Punkt die höchste Höhe der Oberseiten im Grundriss höchstens die Lücke daneben, nie über den Ecken eines Dreiecks. Einheit: m.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Dachoberkante je Punkt als Fläche",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Je Punkt das Maximum über die Oberseiten-Dreiecke: im Dreieck die Höhe der Ebene, sonst die Höhe des im Grundriss nächsten Punkts seiner Kanten, wenn er höchstens die Lücke entfernt ist.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#scopeNote": [
+   {
+    "@value": "Senkrechte Dreiecke fallen weg. Ohne Dreieck in der Lücke: ungebunden (NaN).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#note": [
+   {
+    "@value": "Signatur: geo3d:dachJePunkt(p: MULTIPOINT, netze: GEOMETRYCOLLECTION von TIN Z, luecke: xsd:double m) → MULTIPOINT Z.",
+    "@language": "de"
+   },
+   {
+    "@value": "Einordnung (c): eigene Funktion.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Eigene Festlegung: die Oberkante läuft über die Lücken zwischen Sparren durch.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#pfettenNeigung",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TINs (GEOMETRYCOLLECTION), Streckung"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Neigung (Grad) eines Dachs aus waagrechten Pfetten, aus dem Anstieg der Oberkante (Auslegung, nicht amtlich bestätigt)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Anstieg von der tiefsten zur höchsten Pfette über den waagrechten Abstand ihrer Achsen; nur wenn alle Elemente langgestreckt sind. Einheit: Grad.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Dachneigung aus Pfetten",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "atan(Höhenunterschied der Oberkanten von tiefster und höchster Pfette / waagrechter Abstand ihrer Mitten quer zur Achse der höchsten). Achse: Hauptrichtung der Eckpunkte im Grundriss.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#scopeNote": [
+   {
+    "@value": "Nur wenn es mindestens zwei Elemente gibt, jedes mindestens Streckung mal länger als breit, und die Oberkanten verschieden sind; sonst ungebunden.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#note": [
+   {
+    "@value": "Signatur: geo3d:pfettenNeigung(netze: GEOMETRYCOLLECTION von TIN Z, streckung: xsd:double) → xsd:double, Grad.",
+    "@language": "de"
+   },
+   {
+    "@value": "Einordnung (c): eigene Funktion.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Eigene Festlegung: Dachform eines Pfettendachs ohne tragende Sparren.",
     "@language": "de"
    }
   ]
@@ -2165,13 +2475,69 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/geo3d#teilZurSeite",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Teil, Seite, Umriss, Schritt"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT Z der Punkte des Teils, die der Seite am nächsten liegen"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: die Punkte eines Teils (Kanten in Schritten abgetastet), für die keine andere Seite des Umrisses näher liegt; leer, wenn sie nicht zwei Schritte entlang der Seite reichen. Einheit: Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Teil zur Seite",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Die Punkte eines Teils, die einer Seite des Umrisses am nächsten liegen; die Kanten des Teils werden dafür in gleichen Schritten abgetastet.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#scopeNote": [
+   {
+    "@value": "Gleich weit von zwei Seiten: zu beiden. Leer, wenn die Punkte nicht mindestens zwei Schritte entlang der Seite reichen (nur eine Ecke).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#note": [
+   {
+    "@value": "Signatur: geo3d:teilZurSeite(teil: TIN, seite: Linie, umriss: Polygon, schritt: xsd:double) → MULTIPOINT Z.",
+    "@language": "de"
+   },
+   {
+    "@value": "Einordnung (c): kein Begriff in GeoSPARQL 1.1.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/geo3d#restTeile",
   "@type": [
    "https://w3id.org/ivhb/geo3d#Funktion"
   ],
   "https://w3id.org/ivhb/geo3d#eingang": [
    {
-    "@value": "Geometrie a, Geometrie b, Mindestfläche"
+    "@value": "Geometrie a, Geometrie b, Mindestfläche, Schliessmass, Vereinfachungsmass, Berührungsspalt"
    }
   ],
   "https://w3id.org/ivhb/geo3d#ergebnis": [
@@ -2199,13 +2565,13 @@
   ],
   "http://www.w3.org/2004/02/skos/core#scopeNote": [
    {
-    "@value": "Wie geo3d:differenz, dann zerlegt in die einzelnen Polygone; Teile unter der Mindestfläche fallen weg. Ohne Rest: GEOMETRYCOLLECTION EMPTY.",
+    "@value": "Wie geo3d:differenz, dann je Polygon Fugen geschlossen und Rand vereinfacht wie bei der Fassadenflucht (nur äusserer Ring); Teile unter der Mindestfläche fallen weg. Ohne Rest: GEOMETRYCOLLECTION EMPTY.",
     "@language": "de"
    }
   ],
   "http://www.w3.org/2004/02/skos/core#note": [
    {
-    "@value": "Signatur: geo3d:restTeile(a: Fläche, b: Fläche, mindestflaeche: xsd:double) → GEOMETRYCOLLECTION von POLYGON.",
+    "@value": "Signatur: geo3d:restTeile(a: Fläche, b: Fläche, mindestflaeche: xsd:double, schliessen: xsd:double, vereinfachen: xsd:double, beruehrung: xsd:double) → GEOMETRYCOLLECTION von POLYGON.",
     "@language": "de"
    },
    {
@@ -3451,6 +3817,76 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/geo3d#grenzLinien",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Flucht einer Seite, alle Fluchten des Baukörpers («|»-getrennt), Parzelle, Verkehrsbaulinien (leer: keine), Art (0 oder 1), optional Rand im Streifen lotrecht vor der Seite (dann gehört jedes Teilstück mit Rand darin zur Seite, Linien nur dorthin, ohne Baulinie)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTILINESTRING: je Grenze (Folge von Teilstücken der Parzellengrenze, zu denen die Flucht am nächsten liegt) die kürzeste Linie, Punkt an der Flucht und Punkt an der Grenze (Art 0) oder an der Baulinie davor (Art 1); keine Linie: Fehler (kein Wert)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: die kürzeste Linie von der Fassade zu jeder Grenze, zur Anzeige. Einheit: Koordinaten in m (LV95).",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "kürzeste Linie je Grenze",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Je Grenze die kürzeste Linie von der Fassadenflucht. Grenze: Folge aufeinanderfolgender Teilstücke der Parzellengrenze, deren nächste Flucht des Baukörpers diese ist.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#scopeNote": [
+   {
+    "@value": "Teilstück: Kanten des Rings, gerade Folgen bis 2° zusammengefasst, kürzer als 0,3 m ohne Linie. Gleich nah innerhalb 1e-6 m: die Flucht näher an der Mitte des Teilstücks, dann die erste. Baulinie: erster Schnitt weiter als 0,01 m.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#note": [
+   {
+    "@value": "Signatur: geo3d:grenzLinien(flucht: xsd:string, alle: xsd:string, parzelle: geo:wktLiteral, baulinien: xsd:string, art: xsd:integer, vorne: geo:wktLiteral (optional)) → MULTILINESTRING. Mit vorne: jedes Teilstück mit Rand darin gehört zur Seite, Linien nur zu diesem Rand, keine Baulinie.",
+    "@language": "de"
+   },
+   {
+    "@value": "Einordnung (c): eigene Funktion, zusammengesetzt aus geof:boundary und geof:distance.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Eigene Festlegung: Anzeige der Abstände zu jeder Grenze, ohne Urteil.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+   {
+    "@id": "http://www.opengis.net/def/function/geosparql/distance"
+   },
+   {
+    "@id": "http://www.opengis.net/def/function/geosparql/boundary"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/geo3d#kuerzesteLinie",
   "@type": [
    "https://w3id.org/ivhb/geo3d#Funktion"
@@ -3648,7 +4084,7 @@
   ],
   "https://w3id.org/ivhb/geo3d#eingang": [
    {
-    "@value": "Seite (LINESTRING), Umriss, Parzelle, Tiefe, angrenzend, Spiel, Strassengebiete (Sammlung), Verkehrsbaulinien (Sammlung)"
+    "@value": "Seite (LINESTRING), Umriss, Parzelle, Tiefe, angrenzend, Spiel, Strassengebiete (Sammlung), Verkehrsbaulinien (Sammlung), optional alle (xsd:boolean)"
    }
   ],
   "https://w3id.org/ivhb/geo3d#ergebnis": [
@@ -3670,7 +4106,7 @@
   ],
   "http://www.w3.org/2004/02/skos/core#definition": [
    {
-    "@value": "Wahr, wenn mindestens drei von fünf Strahlen bei 10, 30, 50, 70 und 90 % der Seite nach aussen den Parzellenrand im Strassengebiet treffen oder bis dahin plus Spiel eine Verkehrsbaulinie erreichen.",
+    "@value": "Wahr, wenn mindestens drei von fünf Strahlen bei 10, 30, 50, 70 und 90 % der Seite nach aussen den Parzellenrand im Strassengebiet treffen oder bis dahin plus Spiel eine Verkehrsbaulinie erreichen; mit «alle» wahr nur, wenn jeder Strahl mit Treffer das tut.",
     "@language": "de"
    }
   ],
@@ -3682,7 +4118,7 @@
   ],
   "http://www.w3.org/2004/02/skos/core#note": [
    {
-    "@value": "Signatur: geo3d:anStrasse(seite: LINESTRING, u: POLYGON, parzelle: POLYGON, tiefe: m, angrenzend: m, spiel: m, strassen: GEOMETRYCOLLECTION, baulinien: GEOMETRYCOLLECTION) → xsd:boolean.",
+    "@value": "Signatur: geo3d:anStrasse(seite: LINESTRING, u: POLYGON, parzelle: POLYGON, tiefe: m, angrenzend: m, spiel: m, strassen: GEOMETRYCOLLECTION, baulinien: GEOMETRYCOLLECTION[, alle: xsd:boolean]) → xsd:boolean.",
     "@language": "de"
    },
    {
@@ -3699,6 +4135,68 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Eigene Festlegung: Gebäudeseite an einer Strasse, für Strassen- und Grenzabstand.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#ohneHinterLinie",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Rand vor der Seite (Linien), Seite (LINESTRING), Umriss, Verkehrsbaulinien (Sammlung), optional leer (xsd:boolean)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTILINESTRING; ohne Linien der Rand unverändert; bleibt nichts: der Rand unverändert, mit leer eine leere Geometrie"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: welche Teile des Parzellenrands vor einer Seite nicht hinter einer Verkehrsbaulinie liegen, lotrecht zur Seite gesehen. Einheit: Koordinaten in m.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Rand vor der Seite ohne den hinter der Baulinie",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#definition": [
+   {
+    "@value": "Die Teile des Parzellenrands vor der Seite, deren lotrechte Verbindung zur Seite keine Verkehrsbaulinie kreuzt.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#scopeNote": [
+   {
+    "@value": "Geprüft in Schritten von 5 cm, Wechsel auf 0.01 mm genau. Ohne Linien: der Rand unverändert; bleibt kein Teil: der Rand unverändert, mit «leer» eine leere Geometrie.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#note": [
+   {
+    "@value": "Signatur: geo3d:ohneHinterLinie(vorne: MULTILINESTRING, seite: LINESTRING, u: POLYGON, baulinien: GEOMETRYCOLLECTION[, leer: xsd:boolean]) → MULTILINESTRING.",
+    "@language": "de"
+   },
+   {
+    "@value": "Einordnung (c): eigene Funktion.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "§ 264 Abs. 1 PBG",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Hinter einer Verkehrsbaulinie bestimmt die Baulinie den Abstand, nicht der Grenzabstand.",
     "@language": "de"
    }
   ]
@@ -4650,7 +5148,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Misst: Punkte ohne Höhe bekommen sie linear aus den Nachbarn mit Höhe (am Ende die des nächsten), wenn einer höchstens die Lücke entfernt ist. Einheit: m; Koordinaten in m (EPSG:2056).",
+    "@value": "Misst: Punkte ohne Höhe bekommen sie linear aus den Nachbarn mit Höhe (am Ende fortgesetzt mit der Neigung der zwei nächsten), wenn einer höchstens die Lücke entfernt ist. Einheit: m; Koordinaten in m (EPSG:2056).",
     "@language": "de"
    }
   ],
@@ -4662,7 +5160,7 @@
   ],
   "http://www.w3.org/2004/02/skos/core#definition": [
    {
-    "@value": "Ein Punkt ohne Höhe bekommt die Höhe linear zwischen dem vorigen und dem nächsten Punkt mit Höhe; am Anfang oder Ende die des nächsten Punkts mit Höhe. Nur bis zur Lücke vom nächsten Punkt mit Höhe.",
+    "@value": "Ein Punkt ohne Höhe bekommt die Höhe linear zwischen dem vorigen und dem nächsten Punkt mit Höhe; am Anfang oder Ende fortgesetzt mit der Neigung der zwei nächsten Punkte mit Höhe (nur einer: dessen Höhe). Nur bis zur Lücke vom nächsten Punkt mit Höhe.",
     "@language": "de"
    }
   ],

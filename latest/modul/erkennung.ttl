@@ -236,7 +236,7 @@ ivhba:erk_Bauteil a ivhba:Erkennung ;
   ivhba:erkennt bot:Element ; ivhba:klasse ifc43:IfcElement ; ivhba:ziel bot:Element ;
   ivhba:abbildung ivhba:abb_Bauteil_Ifc43 , ivhba:abb_Bauteil_Klasse , ivhba:abb_Bauteil_Name , ivhba:abb_Bauteil_Merkmale , ivhba:abb_Bauteil_Klassifikationen ,
     ivhba:abb_Bauteil_imGeschoss , ivhba:abb_Bauteil_direktImGeschoss , ivhba:abb_Bauteil_TeilVon , ivhba:abb_Bauteil_Oeffnung , ivhba:abb_Bauteil_OverallWidth , ivhba:abb_Bauteil_OverallHeight ,
-    ivhba:abb_Wand_IsExternal , ivhba:abb_Vorhangfassade_IsExternal , ivhba:abb_Platte_LoadBearing .
+    ivhba:abb_Wand_IsExternal , ivhba:abb_Vorhangfassade_IsExternal , ivhba:abb_Platte_LoadBearing , ivhba:abb_Platte_Material .
 
 ivhba:abb_Bauteil_Ifc43 a ivhba:Abbildung ; ivhba:reihe 0 ; ivhba:praedikat rdf:type ; ivhba:berechnetDurch "Die IFC-4.3-Klasse des Elements, mit dem vordefinierten Typ, wo es eine Unterklasse dafür gibt, und mit ihren Oberklassen."@de ;
   dct:source "bSDD IFC 4.3"@de ;
@@ -280,6 +280,9 @@ ivhba:abb_Wand_IsExternal a ivhba:Abbildung ; ivhba:nurFuer ifc43:IfcWall ; ivhb
 
 ivhba:abb_Vorhangfassade_IsExternal a ivhba:Abbildung ; ivhba:nurFuer ifc43:IfcCurtainWall ; ivhba:facette "property" ; ivhba:merkmal bsddp:IsExternal ;
   ivhba:propertySet "Pset_CurtainWallCommon" ; ivhba:datentyp "IFCBOOLEAN" ; ivhba:enthaltenIn ivhba:abb_Bauteil_Merkmale .
+
+ivhba:abb_Platte_Material a ivhba:Abbildung ; ivhba:reihe 13 ; ivhba:nurFuer ifc43:IfcPlate ; ivhba:facette "material" ; ivhba:praedikat ifcp:Material ;
+  ivhba:berechnetDurch "Name und Kategorie jedes Materials der Platte (IfcRelAssociatesMaterial, sonst das ihres Typs), je ein Wert."@de .
 
 ivhba:abb_Platte_LoadBearing a ivhba:Abbildung ; ivhba:nurFuer ifc43:IfcSlab , ifc43:IfcBeam ; ivhba:facette "property" ; ivhba:merkmal bsddp:LoadBearing ;
   ivhba:propertySet "Pset_SlabCommon" , "Pset_BeamCommon" ; ivhba:datentyp "IFCBOOLEAN" ; ivhba:enthaltenIn ivhba:abb_Bauteil_Merkmale ;
@@ -376,7 +379,7 @@ ivhba:erk_VorspringenderGebaeudeteil a ivhba:Erkennung ;
 ivhba:erk_Dachkonstruktion a ivhba:Erkennung ;
   rdfs:label "Dachkonstruktion"@de ; ivhba:gruppe "A" ;
   dct:source "IVHB Anhang 1, Ziffern 5.1–5.3 (Begriff im Text)" ;
-  rdfs:comment "Dachelemente samt Bauteilen der Dachkonstruktion (Platten, Stäbe, Träger, ohne Beläge) und freie geneigte Stäbe über dem Gebäude. Es zählen die tragenden (LoadBearing = wahr) über dem Gebäude; trägt keines die Angabe, alle. Wände, Fenster und Türen im Dach nicht (Lukarne = Dachaufbau, § 292 PBG)."@de ; skos:editorialNote "Lukarne als Dachaufbau: Erläuterungen BPUK 2010 S. 11."@de ;
+  rdfs:comment "Dachelemente samt Teilen (ohne Beläge), freie tragende oder geneigte Stäbe und die höchste freie tragende Platte über dem Gebäude. Es zählen die tragenden (LoadBearing = wahr); trägt keines die Angabe, alle. Wände, Fenster und Türen im Dach nicht (Lukarne = Dachaufbau, § 292 PBG)."@de ; skos:editorialNote "Lukarne als Dachaufbau: Erläuterungen BPUK 2010 S. 11."@de ;
   ivhba:erkennt ivhb:Dachkonstruktion ; ivhba:klasse ifc43:IfcRoof , ifc43:IfcSlabROOF ;
   ivhba:abbildung ivhba:abb_Platte_LoadBearing ;
   ivhba:ausgewertetDurch ivhb:Dachkonstruktion , ivhba:giebelseiteRezept .
@@ -413,7 +416,7 @@ ivhba:erk_Geschossboden a ivhba:Erkennung ;
 
 ivhba:erk_Stab a ivhba:Erkennung ;
   rdfs:label "Stab (Balken, Sparren)"@de ; ivhba:gruppe "A" ;
-  rdfs:comment "Balken und Stäbe. Ein freier geneigter Stab über dem Gebäude zählt zur Dachkonstruktion, etwa Sparren ohne Dach."@de ;
+  rdfs:comment "Balken und Stäbe. Ein freier tragender (Pfette) oder geneigter Stab über dem Gebäude zählt zur Dachkonstruktion, etwa Sparren ohne Dach."@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff."@de ;
   ivhba:erkennt ivhb:Dachkonstruktion ; ivhba:schreibtTyp ivhba:Stab ; ivhba:klasse ifc43:IfcMember , ifc43:IfcBeam ;
   ivhba:ausgewertetDurch ivhb:Dachkonstruktion .
@@ -521,9 +524,9 @@ ivhba:ids_07 a ivhba:IdsSpezifikation ; dct:identifier "07" ; ivhba:regel ivhba:
     [ ivhba:reihe 2 ; ivhba:abbildung ivhba:abb_Vorhangfassade_IsExternal ; ivhba:pflicht true ] .
 
 ivhba:ids_08 a ivhba:IdsSpezifikation ; dct:identifier "08" ; ivhba:regel ivhba:erk_TragendesBauteil ;
-  rdfs:label "Dachkonstruktion tragend gekennzeichnet"@de ; ivhba:reihe 8 ; ivhba:pflicht false ;
-  rdfs:comment "Zur Dachkonstruktion zählen die höchsten tragenden Elemente (LoadBearing = wahr), für die Gesamthöhe und je Fassade. Das Dach ist als tragendes und nicht tragendes Element oder als einzelne Sparren modelliert. Trägt kein Dachelement die Angabe, zählen alle, mit Hinweis. Optional."@de ;
-  ivhba:anleitung "Wenn möglich LoadBearing (wahr/falsch) an jeder Platte (Pset_SlabCommon) und jedem Träger (Pset_BeamCommon)."@de ;
+  rdfs:label "Dachkonstruktion tragend gekennzeichnet"@de ; ivhba:reihe 8 ; ivhba:pflicht true ;
+  rdfs:comment "Zur Dachkonstruktion zählen die tragenden Pfetten und Dachplatten (IfcBeam, IfcSlab mit LoadBearing = wahr) über dem Gebäude, für Gesamthöhe, Fassadenhöhe und Kniestock, bei Flach- und Schrägdach. Trägt keines die Angabe, zählen alle Dachelemente, mit Hinweis."@de ;
+  ivhba:anleitung "LoadBearing (wahr/falsch) an jeder Pfette (IfcBeam, Pset_BeamCommon) und Dachplatte (IfcSlab, Pset_SlabCommon), tragend = wahr; ein PredefinedType ROOF ist nicht nötig."@de ;
   ivhba:anforderung [ ivhba:reihe 1 ; ivhba:abbildung ivhba:abb_Platte_LoadBearing ; ivhba:pflicht true ] .
 
 ivhba:ids_09 a ivhba:IdsSpezifikation ; dct:identifier "09" ; ivhba:regel ivhba:erk_Fenster ;

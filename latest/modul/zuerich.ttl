@@ -211,7 +211,7 @@ ivhb:ausnuetzungsziffer ivhb:operator ivhb:Hoechstens .
 ivhb:Hauptwohnseite a owl:Class ; rdfs:subClassOf ivhb:Fassadenabschnitt ;
   skos:definition "Fassadenabschnitt, an dem der grosse Grundabstand gilt; welche Seite es ist, bestimmt das Merkmal der Bau- und Zonenordnung."@de ;
   rdfs:label "Hauptwohnseite"@de ;
-  rdfs:comment "Fassadenabschnitt, an dem der grosse Grundabstand gilt; welche Seite es ist, bestimmt das Merkmal der BZO (z. B. am stärksten nach Süden gerichtet). Je Gebäude genau eine (ivhb:GenauEineHauptwohnseite); sind mehrere Seiten gleich gut, gilt ivhb:hauptwohnseiteMehrdeutig."@de ;
+  rdfs:comment "Fassadenabschnitt, an dem der grosse Grundabstand gilt; welche Seite es ist, bestimmt das Merkmal der BZO (z. B. am stärksten nach Süden gerichtet). Je Gebäude genau eine Hausseite (ivhb:hausseiteMit, alle ihre Abschnitte; ivhb:GenauEineHauptwohnseite)."@de ;
   dct:source "BZO der Gemeinden (Begriff kommunal)"@de ; skos:editorialNote "Abgrenzung und Messweise sind eine eigene Festlegung."@de .
 
 ivhb:AndereGebaeudeseite a owl:Class ; rdfs:subClassOf ivhb:Fassadenabschnitt ;
@@ -315,12 +315,14 @@ ivhb:ZH_HWS_FensterHauptwohnraeume a owl:NamedIndividual ; ivhb:kennung "fenster
   dct:source "BZO Elgg Art. 63 Abs. 4"@de .
 
 # ---- Hauptwohnseite nach Fenstern ----
-ivhb:MA_Fensterflaeche a owl:NamedIndividual ; rdfs:label "grösste Fensterfläche der Hauptwohnräume"@de ; dct:source "Eigene Festlegung"@de .
+ivhb:MA_Fensterflaeche a owl:NamedIndividual ; rdfs:label "grösste Fensterfläche der Hauptwohnräume"@de ; dct:source "Eigene Festlegung"@de ;
+  rdfs:comment "Es zählen Fenster und die Gläser von Vorhangfassaden (Platten, deren Material Glas ist) an Hauptwohnräumen."@de .
 
 ivhb:istHauptwohnraum a owl:DatatypeProperty ; rdfs:domain bot:Space ; rdfs:range xsd:boolean ; rdfs:label "ist Hauptwohnraum"@de ;
   rdfs:comment "Folgt aus den Einstufungsregeln des Kantons; eine Zone kann sie ersetzen."@de ; dct:source "BZO der Gemeinden"@de ; skos:editorialNote "Abgrenzung und Messweise sind eine eigene Festlegung."@de .
 
-ivhb:ZH_HWS_Hauptwohnseite a owl:NamedIndividual ; dct:source "Eigene Festlegung"@de ; ivhb:kennung "hauptwohnseite" ; ivhb:merkmalArt ivhb:MA_NichtAusModell ; rdfs:label "Hauptwohnseite ohne Merkmal"@de .
+ivhb:ZH_HWS_Hauptwohnseite a owl:NamedIndividual ; dct:source "Eigene Festlegung"@de ; ivhb:kennung "hauptwohnseite" ; ivhb:merkmalArt ivhb:MA_Fensterflaeche ; rdfs:label "Hauptwohnseite ohne Merkmal"@de ;
+  rdfs:comment "Die BZO nennt die Hauptwohnseite ohne Merkmal: die Seite mit der grössten Fensterfläche der Hauptwohnräume, mit Hinweis; ohne Fenster an Hauptwohnräumen nicht bestimmbar."@de .
 
 # ---- Zusammenrechnen naher Gebäude ----
 # Zwei Vorlagen für den Messparameter der Zone; ivhb:wert = Schwelle in m («Gebäudeabstand unterschreitet …»). Ohne Wert der Zone
@@ -419,6 +421,10 @@ ivhb:ZH_MP_Geschosshoehe_Gleich a ivhb:Messparameter ; ivhb:festgelegtIn ivhb:Ka
 ivhb:ZH_MP_Fassadenlaenge_Gleich a ivhb:Messparameter ; ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:wert 0.001 ;
   rdfs:label "Hauptwohnseite: Seiten gelten als gleich lang, wenn sie höchstens so viel voneinander abweichen (m)"@de ;
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Toleranz für Fugen und Rundung im Modell, damit Teile, die sich im Bau berühren, auch in der Messung zusammengehören; das Recht nennt keinen Wert."@de .
+
+ivhb:ZH_MP_Hauptwohnseite_FastGleich a ivhb:Messparameter ; ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:wert 0.05 ;
+  rdfs:label "Hauptwohnseite: Fensterflächen oder Fassadenlängen gelten als fast gleich, wenn sie höchstens um diesen Anteil vom grössten Wert abweichen"@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: ab hier nennt ein Hinweis die besonnte Seite, wenn die BZO sie verlangt; das Recht nennt keinen Wert."@de .
 
 ivhb:ZH_MP_Fensterflaeche_Gleich a ivhb:Messparameter ; ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:wert 0.0001 ;
   rdfs:label "Hauptwohnseite: Fensterflächen gelten als gleich gross, wenn sie höchstens so viel voneinander abweichen (m²)"@de ;
@@ -818,14 +824,14 @@ ivhba:fassadenHoeheSeite dct:source "Eigene Festlegung"@de ; skos:editorialNote 
 # haben dieselben Masse; ivhb:istKleinbaute steht für beide.
 # Kleinbaute über Grundfläche und Gesamthöhe, wie § 2a Abs. 1 ABV
 # und Leitfaden 2017 S. 8; gegen beide Texte gelesen 22.11.2026. Die dritte Bedingung
-# «nur Nebennutzflächen» prüft die Einstufung nicht; fehlen Räume, meldet der Bericht «Nutzung nicht prüfbar».
+# «nur Nebennutzflächen» prüft die Einstufung nicht; fehlt die Angabe, meldet der Bericht «Nutzung nicht prüfbar», fehlen Räume ganz, ein Hinweis.
 # Die Masse von § 2a ABV stehen als Bedingungen in diesen zwei
 # Einstufungsregeln (50 m², 4.0 m, 5.0 m bei Schrägdach).
 # Wortlaut § 2a ABV: Abs. 1 «Kleinbauten sind freistehende Gebäude mit einer Grundfläche von höchstens 50 m2, deren Gesamthöhe
 # 4,0 m, bei Schrägdächern 5,0 m, nicht überschreitet und die nur Nebennutzflächen enthalten.» Abs. 2 «Anbauten sind mit einem anderen
 # Gebäude zusammengebaute Gebäude mit einer Grundfläche von höchstens 50 m2, deren Gesamthöhe 4,0 m, bei Schrägdächern 5,0 m, nicht
 # überschreitet und die nur Nebennutzflächen enthalten.» Auslegung, nicht amtlich bestätigt: «nur Nebennutzflächen» = nicht
-# ivhb:hatHauptnutzflaeche; ohne Räume mit Angabe bleibt die Einstufung, Urteil_NichtPruefbarGruende meldet «Nutzung nicht prüfbar». ivhb:schraegdach wird je Baukörper
+# ivhb:hatHauptnutzflaeche; ohne Räume mit Angabe bleibt die Einstufung, Urteil_NichtPruefbarGruendeZH meldet «Nutzung nicht prüfbar» (ohne Räume: Hinweis_NebengebaeudeOhneRaeume). ivhb:schraegdach wird je Baukörper
 # gemessen (ivhba:dachNeigungRezept). Ein Grenzwert auf dieselben Masse wäre für die Einstufung zirkulär (wer sie überschreitet,
 # ist keine Kleinbaute und wird als Hauptgebäude geprüft); nur für im Modell erklärte Anbauten (ivhb:Anbaute) hätte er Sinn.
 ivhb:ZH_Einstufung_Kleinbaute_Flach a ivhb:Einstufungsregel ;
@@ -887,6 +893,28 @@ ivhb:ZH_Einstufung_Attikageschoss a ivhb:Einstufungsregel ;
   rdfs:comment "Bezugsmass der Rückversetzung ist die Höhe vom Boden bis Oberkante Dach (ivhb:geschossHoeheBisDach); es ist austauschbar."@de ;
     skos:editorialNote "Auslegung, nicht amtlich bestätigt: welche Höhe des Attikageschosses als Bezug der Rückversetzung zählt."@de ;
   ivhb:fundstelle "IVHB 6.4; § 275 Abs. 4 PBG; Leitfaden S. 34"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#IVHB_A1_Z6.4> , <https://w3id.org/ivhb/erlasse#PBG_275_Abs4> .
+
+# Anzeige zur Rückversetzung: das verlangte Mass und ob es erfüllt ist, gerechnet wie die Bedingung der Einstufung
+#   (ivhb:MassMindestensAnteilVon: Rücksprung ≥ Anteil × Bezugsmass, am selben Geschoss, ungerundet). Keine Regel liest es.
+ivhb:Regeln
+  sh:rule ivhb:Rechnen_RuecksprungVerlangt .
+ivhb:Rechnen_RuecksprungVerlangt a sh:SPARQLRule ;
+  sh:order 403 ; rdfs:label "Rechnen · verlangter Rücksprung (Anzeige)"@de ; ivhba:regelart ivhba:Rechnen ; sh:prefixes ivhb:Regeln ; sh:construct """
+CONSTRUCT { ?t <https://w3id.org/ivhb/ableitung#ruecksprungVerlangt> ?min ; <https://w3id.org/ivhb/ableitung#ruecksprungErfuellt> ?ok ;
+    <https://w3id.org/ivhb/ableitung#einstufungGrund> ?gr } WHERE {
+  ?r a ivhb:Einstufungsregel ; ivhb:auswahl|ivhb:ausnahme ?b . ?b ivhb:art ivhb:MassMindestensAnteilVon ; ivhb:mass ivhb:ruecksprungTraufseiten ;
+     ivhb:bezugMass ?bb ; ivhb:anteil|ivhb:wertAus/(ivhb:massWert|ivhb:wert) ?ba .
+  ?t ivhb:ruecksprungTraufseiten ?ist ; ?bb ?bbv .
+  BIND(?ba * ?bbv AS ?min) BIND(?ist >= ?min AS ?ok)
+  # vor dem Namenshinweis (sh:order 404), der den Grund anhängt; Zahlen auf cm, mit Komma. Den Grund nur über einem Flachdach
+  #   (die andere Bedingung der Einstufung): ein Dachgeschoss hat auch einen Rücksprungwert, aber die Attika ist dort nicht der Grund
+  BIND(EXISTS { ?t ivhb:flachdachDarunter true } AS ?fd)
+  BIND(xsd:integer(ROUND(xsd:decimal(?ist) * 100)) AS ?ic) BIND(xsd:integer(FLOOR(?ic / 100)) AS ?ie) BIND(?ic - ?ie * 100 AS ?ir)
+  BIND(xsd:integer(ROUND(xsd:decimal(?min) * 100)) AS ?mc) BIND(xsd:integer(FLOOR(?mc / 100)) AS ?me) BIND(?mc - ?me * 100 AS ?mr)
+  BIND(IF(?ok || !?fd, ?ohne, CONCAT("Rücksprung an der Traufseite ", STR(?ie), ",", IF(?ir < 10, "0", ""), STR(?ir), " m, verlangt ", STR(?me), ",",
+       IF(?mr < 10, "0", ""), STR(?mr), " m (§ 275 Abs. 4 PBG): ",
+       IF(EXISTS { ?t a ivhb:Vollgeschoss }, "gilt als Vollgeschoss, ", ""), "kein Attikazuschlag (§ 280 Abs. 2 PBG)")) AS ?gr)
+}""" .
 
 # ---- Einstufung Hauptwohnraum (Hauptwohnseite nach Fenstern) ---------------
 # Kein kantonaler Begriff: Regel für die BZO, die die Hauptwohnseite nach den Fenstern der Hauptwohnräume
@@ -1194,12 +1222,12 @@ ivhb:ZH_MP_Mehrlaenge_Messung a ivhb:Messparameter ;
   ivhb:fundstelle "§§ 22–23 ABV"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#ABV_22-24> ;
   skos:editorialNote "Grenze: § 24 ABV (gegliederte Fassaden) ist nicht abgebildet; die Fassadenlänge wird ohne Gliederung gemessen."@de .
 
-ivhb:H01_Gestaltung a ivhb:Hinweisart ; rdfs:label "Gestaltung, Einordnung, Ortsbild"@de ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:merkmalArt ivhb:MA_NurHinweis ;
+ivhb:H01_Gestaltung a ivhb:Hinweisart ; ivhba:hinweisKurz "Gestaltung und Einordnung (§ 238 PBG)"@de ; rdfs:label "Gestaltung, Einordnung, Ortsbild"@de ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:merkmalArt ivhb:MA_NurHinweis ;
   ivhb:hinweisText "Die BZO stellt Anforderungen an Gestaltung, Einordnung oder Ortsbild. Sie sind nicht messbar und werden nicht geprüft; bitte am Plan prüfen."@de ;
   ivhb:hinweisTextKanton "Bauten, Anlagen und Umschwung sind so zu gestalten, dass mit der baulichen und landschaftlichen Umgebung eine befriedigende Gesamtwirkung erreicht wird, auch bei Materialien und Farben (§ 238 Abs. 1 PBG). Nicht messbar, nicht geprüft; bitte am Plan prüfen."@de ;
   ivhb:fundstelle "§ 238 Abs. 1 PBG; BZO"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#PBG_238_Abs1> ; ivhb:begruendung "BZO der Gemeinde: die Stelle steht am Grenzwert der Zone"@de .
 
-ivhb:H02_Laerm a ivhb:Hinweisart ; rdfs:label "Lärm, Immissionen, Empfindlichkeitsstufe"@de ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:merkmalArt ivhb:MA_NurHinweis ;
+ivhb:H02_Laerm a ivhb:Hinweisart ; ivhba:hinweisKurz "Lärmschutz (LSV)"@de ; rdfs:label "Lärm, Immissionen, Empfindlichkeitsstufe"@de ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:merkmalArt ivhb:MA_NurHinweis ;
   ivhb:hinweisText "Die BZO regelt Lärm oder Immissionen (Empfindlichkeitsstufe, Störfallvorsorge). Der Lärmschutznachweis ist nicht Teil der Prüfung; bitte separat nachweisen."@de ;
   ivhb:hinweisTextKanton "Für den Lärmschutz gilt Bundesrecht (Lärmschutz-Verordnung). Die Empfindlichkeitsstufe der Zone liegt nicht vor. Der Lärmschutznachweis ist nicht Teil der Prüfung; bitte separat nachweisen."@de ;
   ivhb:fundstelle "Lärmschutz-Verordnung des Bundes; BZO"@de ; ivhb:begruendung "BZO der Gemeinde: die Stelle steht am Grenzwert der Zone. Der Lärmschutznachweis ist nicht Teil der Prüfung (Eigene Festlegung)."@de ;
@@ -1218,7 +1246,7 @@ ivhb:H05_Aussenwaende a ivhb:Hinweisart ; rdfs:label "Brennbare Aussenwände"@de
 ivhb:H06_Abstellplaetze a ivhb:Hinweisart ; rdfs:label "Abstellplätze"@de ; ivhb:festgelegtIn ivhb:BauUndZonenordnung ; ivhb:merkmalArt ivhb:MA_NurHinweis ;
   ivhb:hinweisText "Die BZO oder die Parkplatzverordnung der Gemeinde regelt Abstellplätze. Anzahl und Lage werden nicht geprüft."@de .
 
-ivhb:H07_Wohnhygiene a ivhb:Hinweisart ; rdfs:label "Wohnhygiene: Fensterfläche"@de ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:merkmalArt ivhb:MA_NurHinweis ;
+ivhb:H07_Wohnhygiene a ivhb:Hinweisart ; ivhba:hinweisKurz "Fensterfläche der Wohn- und Schlafräume (§ 302 PBG)"@de ; rdfs:label "Wohnhygiene: Fensterfläche"@de ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:merkmalArt ivhb:MA_NurHinweis ;
   ivhb:hinweisTextKanton "Wohn- und Schlafräume brauchen Fenster; die Fensterfläche muss wenigstens einen Zehntel der Bodenfläche betragen (§ 302 Abs. 2 PBG). Das wird nicht geprüft."@de ;
   ivhb:kantonNurWenn ivhb:hatHauptnutzflaeche ;
   ivhb:fundstelle "§ 302 Abs. 2 PBG"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#PBG_302_Abs2> ;
@@ -1253,7 +1281,6 @@ ivhb:H15_Dachform a ivhb:Hinweisart ; rdfs:label "Dachform, Dachgestaltung"@de ;
 
 ivhb:H16_Dachaufbauten a ivhb:Hinweisart ; rdfs:label "Dachaufbauten"@de ; ivhb:festgelegtIn ivhb:KantonalesRecht ; ivhb:merkmalArt ivhb:MA_NurHinweis ;
   ivhb:hinweisText "Die BZO regelt Dachaufbauten, Dacheinschnitte oder Dachfenster. Das wird nicht geprüft."@de ;
-  ivhb:hinweisTextKanton "Dachaufbauten (ohne Kamine, Solaranlagen und kleinere technisch bedingte Aufbauten) dürfen insgesamt höchstens halb so breit sein wie die betreffende Fassade, wo kein anderes Mass bestimmt ist (§ 292 PBG). Das wird nicht geprüft."@de ;
   ivhb:fundstelle "§ 292 PBG; BZO"@de ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#PBG_292> ; ivhb:begruendung "BZO der Gemeinde: die Stelle steht am Grenzwert der Zone"@de .
 
 ivhb:H17_Stellung a ivhb:Hinweisart ; rdfs:label "Stellung, Firstrichtung"@de ; ivhb:festgelegtIn ivhb:BauUndZonenordnung ; ivhb:merkmalArt ivhb:MA_NurHinweis ;
@@ -1266,7 +1293,8 @@ ivhb:H19_Balkone a ivhb:Hinweisart ; rdfs:label "Balkone, Erker, Dachvorsprünge
   ivhb:hinweisText "Die BZO regelt Balkone oder Dachvorsprünge zusätzlich zu § 6c ABV. Nur die kantonale Regel wird geprüft."@de .
 
 ivhb:H20_Messvorschriften a ivhb:Hinweisart ; rdfs:label "Besondere Messvorschriften"@de ; ivhb:festgelegtIn ivhb:BauUndZonenordnung ; ivhb:merkmalArt ivhb:MA_NurHinweis ;
-  ivhb:hinweisText "Die BZO ändert die Messweise. Die Prüfung wendet sie nicht an; Urteile können abweichen."@de .
+  ivhb:hinweisText "Die BZO hat hier eine eigene Messvorschrift. Die Prüfung wendet sie nicht an; Urteile können abweichen."@de ;
+  rdfs:comment "An der Fundstelle sagt ivhb:hinweisInhalt, was die BZO regelt und was die Prüfung tut; der allgemeine Text gilt nur ohne ihn."@de .
 
 ivhb:H21_Bewilligung a ivhb:Hinweisart ; rdfs:label "Bewilligung, Fachberatung, Gutachten"@de ; ivhb:festgelegtIn ivhb:BauUndZonenordnung ; ivhb:merkmalArt ivhb:MA_NurHinweis ;
   ivhb:hinweisText "Die BZO verlangt eine Bewilligung, ein Gutachten oder eine Fachberatung. Das wird nicht geprüft."@de .
@@ -1325,12 +1353,15 @@ ivhb:grenzeAnStrasse a owl:DatatypeProperty ; rdfs:domain ivhb:Fassadenabschnitt
 #    eine Verkehrsbaulinie liegt. § 264 Abs. 1 PBG: der Abstand gegenüber Verkehrsanlagen wird «in erster Linie durch die … Verkehrsbaulinien
 #    bestimmt»; dort prüft ivhb:baulinienUeberschreitung, der Grenzabstand gilt nicht (Bedingung an ivhb:grenzAbstand, zuerich.ttl).
 #    Gemessen wie ivhb:grenzeAnStrasse, nur ohne Strassengebiet: die Linie liegt vor dem Parzellenrand vor der Seite (Spiel
-#    ivhba:MP_Grenze_Vorne_Spiel), in 3 von 5 Strahlen bis ivhba:MP_Grenzabstand_Streifentiefe. Nur «wahr» wird geschrieben.
+#    ivhba:MP_Grenze_Vorne_Spiel), bis ivhba:MP_Grenzabstand_Streifentiefe: bei einer Seite diesseits der Linie (ivhb:baulinienAbstand
+#    nicht negativ) in allen 5 Strahlen, denn steht ein Teil der Seite ohne Linie dazwischen vor der Grenze, gilt dort der
+#    Grenzabstand; bei einer Seite, die die Linie überschreitet, in 3 von 5 (ihre Strahlen beginnen teils jenseits der Linie).
+#    Nur «wahr» wird geschrieben.
 #    Wald- und Gewässerabstandslinie nicht: dort gilt der Grenzabstand zusätzlich. Offen: Eine Seite, die die Linie schon
 #    überschreitet, sieht die Linie nicht vor sich: dort gilt der Grenzabstand weiter (die Überschreitung ist ohnehin verletzt).
 ivhb:baulinieVorSeite a owl:DatatypeProperty ; rdfs:domain ivhb:Fassadenabschnitt ; rdfs:range xsd:boolean ;
   rdfs:label "Verkehrsbaulinie vor der Seite"@de ;
-  rdfs:comment "Messwert je Seite: zwischen der Seite und dem Parzellenrand davor liegt eine Verkehrsbaulinie. Dann ist der Grenzabstand an der Seite nicht massgebend (§ 264 Abs. 1 PBG). Nur «wahr» steht im Graphen."@de ;
+  rdfs:comment "Messwert je Seite: zwischen der Seite und dem Parzellenrand davor liegt auf der ganzen Seite eine Verkehrsbaulinie. Dann ist der Grenzabstand an der Seite nicht massgebend (§ 264 Abs. 1 PBG). Nur «wahr» steht im Graphen."@de ;
   dct:source "§ 264 Abs. 1 PBG"@de .
 
 ivhb:anrechenbareGeschossflaeche a owl:DatatypeProperty ; rdfs:domain ivhb:Grundstueck ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M2 ;
@@ -1385,7 +1416,11 @@ ivhb:baulinieVorSeite ivhba:imPruefeingang true .
 
 ivhb:grenzeAnStrasse ivhba:benoetigt geo3d:Baukoerper ; ivhba:geo3d ivhba:grenzeAnStrasseRezept .
 
-ivhb:baulinieVorSeite ivhba:benoetigt geo3d:Baukoerper ; ivhba:geo3d ivhba:baulinieVorSeiteRezept .
+ivhb:baulinieVorSeite ivhba:benoetigt geo3d:Baukoerper , ivhb:baulinienAbstand ; ivhba:geo3d ivhba:baulinieVorSeiteRezept .
+
+ivhba:MP_Dachaufbau_Technisch a ivhb:Messparameter ; ivhb:parameter "technik" , "lüftung" , "lueftung" , "klima" , "lift" , "abluft" , "wärmepumpe" , "waermepumpe" ;
+  rdfs:label "Dachaufbau bei Flachdach: Elemente mit diesem Namensteil sind kleinere technisch bedingte Aufbauten und zählen nicht (§ 292 PBG); der Hinweis bittet, die Grösse zu prüfen"@de ;
+  dct:source "§ 292 PBG"@de ; skos:editorialNote "Abgrenzung und Messweise sind eine eigene Festlegung: technisch bedingt am Namen erkannt, kein Grössenmass (§ 292 PBG nennt keines); die Grösse prüft der Mensch."@de .
 
 ivhba:MP_Dachaufbau_Ausnahme a ivhb:Messparameter ; ivhb:parameter "kamin" , "schornstein" , "cheminee" , "chimney" , "solar" , "photovolt" ;
   rdfs:label "Dachaufbau und Bauvolumen: Elemente mit diesem Namensteil zählen nicht (Kamine, Solaranlagen; § 292 PBG; Leitfaden ZH 2017 S. 40)"@de ;
@@ -1759,10 +1794,23 @@ ivhb:Regeln
   # Die Merkmale der Zone (ivhb:merkmalArt der Kennung im Messparameter)
   # schränken die Seiten ein (längere Seite, dann beste Himmelsrichtung); unter den verbleibenden gilt die günstigste (grösster Grenzabstand).
   # Liegt vor keiner davon eine Grenze, gilt die günstigste aller Seiten. Ohne Merkmal oder «frei wählbar»: die günstigste Seite.
+  # Verglichen werden Hausseiten (ivhb:hausseiteMit: gleich gerichtete Abschnitte eines Gebäudes): Länge und Fensterfläche als Summe,
+  #   Grenzabstand als kleinster Wert der Abschnitte; Hauptwohnseite sind alle Abschnitte der gewählten Hausseite.
   # Merkmal nicht aus dem Modell bestimmbar (z. B. Fenster der Hauptwohnräume) und kein anderes: keine Hauptwohnseite, nur der kleine
   # Grundabstand (Urteil_NichtPruefbarGruende nennt es).
   # Merkmale je Gebäude
-  sh:rule ivhb:Einstufen_HauptwohnseiteMerkmal .
+  sh:rule ivhb:Einstufen_Hausseite , ivhb:Einstufen_HauptwohnseiteMerkmal .
+
+ivhb:Einstufen_Hausseite a sh:SPARQLRule ;
+  sh:order 600 ; rdfs:label "Einstufen · Hausseite"@de ; ivhba:regelart ivhba:Einstufen ; sh:prefixes ivhb:Regeln ; sh:construct """
+CONSTRUCT { ?s ivhb:hausseiteMit ?s2 } WHERE {
+  { ?s a ivhb:Fassadenabschnitt . BIND(?s AS ?s2) }  # jeder Abschnitt, auch ohne Azimut
+  UNION
+  { ?s a ivhb:Fassadenabschnitt ; ivhb:seiteVon ?g ; ivhb:azimut ?a1 .
+    ?s2 a ivhb:Fassadenabschnitt ; ivhb:seiteVon ?g ; ivhb:azimut ?a2 .
+    ivhb:ZH_MP_Mehrlaenge_Winkel ivhb:wert ?wmax .
+    BIND(ABS(?a1 - ?a2) AS ?d0) BIND(IF(?d0 > 180, 360 - ?d0, ?d0) AS ?d) FILTER(?d <= ?wmax) }
+}""" .
 
 ivhb:Einstufen_HauptwohnseiteMerkmal a sh:SPARQLRule ;
   sh:order 601 ; rdfs:label "Einstufen · Merkmale der Hauptwohnseite"@de ; ivhba:regelart ivhba:Einstufen ; sh:prefixes ivhb:Regeln ; sh:construct """
@@ -1776,13 +1824,18 @@ ivhb:Regeln
   # Längere Seite (ohne dieses Merkmal: jede Seite)
   sh:rule ivhb:Einstufen_HauptwohnseiteLaenge .
 
-ivhb:Einstufen_HauptwohnseiteLaenge a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_HauptwohnseiteMerkmal, ivhb:Einstufen_HauptwohnseiteFensterFehlen ;
+ivhb:Einstufen_HauptwohnseiteLaenge a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_Hausseite, ivhb:Einstufen_HauptwohnseiteMerkmal, ivhb:Einstufen_HauptwohnseiteFensterFehlen ;
   sh:order 603 ; rdfs:label "Einstufen · Hauptwohnseite: Länge"@de ; ivhba:regelart ivhba:Einstufen ; sh:prefixes ivhb:Regeln ; sh:construct """
 CONSTRUCT { ?s ivhb:hwsLaenge true } WHERE {
-  ?s a ivhb:Fassadenabschnitt ; ivhb:seiteVon ?g .
+  { ?s a ivhb:Fassadenabschnitt ; ivhb:seiteVon ?g . FILTER NOT EXISTS { ?g ivhb:hwsMerkmal ivhb:MA_LaengereSeite } }
+  UNION
+  { # Länge der Hausseite = Summe ihrer Abschnitte; die längste (gleich lang bis ZH_MP_Fassadenlaenge_Gleich)
+    { SELECT ?g (MAX(?L0) AS ?Lmax) WHERE { { SELECT ?g ?s0 (SUM(?l0) AS ?L0) WHERE {
+        ?g ivhb:hwsMerkmal ivhb:MA_LaengereSeite . ?s0 a ivhb:Fassadenabschnitt ; ivhb:seiteVon ?g ; ivhb:hausseiteMit ?t0 . ?t0 ivhb:fassadenLaenge ?l0 } GROUP BY ?g ?s0 } } GROUP BY ?g }
+    { SELECT ?g ?s (SUM(?l) AS ?L) WHERE {
+        ?g ivhb:hwsMerkmal ivhb:MA_LaengereSeite . ?s a ivhb:Fassadenabschnitt ; ivhb:seiteVon ?g ; ivhb:hausseiteMit ?t . ?t ivhb:fassadenLaenge ?l } GROUP BY ?g ?s }
+    ivhb:ZH_MP_Fassadenlaenge_Gleich ivhb:wert ?tfl . FILTER(?L >= ?Lmax - ?tfl) }
   FILTER NOT EXISTS { ?sx ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true }
-  FILTER(NOT EXISTS { ?g ivhb:hwsMerkmal ivhb:MA_LaengereSeite } || EXISTS { ?s ivhb:fassadenLaenge ?l .
-         FILTER NOT EXISTS { ?s2 a ivhb:Fassadenabschnitt ; ivhb:seiteVon ?g ; ivhb:fassadenLaenge ?l2 . ivhb:ZH_MP_Fassadenlaenge_Gleich ivhb:wert ?tfl . FILTER(?l2 > ?l + ?tfl) } })
 }""" .
 
 ivhb:Regeln
@@ -1811,31 +1864,42 @@ CONSTRUCT { ?s ivhb:hwsRichtung true } WHERE {
 
 ivhb:Regeln
   # Die günstigste Seite (grösster Grenzabstand) unter den Seiten der Auswahl nach Richtung; liegt vor keiner eine Grenze, unter allen Seiten.
+  # Eine Seite über der Verkehrsbaulinie hat keinen Grenzabstand (es gilt die Baulinie); sie bleibt Kandidatin und zählt als ungünstigste.
   # Eine Anbaute (?g a ivhb:Anbaute) hat keine Hauptwohnseite; ebenso eine Kleinbaute oder Anbaute nach den
   # Einstufungsregeln (ivhb:istKleinbaute).
   # Verglichen wird der Wert, den der grosse Grenzabstand prüft: ivhb:istAus der Vorlage mit der Bedingung istHauptwohnseite
   # (lotrecht); fehlt er an der Seite, ivhb:grenzAbstand.
   sh:rule ivhb:Einstufen_HauptwohnseiteGuenstigsteSeite .
 
-ivhb:Einstufen_HauptwohnseiteGuenstigsteSeite a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_NachEinstufungsregel, ivhb:Einstufen_HauptwohnseiteMerkmal, ivhb:Einstufen_HauptwohnseiteFensterFehlen, ivhb:Einstufen_HauptwohnseiteRichtung, ivhb:Einstufen_HauptwohnseiteFensterflaeche ;
+ivhb:Einstufen_HauptwohnseiteGuenstigsteSeite a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_Hausseite, ivhb:Einstufen_NachEinstufungsregel, ivhb:Einstufen_HauptwohnseiteMerkmal, ivhb:Einstufen_HauptwohnseiteFensterFehlen, ivhb:Einstufen_HauptwohnseiteRichtung, ivhb:Einstufen_HauptwohnseiteFensterflaeche ;
   sh:order 606 ; rdfs:label "Einstufen · Hauptwohnseite: günstigste Seite"@de ; ivhba:regelart ivhba:Einstufen ; sh:prefixes ivhb:Regeln ; sh:construct """
-CONSTRUCT { ?s ivhb:istHauptwohnseite true } WHERE {
-  ?s a ivhb:Fassadenabschnitt ; ivhb:seiteVon ?g ; ivhb:grenzAbstand ?ga0 .
-  OPTIONAL { ?vg ivhb:fuerMass ivhb:grenzAbstand ; ivhb:istAus ?q ; (ivhb:auswahl|ivhb:ausnahme) ?bg . ?bg ivhb:art ivhb:EigenschaftWahr ; ivhb:eigenschaft ivhb:istHauptwohnseite .
-             ?s ?q ?gq }
-  BIND(COALESCE(?gq, ?ga0) AS ?ga)
+CONSTRUCT { ?t ivhb:istHauptwohnseite true } WHERE {
+  # Grenzabstand der Hausseite: kleinster Wert ihrer Abschnitte (der Wert, den der grosse Grenzabstand prüft, sonst ivhb:grenzAbstand)
+  { SELECT ?g ?s (MIN(?gx) AS ?ga) WHERE {
+      { ?s a ivhb:Fassadenabschnitt ; ivhb:seiteVon ?g ; ivhb:grenzAbstand ?gs ; ivhb:hausseiteMit ?u . ?u ivhb:grenzAbstand ?gu0 .
+        OPTIONAL { ?vg ivhb:fuerMass ivhb:grenzAbstand ; ivhb:istAus ?q ; (ivhb:auswahl|ivhb:ausnahme) ?bg . ?bg ivhb:art ivhb:EigenschaftWahr ; ivhb:eigenschaft ivhb:istHauptwohnseite .
+                   ?u ?q ?gq }
+        BIND(COALESCE(?gq, ?gu0) AS ?gx) }
+      UNION   # Seite über der Verkehrsbaulinie (ohne Grenzabstand): bleibt Kandidatin, als ungünstigste (wie zuvor nahe an der Grenze); dort gilt die Baulinie
+      { ?s a ivhb:Fassadenabschnitt ; ivhb:seiteVon ?g ; ivhb:hausseiteMit ?u . ?u ivhb:baulinienAbstand ?bu . FILTER(?bu < 0) BIND(-1.0 AS ?gx) } } GROUP BY ?g ?s }
+  ?s ivhb:hausseiteMit ?t .
   FILTER NOT EXISTS { ?g a ivhb:Anbaute }
   FILTER NOT EXISTS { ?g ivhb:istKleinbaute true }  # Kleinbauten und Anbauten nach Einstufen_NachEinstufungsregel haben keine Hauptwohnseite
   FILTER NOT EXISTS { ?sx ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true }
   FILTER NOT EXISTS { ?g ivhb:hwsMerkmal ivhb:MA_NichtAusModell .
     FILTER NOT EXISTS { ?g ivhb:hwsMerkmal ?an . FILTER(?an = ivhb:MA_Richtung || ?an = ivhb:MA_LaengereSeite) } }
-  BIND(EXISTS { ?sk ivhb:seiteVon ?g ; ivhb:hwsRichtung true ; ivhb:grenzAbstand ?gk } AS ?mitKandidat)
+  BIND(EXISTS { ?sk ivhb:seiteVon ?g ; ivhb:hwsRichtung true . { ?sk ivhb:grenzAbstand ?gk } UNION { ?sk ivhb:baulinienAbstand ?bk . FILTER(?bk < 0) } } AS ?mitKandidat)
   FILTER(!?mitKandidat || EXISTS { ?s ivhb:hwsRichtung true })
-  FILTER NOT EXISTS { ?s2 a ivhb:Fassadenabschnitt ; ivhb:seiteVon ?g ; ivhb:grenzAbstand ?ga20 .
-    OPTIONAL { ?vg2 ivhb:fuerMass ivhb:grenzAbstand ; ivhb:istAus ?q2 ; (ivhb:auswahl|ivhb:ausnahme) ?bg2 . ?bg2 ivhb:art ivhb:EigenschaftWahr ; ivhb:eigenschaft ivhb:istHauptwohnseite .
-               ?s2 ?q2 ?gq2 }
-    BIND(COALESCE(?gq2, ?ga20) AS ?ga2) FILTER(?ga2 > ?ga)
-    FILTER(!?mitKandidat || EXISTS { ?s2 ivhb:hwsRichtung true }) }
+  # die grösste unter den Kandidaten (gleich gerechnet wie oben)
+  { SELECT ?g (MAX(?ga2) AS ?best) WHERE {
+      { SELECT ?g ?s2 (MIN(?gx2) AS ?ga2) WHERE {
+          { ?s2 a ivhb:Fassadenabschnitt ; ivhb:seiteVon ?g ; ivhb:grenzAbstand ?gs2 ; ivhb:hausseiteMit ?u2 . ?u2 ivhb:grenzAbstand ?gu20 .
+            OPTIONAL { ?vg2 ivhb:fuerMass ivhb:grenzAbstand ; ivhb:istAus ?q2 ; (ivhb:auswahl|ivhb:ausnahme) ?bg2 . ?bg2 ivhb:art ivhb:EigenschaftWahr ; ivhb:eigenschaft ivhb:istHauptwohnseite .
+                       ?u2 ?q2 ?gq2 }
+            BIND(COALESCE(?gq2, ?gu20) AS ?gx2) }
+          UNION { ?s2 a ivhb:Fassadenabschnitt ; ivhb:seiteVon ?g ; ivhb:hausseiteMit ?u2 . ?u2 ivhb:baulinienAbstand ?bu2 . FILTER(?bu2 < 0) BIND(-1.0 AS ?gx2) } } GROUP BY ?g ?s2 }
+      FILTER(NOT EXISTS { ?sk2 ivhb:seiteVon ?g ; ivhb:hwsRichtung true . { ?sk2 ivhb:grenzAbstand ?gk2 } UNION { ?sk2 ivhb:baulinienAbstand ?bk2 . FILTER(?bk2 < 0) } } || EXISTS { ?s2 ivhb:hwsRichtung true }) } GROUP BY ?g }
+  FILTER(?ga >= ?best)
 }""" .
 
 ivhb:Regeln
@@ -1874,13 +1938,15 @@ ivhb:Regeln
   #   (die mit dem grösseren Grenzabstand), steht am Gebäude ein Hinweis. Das Urteil bleibt.
   sh:rule ivhb:Einstufen_HauptwohnseiteZweifel .
 
-ivhb:Einstufen_HauptwohnseiteZweifel a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_HauptwohnseiteRichtung, ivhb:Einstufen_HauptwohnseiteFensterflaeche, ivhb:Einstufen_HauptwohnseiteGuenstigsteSeite ;
+ivhb:Einstufen_HauptwohnseiteZweifel a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_Hausseite, ivhb:Einstufen_HauptwohnseiteRichtung, ivhb:Einstufen_HauptwohnseiteFensterflaeche, ivhb:Einstufen_HauptwohnseiteGuenstigsteSeite ;
   sh:order 608 ; rdfs:label "Einstufen · Hauptwohnseite im Zweifel: Hinweis"@de ; ivhba:regelart ivhba:Einstufen ; sh:prefixes ivhb:Regeln ; sh:construct """
 CONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?txt } WHERE {
-  { SELECT ?g (COUNT(DISTINCT ?sk) AS ?n) WHERE { ?sk ivhb:seiteVon ?g ; ivhb:hwsRichtung true } GROUP BY ?g HAVING (COUNT(DISTINCT ?sk) > 1) }
+  # je Hausseite ein Kandidat (der mit der kleinsten IRI)
+  { SELECT ?g (COUNT(DISTINCT ?sk) AS ?n) WHERE { ?sk ivhb:seiteVon ?g ; ivhb:hwsRichtung true .
+      FILTER NOT EXISTS { ?sk ivhb:hausseiteMit ?sk2 . ?sk2 ivhb:hwsRichtung true . FILTER(STR(?sk2) < STR(?sk)) } } GROUP BY ?g HAVING (COUNT(DISTINCT ?sk) > 1) }
   ?s ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true ; ivhb:hwsRichtung true .
-  FILTER NOT EXISTS { ?s2 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true . FILTER(?s2 != ?s) }
-  BIND(CONCAT("Hauptwohnseite im Zweifel: ", STR(?n), " Seiten sind nach der Richtung gleich gut; genommen ist die günstigere ",
+  FILTER NOT EXISTS { ?s2 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true . FILTER NOT EXISTS { ?s ivhb:hausseiteMit ?s2 } }
+  BIND(CONCAT("Hauptwohnseite im Zweifel: ", STR(?n), " Hausseiten sind nach der Richtung gleich gut; genommen ist die günstigere ",
               "(grösserer Grenzabstand). Die Gemeinde kann eine andere bestimmen.") AS ?txt)
 }""" .
 
@@ -1966,12 +2032,14 @@ ivhb:Regeln
 
 ivhb:Hinweis_UnterirdischeBauteAusgenommen a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_NachEinstufungsregel ;
   sh:order 412 ; rdfs:label "Hinweis · unterirdische Baute, Geländer und Brüstungen"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
-CONSTRUCT { ?b <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
+CONSTRUCT { ?b <https://w3id.org/ivhb/ableitung#hinweis> ?h . ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?b ; <https://w3id.org/ivhb/ableitung#hinweisText> ?h ; <https://w3id.org/ivhb/ableitung#hinweisElement> ?e2 } WHERE {
   { SELECT ?b (GROUP_CONCAT(DISTINCT ?en; separator=", ") AS ?liste) WHERE {
       ?b a bot:Building , ivhb:UnterirdischeBaute . ?st ivhb:geschossVon ?b ; bot:containsElement/bot:hasSubElement* ?e . ?e a ivhb:Absturzsicherung .
       OPTIONAL { ?e rdfs:label ?el }
-      BIND(CONCAT(COALESCE(STR(?el), "ohne Name"), " (", STR(?e), ")") AS ?en) } GROUP BY ?b }
+      BIND(COALESCE(STR(?el), "ohne Name") AS ?en) } GROUP BY ?b }
   BIND(CONCAT("Unterirdische Baute: Geländer und Brüstungen nicht mitgemessen (§ 2b ABV): ", ?liste) AS ?h)
+  BIND(IRI(CONCAT("urn:hinweiszu:", MD5(CONCAT(STR(?b), "|", ?h)))) AS ?hz)
+  ?st2 ivhb:geschossVon ?b ; bot:containsElement/bot:hasSubElement* ?e2 . ?e2 a ivhb:Absturzsicherung .
 }""" .
 
 ivhb:Regeln
@@ -1981,39 +2049,60 @@ ivhb:Regeln
   #   den Seiten: nicht prüfbar, ob die Baute Öffnungen gegen Nachbargrundstücke hat; die Abstände an ihren Seiten erhalten kein Urteil.
   sh:rule ivhb:Hinweis_UnterniveaubauteOeffnungen .
 
+ivhb:Regeln
+  # Nebengebäude ohne Räume: als Kleinbaute oder Anbaute eingestuft (Fläche und Höhe nach § 2a ABV), aber ohne Räume im Modell;
+  #   «nur Nebennutzflächen» wird angenommen (Eigene Festlegung). Hinweis am Baukörper mit Länge × Breite; kein «nicht prüfbar». Kein Urteil.
+  sh:rule ivhb:Hinweis_NebengebaeudeOhneRaeume .
+
+ivhb:Hinweis_NebengebaeudeOhneRaeume a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_NachEinstufungsregel ;
+  sh:order 411 ; rdfs:label "Hinweis · Nebengebäude ohne Räume"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
+CONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
+  ?f a bot:Building ; ivhb:istKleinbaute true . FILTER NOT EXISTS { ?f ivhb:hatHauptnutzflaeche ?hx }
+  FILTER NOT EXISTS { ?fst ivhb:geschossVon ?f ; bot:hasSpace ?fr }
+  OPTIONAL { ?f ivhb:gebaeudeLaenge ?l } OPTIONAL { ?f ivhb:gebaeudeBreite ?b }
+  BIND(xsd:integer(ROUND(xsd:decimal(?l) * 10)) AS ?lc) BIND(xsd:integer(FLOOR(?lc / 10)) AS ?le)
+  BIND(xsd:integer(ROUND(xsd:decimal(?b) * 10)) AS ?bc) BIND(xsd:integer(FLOOR(?bc / 10)) AS ?be)
+  BIND(IF(BOUND(?lc) && BOUND(?bc), CONCAT(" ", STR(?le), ",", STR(?lc - ?le * 10), " × ", STR(?be), ",", STR(?bc - ?be * 10), " m"), "") AS ?mass)
+  BIND(EXISTS { ?f a ivhb:Anbaute } AS ?anbau)
+  BIND(CONCAT(IF(?anbau, "Anbaute", "Nebengebäude"), ?mass, " ohne Räume im Modell, als ", IF(?anbau, "Anbaute", "Kleinbaute"),
+              " mit nur Nebennutzflächen angenommen (§ 2a ABV), bitte prüfen") AS ?h)
+}""" .
+
 ivhb:Hinweis_UnterniveaubauteOeffnungen a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_NachEinstufungsregel ;
   sh:order 410 ; rdfs:label "Hinweis · Öffnungen der Unterniveaubaute"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
-CONSTRUCT { ?b <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
+CONSTRUCT { ?b <https://w3id.org/ivhb/ableitung#hinweis> ?h . ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?b ; <https://w3id.org/ivhb/ableitung#hinweisText> ?h ; <https://w3id.org/ivhb/ableitung#hinweisElement> ?o2 } WHERE {
   ?b a bot:Building , ivhb:Unterniveaubaute . FILTER NOT EXISTS { ?b a ivhb:UnterirdischeBaute }
   OPTIONAL { SELECT ?b (COUNT(DISTINCT ?o) AS ?n) (GROUP_CONCAT(DISTINCT ?on; separator=", ") AS ?alle) WHERE {
       ?o ivhb:anSeite ?s . ?s ivhb:seiteVon ?b . OPTIONAL { ?o rdfs:label ?ol }
-      BIND(CONCAT(COALESCE(STR(?ol), "ohne Name"), " (", STR(?o), ")") AS ?on) } GROUP BY ?b }
+      BIND(CONCAT(IF(BOUND(?ol), CONCAT("«", IF(CONTAINS(STR(?ol), ":"), STRBEFORE(STR(?ol), ":"), STR(?ol)), "»"), "ohne Namen")) AS ?on) } GROUP BY ?b }
   OPTIONAL { SELECT ?b (GROUP_CONCAT(DISTINCT ?gn; separator=", ") AS ?grenze) WHERE {
       ?g ivhb:anSeite ?sg . ?sg ivhb:seiteVon ?b ; ivhb:grenzAbstand ?ga . OPTIONAL { ?g rdfs:label ?gl }
-      BIND(CONCAT(COALESCE(STR(?gl), "ohne Name"), " (", STR(?g), ")") AS ?gn) } GROUP BY ?b }
+      BIND(CONCAT(IF(BOUND(?gl), CONCAT("«", IF(CONTAINS(STR(?gl), ":"), STRBEFORE(STR(?gl), ":"), STR(?gl)), "»"), "ohne Namen")) AS ?gn) } GROUP BY ?b }
   BIND(IF(COALESCE(?n, 0) = 0,
        "Unterniveaubaute: an keiner Seite ein Fenster oder eine Tür im Modell; ob sie Öffnungen gegen Nachbargrundstücke hat (§ 269 PBG), ist nicht prüfbar. Über ihre Grenz- und Gebäudeabstände gibt es darum kein Urteil.",
-       CONCAT("Unterniveaubaute, Öffnungen gezählt (§ 269 PBG; Fenster und Türen an ihren Seiten): ", ?alle,
-              IF(BOUND(?grenze) && ?grenze != "", CONCAT(". Davon an Seiten mit Grenzabstand: ", ?grenze), ". Keine davon an einer Seite mit Grenzabstand"))) AS ?h)
+       IF(BOUND(?grenze) && ?grenze != "",
+          CONCAT("Unterniveaubaute mit Öffnungen an Seiten mit Grenzabstand: ", ?grenze, ". Darum werden ihre Grenz- und Gebäudeabstände geprüft (§ 269 PBG)."),
+          CONCAT("Unterniveaubaute: Öffnungen nur an Seiten ohne Grenzabstand (", ?alle, ") (§ 269 PBG)."))) AS ?h)
+  BIND(IRI(CONCAT("urn:hinweiszu:", MD5(CONCAT(STR(?b), "|", ?h)))) AS ?hz)
+  OPTIONAL { ?o2 ivhb:anSeite ?so2 . ?so2 ivhb:seiteVon ?b }
 }""" .
 
 ivhb:Regeln
 
-  # Hinweis_NaeherbauMitZustimmung (§ 270 Abs. 3 PBG): unterschreitet eine Seite den Grenzabstand, ein Hinweis, dass ein
-  #   Näherbaurecht es eventuell erlaubt; ebenso an der Gebäudeecke (ivhb:grenzAbstandEcke). Das Urteil bleibt «verletzt»; die Vereinbarung steht nicht im Modell. Zahlen mit Dezimalkomma.
-  #   Nicht an Seiten, deren Rand an die Strasse grenzt (ivhb:grenzeAnStrasse).
+  # Hinweis_NaeherbauMitZustimmung (§ 270 Abs. 3 PBG): unterschreitet eine Seite den Grenzabstand (auch an der Gebäudeecke,
+  #   ivhb:grenzAbstandEcke), einmal je Gebäude ein Hinweis, dass ein Näherbaurecht es erlauben kann. Ohne Werte und ohne Ecken: die Urteile
+  #   nennen sie. Das Urteil bleibt «verletzt»; die Vereinbarung steht nicht im Modell. Nicht an Seiten, deren Rand an die Strasse grenzt
+  #   (ivhb:grenzeAnStrasse).
   sh:rule ivhb:Hinweis_NaeherbauMitZustimmung .
 
 ivhb:Hinweis_NaeherbauMitZustimmung a sh:SPARQLRule ; ivhba:braucht ivhb:Grenze_MitZuschlaegen, ivhb:Grenze_AusAnderemMass, ivhb:Grenze_GrenzabstandEcke ;
   sh:order 1201 ; rdfs:label "Hinweis · Näherbau mit Zustimmung"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
-CONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
-  VALUES (?pm ?wo) { (ivhb:grenzAbstand "") (ivhb:grenzAbstandEcke " über die Gebäudeecke") }
+CONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
+  VALUES ?pm { ivhb:grenzAbstand ivhb:grenzAbstandEcke }
   ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pm ; ivhb:ist ?ist ; ivhb:grenzeUnten ?min . FILTER(?ist < ?min)
   FILTER NOT EXISTS { ?f ivhb:grenzeAnStrasse true }   # nur gegen Nachbarparzellen (ohne Angabe: Hinweis bleibt)
-  BIND(xsd:integer(ROUND(xsd:decimal(?ist) * 100)) AS ?ic) BIND(xsd:integer(FLOOR(?ic / 100)) AS ?ie) BIND(?ic - ?ie * 100 AS ?ir)
-  BIND(xsd:integer(ROUND(xsd:decimal(?min) * 100)) AS ?mc) BIND(xsd:integer(FLOOR(?mc / 100)) AS ?me) BIND(?mc - ?me * 100 AS ?mr)
-  BIND(CONCAT("Grenzabstand", ?wo, " ", STR(?ie), ",", IF(?ir < 10, "0", ""), STR(?ir), " m (min ", STR(?me), ",", IF(?mr < 10, "0", ""), STR(?mr),
-              " m). Eventuell möglich mit Näherbaurecht (§ 270 Abs. 3 PBG); genauer prüfen.") AS ?h)
+  ?f (ivhb:traufteilVon/ivhb:seiteVon)|ivhb:seiteVon ?g .
+  BIND("Näherbaurecht (§ 270 Abs. 3 PBG): Mit Zustimmung des Nachbarn kann der Grenzabstand unterschritten werden." AS ?h)
 }""" .
 
 # Genau eine Hauptwohnseite je Gebäude mit Seiten (SHACL Core)
@@ -2021,8 +2110,12 @@ ivhb:GenauEineHauptwohnseite a sh:NodeShape ; rdfs:label "genau eine Hauptwohnse
   sh:targetSubjectsOf ivhb:hauptwohnseitePflicht ;
   sh:property [ sh:path ivhb:hatSeite ;
     sh:qualifiedValueShape [ sh:property [ sh:path ivhb:istHauptwohnseite ; sh:hasValue true ] ] ;
-    sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
-    sh:message "Das Gebäude hat nicht genau eine Hauptwohnseite."@de ] .
+    sh:qualifiedMinCount 1 ;
+    sh:message "Das Gebäude hat nicht genau eine Hauptwohnseite."@de ] ;
+  # zwei Hauptwohnseiten, die nicht zur selben Hausseite gehören
+  sh:sparql [ sh:message "Das Gebäude hat nicht genau eine Hauptwohnseite."@de ; sh:prefixes ivhb:Regeln ; sh:select """
+SELECT DISTINCT $this ?path WHERE { $this ivhb:hatSeite ?s1 , ?s2 . ?s1 ivhb:istHauptwohnseite true . ?s2 ivhb:istHauptwohnseite true .
+  FILTER NOT EXISTS { ?s1 ivhb:hausseiteMit ?s2 } BIND(ivhb:hatSeite AS ?path) }""" ] .
 
 # ====================================================================================================
 # Zürcher Regeln: Schicht 4 wie die übrigen Regeln
@@ -2136,6 +2229,59 @@ CONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
   BIND(CONCAT(STR(?k), " ", ?art, IF(?k = 1, " als Vollgeschoss", " als Vollgeschosse"), " angerechnet (§ 276 Abs. 2 PBG)") AS ?h)
 }""" .
 
+# Anzeige_UntergeschossEinstufung: am Geschoss, warum es Untergeschoss ist oder nicht (§ 275 Abs. 3 PBG): Ausragung im Mittel und höchstens
+#   gegen die Grenzen der Einstufungsregel, als Anzeige (ivhba:geschossAnzeige) und mit den Messlinien (ivhba:ugAusragungMesslinie aus
+#   ivhba:ugAusragungLinien). Für jedes Untergeschoss und für jedes Vollgeschoss, das ein Untergeschoss sein könnte: Name wie
+#   ivhb:namenshinweis der Einstufungsregel, oder unter einem Geschoss mit dem Namen EG oder Erdgeschoss. Nur bei diesem zweiten Fall ein
+#   Hinweis (es zählt als Vollgeschoss); ein gewöhnliches Untergeschoss bekommt keinen. Kein Urteil.
+ivhb:Regeln
+  sh:rule ivhb:Anzeige_UntergeschossEinstufung .
+ivhb:Anzeige_UntergeschossEinstufung a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_NachEinstufungsregel, ivhb:Einstufen_Restklasse ;
+  sh:order 403 ; rdfs:label "Hinweis · Einstufung als Untergeschoss"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
+CONSTRUCT { ?st <https://w3id.org/ivhb/ableitung#geschossAnzeige> ?anz . ?st <https://w3id.org/ivhb/ableitung#ugAusragungMesslinie> ?lin .
+            ?hf <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
+  ?st a bot:Storey ; ivhb:ugAusragungMittel ?mi ; ivhb:ugAusragungMaximum ?mx .
+  ivhb:ZH_Einstufung_Untergeschoss ivhb:namenshinweis ?nh .
+  ivhb:ZH_Untergeschoss_Mittel ivhb:massWert ?gmi . ivhb:ZH_Untergeschoss_Maximum ivhb:massWert ?gmx .
+  OPTIONAL { ?st rdfs:label ?l0 }
+  OPTIONAL { ?st <https://w3id.org/ivhb/ableitung#ugAusragungLinien> ?lin }
+  BIND(EXISTS { ?st a ivhb:Untergeschoss } AS ?ug)
+  BIND(EXISTS { ?st a ivhb:Vollgeschoss } && ((BOUND(?l0) && REGEX(LCASE(STR(?l0)), ?nh))
+       || EXISTS { ?st <https://w3id.org/ivhb/ableitung#hoeheWelt> ?zs . ?gb bot:hasStorey ?st , ?se . ?se rdfs:label ?le ; <https://w3id.org/ivhb/ableitung#hoeheWelt> ?ze .
+                   FILTER(?ze > ?zs && REGEX(LCASE(STR(?le)), "^eg([^a-z]|$)|erdgeschoss")) }) AS ?vg)
+  FILTER(?ug || ?vg)
+  BIND(COALESCE(CONCAT(" «", STR(?l0), "»"), "") AS ?name)
+  BIND(xsd:integer(ROUND(xsd:decimal(?mi) * 100)) AS ?ac) BIND(xsd:integer(FLOOR(?ac / 100)) AS ?ae) BIND(?ac - ?ae * 100 AS ?ar)
+  BIND(xsd:integer(ROUND(xsd:decimal(?mx) * 100)) AS ?bc) BIND(xsd:integer(FLOOR(?bc / 100)) AS ?be) BIND(?bc - ?be * 100 AS ?br)
+  BIND(xsd:integer(ROUND(xsd:decimal(?gmi) * 100)) AS ?cc) BIND(xsd:integer(FLOOR(?cc / 100)) AS ?ce) BIND(?cc - ?ce * 100 AS ?cr)
+  BIND(xsd:integer(ROUND(xsd:decimal(?gmx) * 100)) AS ?dc) BIND(xsd:integer(FLOOR(?dc / 100)) AS ?de) BIND(?dc - ?de * 100 AS ?dr)
+  BIND(CONCAT("Boden des Geschosses darüber im Mittel ", STR(?ae), ",", IF(?ar < 10, "0", ""), STR(?ar), " m über dem Terrain (höchstens ",
+              STR(?ce), ",", IF(?cr < 10, "0", ""), STR(?cr), " m), an der höchsten Stelle ", STR(?be), ",", IF(?br < 10, "0", ""), STR(?br),
+              " m (höchstens ", STR(?de), ",", IF(?dr < 10, "0", ""), STR(?dr), " m) (§ 275 Abs. 3 PBG)") AS ?mass)
+  BIND(CONCAT(IF(?ug, "Untergeschoss: ", "zählt als Vollgeschoss, nicht als Untergeschoss: "), ?mass) AS ?anz)
+  BIND(IF(?ug, ?ohne, ?st) AS ?hf)
+  BIND(CONCAT("Geschoss", ?name, " zählt als Vollgeschoss, nicht als Untergeschoss: ", ?mass) AS ?h)
+}""" .
+
+# Anzeige_KniestockEinstufung: Kniestockhöhe des Geschosses unter dem Dach gegen die Grenze der Einstufung als Dachgeschoss, als Anzeige
+#   (ivhba:geschossAnzeige), vor dem Namenshinweis (sh:order 404), der dann entfällt. Am Dachgeschoss immer; am Vollgeschoss nur, wenn
+#   der Kniestock die Grenze überschreitet (sonst ist er nicht der Grund). Kein Hinweis, kein Urteil.
+ivhb:Regeln
+  sh:rule ivhb:Anzeige_KniestockEinstufung .
+ivhb:Anzeige_KniestockEinstufung a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_NachEinstufungsregel, ivhb:Einstufen_Restklasse ;
+  sh:order 403 ; rdfs:label "Anzeige · Einstufung als Dachgeschoss (Kniestock)"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
+CONSTRUCT { ?st <https://w3id.org/ivhb/ableitung#geschossAnzeige> ?anz } WHERE {
+  ?st a bot:Storey ; ivhb:kniestockHoehe ?k ; ivhb:geschossHoeheBisDach ?hd . FILTER(?hd > 0)
+  ivhb:ZH_Einstufung_Dachgeschoss ivhb:auswahl ?b . ?b ivhb:mass ivhb:kniestockHoehe ; ivhb:wertAus/ivhb:massWert ?g .
+  BIND(EXISTS { ?st a ivhb:Dachgeschoss } AS ?dg)
+  FILTER(?dg || (EXISTS { ?st a ivhb:Vollgeschoss } && ?k > ?g))
+  FILTER NOT EXISTS { ?st ivhb:ugAusragungMittel ?u }
+  BIND(xsd:integer(ROUND(xsd:decimal(?k) * 100)) AS ?kc) BIND(xsd:integer(FLOOR(?kc / 100)) AS ?ke) BIND(?kc - ?ke * 100 AS ?kr)
+  BIND(xsd:integer(ROUND(xsd:decimal(?g) * 100)) AS ?gc) BIND(xsd:integer(FLOOR(?gc / 100)) AS ?ge) BIND(?gc - ?ge * 100 AS ?gr)
+  BIND(CONCAT(IF(?dg, "Dachgeschoss: ", "zählt als Vollgeschoss, nicht als Dachgeschoss: "), "Kniestock ", STR(?ke), ",", IF(?kr < 10, "0", ""), STR(?kr),
+              " m (höchstens ", STR(?ge), ",", IF(?gr < 10, "0", ""), STR(?gr), " m) (§ 275 Abs. 2 und 5 PBG)") AS ?anz)
+}""" .
+
 # Hinweis_GeschossNichtAnrechenbar: Ein Dach-, Attika- oder Untergeschoss ohne anrechenbaren Raum bleibt eingestuft, zählt aber nicht gegen
 # die Grenze der Zone (§ 276 Abs. 1 PBG, ivhb:zaehltNurMit). Der Hinweis nennt am Gebäude beide Zahlen und die nicht anrechenbaren Geschosse,
 # je Mass mit geltendem Grenzwert. Geschosse ohne Räume nennt Hinweis_GeschossOhneRaeume. Kein Urteil.
@@ -2168,7 +2314,7 @@ ivhb:Regeln
   sh:rule ivhb:Hinweis_NebennutzflaecheVerwendbar .
 ivhb:Hinweis_NebennutzflaecheVerwendbar a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_NachEinstufungsregel, ivhb:Einstufen_Restklasse, ivhb:Einstufen_Flaechenart ;
   sh:order 1104 ; rdfs:label "Hinweis · Nebennutzfläche als Wohnraum verwendbar"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
-CONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
+CONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?h . ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?g ; <https://w3id.org/ivhb/ableitung#hinweisText> ?h ; <https://w3id.org/ivhb/ableitung#hinweisElement> ?r } WHERE {
   ?st bot:hasSpace ?r ; ivhb:geschossVon ?g ; a ?ks . FILTER(?ks = ivhb:Dachgeschoss || ?ks = ivhb:Attikageschoss || ?ks = ivhb:Untergeschoss)
   ?r a <https://w3id.org/ivhb/sia416#Nebennutzflaeche> .
   FILTER EXISTS { ?r bot:adjacentElement ?fe . ?fe a <https://w3id.org/ivhb/ableitung#Fenster> }
@@ -2177,9 +2323,10 @@ CONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
   FILTER(?hr >= ?lh)
   OPTIONAL { ?r <https://w3id.org/ivhb/ableitung#raumflaeche> ?fl }
   OPTIONAL { ?r rdfs:label ?n }
-  BIND(CONCAT("«", COALESCE(STR(?n), STR(?r)), "» (", IF(BOUND(?fl), CONCAT(STR(ROUND(?fl * 10) / 10), " m²"), "Fläche unbekannt"),
+  BIND(CONCAT(IF(BOUND(?n), CONCAT("«", STR(?n), "»"), "Raum ohne Namen"), " (", IF(BOUND(?fl), CONCAT(STR(ROUND(?fl * 10) / 10), " m²"), "Fläche unbekannt"),
               ") ist als Nebennutzfläche klassiert, hat aber Fenster und lichte Höhe ≥ ", STR(?lh),
               " m: als Wohnraum verwendbar? (§ 255 Abs. 2 PBG: «hiefür verwendbare Räume»)") AS ?h)
+  BIND(IRI(CONCAT("urn:hinweiszu:", MD5(CONCAT(STR(?g), "|", ?h)))) AS ?hz)
 }""" .
 
 # (zuerich.ttl) meldet an einem Gebäude, das nur wegen der Höhe keine Kleinbaute ist, Höhe und Grenze.
@@ -2239,20 +2386,145 @@ CONSTRUCT { ?g ivhb:hwsMerkmal ivhb:MA_NichtAusModell } WHERE {
 }""" .
 
 ivhb:Regeln
-  # Unter den Seiten der Auswahl nach Länge die mit der grössten Fensterfläche der Hauptwohnräume (gleich gross bis 0.0001 m², ivhb:ZH_MP_Fensterflaeche_Gleich; jedes Fenster einmal)
+  # Unter den Seiten der Auswahl nach Länge die mit der grössten Fensterfläche der Hauptwohnräume ihrer Hausseite (gleich gross bis 0.0001 m², ivhb:ZH_MP_Fensterflaeche_Gleich; jedes Fenster einmal)
   sh:rule ivhb:Einstufen_HauptwohnseiteFensterflaeche .
 
-ivhb:Einstufen_HauptwohnseiteFensterflaeche a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_NachEinstufungsregel, ivhb:Einstufen_HauptwohnseiteMerkmal, ivhb:Einstufen_HauptwohnseiteFensterFehlen, ivhb:Einstufen_HauptwohnseiteLaenge ;
+ivhb:Einstufen_HauptwohnseiteFensterflaeche a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_Hausseite, ivhb:Einstufen_NachEinstufungsregel, ivhb:Einstufen_HauptwohnseiteMerkmal, ivhb:Einstufen_HauptwohnseiteFensterFehlen, ivhb:Einstufen_HauptwohnseiteLaenge ;
   sh:order 605 ; rdfs:label "Einstufen · Hauptwohnseite: Fensterfläche"@de ; ivhba:regelart ivhba:Einstufen ; sh:prefixes ivhb:Regeln ; sh:construct """
 CONSTRUCT { ?s ivhb:hwsRichtung true } WHERE {
   { SELECT ?g (MAX(?summe0) AS ?best) WHERE {
       { SELECT ?g ?s0 (SUM(?a0) AS ?summe0) WHERE {
-          { SELECT DISTINCT ?g ?s0 ?f0 ?a0 WHERE { ?g ivhb:hwsMerkmal ivhb:MA_Fensterflaeche . ?s0 ivhb:hwsLaenge true ; ivhb:seiteVon ?g .
-              ?f0 ivhb:anSeite ?s0 ; ivhb:fensterflaeche ?a0 . ?r0 bot:adjacentElement ?f0 ; ivhb:istHauptwohnraum true } } } GROUP BY ?g ?s0 } } GROUP BY ?g }
+          { SELECT DISTINCT ?g ?s0 ?f0 ?a0 WHERE { ?g ivhb:hwsMerkmal ivhb:MA_Fensterflaeche . ?s0 ivhb:hwsLaenge true ; ivhb:seiteVon ?g ; ivhb:hausseiteMit ?t0 .
+              ?f0 ivhb:anSeite ?t0 ; ivhb:fensterflaeche ?a0 . ?r0 bot:adjacentElement ?f0 ; ivhb:istHauptwohnraum true } } } GROUP BY ?g ?s0 } } GROUP BY ?g }
   { SELECT ?g ?s (SUM(?a) AS ?summe) WHERE {
-      { SELECT DISTINCT ?g ?s ?f ?a WHERE { ?g ivhb:hwsMerkmal ivhb:MA_Fensterflaeche . ?s ivhb:hwsLaenge true ; ivhb:seiteVon ?g .
-          ?f ivhb:anSeite ?s ; ivhb:fensterflaeche ?a . ?r bot:adjacentElement ?f ; ivhb:istHauptwohnraum true } } } GROUP BY ?g ?s }
+      { SELECT DISTINCT ?g ?s ?f ?a WHERE { ?g ivhb:hwsMerkmal ivhb:MA_Fensterflaeche . ?s ivhb:hwsLaenge true ; ivhb:seiteVon ?g ; ivhb:hausseiteMit ?t .
+          ?f ivhb:anSeite ?t ; ivhb:fensterflaeche ?a . ?r bot:adjacentElement ?f ; ivhb:istHauptwohnraum true } } } GROUP BY ?g ?s }
   ivhb:ZH_MP_Fensterflaeche_Gleich ivhb:wert ?tff . FILTER(?summe >= ?best - ?tff)
+}""" .
+
+ivhb:Regeln
+  # Hauptwohnseite nach der Fensterfläche, aber eine Vorhangfassade ohne Material (ivhba:glasNichtErkennbar): Hinweis, ihre Gläser zählen nicht
+  sh:rule ivhb:Hinweis_GlasNichtErkennbar .
+
+ivhb:Hinweis_GlasNichtErkennbar a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_HauptwohnseiteMerkmal ;
+  sh:order 610 ; rdfs:label "Hinweis · Glas der Vorhangfassade nicht erkennbar"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
+CONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> "Glas nicht erkennbar, Curtain Wall nicht als Fenster gezählt: die Platten der Vorhangfassade haben kein Material." } WHERE {
+  ?g <https://w3id.org/ivhb/ableitung#glasNichtErkennbar> true ; ivhb:hwsMerkmal ivhb:MA_Fensterflaeche .
+}""" .
+
+ivhb:Regeln
+  # Hauptwohnseite nach der Fensterfläche der Hauptwohnräume: ein Hinweis nennt die gewählte Hausseite mit ihrer Fensterfläche und die
+  #   zweitgrösste (dieselben Summen wie bei der Auswahl nach Fensterfläche). Nur Anzeige, das Urteil bleibt.
+  sh:rule ivhb:Hinweis_HauptwohnseiteFensterflaeche .
+
+ivhb:Hinweis_HauptwohnseiteFensterflaeche a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_Hausseite, ivhb:Einstufen_HauptwohnseiteMerkmal, ivhb:Einstufen_HauptwohnseiteFensterFehlen, ivhb:Einstufen_HauptwohnseiteFensterflaeche ;
+  sh:order 612 ; rdfs:label "Hinweis · Hauptwohnseite: Fensterfläche der Hauptwohnräume"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
+CONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?txt } WHERE {
+  ?g ivhb:hwsMerkmal ivhb:MA_Fensterflaeche . FILTER NOT EXISTS { ?g ivhb:hwsMerkmal ivhb:MA_NichtAusModell }
+  { SELECT ?g ?k (SAMPLE(?nm) AS ?name) (MAX(?sum) AS ?v) (MAX(?hw) AS ?gew) (SAMPLE(?az) AS ?azi) WHERE {
+      { SELECT ?g ?s (SUM(?a) AS ?sum) WHERE { { SELECT DISTINCT ?g ?s ?f ?a WHERE { ?s ivhb:hwsLaenge true ; ivhb:seiteVon ?g ; ivhb:hausseiteMit ?t .
+          ?f ivhb:anSeite ?t ; ivhb:fensterflaeche ?a . ?r bot:adjacentElement ?f ; ivhb:istHauptwohnraum true } } } GROUP BY ?g ?s }
+      { SELECT ?s (MIN(STR(?u)) AS ?k) (GROUP_CONCAT(DISTINCT STRAFTER(STR(?u), "seite:"); separator="+") AS ?nm) WHERE { ?s ivhb:hausseiteMit ?u } GROUP BY ?s }
+      BIND(IF(EXISTS { ?s ivhb:istHauptwohnseite true }, 1, 0) AS ?hw) OPTIONAL { ?s ivhb:azimut ?az } } GROUP BY ?g ?k }
+  FILTER(?gew = 1)
+  OPTIONAL { ?g ivhb:hwsMerkmal ivhb:MA_Fensterflaeche . { SELECT ?g (MAX(?v2) AS ?zw) WHERE { { SELECT ?g ?k2 (SAMPLE(?nm2) AS ?name2) (MAX(?sum2) AS ?v2) (MAX(?hw2) AS ?gew2) (SAMPLE(?az2) AS ?azi2) WHERE {
+      { SELECT ?g ?s2 (SUM(?a2) AS ?sum2) WHERE { { SELECT DISTINCT ?g ?s2 ?f2 ?a2 WHERE { ?s2 ivhb:hwsLaenge true ; ivhb:seiteVon ?g ; ivhb:hausseiteMit ?t2 .
+          ?f2 ivhb:anSeite ?t2 ; ivhb:fensterflaeche ?a2 . ?r2 bot:adjacentElement ?f2 ; ivhb:istHauptwohnraum true } } } GROUP BY ?g ?s2 }
+      { SELECT ?s2 (MIN(STR(?u2)) AS ?k2) (GROUP_CONCAT(DISTINCT STRAFTER(STR(?u2), "seite:"); separator="+") AS ?nm2) WHERE { ?s2 ivhb:hausseiteMit ?u2 } GROUP BY ?s2 }
+      BIND(IF(EXISTS { ?s2 ivhb:istHauptwohnseite true }, 1, 0) AS ?hw2) OPTIONAL { ?s2 ivhb:azimut ?az2 } } GROUP BY ?g ?k2 } FILTER(?gew2 = 0) } GROUP BY ?g }
+    { SELECT ?g ?k3 (SAMPLE(?nm3) AS ?name3) (MAX(?sum3) AS ?v3) (MAX(?hw3) AS ?gew3) (SAMPLE(?az3) AS ?azi3) WHERE {
+      { SELECT ?g ?s3 (SUM(?a3) AS ?sum3) WHERE { { SELECT DISTINCT ?g ?s3 ?f3 ?a3 WHERE { ?s3 ivhb:hwsLaenge true ; ivhb:seiteVon ?g ; ivhb:hausseiteMit ?t3 .
+          ?f3 ivhb:anSeite ?t3 ; ivhb:fensterflaeche ?a3 . ?r3 bot:adjacentElement ?f3 ; ivhb:istHauptwohnraum true } } } GROUP BY ?g ?s3 }
+      { SELECT ?s3 (MIN(STR(?u3)) AS ?k3) (GROUP_CONCAT(DISTINCT STRAFTER(STR(?u3), "seite:"); separator="+") AS ?nm3) WHERE { ?s3 ivhb:hausseiteMit ?u3 } GROUP BY ?s3 }
+      BIND(IF(EXISTS { ?s3 ivhb:istHauptwohnseite true }, 1, 0) AS ?hw3) OPTIONAL { ?s3 ivhb:azimut ?az3 } } GROUP BY ?g ?k3 } FILTER(?gew3 = 0 && ?v3 = ?zw) }
+  BIND(xsd:integer(ROUND(?v * 100)) AS ?c1) BIND(CONCAT("00", STR(?c1)) AS ?p1)
+  BIND(CONCAT(STR(xsd:integer(SUBSTR(?p1, 1, STRLEN(?p1) - 2))), ",", SUBSTR(?p1, STRLEN(?p1) - 1)) AS ?z1)
+  BIND(xsd:integer(ROUND(?zw * 100)) AS ?c2) BIND(CONCAT("00", STR(?c2)) AS ?p2)
+  BIND(CONCAT(STR(xsd:integer(SUBSTR(?p2, 1, STRLEN(?p2) - 2))), ",", SUBSTR(?p2, STRLEN(?p2) - 1)) AS ?z2)
+  # Hausseite nach Himmelsrichtung (Ausrichtung der Fassadenlinie, 8 Richtungen); gleich gross bis ivhb:ZH_MP_Fensterflaeche_Gleich
+  BIND(xsd:integer(ROUND(?azi / 45)) AS ?o1) BIND(?o1 - 8 * xsd:integer(FLOOR(?o1 / 8)) AS ?r1)
+  BIND(CONCAT(IF(?r1 = 0, "Nord", IF(?r1 = 1, "Nordost", IF(?r1 = 2, "Ost", IF(?r1 = 3, "Südost", IF(?r1 = 4, "Süd", IF(?r1 = 5, "Südwest", IF(?r1 = 6, "West", "Nordwest"))))))), "fassade") AS ?n1)
+  BIND(xsd:integer(ROUND(?azi3 / 45)) AS ?o3) BIND(?o3 - 8 * xsd:integer(FLOOR(?o3 / 8)) AS ?r3)
+  BIND(CONCAT(IF(?r3 = 0, "Nord", IF(?r3 = 1, "Nordost", IF(?r3 = 2, "Ost", IF(?r3 = 3, "Südost", IF(?r3 = 4, "Süd", IF(?r3 = 5, "Südwest", IF(?r3 = 6, "West", "Nordwest"))))))), "fassade") AS ?n3)
+  ivhb:ZH_MP_Fensterflaeche_Gleich ivhb:wert ?tff .
+  BIND(CONCAT("Hauptwohnseite: ", ?n1, ", Fensterfläche der Hauptwohnräume ", ?z1, " m²",
+    IF(BOUND(?z2) && BOUND(?n3), IF(?zw >= ?v - ?tff, CONCAT(", gleich gross wie ", ?n3, "; entschieden nach dem grössten Grenzabstand"), CONCAT(" (", ?n3, ": ", ?z2, " m²)")), ""), ".") AS ?txt)
+}""" .
+
+ivhb:Regeln
+  # BZO nach der besonnten Seite (ivhb:MA_NurHinweis), entschieden wird nach Fensterfläche oder Länge: sind die Werte zweier Hausseiten
+  # fast gleich (ivhb:ZH_MP_Hauptwohnseite_FastGleich), nennt ein Hinweis die Seite, die nach der Ausrichtung gälte (Süd vor West vor Ost vor Nord).
+  # Das Urteil bleibt beim Merkmal.
+  sh:rule ivhb:Hinweis_HauptwohnseiteFastGleich .
+
+ivhb:Hinweis_HauptwohnseiteFastGleich a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_Hausseite, ivhb:Einstufen_HauptwohnseiteMerkmal ;
+  sh:order 611 ; rdfs:label "Hinweis · Hauptwohnseite: Werte fast gleich"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
+CONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?txt } WHERE {
+  ?g ivhb:hwsMerkmal ivhb:MA_NurHinweis .
+  { SELECT ?g ?m ?s (SUM(?w) AS ?v) WHERE {
+      { SELECT DISTINCT ?g ?m ?s ?e ?w WHERE {
+          ?g ivhb:hwsMerkmal ?m . FILTER(?m = ivhb:MA_LaengereSeite || ?m = ivhb:MA_Fensterflaeche)
+          ?s a ivhb:Fassadenabschnitt ; ivhb:seiteVon ?g ; ivhb:hausseiteMit ?t .
+          { ?t ivhb:fassadenLaenge ?w . BIND(?t AS ?e) BIND(ivhb:MA_LaengereSeite AS ?art) }
+          UNION { ?e ivhb:anSeite ?t ; ivhb:fensterflaeche ?w . ?r bot:adjacentElement ?e ; ivhb:istHauptwohnraum true . BIND(ivhb:MA_Fensterflaeche AS ?art) }
+          FILTER(?art = ?m) } } } GROUP BY ?g ?m ?s }
+  { SELECT ?g ?m (MAX(?v1) AS ?best) WHERE { { SELECT ?g ?m ?s1 (SUM(?w1) AS ?v1) WHERE {
+      { SELECT DISTINCT ?g ?m ?s1 ?e1 ?w1 WHERE {
+          ?g ivhb:hwsMerkmal ?m . FILTER(?m = ivhb:MA_LaengereSeite || ?m = ivhb:MA_Fensterflaeche)
+          ?s1 a ivhb:Fassadenabschnitt ; ivhb:seiteVon ?g ; ivhb:hausseiteMit ?t1 .
+          { ?t1 ivhb:fassadenLaenge ?w1 . BIND(?t1 AS ?e1) BIND(ivhb:MA_LaengereSeite AS ?art1) }
+          UNION { ?e1 ivhb:anSeite ?t1 ; ivhb:fensterflaeche ?w1 . ?r1 bot:adjacentElement ?e1 ; ivhb:istHauptwohnraum true . BIND(ivhb:MA_Fensterflaeche AS ?art1) }
+          FILTER(?art1 = ?m) } } } GROUP BY ?g ?m ?s1 } } GROUP BY ?g ?m }
+  ivhb:ZH_MP_Hauptwohnseite_FastGleich ivhb:wert ?fg .
+  FILTER(?v >= ?best * (1 - ?fg))
+  # ?s: die Kandidatin mit dem höchsten Rang nach Ausrichtung (Süd 1, West 2, Ost 3, Nord 4)
+  ?s ivhb:azimut ?az . BIND(xsd:integer(ROUND(?az / 90)) AS ?q0) BIND(IF(?q0 = 4, 0, ?q0) AS ?q) BIND(IF(?q = 2, 1, IF(?q = 3, 2, IF(?q = 1, 3, 4))) AS ?rang)
+  FILTER NOT EXISTS {
+    { SELECT ?g ?m ?s2 (SUM(?w2) AS ?v2) WHERE {
+      { SELECT DISTINCT ?g ?m ?s2 ?e2 ?w2 WHERE {
+          ?g ivhb:hwsMerkmal ?m . FILTER(?m = ivhb:MA_LaengereSeite || ?m = ivhb:MA_Fensterflaeche)
+          ?s2 a ivhb:Fassadenabschnitt ; ivhb:seiteVon ?g ; ivhb:hausseiteMit ?t2 .
+          { ?t2 ivhb:fassadenLaenge ?w2 . BIND(?t2 AS ?e2) BIND(ivhb:MA_LaengereSeite AS ?art2) }
+          UNION { ?e2 ivhb:anSeite ?t2 ; ivhb:fensterflaeche ?w2 . ?r2 bot:adjacentElement ?e2 ; ivhb:istHauptwohnraum true . BIND(ivhb:MA_Fensterflaeche AS ?art2) }
+          FILTER(?art2 = ?m) } } } GROUP BY ?g ?m ?s2 }
+    ?s2 ivhb:azimut ?az2 . BIND(xsd:integer(ROUND(?az2 / 90)) AS ?p0) BIND(IF(?p0 = 4, 0, ?p0) AS ?p) BIND(IF(?p = 2, 1, IF(?p = 3, 2, IF(?p = 1, 3, 4))) AS ?rang2)
+    FILTER(?v2 >= ?best * (1 - ?fg) && (?rang2 < ?rang || (?rang2 = ?rang && STR(?s2) < STR(?s)))) }
+  # eine zweite Kandidatin auf einer anderen Hausseite: der grösste Wert dort
+  { SELECT ?g ?m ?s (MAX(?v3) AS ?zweit) WHERE {
+      { SELECT ?g ?m ?s3 (SUM(?w3) AS ?v3) WHERE {
+      { SELECT DISTINCT ?g ?m ?s3 ?e3 ?w3 WHERE {
+          ?g ivhb:hwsMerkmal ?m . FILTER(?m = ivhb:MA_LaengereSeite || ?m = ivhb:MA_Fensterflaeche)
+          ?s3 a ivhb:Fassadenabschnitt ; ivhb:seiteVon ?g ; ivhb:hausseiteMit ?t3 .
+          { ?t3 ivhb:fassadenLaenge ?w3 . BIND(?t3 AS ?e3) BIND(ivhb:MA_LaengereSeite AS ?art3) }
+          UNION { ?e3 ivhb:anSeite ?t3 ; ivhb:fensterflaeche ?w3 . ?r3 bot:adjacentElement ?e3 ; ivhb:istHauptwohnraum true . BIND(ivhb:MA_Fensterflaeche AS ?art3) }
+          FILTER(?art3 = ?m) } } } GROUP BY ?g ?m ?s3 }
+      { SELECT ?g ?m ?s (SUM(?w4) AS ?vs) WHERE {
+      { SELECT DISTINCT ?g ?m ?s ?e4 ?w4 WHERE {
+          ?g ivhb:hwsMerkmal ?m . FILTER(?m = ivhb:MA_LaengereSeite || ?m = ivhb:MA_Fensterflaeche)
+          ?s a ivhb:Fassadenabschnitt ; ivhb:seiteVon ?g ; ivhb:hausseiteMit ?t4 .
+          { ?t4 ivhb:fassadenLaenge ?w4 . BIND(?t4 AS ?e4) BIND(ivhb:MA_LaengereSeite AS ?art4) }
+          UNION { ?e4 ivhb:anSeite ?t4 ; ivhb:fensterflaeche ?w4 . ?r4 bot:adjacentElement ?e4 ; ivhb:istHauptwohnraum true . BIND(ivhb:MA_Fensterflaeche AS ?art4) }
+          FILTER(?art4 = ?m) } } } GROUP BY ?g ?m ?s }
+      FILTER NOT EXISTS { ?s ivhb:hausseiteMit ?s3 } } GROUP BY ?g ?m ?s }
+  FILTER(?zweit >= ?best * (1 - ?fg))
+  BIND(IF(?v = ?best, ?zweit, ?best) AS ?ander)
+  BIND(IF(?m = ivhb:MA_Fensterflaeche, "Fensterflächen", "Fassadenlängen") AS ?was) BIND(IF(?m = ivhb:MA_Fensterflaeche, " m²", " m") AS ?ein)
+  BIND(IF(?rang = 1, "Süd", IF(?rang = 2, "West", IF(?rang = 3, "Ost", "Nord"))) AS ?ri)
+  BIND(REPLACE(STR(ROUND(?v * 100) / 100), "[.]", ",") AS ?x) BIND(REPLACE(STR(ROUND(?ander * 100) / 100), "[.]", ",") AS ?y)
+  BIND(CONCAT(?was, " fast gleich (", ?x, " / ", ?y, ?ein, "). BZO: Seite mit der meisten Sonne – nach Ausrichtung wäre ", ?ri, " Hauptwohnseite (Süd vor West vor Ost vor Nord). Bitte prüfen.") AS ?txt)
+}""" .
+
+ivhb:Regeln
+  # Hauptwohnseite ohne Merkmal der BZO (ivhb:ZH_HWS_Hauptwohnseite): bestimmt nach der Fensterfläche der Hauptwohnräume, mit Hinweis
+  sh:rule ivhb:Einstufen_HauptwohnseiteOhneMerkmal .
+
+ivhb:Einstufen_HauptwohnseiteOhneMerkmal a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_NachEinstufungsregel, ivhb:Einstufen_HauptwohnseiteMerkmal, ivhb:Einstufen_HauptwohnseiteFensterFehlen ;
+  sh:order 609 ; rdfs:label "Einstufen · Hauptwohnseite ohne Merkmal: Hinweis"@de ; ivhba:regelart ivhba:Einstufen ; sh:prefixes ivhb:Regeln ; sh:construct """
+CONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> "Hauptwohnseite nach der Fensterfläche der Hauptwohnräume bestimmt; die BZO nennt kein Merkmal (Eigene Festlegung)." } WHERE {
+  ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?zone .
+  ?mp a ivhb:Messparameter ; ivhb:fuerMessweise ivhb:ZH_Hauptwohnseite_Messweise ; ivhb:inZone ?zone ; ivhb:parameter ?par .
+  ivhb:ZH_HWS_Hauptwohnseite ivhb:kennung ?k . FILTER(STR(?k) = STR(?par))
+  FILTER NOT EXISTS { ?g ivhb:hwsMerkmal ivhb:MA_NichtAusModell }
 }""" .
 
 ivhb:Regeln
@@ -2384,7 +2656,8 @@ ivhb:Regeln
 ivhb:Rechnen_AZ_Geschossflaeche a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_NachEinstufungsregel, ivhb:Einstufen_Restklasse, ivhb:Grenze_BesterRang, ivhb:Rechnen_GeschossAnrechnung ;
   skos:editorialNote "Auslegung, nicht amtlich bestätigt: Werden Dach- oder Attikageschosse als Vollgeschoss angerechnet (§ 9 ABV), sind es die unteren; bei Untergeschossen die oberen."@de ;
   sh:order 801 ; rdfs:label "Rechnen · AZ: Normalgeschossfläche"@de ; ivhba:regelart ivhba:Rechnen ; sh:prefixes ivhb:Regeln ; sh:construct """
-CONSTRUCT { ?st ivhb:azGeschossflaecheAngerechnet ?a } WHERE {
+CONSTRUCT { ?st ivhb:azGeschossflaecheAngerechnet ?a . ?st <https://w3id.org/ivhb/ableitung#hinweis> ?hn .
+            ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?st ; <https://w3id.org/ivhb/ableitung#hinweisText> ?hn ; <https://w3id.org/ivhb/ableitung#hinweisZu> ivhb:ausnuetzungsziffer } WHERE {
   ?st ivhb:azGeschossflaeche ?agf ; ivhb:geschossVon ?g . ?g ivhb:stehtAuf ?p .
   FILTER NOT EXISTS { ?p ivhb:ausnuetzungsziffer ?x }
   # ABV § 9: «Dach-, Attika- und Untergeschosse, die im Sinne von § 276 Abs. 2 PBG ein Vollgeschoss ersetzen, gelten für die Berechnung der
@@ -2413,6 +2686,14 @@ CONSTRUCT { ?st ivhb:azGeschossflaecheAngerechnet ?a } WHERE {
              ?p ivhb:anrechenbareGrundstuecksflaeche ?gsf . FILTER(?vgz > 0) }
   BIND(?azz * ?gsf / ?vgz AS ?ngf)
   BIND(IF(?ueberNormal && BOUND(?ngf), IF(?agf > ?ngf, ?agf - ?ngf, 0.0), ?agf) AS ?a)
+  # Anzeige (Hinweis zur AZ): die Normalgeschossfläche mit Zahl und Herleitung, nur wo sie gilt; Zahlen auf 0,01, mit Komma
+  OPTIONAL { ?st rdfs:label ?stl }
+  BIND(REPLACE(STR(ROUND(?ngf * 100) / 100), "[.]", ",") AS ?tn) BIND(REPLACE(STR(ROUND(?agf * 100) / 100), "[.]", ",") AS ?tg)
+  BIND(REPLACE(STR(ROUND((?agf - ?ngf) * 100) / 100), "[.]", ",") AS ?tu) BIND(REPLACE(STR(ROUND(?gsf * 100) / 100), "[.]", ",") AS ?tf)
+  BIND(IF(?ueberNormal && BOUND(?ngf) && ?agf > 0, CONCAT("Geschoss", COALESCE(CONCAT(" «", STR(?stl), "»"), ""), ": Normalgeschossfläche ", ?tn, " m² (AZ ",
+       REPLACE(STR(?azz), "[.]", ","), " × ", ?tf, " m² ÷ ", STR(?vgz), " Vollgeschosse, § 255 Abs. 3 PBG); ",
+       IF(?agf > ?ngf, CONCAT("nur ", ?tu, " m² darüber zählen"), CONCAT(?tg, " m² liegen innerhalb, zählen nicht"))), ?ohne) AS ?hn)
+  BIND(IF(BOUND(?hn), IRI(CONCAT("urn:hinweiszu:", MD5(CONCAT(STR(?st), "|", ?hn)))), ?ohne) AS ?hz)
 }""" .
 
 ivhb:Regeln
@@ -2485,7 +2766,7 @@ CONSTRUCT { ?v <https://w3id.org/ivhb/ableitung#zugangZu> ?r } WHERE {
 }""" .
 
 ivhb:Regeln
-  # Ermitteln_GewerbeanteilRaum Gewerbeanteil je anrechenbarem Raum: aus der Angabe (0 oder 1), VF zuerst nach Zugang im Verhältnis der erreichbaren HNF-Flächen;
+  # Ermitteln_GewerbeanteilRaum Gewerbeanteil je anrechenbarem Raum: aus der Angabe (0 oder 1), VF zuerst nach Zugang im Verhältnis der Zahl der erreichbaren HNF-Räume;
   #   die Angabe einer VF gilt nur, wo sie keinen HNF-Raum erreicht
   sh:rule ivhb:Ermitteln_GewerbeanteilRaum .
 
@@ -2498,10 +2779,11 @@ CONSTRUCT { ?r <https://w3id.org/ivhb/ableitung#teilGewerbeanteil> ?g } WHERE {
     BIND(IF(EXISTS { <https://w3id.org/ivhb/ableitung#MP_Nutzung_Gewerbe> ivhb:parameter ?pg0 . FILTER(UCASE(STR(?o0)) = UCASE(STR(?pg0))) }, 1.0e0, IF(EXISTS { <https://w3id.org/ivhb/ableitung#MP_Nutzung_Wohnen> ivhb:parameter ?pw0 . FILTER(UCASE(STR(?o0)) = UCASE(STR(?pw0))) }, 0.0e0, -1.0e0)) AS ?g) FILTER(?g >= 0)
     FILTER NOT EXISTS { ?r <https://w3id.org/ivhb/ableitung#zugangZu>+ ?hz . ?hz <https://w3id.org/ivhb/ableitung#raumtypSia416> ?tz . FILTER(UCASE(STR(?tz)) = "HNF") } }   # nur VF haben zugangZu (Ermitteln_Zugang)
   UNION
-  { SELECT ?r (1.0e0 * SUM(?fg) / SUM(?f) AS ?g) WHERE {   # 1.0e0: Oxigraph rechnet 0.0 / Kommazahl und lange Kommazahlen als xsd:decimal nicht
+  { SELECT ?r (1.0e0 * SUM(?fg) / COUNT(?h) AS ?g) WHERE {   # 1.0e0: Oxigraph rechnet 0.0 / Kommazahl und lange Kommazahlen als xsd:decimal nicht
+      # Flur nach der Zahl der erschlossenen HNF-Räume aufgeteilt (3 Wohn- und 4 Gewerberäume: 4/7 Gewerbe), nicht nach ihrer Fläche
       { SELECT DISTINCT ?r ?h WHERE { ?r <https://w3id.org/ivhb/ableitung#azAnrechenbar> true ; <https://w3id.org/ivhb/ableitung#raumtypSia416> ?t ; <https://w3id.org/ivhb/ableitung#zugangZu>+ ?h . FILTER(UCASE(STR(?t)) = "VF") } }
       ?h <https://w3id.org/ivhb/ableitung#raumtypSia416> ?th ; <https://w3id.org/ivhb/ableitung#raumflaeche> ?f ; <https://w3id.org/ivhb/ableitung#nutzungsangabe> ?o . FILTER(UCASE(STR(?th)) = "HNF" && ?f > 0)
-      BIND(IF(EXISTS { <https://w3id.org/ivhb/ableitung#MP_Nutzung_Gewerbe> ivhb:parameter ?pg . FILTER(UCASE(STR(?o)) = UCASE(STR(?pg))) }, ?f, 0.0) AS ?fg) FILTER(EXISTS { <https://w3id.org/ivhb/ableitung#MP_Nutzung_Gewerbe> ivhb:parameter ?pg . FILTER(UCASE(STR(?o)) = UCASE(STR(?pg))) } || EXISTS { <https://w3id.org/ivhb/ableitung#MP_Nutzung_Wohnen> ivhb:parameter ?pw . FILTER(UCASE(STR(?o)) = UCASE(STR(?pw))) })
+      BIND(IF(EXISTS { <https://w3id.org/ivhb/ableitung#MP_Nutzung_Gewerbe> ivhb:parameter ?pg . FILTER(UCASE(STR(?o)) = UCASE(STR(?pg))) }, 1.0e0, 0.0e0) AS ?fg) FILTER(EXISTS { <https://w3id.org/ivhb/ableitung#MP_Nutzung_Gewerbe> ivhb:parameter ?pg . FILTER(UCASE(STR(?o)) = UCASE(STR(?pg))) } || EXISTS { <https://w3id.org/ivhb/ableitung#MP_Nutzung_Wohnen> ivhb:parameter ?pw . FILTER(UCASE(STR(?o)) = UCASE(STR(?pw))) })
     } GROUP BY ?r }
 }""" .
 
@@ -2574,9 +2856,9 @@ ivhb:Regeln
 
 ivhb:Hinweis_AngabeOderZugangFehlt a sh:SPARQLRule ; ivhba:braucht ivhb:Ermitteln_Zugang, ivhb:Ermitteln_RaumOhneNutzung, ivhb:Grenze_BesterRang ;
   sh:order 1207 ; rdfs:label "Hinweis · Angabe oder Zugang fehlt"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
-CONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
-  { SELECT ?f ?l ?tuer (COUNT(DISTINCT ?r) AS ?n) (GROUP_CONCAT(?txt ; separator=", ") AS ?namen) WHERE {
-      { SELECT DISTINCT ?f ?l ?r ?txt ?tuer WHERE {
+CONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h . ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?f ; <https://w3id.org/ivhb/ableitung#hinweisText> ?h ; <https://w3id.org/ivhb/ableitung#hinweisElement> ?rt } WHERE {
+  { SELECT ?f ?l ?tuer ?rt (COUNT(DISTINCT ?r) AS ?n) (GROUP_CONCAT(?txt ; separator=", ") AS ?namen) WHERE {
+      { SELECT DISTINCT ?f ?l ?r ?txt ?tuer ?rt WHERE {
           ?f ivhb:gilt ?g . ?g a ivhb:Grenzwert ; ivhb:fuerMass ?pp . FILTER NOT EXISTS { ?g ivhb:entfaellt true }
           ?pp <https://w3id.org/ivhb/ableitung#benoetigt> <https://w3id.org/ivhb/ableitung#tuerBegrenztRaum> ; rdfs:label ?l . FILTER(LANG(?l) = "de")
           { ?st ivhb:geschossVon ?f } UNION { ?st ivhb:geschossVon/ivhb:stehtAuf ?f }
@@ -2589,23 +2871,26 @@ CONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
                  NOT EXISTS { ?r <https://w3id.org/ivhb/ableitung#zugangZu>+ ?h2 . ?h2 <https://w3id.org/ivhb/ableitung#raumtypSia416> ?t2 ; <https://w3id.org/ivhb/ableitung#raumflaeche> ?f2 . FILTER(UCASE(STR(?t2)) = "HNF" && ?f2 > 0) },
                  NOT EXISTS { ?r <https://w3id.org/ivhb/ableitung#zugangZu>+ ?hh . ?hh <https://w3id.org/ivhb/ableitung#raumtypSia416> ?th . FILTER(UCASE(STR(?th)) = "HNF") } &&
                  NOT EXISTS { ?r <https://w3id.org/ivhb/ableitung#nutzungsangabe> ?o . { <https://w3id.org/ivhb/ableitung#MP_Nutzung_Wohnen> ivhb:parameter ?p } UNION { <https://w3id.org/ivhb/ableitung#MP_Nutzung_Gewerbe> ivhb:parameter ?p } FILTER(UCASE(STR(?o)) = UCASE(STR(?p))) }))))
-          OPTIONAL { ?r ivhb:raumName ?rn }
+          OPTIONAL { ?r ivhb:raumName ?rn0 } OPTIONAL { ?r rdfs:label ?rl0 } BIND(COALESCE(?rn0, ?rl0) AS ?rn)
           # ein HNF-Raum ohne Tür: nur der Zugang fehlt (die Nutzung des Raums steht in seiner Angabe), darum ein eigener Hinweis ohne das Mass
           BIND(?art = "HNF, keine Tür" AS ?tuer)
           OPTIONAL { ?r <https://w3id.org/ivhb/ableitung#nutzungsangabe> ?o1 }
           BIND(IF(BOUND(?o1) && EXISTS { <https://w3id.org/ivhb/ableitung#MP_Nutzung_Wohnen> ivhb:parameter ?pw1 . FILTER(UCASE(STR(?o1)) = UCASE(STR(?pw1))) }, "Wohnen",
                IF(BOUND(?o1) && EXISTS { <https://w3id.org/ivhb/ableitung#MP_Nutzung_Gewerbe> ivhb:parameter ?pg1 . FILTER(UCASE(STR(?o1)) = UCASE(STR(?pg1))) }, "Gewerbe", "")) AS ?nutzung)
-          BIND(IF(BOUND(?rn), STR(?rn), IF(CONTAINS(STR(?r), "#"), STRAFTER(STR(?r), "#"), STR(?r))) AS ?rname)
-          BIND(IF(?tuer, CONCAT(?rname, ": keine Tür (Zugang), ", IF(?nutzung != "", CONCAT("Nutzung ", ?nutzung, " angegeben"), "keine gültige Nutzungsangabe")),
-                  CONCAT(?rname, " (", ?art, ")")) AS ?txt)
+          BIND(IF(BOUND(?rn), STR(?rn), "ohne Namen") AS ?rname)
+          BIND(IF(?tuer, IF(BOUND(?rn), CONCAT("«", STR(?rn), "»"), "ohne Namen"), CONCAT(?rname, " (", ?art, ")")) AS ?txt)
+          BIND(IF(?tuer, ?r, ?ohne) AS ?rt)   # je Raum ohne Tür ein eigener Hinweis
         } ORDER BY ?f ?l ?txt ?r }
-    } GROUP BY ?f ?l ?tuer }
-  BIND(IF(?tuer, CONCAT("Zugang fehlt an ", STR(?n), IF(?n = 1, " Raum: ", " Räumen: "), ?namen, "; ohne Tür kann bei offenem Grundriss richtig sein"),
+    } GROUP BY ?f ?l ?tuer ?rt }
+  BIND(IF(?tuer, CONCAT("Raum ", ?namen, " hat keinen Zugang (keine Tür); bei offenem Grundriss kann das richtig sein."),
           CONCAT(STR(?l), IF(CONTAINS(?namen, "ohne Fläche)"), ": Nutzungsangabe, Zugang oder Fläche fehlt an ", ": Nutzungsangabe oder Zugang fehlt an "), STR(?n), IF(?n = 1, " Raum: ", " Räumen: "), ?namen)) AS ?h)
+  BIND(IRI(CONCAT("urn:hinweiszu:", MD5(CONCAT(STR(?f), "|", ?h)))) AS ?hz)
 }""" .
 
 ivhb:Regeln
-  # Rechnen_AZ_GewerbeanteilGebaeude Gewerbeanteil an der angerechneten Geschossfläche des Gebäudes (je Geschoss im Verhältnis seiner Räume und Innenwände);
+  # Rechnen_AZ_GewerbeanteilGebaeude Gewerbeanteil nach Raumflächen: Gewerberäume und Gewerbeanteil der Flure (Ermitteln_GewerbeanteilRaum) geteilt durch
+  #   die Flächen der anrechenbaren Räume (HNF, VF) der Geschosse, die zur AZ zählen (ivhb:azGeschossflaecheAngerechnet > 0; Dach- und Untergeschosse
+  #   innerhalb der Normalgeschossfläche zählen nicht, teilweise anrechenbare mit ihrem Anteil). Ohne Wände. ivhba:azGewerbeflaeche ist die Summe der Gewerbeflächen (m²);
   #   gerechnet als xsd:double, auf 6 Stellen als xsd:decimal geschrieben.
   sh:rule ivhb:Rechnen_AZ_GewerbeanteilGebaeude .
 
@@ -2613,7 +2898,10 @@ ivhb:Rechnen_AZ_GewerbeanteilGebaeude a sh:SPARQLRule ; ivhba:braucht ivhb:Ermit
   sh:order 805 ; rdfs:label "Rechnen · Gewerbeanteil an der aGF"@de ; ivhba:regelart ivhba:Rechnen ; sh:prefixes ivhb:Regeln ; sh:construct """
 CONSTRUCT { ?b <https://w3id.org/ivhb/ableitung#azGewerbeflaeche> ?sgd ; ivhb:gewerbeanteilGeschossflaeche ?ga } WHERE {
   { SELECT ?b (SUM(?a) AS ?sa) (SUM(1.0e0 * ?a * ?gs) AS ?sg) WHERE {
-      ?st ivhb:geschossVon ?b ; ivhb:azGeschossflaecheAngerechnet ?a ; <https://w3id.org/ivhb/ableitung#geschossGewerbeanteil> ?gs . FILTER(?a > 0)
+      ?st ivhb:geschossVon ?b ; ivhb:azGeschossflaecheAngerechnet ?az ; ivhb:azGeschossflaeche ?agf ; <https://w3id.org/ivhb/ableitung#geschossGewerbeanteil> ?gst . FILTER(?az > 0)
+      ?st bot:hasSpace ?r . ?r <https://w3id.org/ivhb/ableitung#azAnrechenbar> true ; <https://w3id.org/ivhb/ableitung#raumflaeche> ?x ; <https://w3id.org/ivhb/ableitung#teilGewerbeanteil> ?gs
+      # ein Geschoss, das nur über der Normalgeschossfläche zählt, mit diesem Anteil seiner Räume (§ 255 Abs. 3 PBG)
+      BIND(IF(?agf > ?az, 1.0e0 * ?x * ?az / ?agf, ?x) AS ?a)
     } GROUP BY ?b }
   FILTER(?sa > 0)
   FILTER NOT EXISTS { ?sy ivhb:geschossVon ?b ; ivhb:azGeschossflaecheAngerechnet ?ay . FILTER(?ay > 0) FILTER NOT EXISTS { ?sy <https://w3id.org/ivhb/ableitung#geschossGewerbeanteil> ?gy } }
@@ -2673,18 +2961,76 @@ CONSTRUCT { ?b ivhb:bauvolumenUeberTerrain ?v } WHERE {
 }""" .
 
 ivhb:Regeln
+  # Anzeige: ein Teil ausserhalb des Umrisses, der zum Bauvolumen zählt (wie in Rechnen_BMZ_Bauvolumen), wird markiert, damit
+  #   die Anzeige ihn mit dem Volumen einfärbt; die Seite davor bekommt die Begründung, wenn ihr Vorsprung § 6c Abs. 1 ABV erfüllt. Kein Urteil.
+  sh:rule ivhb:Anzeige_TeilAngerechnet .
+
+ivhb:Anzeige_TeilAngerechnet a sh:SPARQLRule ;
+  sh:order 1001 ; rdfs:label "Anzeige · Teil ausserhalb des Umrisses im Bauvolumen"@de ; ivhba:regelart ivhba:Rechnen ; sh:prefixes ivhb:Regeln ; sh:construct """
+CONSTRUCT { ?t <https://w3id.org/ivhb/ableitung#teilAngerechnet> true . ?s <https://w3id.org/ivhb/ableitung#vorsprungBegruendung> ?txt } WHERE {
+  ?t <https://w3id.org/ivhb/ableitung#teilVon> ?b ; <https://w3id.org/ivhb/ableitung#umgrenzungsanteil> ?a ;
+     <https://w3id.org/ivhb/ableitung#imUmriss> false ; <https://w3id.org/ivhb/ableitung#abschlussAussen> true .
+  ?b <https://w3id.org/ivhb/ableitung#volumenUmriss> ?vu .
+  ivhb:ZH_OffenerGebaeudeteil_Umgrenzung ivhb:massWert ?sw . FILTER(?a >= ?sw)
+  OPTIONAL {
+    ?t <https://w3id.org/ivhb/ableitung#teilVorSeite> ?s . ?s <https://w3id.org/ivhb/ableitung#vorsprung> ?v ;
+       <https://w3id.org/ivhb/ableitung#vorsprungBreite> ?br ; ivhb:fassadenLaenge ?fl .
+    <https://w3id.org/ivhb/ableitung#MP_Vorsprung_Tiefe> ivhb:wert ?vmax . <https://w3id.org/ivhb/ableitung#MP_Vorsprung_Anteil> ivhb:wert ?van .
+    FILTER(?v > 0 && ?br > 0 && ?v <= ?vmax && ?br <= ?van * ?fl)
+    BIND(xsd:integer(ROUND(xsd:decimal(?v) * 100)) AS ?vc) BIND(xsd:integer(FLOOR(?vc / 100)) AS ?ve) BIND(?vc - ?ve * 100 AS ?vr)
+    BIND(xsd:integer(ROUND(xsd:decimal(?br) * 100)) AS ?bc) BIND(xsd:integer(FLOOR(?bc / 100)) AS ?be) BIND(?bc - ?be * 100 AS ?brr)
+    BIND(CONCAT("Vorspringender Teil ", STR(?ve), ",", IF(?vr < 10, "0", ""), STR(?vr), " × ", STR(?be), ",", IF(?brr < 10, "0", ""), STR(?brr),
+         " m: Vorsprung nach § 6c ABV, zählt nicht zum Grenzabstand, zählt zum Bauvolumen (§ 258 PBG)") AS ?txt) }
+}""" .
+
+ivhba:teilVorSeite a owl:ObjectProperty ; rdfs:domain ivhba:UeberdeckterTeil ; rdfs:range ivhb:Fassadenabschnitt ;
+  rdfs:label "Seite vor dem Teil"@de ;
+  rdfs:comment "Am überdeckten Teil ausserhalb des Umrisses: die Seite seines Gebäudes mit dem kleinsten Abstand (geo3d:abstand2D). Nur Anzeige."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: ordnet einen Vorsprung im Bauvolumen seiner Seite zu. Kein Erlass regelt sie."@de .
+
+ivhba:teilAngerechnet a owl:DatatypeProperty ; rdfs:domain ivhba:UeberdeckterTeil ; rdfs:range xsd:boolean ;
+  rdfs:label "Teil ausserhalb des Umrisses zählt zum Bauvolumen"@de ;
+  rdfs:comment "Wahr am überdeckten Teil ausserhalb des Umrisses mit Abschluss aussen ab der Schwelle der Umgrenzung, so wie die Berechnung des Bauvolumens ihn dazuzählt. Nur Anzeige: die Anzeige färbt ihn mit dem Volumen ein."@de ;
+  dct:source "§ 258 PBG"@de ; skos:editorialNote "Begründung: zeigt im 3D, was ausserhalb des Umrisses zum Bauvolumen zählt."@de .
+
+ivhba:vorsprungBegruendung a owl:DatatypeProperty ; rdfs:domain ivhb:Fassadenabschnitt ; rdfs:range xsd:string ;
+  rdfs:label "Begründung des Vorsprungs (Anzeige)"@de ;
+  rdfs:comment "An der Seite: warum ein Vorsprung, der zum Bauvolumen zählt, nicht zum Grenzabstand zählt (Tiefe × Breite, § 6c Abs. 1 ABV). Nur Anzeige, grau in der Zeile des Vorsprungs."@de ;
+  dct:source "§ 6c Abs. 1 ABV; § 258 PBG"@de ; skos:editorialNote "Begründung: erklärt in der Anzeige den Vorsprung."@de .
+
+ivhb:Regeln
   # Hinweis_DachaufbautenWaende (§ 292 PBG): an jeder Seite mit Dachaufbauten die Elemente, die nicht zählen
   #   (ivhba:dachaufbauAusgenommen: Kamine, Solaranlagen nach Klasse oder Name), mit GlobalId. Kein Urteil.
   sh:rule ivhb:Hinweis_DachaufbautenWaende .
 
 ivhb:Hinweis_DachaufbautenWaende a sh:SPARQLRule ;
   sh:order 1210 ; rdfs:label "Hinweis · Wände der Dachaufbauten"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
-CONSTRUCT { ?s <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
-  # die ausgenommenen Elemente mit kurzem Namen und GlobalId (der Viewer macht sie klickbar); die gezählten Wände hebt der Viewer hervor
-  { SELECT ?s (GROUP_CONCAT(DISTINCT ?kurz; separator=", ") AS ?namen) (GROUP_CONCAT(DISTINCT STR(?x); separator=", ") AS ?ids) WHERE {
+CONSTRUCT { ?s <https://w3id.org/ivhb/ableitung#hinweis> ?h . ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?s ; <https://w3id.org/ivhb/ableitung#hinweisText> ?h ; <https://w3id.org/ivhb/ableitung#hinweisElement> ?xe } WHERE {
+  # die ausgenommenen Elemente mit kurzem Namen; im Paket als Liste der Bauteile (die Anzeige verlinkt sie); die gezählten Wände hebt der Viewer hervor
+  { SELECT ?s (GROUP_CONCAT(DISTINCT ?kurz; separator=", ") AS ?namen) WHERE {
       ?s <https://w3id.org/ivhb/ableitung#dachaufbauAusgenommen> ?x . OPTIONAL { ?x rdfs:label ?xl }
       BIND(COALESCE(STR(?xl), "ohne Name") AS ?l0) BIND(IF(CONTAINS(?l0, ":"), STRBEFORE(?l0, ":"), ?l0) AS ?kurz) } GROUP BY ?s }
-  BIND(CONCAT("Dachaufbauten (§ 292 PBG): ausgenommen ", ?namen, " (", ?ids, ")") AS ?h)
+  # technisch bedingte Aufbauten (Name wie ivhba:MP_Dachaufbau_Technisch): Grösse prüft der Mensch
+  BIND(IF(EXISTS { ?s <https://w3id.org/ivhb/ableitung#dachaufbauAusgenommen> ?xt . ?xt rdfs:label ?xtl . <https://w3id.org/ivhb/ableitung#MP_Dachaufbau_Technisch> ivhb:parameter ?pt .
+                   FILTER(CONTAINS(LCASE(STR(?xtl)), LCASE(STR(?pt)))) }, " – Grösse bitte prüfen", "") AS ?gr)
+  BIND(CONCAT("Nicht als Dachaufbau gezählt (§ 292 PBG): ", ?namen, ?gr) AS ?h)
+  BIND(IRI(CONCAT("urn:hinweiszu:", MD5(CONCAT(STR(?s), "|", ?h)))) AS ?hz)
+  ?s <https://w3id.org/ivhb/ableitung#dachaufbauAusgenommen> ?xe .
+}""" .
+
+ivhb:Regeln
+  # Hinweis_DachaufbauPruefen: Elemente über dem Flachdach, die die Prüfung nicht einordnet (ivhba:dachaufbauPruefen), mit GlobalId. Kein Urteil.
+  sh:rule ivhb:Hinweis_DachaufbauPruefen .
+
+ivhb:Hinweis_DachaufbauPruefen a sh:SPARQLRule ;
+  sh:order 1211 ; rdfs:label "Hinweis · Element über dem Flachdach"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
+CONSTRUCT { ?s <https://w3id.org/ivhb/ableitung#hinweis> ?h . ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?s ; <https://w3id.org/ivhb/ableitung#hinweisText> ?h ; <https://w3id.org/ivhb/ableitung#hinweisElement> ?xe } WHERE {
+  { SELECT ?s (GROUP_CONCAT(DISTINCT ?kurz; separator=", ") AS ?namen) WHERE {
+      ?s <https://w3id.org/ivhb/ableitung#dachaufbauPruefen> ?x . OPTIONAL { ?x rdfs:label ?xl }
+      BIND(COALESCE(STR(?xl), "ohne Name") AS ?l0) BIND(IF(CONTAINS(?l0, ":"), STRBEFORE(?l0, ":"), ?l0) AS ?kurz) } GROUP BY ?s }
+  BIND(CONCAT("Element über dem Flachdach – Dachaufbau? Bitte prüfen: ", ?namen) AS ?h)
+  BIND(IRI(CONCAT("urn:hinweiszu:", MD5(CONCAT(STR(?s), "|", ?h)))) AS ?hz)
+  ?s <https://w3id.org/ivhb/ableitung#dachaufbauPruefen> ?xe .
 }""" .
 
 ivhb:Regeln
@@ -2841,14 +3187,17 @@ CONSTRUCT { ?f ivhb:nichtPruefbar ?grund } WHERE {
     FILTER NOT EXISTS { ?gx a <https://w3id.org/ivhb/ableitung#Strassengebiet> }  # Strassengebiet bekannt, keines grenzt an: Grenzabstand gilt
     BIND("Strassenabstand: keine Verkehrsbaulinie und kein Strassengebiet in den Daten, nicht prüfbar" AS ?grund) }
   UNION
-  # § 2a ABV: Kleinbaute ohne Räume mit Angabe der Nutzung: «nur Nebennutzflächen» nicht geprüft
+  # § 2a ABV: Kleinbaute mit Räumen, aber ohne Angabe der Nutzung: «nur Nebennutzflächen» nicht geprüft
+  #   (ohne Räume im Modell: Annahme mit Hinweis, Hinweis_NebengebaeudeOhneRaeume)
   { ?f a bot:Building ; ivhb:istKleinbaute true . FILTER NOT EXISTS { ?f ivhb:hatHauptnutzflaeche ?hx }
+    FILTER EXISTS { ?fst ivhb:geschossVon ?f ; bot:hasSpace ?fr }
     BIND("Kleinbaute: Nutzung nicht prüfbar (keine Räume mit Angabe), «nur Nebennutzflächen» nicht geprüft (§ 2a ABV)" AS ?grund) }
   UNION
   { ?f ivhb:hauptwohnseiteMehrdeutig true .
     BIND("Hauptwohnseite nicht eindeutig, die Behörde entscheidet" AS ?grund) }
   UNION
   { ?f ivhb:hwsMerkmal ivhb:MA_NichtAusModell . FILTER EXISTS { ?f ivhb:hatSeite ?sy } FILTER NOT EXISTS { ?sx ivhb:seiteVon ?f ; ivhb:istHauptwohnseite true }
+    FILTER NOT EXISTS { ?f a ivhb:Anbaute } FILTER NOT EXISTS { ?f ivhb:istKleinbaute true }  # Kleinbauten und Anbauten haben keine Hauptwohnseite
     BIND("Hauptwohnseite: aus dem Modell nicht bestimmbar (Merkmal der BZO), grosser Grundabstand nicht prüfbar, geprüft wird der kleine" AS ?grund) }
 }""" .
 
@@ -2983,9 +3332,9 @@ ivhb:baulinienUeberschreitung a owl:DatatypeProperty , ivhb:Pruefgroesse ; rdfs:
   rdfs:comment "Je Gebäude: grösste Eindringtiefe seiner Seiten über die Verkehrsbaulinie zur Strasse hin (ivhb:baulinienAbstand negativ); 0 ohne Überschreitung, eine Ecke zählt einmal. Ohne Verkehrsbaulinie: kein Wert, «keine Linie vorhanden». Grenze 0 (§ 264 Abs. 1, § 100 Abs. 1 PBG)."@de .
 
 ivhb:strassenAbstand a owl:DatatypeProperty , ivhb:Pruefgroesse ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M ; ivhb:gemessenAn ivhb:Fassadenabschnitt ;
-  skos:definition "Kleinster Abstand der projizierten Fassadenlinie einer Seite zum angrenzenden Strassengebiet samt Trottoir und Schutzstreifen, wo keine Verkehrsbaulinie gilt (§§ 265, 267 PBG)."@de ;
+  skos:definition "Je Strassenabschnitt der kleinste Abstand der projizierten Fassadenlinie zum angrenzenden Strassengebiet samt Trottoir und Schutzstreifen, an der nächsten Seite, wo keine Verkehrsbaulinie gilt (§§ 265, 267 PBG)."@de ;
   rdfs:label "Strassenabstand"@de ;
-  rdfs:comment "Kleinster Abstand der projizierten Fassadenlinie der Seite zum angrenzenden Strassengebiet (samt Trottoir und Schutzstreifen, § 267 PBG), wo keine Verkehrsbaulinie gilt (§ 265 PBG). Ohne angrenzendes Strassengebiet kein Wert, dann gilt der Grenzabstand; ohne Linie und Strassengebiet: nicht prüfbar."@de .
+  rdfs:comment "Je Strassenabschnitt ein Wert an der nächsten Seite: kleinster Abstand der Fassadenlinie zum Strassengebiet davor (samt Trottoir, § 267 PBG), ohne Verkehrsbaulinie (§ 265 PBG). Ohne angrenzendes Strassengebiet kein Wert, dann gilt der Grenzabstand; ohne Linie und Strassengebiet: nicht prüfbar."@de .
 
 # Abstand zur Waldabstandslinie des Zonenplans.
 #    § 262 Abs. 1 PBG: «Gebäude dürfen die im Zonenplan festgelegte Waldabstandslinie nicht überschreiten»; § 66 Abs. 1: im
@@ -3061,14 +3410,21 @@ ivhb:gewaesserraumUeberschneidung ivhba:aufloesung 0.01 ; ivhba:benoetigt geo3d:
 
 ivhba:gewaesserraumUeberschneidungRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ;
   ivhba:regel [ sh:select """
-SELECT ?k (ROUND(geo3d:flaeche2D(geo3d:schnitt(?u, ?gr)) * ?je) / ?je AS ?h) WHERE {
+SELECT ?k ?h ?flaeche WHERE {
   { SELECT (CONCAT("GEOMETRYCOLLECTION (", GROUP_CONCAT(REPLACE(STR(?gw), "^<[^>]*> *", ""); separator=", "), ")") AS ?alle) (COUNT(?g) AS ?n) WHERE {
       ?g a ivhb:Gewaesserraum ; geo:hasGeometry/geo:asWKT ?gw } }
   FILTER(?n > 0)   # ohne Gewässerraum in den Daten: kein Wert
   BIND(geo3d:vereinige(?alle) AS ?gr)
   ?k a geo3d:Baukoerper ; geo3d:umriss ?u .
   ivhb:gewaesserraumUeberschneidung ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)
+  BIND(geo3d:schnitt(?u, ?gr) AS ?flaeche)   # die Fläche im Gewässerraum, für die Anzeige (ivhba:gewaesserraumMessflaeche)
+  BIND(ROUND(geo3d:flaeche2D(?flaeche) * ?je) / ?je AS ?h)
 } ORDER BY ?k""" ] .
+
+ivhba:gewaesserraumMessflaeche a owl:DatatypeProperty ; rdfs:domain bot:Building ; rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral> ; ivhba:flaecheVon ivhb:gewaesserraumUeberschneidung ;
+  rdfs:label "Messfläche der Überschneidung mit dem Gewässerraum"@de ;
+  rdfs:comment "Am Gebäude: der Teil des Umrisses (projizierte Fassadenlinie) im Gewässerraum, dessen Fläche der Istwert ist (POLYGON oder MULTIPOLYGON, LV95). Nur bei einer Fläche grösser 0."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: zeigt im 3D, wo das Gebäude den Gewässerraum überschneidet. Kein Erlass regelt sie."@de .
 
 ivhba:Waldgrenze a owl:Class ;
   skos:editorialNote "Umsetzung: Ebene nach ivhba:Kontext_waldgrenzen."@de ;
@@ -3092,7 +3448,7 @@ ivhb:flachdachAufbautenAnteil qudt:hasUnit unit:UNITLESS .   # Prüfgrösse ohne
 ivhb:flachdachAufbautenAnteil a owl:DatatypeProperty , ivhb:Pruefgroesse ; rdfs:range xsd:decimal ; ivhb:gemessenAn ivhb:Fassadenabschnitt ;
   skos:definition "Gesamtbreite der Aufbauten über dem Flachdach, die weniger als die halbe Aufbauhöhe zurückversetzt sind, geteilt durch die Fassadenlänge der Seite (§ 275 Abs. 4 PBG)."@de ;
   rdfs:label "Anteil der Dachaufbauten bei Flachdach an der Fassadenlänge"@de ;
-  rdfs:comment "Gesamtbreite der Aufbauten über dem Flachdach, die weniger als die halbe Aufbauhöhe zurückversetzt sind (§ 275 Abs. 4 PBG), geteilt durch die Fassadenlänge der Seite. Nur Seiten ohne Schrägdach; ohne solche Aufbauten 0. Kamine und Solaranlagen zählen nicht."@de ;
+  rdfs:comment "Gesamtbreite der Aufbauten über dem Flachdach, die weniger als die halbe Aufbauhöhe zurückversetzt sind (§ 275 Abs. 4 PBG), geteilt durch die Fassadenlänge der Seite. Nur Seiten ohne Schrägdach mit solchen Aufbauten; ohne Aufbau kein Wert. Kamine und Solaranlagen zählen nicht."@de ;
     skos:editorialNote "Offen: Abstand zur Seite des Baukörpers, nicht zur Fassade des darunter liegenden Geschosses; Geländer und Brüstungen nur über ihre kleine Höhe ausgenommen; Hanglage (Richterswil Art. 9 Abs. 3) nicht geprüft."@de .
 
 ivhb:Sondernutzungsplan a ivhb:Erlassart ; rdfs:label "Sondernutzungsplan"@de ; ivhb:rang 1 ;
@@ -3132,11 +3488,18 @@ ivhba:dachaufbautenMessflaeche a owl:DatatypeProperty ; rdfs:domain ivhb:Fassade
 ivhba:dachaufbauWand a owl:ObjectProperty ; rdfs:domain ivhb:Fassadenabschnitt ; ivhba:elementVon ivhb:dachaufbautenAnteil ; rdfs:label "gezählte Wand eines Dachaufbaus"@de ;
   rdfs:comment "An der Seite: jede Wand, die als Dachaufbau in ivhb:dachaufbautenAnteil zählt."@de ; dct:source "Eigene Festlegung"@de .
 
+ivhba:dachaufbauPruefen a owl:ObjectProperty ; rdfs:domain ivhb:Fassadenabschnitt ; rdfs:label "Element über dem Flachdach zum Prüfen"@de ;
+  rdfs:comment "An der Seite: jedes Element, das über dem Flachdach steht, aber weder als Aussenwand gezählt noch als Kamin, Solaranlage oder technisch bedingter Aufbau ausgenommen ist. Ob es ein Dachaufbau ist, prüft der Mensch; kein Urteil."@de ; dct:source "Eigene Festlegung"@de .
+
 ivhba:dachaufbauAusgenommen a owl:ObjectProperty ; rdfs:domain ivhb:Fassadenabschnitt ; rdfs:label "ausgenommene Wand über dem Dach"@de ;
   rdfs:comment "An der Seite: jede Wand, die wie ein Dachaufbau über dem Dach steht, aber nach ihrem Namen (ivhba:MP_Dachaufbau_Ausnahme) nicht zählt."@de ; dct:source "Eigene Festlegung"@de .
 
 ivhba:strassenAbstandMesslinie a owl:DatatypeProperty ; rdfs:domain ivhb:Fassadenabschnitt ; rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral> ; ivhba:linieVon ivhb:strassenAbstand ; rdfs:label "Messlinie des Strassenabstands"@de ;
   rdfs:comment "An der Seite: kürzeste Linie von der Fassadenlinie (oder dem zählenden Vorsprung) zum Strassengebiet (LINESTRING, LV95; erster Punkt an der Fassade)."@de ; dct:source "Eigene Festlegung"@de .
+
+ivhba:strassenLinie a owl:DatatypeProperty ; rdfs:domain ivhb:Fassadenabschnitt ; rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral> ; ivhba:linieVon ivhba:Strassengebiet ; rdfs:label "Linie zur Strasse"@de ;
+  rdfs:comment "An der Seite: je Strassenabschnitt, dem sie gegenübersteht, die kürzeste Linie lotrecht vor der Seite zum Strassengebiet davor. Nur Anzeige; das Urteil ist eines je Abschnitt."@de ; dct:source "Eigene Festlegung"@de ;
+  skos:editorialNote "Begründung: Messlinie oder Messfläche für den Bericht: zeigt, wo und woran gemessen wurde, damit das Urteil am Modell nachprüfbar ist. Kein Erlass regelt sie."@de .
 
 ivhba:waldAbstandMesslinie a owl:DatatypeProperty ; rdfs:domain ivhb:Fassadenabschnitt ; rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral> ; ivhba:linieVon ivhb:waldAbstand ; rdfs:label "Messlinie des Waldabstands"@de ;
   rdfs:comment "An der Seite: kürzeste Linie von der Fassadenlinie (oder dem zählenden Vorsprung) zur Waldgrenze (LINESTRING, LV95; erster Punkt an der Fassade)."@de ; dct:source "Eigene Festlegung"@de .
@@ -3161,7 +3524,7 @@ ivhba:gewaesserabstandslinienAbstandMesslinie a owl:DatatypeProperty ; rdfs:rang
 #    berührt oder kreuzt: ein Haus jenseits der Strasse liegt sonst auch «links» der Baulinie der Gegenseite
 #    (Elgg, Neftenbach, Richterswil: −20 bis −40 m). Zusammen, weil ein angebauter Baukörper ganz jenseits der
 #    Linie liegen kann (M4 Richterswil, Elgg: Baukörper 3). Dieselbe Regel gilt für Wald- und Gewässerabstandslinien.
-ivhb:baulinienAbstand ivhba:aufloesung 0.001 ; ivhba:benoetigt geo3d:Baukoerper , ivhba:vorsprung ; ivhba:geo3d ivhba:baulinienAbstandRezept .
+ivhb:baulinienAbstand ivhba:aufloesung 0.001 ; ivhba:benoetigt geo3d:Baukoerper , ivhba:vorsprung ; ivhba:geo3d ivhba:baulinienAbstandRezept , ivhba:baulinieUeberbautRezept .
 
 ivhba:baulinienAbstandRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ;
   ivhba:regel [ sh:construct """
@@ -3189,7 +3552,7 @@ CONSTRUCT { ?s ivhb:baulinienAbstand ?a ; ivhba:baulinienAbstandMesslinie ?linie
 }""" ] .
 
 # Wie ivhba:baulinienAbstandRezept, gegen ivhba:WaldabstandslinieGis (Wald links). Ohne Linie: kein Wert.
-ivhb:waldabstandslinienAbstand ivhba:aufloesung 0.001 ; ivhba:benoetigt geo3d:Baukoerper , ivhba:vorsprung ; ivhba:geo3d ivhba:waldabstandslinienAbstandRezept .
+ivhb:waldabstandslinienAbstand ivhba:aufloesung 0.001 ; ivhba:benoetigt geo3d:Baukoerper , ivhba:vorsprung ; ivhba:geo3d ivhba:waldabstandslinienAbstandRezept , ivhba:waldabstandslinieSperrflaecheRezept , ivhba:waldabstandslinieUeberbautRezept .
 
 ivhba:waldabstandslinienAbstandRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ;
   ivhba:regel [ sh:construct """
@@ -3217,7 +3580,7 @@ CONSTRUCT { ?s ivhb:waldabstandslinienAbstand ?a ; ivhba:waldabstandslinienAbsta
 }""" ] .
 
 # Wie ivhba:waldabstandslinienAbstandRezept, gegen ivhba:GewaesserabstandslinieGis (Gewässer links). Ohne Linie: kein Wert.
-ivhb:gewaesserabstandslinienAbstand ivhba:aufloesung 0.001 ; ivhba:benoetigt geo3d:Baukoerper , ivhba:vorsprung ; ivhba:geo3d ivhba:gewaesserabstandslinienAbstandRezept .
+ivhb:gewaesserabstandslinienAbstand ivhba:aufloesung 0.001 ; ivhba:benoetigt geo3d:Baukoerper , ivhba:vorsprung ; ivhba:geo3d ivhba:gewaesserabstandslinienAbstandRezept , ivhba:gewaesserabstandslinieSperrflaecheRezept , ivhba:gewaesserabstandslinieUeberbautRezept .
 
 ivhba:gewaesserabstandslinienAbstandRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ;
   ivhba:regel [ sh:construct """
@@ -3243,6 +3606,106 @@ CONSTRUCT { ?s ivhb:gewaesserabstandslinienAbstand ?a ; ivhba:gewaesserabstandsl
   BIND(ROUND(?amin * ?je) / ?je AS ?a)
   BIND(IF(STRLEN(STRAFTER(?min, "|")) > 0, STRDT(STRAFTER(?min, "|"), geo:wktLiteral), ?nichts) AS ?linie)   # die Linie der kleinsten Zeile
 }""" ] .
+
+# Anzeige: der Teil des Gebäudegrundrisses (geo3d:umriss) zwischen der Verkehrsbaulinie und der Strasse (die Seite der Parzelle, die näher
+#    am Strassengebiet liegt); nur Linien, die die Parzelle schneiden, und nur wo die Fläche grösser als 0 ist. Kein Urteil liest sie.
+ivhba:baulinieUeberbautRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ;
+  ivhba:regel [ sh:construct """
+CONSTRUCT { ?k ivhba:baulinieUeberbautFlaeche ?fl . } WHERE {
+  { SELECT (CONCAT("GEOMETRYCOLLECTION (", GROUP_CONCAT(REPLACE(STR(?gw), "^<[^>]*> *", ""); separator=", "), ")") AS ?str) (COUNT(?g) AS ?ns) WHERE {
+      ?g a ivhba:Strassengebiet ; geo:hasGeometry/geo:asWKT ?gw } }
+  FILTER(?ns > 0)
+  ?k a geo3d:Baukoerper ; geo3d:umriss ?u .
+  ?pz a ivhba:AVParzelle ; geo:hasGeometry/geo:asWKT ?pw .
+  ?l a ivhba:Verkehrsbaulinie ; geo:hasGeometry/geo:asWKT ?linie .
+  FILTER(geo3d:laenge2D(geo3d:schnitt(?linie, ?pw)) > 0)
+  BIND(geo3d:linksTeile(?pw, ?linie) AS ?pl) BIND(geo3d:differenz(?pw, ?pl) AS ?pr)
+  FILTER(geo3d:flaeche2D(?pl) > 0 && geo3d:flaeche2D(?pr) > 0)
+  BIND(IF(<http://www.opengis.net/def/function/geosparql/distance>(?pl, ?str, <http://www.opengis.net/def/uom/OGC/1.0/metre>) <= <http://www.opengis.net/def/function/geosparql/distance>(?pr, ?str, <http://www.opengis.net/def/uom/OGC/1.0/metre>), ?pl, ?pr) AS ?sperr)   # die Seite zur Strasse
+  BIND(geo3d:schnitt(?u, ?sperr) AS ?fl)
+  FILTER(geo3d:flaeche2D(?fl) > 0)
+}""" ] .
+
+ivhba:baulinieUeberbautFlaeche a owl:DatatypeProperty ; rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral> ; ivhba:flaecheVon ivhb:baulinienUeberschreitung ;
+  rdfs:label "Gebäude zwischen Verkehrsbaulinie und Strasse"@de ;
+  rdfs:comment "Am Gebäude: der Teil des Grundrisses zwischen der Verkehrsbaulinie und der Strasse (POLYGON oder MULTIPOLYGON, LV95), nur wenn er grösser als 0 ist. Nur Anzeige."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: zeigt im 3D, welcher Teil des Gebäudes über die Baulinie ragt. Kein Erlass regelt sie."@de .
+# Anzeige: der Teil des Gebäudegrundrisses (geo3d:umriss) in der nicht bebaubaren Fläche hinter der Waldabstandslinie (Teile der Parzelle links
+#    der gerichteten Linie, wie ivhba:waldabstandslinieSperrflaecheRezept); nur wo die Fläche grösser als 0 ist. Kein Urteil liest sie.
+ivhba:waldabstandslinieUeberbautRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ;
+  ivhba:regel [ sh:construct """
+CONSTRUCT { ?k ivhba:waldabstandslinieUeberbautFlaeche ?fl . } WHERE {
+  ?k a geo3d:Baukoerper ; geo3d:umriss ?u .
+  ?pz a ivhba:AVParzelle ; geo:hasGeometry/geo:asWKT ?pw .
+  ?l a ivhba:WaldabstandslinieGis ; geo:hasGeometry/geo:asWKT ?linie .
+  FILTER(geo3d:laenge2D(geo3d:schnitt(?linie, ?pw)) > 0)
+  BIND(geo3d:schnitt(?u, geo3d:linksTeile(?pw, ?linie)) AS ?fl)
+  FILTER(geo3d:flaeche2D(?fl) > 0)
+}""" ] .
+
+ivhba:waldabstandslinieUeberbautFlaeche a owl:DatatypeProperty ; rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral> ; ivhba:flaecheVon ivhb:waldabstandslinienUeberschreitung ;
+  rdfs:label "Gebäude in der Fläche hinter der Waldabstandslinie"@de ;
+  rdfs:comment "Am Gebäude: der Teil des Grundrisses in der nicht bebaubaren Fläche hinter der Waldabstandslinie (POLYGON oder MULTIPOLYGON, LV95), nur wenn er grösser als 0 ist. Nur Anzeige."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: zeigt im 3D, welcher Teil des Gebäudes in die nicht bebaubare Fläche ragt. Kein Erlass regelt sie."@de .
+# Anzeige: der Teil des Gebäudegrundrisses (geo3d:umriss) in der nicht bebaubaren Fläche hinter der Gewässerabstandslinie (Teile der Parzelle links
+#    der gerichteten Linie, wie ivhba:gewaesserabstandslinieSperrflaecheRezept); nur wo die Fläche grösser als 0 ist. Kein Urteil liest sie.
+ivhba:gewaesserabstandslinieUeberbautRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ;
+  ivhba:regel [ sh:construct """
+CONSTRUCT { ?k ivhba:gewaesserabstandslinieUeberbautFlaeche ?fl . } WHERE {
+  ?k a geo3d:Baukoerper ; geo3d:umriss ?u .
+  ?pz a ivhba:AVParzelle ; geo:hasGeometry/geo:asWKT ?pw .
+  ?l a ivhba:GewaesserabstandslinieGis ; geo:hasGeometry/geo:asWKT ?linie .
+  FILTER(geo3d:laenge2D(geo3d:schnitt(?linie, ?pw)) > 0)
+  BIND(geo3d:schnitt(?u, geo3d:linksTeile(?pw, ?linie)) AS ?fl)
+  FILTER(geo3d:flaeche2D(?fl) > 0)
+}""" ] .
+
+ivhba:gewaesserabstandslinieUeberbautFlaeche a owl:DatatypeProperty ; rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral> ; ivhba:flaecheVon ivhb:gewaesserabstandslinienUeberschreitung ;
+  rdfs:label "Gebäude in der Fläche hinter der Gewässerabstandslinie"@de ;
+  rdfs:comment "Am Gebäude: der Teil des Grundrisses in der nicht bebaubaren Fläche hinter der Gewässerabstandslinie (POLYGON oder MULTIPOLYGON, LV95), nur wenn er grösser als 0 ist. Nur Anzeige."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: zeigt im 3D, welcher Teil des Gebäudes in die nicht bebaubare Fläche ragt. Kein Erlass regelt sie."@de .
+# Anzeige: die nicht bebaubare Fläche zwischen der Waldabstandslinie und dem Wald (die Teile der Parzelle links der gerichteten Linie),
+#    und die Linie selbst; nur Linien, die die Parzelle schneiden. Kein Urteil liest sie.
+ivhba:waldabstandslinieSperrflaecheRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ;
+  ivhba:regel [ sh:construct """
+CONSTRUCT { ?pz ivhba:waldabstandslinieSperrflaeche ?fl . ?pz ivhba:waldabstandslinieAnzeige ?linie . } WHERE {
+  ?pz a ivhba:AVParzelle ; geo:hasGeometry/geo:asWKT ?pw .
+  ?l a ivhba:WaldabstandslinieGis ; geo:hasGeometry/geo:asWKT ?linie .
+  FILTER(geo3d:laenge2D(geo3d:schnitt(?linie, ?pw)) > 0)
+  BIND(geo3d:linksTeile(?pw, ?linie) AS ?fl)   # die Teile der Parzelle links der Linie
+  FILTER(geo3d:flaeche2D(?fl) > 0)
+}""" ] .
+
+ivhba:waldabstandslinieSperrflaeche a owl:DatatypeProperty ; rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral> ; ivhba:flaecheVon ivhb:waldabstandslinienUeberschreitung ;
+  rdfs:label "nicht bebaubare Fläche hinter der Waldabstandslinie"@de ;
+  rdfs:comment "An der Parzelle: der Teil der Parzelle zwischen der Waldabstandslinie und dem Wald (POLYGON oder MULTIPOLYGON, LV95), je Linie, die die Parzelle schneidet. Nur Anzeige."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: zeigt im 3D, wo nach der Linie nicht gebaut werden darf. Kein Erlass regelt sie."@de .
+
+ivhba:waldabstandslinieAnzeige a owl:DatatypeProperty ; rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral> ; ivhba:linieVon ivhb:waldabstandslinienUeberschreitung ;
+  rdfs:label "Waldabstandslinie (Anzeige)"@de ;
+  rdfs:comment "An der Parzelle: die Waldabstandslinie selbst (LINESTRING, LV95, Wald links), wenn sie die Parzelle schneidet. Nur Anzeige."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: zeigt die Linie im 3D zur nicht bebaubaren Fläche. Kein Erlass regelt sie."@de .
+# Anzeige: die nicht bebaubare Fläche zwischen der Gewässerabstandslinie und dem Gewässer (die Teile der Parzelle links der gerichteten Linie),
+#    und die Linie selbst; nur Linien, die die Parzelle schneiden. Kein Urteil liest sie.
+ivhba:gewaesserabstandslinieSperrflaecheRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ;
+  ivhba:regel [ sh:construct """
+CONSTRUCT { ?pz ivhba:gewaesserabstandslinieSperrflaeche ?fl . ?pz ivhba:gewaesserabstandslinieAnzeige ?linie . } WHERE {
+  ?pz a ivhba:AVParzelle ; geo:hasGeometry/geo:asWKT ?pw .
+  ?l a ivhba:GewaesserabstandslinieGis ; geo:hasGeometry/geo:asWKT ?linie .
+  FILTER(geo3d:laenge2D(geo3d:schnitt(?linie, ?pw)) > 0)
+  BIND(geo3d:linksTeile(?pw, ?linie) AS ?fl)   # die Teile der Parzelle links der Linie
+  FILTER(geo3d:flaeche2D(?fl) > 0)
+}""" ] .
+
+ivhba:gewaesserabstandslinieSperrflaeche a owl:DatatypeProperty ; rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral> ; ivhba:flaecheVon ivhb:gewaesserabstandslinienUeberschreitung ;
+  rdfs:label "nicht bebaubare Fläche hinter der Gewässerabstandslinie"@de ;
+  rdfs:comment "An der Parzelle: der Teil der Parzelle zwischen der Gewässerabstandslinie und dem Gewässer (POLYGON oder MULTIPOLYGON, LV95), je Linie, die die Parzelle schneidet. Nur Anzeige."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: zeigt im 3D, wo nach der Linie nicht gebaut werden darf. Kein Erlass regelt sie."@de .
+
+ivhba:gewaesserabstandslinieAnzeige a owl:DatatypeProperty ; rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral> ; ivhba:linieVon ivhb:gewaesserabstandslinienUeberschreitung ;
+  rdfs:label "Gewässerabstandslinie (Anzeige)"@de ;
+  rdfs:comment "An der Parzelle: die Gewässerabstandslinie selbst (LINESTRING, LV95, Gewässer links), wenn sie die Parzelle schneidet. Nur Anzeige."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: zeigt die Linie im 3D zur nicht bebaubaren Fläche. Kein Erlass regelt sie."@de .
 
 # Waldabstand von der forstrechtlichen Waldgrenze (§ 262 Abs. 1 PBG), wie ivhba:strassenAbstandRezept
 #    ohne Vorzeichen (die Waldgrenze hat keine Wirksamkeit). Nur wo keine Waldabstandslinie in den Daten steht: die Linie geht vor.
@@ -3291,38 +3754,76 @@ SELECT ?s ?an WHERE {
   ?k a geo3d:Baukoerper ; geo3d:umriss ?u ; geo3d:seite ?s . ?s geo:asWKT ?sw .
   ?p a ivhba:AVParzelle ; geo:hasGeometry/geo:asWKT ?pw .
   ivhba:MP_Grenzabstand_Streifentiefe ivhb:wert ?t . ivhba:MP_Strassengebiet_Angrenzend ivhb:wert ?ang . ivhba:MP_Grenze_Vorne_Spiel ivhb:wert ?sp .
-  BIND(geo3d:anStrasse(?sw, ?u, ?pw, ?t, ?ang, ?sp, "GEOMETRYCOLLECTION EMPTY", ?linien) AS ?an)
+  OPTIONAL { ?s ivhb:baulinienAbstand ?bla }
+  BIND(geo3d:anStrasse(?sw, ?u, ?pw, ?t, ?ang, ?sp, "GEOMETRYCOLLECTION EMPTY", ?linien, !BOUND(?bla) || ?bla >= 0) AS ?an)   # diesseits der Linie: alle Strahlen
   FILTER(BOUND(?an) && ?an)
 } ORDER BY ?s""" ] .
 
-# Strassenabstand (§ 265 Abs. 1, § 267 PBG): je Seite der kürzeste Abstand (mit Ecken, wie der kleine Grenzabstand) zum
-#    Strassengebiet, das höchstens ivhba:MP_Strassengebiet_Angrenzend von der eigenen Parzelle liegt; ab der Seite und ab den Teilen,
-#    die zum Gebäude zählen (geo3d:vorsprungTeil). Nur ohne Verkehrsbaulinie im Modell («Fehlen Baulinien»). Offen: Wege (3.5 m): alle
+# Strassenabstand (§ 265 Abs. 1, § 267 PBG): je Strassenabschnitt ein Wert, an der Seite, die ihm am nächsten liegt: der kürzeste Abstand
+#    (mit Ecken) zum Strassengebiet vor dem Abschnitt, ab der Seite und ab den Teilen, die zum Gebäude zählen (geo3d:vorsprungTeil).
+#    Strassenabschnitt (geo3d:strassenAbschnitt): Parzellengrenze höchstens ivhba:MP_Strassengebiet_Angrenzend vom Strassengebiet,
+#    geteilt an einem Knick (ivhba:MP_Strassenabschnitt_Knick über ivhba:MP_Strassenabschnitt_Laenge) und wo die Strassenparzelle wechselt; eine Kurve bleibt ein Abschnitt.
+#    Seiten, die keinem Abschnitt am nächsten liegen, haben keinen Wert. Nur ohne Verkehrsbaulinie im Modell («Fehlen Baulinien»). Offen: Wege (3.5 m): alle
 #    AV-Achsen der 6 Testparzellen haben die Art «Strasse». Offen: Mit Verkehrsbaulinie an einer Strasse und ohne an einer anderen gilt
 #    § 265 an der zweiten; die Zuordnung Linie zu Strasse fehlt, darum nur ganz ohne Linie.
-ivhb:strassenAbstand ivhba:aufloesung 0.001 ; ivhba:benoetigt geo3d:Baukoerper , ivhba:vorsprung ; ivhba:geo3d ivhba:strassenAbstandRezept .
+ivhb:strassenAbstand ivhba:aufloesung 0.001 ; ivhba:benoetigt geo3d:Baukoerper , ivhba:vorsprung ; ivhba:geo3d ivhba:strassenAbstandRezept , ivhba:strassenLinieRezept .
+
+# Anzeige zum Strassenabstand: an jeder Seite, deren Streifen lotrecht davor das Strassengebiet vor einem
+#   Strassenabschnitt trifft, die kürzeste Linie dorthin (je Abschnitt eine). Das Urteil bleibt eines je Abschnitt (ivhba:strassenAbstandRezept).
+ivhba:strassenLinieRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ;
+  rdfs:comment "Je Seite und Strassenabschnitt, dem die Seite gegenübersteht, die kürzeste Linie lotrecht vor der Seite zum Strassengebiet vor dem Abschnitt."@de ;
+  ivhba:regel [ sh:construct """
+CONSTRUCT { ?s ivhba:strassenLinie ?linie . } WHERE {
+  { SELECT (CONCAT("GEOMETRYCOLLECTION (", GROUP_CONCAT(REPLACE(STR(?gw), "^<[^>]*> *", ""); separator=", "), ")") AS ?gc) WHERE {
+      ?p0 a ivhba:AVParzelle ; geo:hasGeometry/geo:asWKT ?pw0 . ?g a ivhba:Strassengebiet ; geo:hasGeometry/geo:asWKT ?gw .
+      ivhba:MP_Strassengebiet_Angrenzend ivhb:wert ?ang0 .
+      FILTER(<http://www.opengis.net/def/function/geosparql/distance>(?gw, ?pw0, <http://www.opengis.net/def/uom/OGC/1.0/metre>) <= ?ang0) } }
+  FILTER NOT EXISTS { ?l a ivhba:Verkehrsbaulinie }
+  ?p a ivhba:AVParzelle ; geo:hasGeometry/geo:asWKT ?pw .
+  ivhba:MP_Strassengebiet_Angrenzend ivhb:wert ?ang . ivhba:MP_Strassenabschnitt_Laenge ivhb:wert ?sl . ivhba:MP_Strassenabschnitt_Knick ivhb:wert ?sk .
+  ivhba:MP_Grenzabstand_Streifentiefe ivhb:wert ?t .
+  VALUES ?i { 0 1 2 3 4 5 6 7 8 9 }
+  BIND(geo3d:strassenAbschnitt(?pw, ?gc, ?ang, ?sl, ?sk, ?i) AS ?ab)
+  FILTER(BOUND(?ab))
+  BIND(geo3d:schnitt(?gc, geo3d:puffer(?ab, ?ang + 0.01)) AS ?vor)
+  ?k a geo3d:Baukoerper ; geo3d:umriss ?u ; geo3d:seite ?s . ?s geo:asWKT ?sw .
+  BIND(geo3d:schnitt(?vor, geo3d:streifen(?sw, ?u, ?t)) AS ?vorne)
+  BIND(geo3d:kuerzesteLinie(?sw, ?vorne) AS ?linie)
+  FILTER(BOUND(?linie))
+}""" ] .
 
 ivhba:strassenAbstandRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ;
   ivhba:regel [ sh:construct """
 CONSTRUCT { ?s ivhb:strassenAbstand ?a ; ivhba:strassenAbstandMesslinie ?linie . } WHERE {
-  { SELECT ?s (MIN(?a1) AS ?amin) (MIN(?schl) AS ?min) WHERE {
-      ?k a geo3d:Baukoerper ; geo3d:seite ?s . ?s geo:asWKT ?sw .
+  { SELECT ?s (MIN(?best) AS ?min) WHERE {   # je Seite der kleinste der Abschnitte, an denen sie am nächsten liegt
+    { SELECT ?i (MIN(?schl) AS ?best) WHERE {   # je Strassenabschnitt die nächste Seite
+      { SELECT (CONCAT("GEOMETRYCOLLECTION (", GROUP_CONCAT(REPLACE(STR(?gw), "^<[^>]*> *", ""); separator=", "), ")") AS ?gc) WHERE {
+          ?p0 a ivhba:AVParzelle ; geo:hasGeometry/geo:asWKT ?pw0 . ?g a ivhba:Strassengebiet ; geo:hasGeometry/geo:asWKT ?gw .
+          ivhba:MP_Strassengebiet_Angrenzend ivhb:wert ?ang0 .
+          FILTER(<http://www.opengis.net/def/function/geosparql/distance>(?gw, ?pw0, <http://www.opengis.net/def/uom/OGC/1.0/metre>) <= ?ang0) } }
       ?p a ivhba:AVParzelle ; geo:hasGeometry/geo:asWKT ?pw .
-      ?g a ivhba:Strassengebiet ; geo:hasGeometry/geo:asWKT ?gw .
-      ivhba:MP_Strassengebiet_Angrenzend ivhb:wert ?ang .
-      FILTER(<http://www.opengis.net/def/function/geosparql/distance>(?gw, ?pw, <http://www.opengis.net/def/uom/OGC/1.0/metre>) <= ?ang)
-      OPTIONAL { ?s geo3d:vorsprungTeil ?vt }
-      BIND(<http://www.opengis.net/def/function/geosparql/distance>(?sw, ?gw, <http://www.opengis.net/def/uom/OGC/1.0/metre>) AS ?a0)
-      BIND(IF(BOUND(?vt), <http://www.opengis.net/def/function/geosparql/distance>(?vt, ?gw, <http://www.opengis.net/def/uom/OGC/1.0/metre>), ?a0) AS ?av)
+      ivhba:MP_Strassengebiet_Angrenzend ivhb:wert ?ang . ivhba:MP_Strassenabschnitt_Laenge ivhb:wert ?sl . ivhba:MP_Strassenabschnitt_Knick ivhb:wert ?sk .
+      VALUES ?i { 0 1 2 3 4 5 6 7 8 9 }
+      BIND(geo3d:strassenAbschnitt(?pw, ?gc, ?ang, ?sl, ?sk, ?i) AS ?ab)
+      FILTER(BOUND(?ab))
+      BIND(geo3d:schnitt(?gc, geo3d:puffer(?ab, ?ang + 0.01)) AS ?vor)   # Strassengebiet vor dem Abschnitt
+      ?k a geo3d:Baukoerper ; geo3d:seite ?s0 . ?s0 geo:asWKT ?sw .
+      OPTIONAL { ?s0 geo3d:vorsprungTeil ?vt }
+      BIND(<http://www.opengis.net/def/function/geosparql/distance>(?sw, ?vor, <http://www.opengis.net/def/uom/OGC/1.0/metre>) AS ?a0)
+      BIND(IF(BOUND(?vt), <http://www.opengis.net/def/function/geosparql/distance>(?vt, ?vor, <http://www.opengis.net/def/uom/OGC/1.0/metre>), ?a0) AS ?av)
       BIND(IF(?av < ?a0, ?av, ?a0) AS ?a1)
-      BIND(geo3d:kuerzesteLinie(IF(?av < ?a0, ?vt, ?sw), ?gw) AS ?li)
-      BIND(CONCAT(STR(xsd:integer(ROUND(?a1 * 1.0e6) + 5.0e12)), "|", COALESCE(STR(?li), "")) AS ?schl)   # Wert in µm (um 5e12 verschoben: immer 13 Stellen, auch negativ, als Text geordnet wie die Zahl), dann die Linie
+      FILTER(BOUND(?a1))
+      BIND(geo3d:kuerzesteLinie(IF(?av < ?a0, ?vt, ?sw), ?vor) AS ?li)
+      # Wert in µm (um 5e12 verschoben: immer 13 Stellen, als Text geordnet wie die Zahl), dann Seite (gleich nah: die erste), dann die Linie
+      BIND(CONCAT(STR(xsd:integer(ROUND(?a1 * 1.0e6) + 5.0e12)), "|", STR(?s0), "|", COALESCE(STR(?li), "")) AS ?schl)
+    } GROUP BY ?i }
+    BIND(IRI(STRBEFORE(STRAFTER(?best, "|"), "|")) AS ?s)
   } GROUP BY ?s }
-  FILTER(BOUND(?amin))
   FILTER NOT EXISTS { ?l a ivhba:Verkehrsbaulinie }
   ivhb:strassenAbstand ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)
-  BIND(ROUND(?amin * ?je) / ?je AS ?a)
-  BIND(IF(STRLEN(STRAFTER(?min, "|")) > 0, STRDT(STRAFTER(?min, "|"), geo:wktLiteral), ?nichts) AS ?linie)   # die Linie der kleinsten Zeile
+  BIND(ROUND((xsd:double(STRBEFORE(?min, "|")) - 5.0e12) / 1.0e6 * ?je) / ?je AS ?a)
+  BIND(STRAFTER(STRAFTER(?min, "|"), "|") AS ?lt)
+  BIND(IF(STRLEN(?lt) > 0, STRDT(?lt, geo:wktLiteral), ?nichts) AS ?linie)   # die Linie der kleinsten Zeile
 }""" ] .
 
 ivhb:dachaufbautenAnteil ivhba:aufloesung 0.001 ; ivhba:benoetigt ivhb:giebelseite , ivhb:dachNeigung ; ivhba:geo3d ivhba:dachaufbautenAnteilRezept .
@@ -3404,7 +3905,7 @@ CONSTRUCT { ?s ivhba:flachdachAufbautenBreite ?b ; ivhb:flachdachAufbautenAnteil
   OPTIONAL { SELECT ?s (CONCAT("GEOMETRYCOLLECTION Z (", GROUP_CONCAT(STR(?ew); separator=", "), ")") AS ?auf) WHERE {
       { SELECT ?e ?ew ?k_u (MIN(?d) AS ?r) WHERE {
           ?ga ivhba:gruppe ivhba:Aussenwaende . ?e ivhba:inGruppe ?ga ; geo:hasGeometry/geo:asWKT ?ew .
-          FILTER NOT EXISTS { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) }
+          FILTER NOT EXISTS { ?e rdfs:label ?n . { ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p } UNION { ivhba:MP_Dachaufbau_Technisch ivhb:parameter ?p } FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) }
           # steht die Wand auf einer Aussenwand darunter (ihre Mitte in deren Grundriss), setzt sie die Fassade fort: kein Aufbau
           FILTER NOT EXISTS { ?e2 ivhba:inGruppe/ivhba:gruppe ivhba:Aussenwaende ; geo:hasGeometry/geo:asWKT ?ew2 . FILTER(?e2 != ?e)
             ivhba:MP_Dachaufbau_Ueber ivhb:wert ?ue2 . FILTER(ABS(geo3d:maxZ(?ew2) - geo3d:minZ(?ew)) <= ?ue2)
@@ -3419,7 +3920,8 @@ CONSTRUCT { ?s ivhba:flachdachAufbautenBreite ?b ; ivhb:flachdachAufbautenAnteil
       FILTER(geo3d:minZ(?ew) >= geo3d:minZ(?ok) - ?ueber && geo3d:maxZ(?ew) > geo3d:maxZ(?ok) + ?ueber)
       FILTER(?r < ?fak * (geo3d:maxZ(?ew) - geo3d:minZ(?ew)))
     } GROUP BY ?s }
-  BIND(IF(BOUND(?auf), geo3d:projektionsLaenge(geo3d:grundriss(?auf), ?sw), 0.0) AS ?b)
+  FILTER(BOUND(?auf))   # nur Seiten mit zählendem Aufbau: ohne Aufbau kein Wert und kein Urteil
+  BIND(geo3d:projektionsLaenge(geo3d:grundriss(?auf), ?sw) AS ?b)
   ivhb:flachdachAufbautenAnteil ivhba:aufloesung ?aufl . BIND(1.0e0 / xsd:double(?aufl) AS ?je)
   BIND(ROUND(?b / ?len * ?je) / ?je AS ?a)
 }""" ] , [ sh:construct """
@@ -3427,7 +3929,7 @@ CONSTRUCT { ?s ivhba:flachdachAufbautenBreite ?b ; ivhb:flachdachAufbautenAnteil
 CONSTRUCT { ?s ivhba:dachaufbauWand ?e } WHERE {
   { SELECT ?e ?ew ?k_u (MIN(?d) AS ?r) WHERE {
       ?ga ivhba:gruppe ivhba:Aussenwaende . ?e ivhba:inGruppe ?ga ; geo:hasGeometry/geo:asWKT ?ew .
-      FILTER NOT EXISTS { ?e rdfs:label ?n . ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p . FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) }
+      FILTER NOT EXISTS { ?e rdfs:label ?n . { ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?p } UNION { ivhba:MP_Dachaufbau_Technisch ivhb:parameter ?p } FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?p)))) }
       # steht die Wand auf einer Aussenwand darunter (ihre Mitte in deren Grundriss), setzt sie die Fassade fort: kein Aufbau
       FILTER NOT EXISTS { ?e2 ivhba:inGruppe/ivhba:gruppe ivhba:Aussenwaende ; geo:hasGeometry/geo:asWKT ?ew2 . FILTER(?e2 != ?e)
         ivhba:MP_Dachaufbau_Ueber ivhb:wert ?ue2 . FILTER(ABS(geo3d:maxZ(?ew2) - geo3d:minZ(?ew)) <= ?ue2)
@@ -3441,6 +3943,37 @@ CONSTRUCT { ?s ivhba:dachaufbauWand ?e } WHERE {
   ivhba:MP_Dachaufbau_Ueber ivhb:wert ?ueber . ivhba:MP_Attika_Rueckversetzung ivhb:wert ?fak .
   FILTER(geo3d:minZ(?ew) >= geo3d:minZ(?ok) - ?ueber && geo3d:maxZ(?ew) > geo3d:maxZ(?ok) + ?ueber)
   FILTER(?r < ?fak * (geo3d:maxZ(?ew) - geo3d:minZ(?ew)))
+}""" ] , [ sh:construct """
+# Elemente über dem Flachdach, gleich welcher IFC-Klasse, die keine Aussenwand, kein Geschossboden, kein Dach, keine Absturzsicherung und
+# kein Abschluss sind: auf oder über der Oberkante der Dachkonstruktion unter ihrer Mitte (Spiel ivhba:MP_Dachaufbau_Ueber), Mitte im Umriss.
+# Kamine, Solaranlagen und technisch bedingte Aufbauten (Klasse oder Name) sind ausgenommen (ivhba:dachaufbauAusgenommen), die übrigen
+# zum Prüfen markiert (ivhba:dachaufbauPruefen). Kein Urteil daraus: gezählt werden weiter nur Aussenwände (oben).
+CONSTRUCT { ?s ?pr ?e } WHERE {
+  { SELECT ?e ?ew ?k_u (MIN(?d) AS ?r) WHERE {
+      ?st bot:containsElement ?e . ?e geo:hasGeometry/geo:asWKT ?ew .
+      FILTER NOT EXISTS { ?e a bot:Space }
+      FILTER NOT EXISTS { ?e ivhba:inGruppe/ivhba:gruppe ?gg . FILTER(?gg IN (ivhba:Aussenwaende, ivhba:Geschossboeden)) }
+      FILTER NOT EXISTS { ?kd geo3d:dach ?e }
+      FILTER NOT EXISTS { ?e a ivhba:Dachplatte }
+      FILTER NOT EXISTS { ?e a ivhb:Absturzsicherung }
+      FILTER NOT EXISTS { ?e a ivhba:Abschlusselement }
+      ?k_u a geo3d:Baukoerper ; ivhb:schraegdach false ; geo3d:umriss ?u ; geo3d:seite ?s0 . ?s0 geo:asWKT ?sw0 .
+      FILTER(geo3d:enthaelt2D(?u, geo3d:mitte2D(?ew)))
+      BIND(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw0) AS ?d)
+    } GROUP BY ?e ?ew ?k_u }
+  { SELECT ?e (MAX(geo3d:maxZ(?dw)) AS ?dachOk) WHERE {   # Oberkante der Dachkonstruktion unter der Mitte des Elements
+      ?st2 bot:containsElement ?e . ?e geo:hasGeometry/geo:asWKT ?ew3 .
+      ?kd2 geo3d:dach ?de . ?de geo:hasGeometry/geo:asWKT ?dw .
+      FILTER(geo3d:enthaelt2D(geo3d:grundriss(?dw), geo3d:mitte2D(?ew3)))
+    } GROUP BY ?e }
+  ivhba:MP_Dachaufbau_Ueber ivhb:wert ?ueber .
+  FILTER(geo3d:minZ(?ew) >= ?dachOk - ?ueber)
+  ?k_u geo3d:seite ?s . ?s geo:asWKT ?sw2 .
+  FILTER(geo3d:abstand2D(geo3d:mitte2D(?ew), ?sw2) = ?r)
+  BIND(IF(EXISTS { ?e <https://w3id.org/ivhb/ifcp/ifcKlasse> ?kl . FILTER(?kl IN ("IfcChimney", "IfcSolarDevice")) }
+          || EXISTS { ?e rdfs:label ?n . { ivhba:MP_Dachaufbau_Ausnahme ivhb:parameter ?pn } UNION { ivhba:MP_Dachaufbau_Technisch ivhb:parameter ?pn }
+                      FILTER(CONTAINS(LCASE(STR(?n)), LCASE(STR(?pn)))) },
+          ivhba:dachaufbauAusgenommen, ivhba:dachaufbauPruefen) AS ?pr)
 }""" ] .
 
 ivhba:MP_Dachhaut_Ueberdeckung a ivhb:Messparameter ; ivhb:wert 0.5 ;
@@ -3454,6 +3987,7 @@ ivhba:dachaufbautenMessflaeche skos:editorialNote "Begründung: Messlinie oder M
 ivhba:dachaufbauWand skos:editorialNote "Begründung: nennt die Bauteile, die in ein Mass eingehen, damit das Urteil am Modell nachprüfbar ist. Kein Erlass regelt sie."@de .
 
 ivhba:dachaufbauAusgenommen skos:editorialNote "Begründung: nennt die Bauteile, die ein Mass ausnimmt, damit das Urteil am Modell nachprüfbar ist. Kein Erlass regelt sie."@de .
+ivhba:dachaufbauPruefen skos:editorialNote "Begründung: zeigt Elemente über dem Flachdach, die die Prüfung nicht einordnen kann, damit der Mensch sie prüft. Kein Erlass regelt sie."@de .
 
 ivhba:strassenAbstandMesslinie skos:editorialNote "Begründung: Messlinie oder Messfläche für den Bericht: zeigt, wo und woran gemessen wurde, damit das Urteil am Modell nachprüfbar ist. Kein Erlass regelt sie."@de .
 
@@ -3609,5 +4143,38 @@ ivhb:Anrechnung rdfs:comment "Im Kanton Zürich etwa nach § 276 Abs. 2 PBG."@de
 
 # Begründungen der eigenen Festlegungen (Individuen und Shapes)
 ivhb:MA_Fensterflaeche skos:editorialNote "Begründung: Merkmal, mit dem die Prüfung die Hauptwohnseite bestimmt (grösste Fensterfläche der Hauptwohnräume); die BZO nennt kein Verfahren."@de .
-ivhb:ZH_HWS_Hauptwohnseite skos:editorialNote "Begründung: Hauptwohnseite, wenn das Modell kein Merkmal dafür hat; die Prüfung bestimmt sie selbst."@de .
+ivhb:ZH_HWS_Hauptwohnseite skos:editorialNote "Begründung: Nennt die BZO kein Merkmal, bestimmt die Prüfung die Hauptwohnseite wie bei den Fenstern der Hauptwohnräume und sagt es im Hinweis."@de .
 ivhb:GenauEineHauptwohnseite skos:editorialNote "Begründung: Je Gebäude gilt genau eine Hauptwohnseite; die Form macht eine zweite oder fehlende sichtbar."@de .
+
+# ---- Zuordnung der Hinweise zu den Prüfgrössen (Anzeige) --------------
+# Jeder Hinweis einer Regel mit ivhba:hinweisZu erscheint in der Anzeige bei diesen Prüfgrössen (der Regellauf hängt die Zuordnung an;
+# die Hinweise der Zone oder des Kantons nehmen sie von der Fundstelle oder der Hinweisart, Ausblick und fehlendes Bedingungsmass vom Mass,
+# der Namenshinweis von den Massen, die die Klassen zählen). Hinweise ohne Zuordnung stehen in der allgemeinen Liste. Kein Urteil.
+ivhb:Einstufen_RaumOhneFlaechenart ivhba:hinweisZu ivhb:ausnuetzungsziffer .
+ivhb:Einstufen_VorsprungZaehlt ivhba:hinweisZu ivhb:grenzAbstand .
+ivhb:Hinweis_GeschossOhneRaeume ivhba:hinweisZu ivhb:untergeschossZahl , ivhb:dachUndAttikageschossZahl .
+ivhb:Hinweis_RaumUnterDecke ivhba:hinweisZu ivhb:lichteHoehe .
+ivhb:Einstufen_HauptwohnseiteZweifel ivhba:hinweisZu ivhb:grenzAbstand .
+ivhb:Hinweis_HauptwohnseiteFensterflaeche ivhba:hinweisZu ivhb:grenzAbstand .
+ivhb:Einstufen_EnergiesparenderTeil ivhba:hinweisZu ivhb:ausnuetzungsziffer , ivhb:ueberbauungsziffer , ivhb:baumassenziffer .
+ivhb:Einstufen_Abstandsfrei ivhba:hinweisZu ivhb:grenzAbstand .
+ivhb:Hinweis_UnterirdischeBauteAusgenommen ivhba:hinweisZu ivhb:grenzAbstand .
+ivhb:Hinweis_NebengebaeudeOhneRaeume ivhba:hinweisZu ivhb:grenzAbstand .
+ivhb:Hinweis_UnterniveaubauteOeffnungen ivhba:hinweisZu ivhb:grenzAbstand .
+ivhb:Hinweis_NaeherbauMitZustimmung ivhba:hinweisZu ivhb:grenzAbstand .
+ivhb:Hinweis_GeschossAlsVollgeschossAngerechnet ivhba:hinweisZu ivhb:vollgeschossZahl , ivhb:untergeschossZahl , ivhb:dachUndAttikageschossZahl .
+ivhb:Anzeige_UntergeschossEinstufung ivhba:hinweisZu ivhb:untergeschossZahl , ivhb:vollgeschossZahl .
+ivhb:Hinweis_GeschossNichtAnrechenbar ivhba:hinweisZu ivhb:untergeschossZahl , ivhb:dachUndAttikageschossZahl .
+ivhb:Hinweis_NebennutzflaecheVerwendbar ivhba:hinweisZu ivhb:ausnuetzungsziffer .
+ivhb:Einstufen_KleinbauteZuHoch ivhba:hinweisZu ivhb:grenzAbstand .
+ivhb:Einstufen_KernzoneUnbekannt ivhba:hinweisZu ivhb:lichteHoehe .
+ivhb:Einstufen_GeschlosseneUeberbauung ivhba:hinweisZu ivhb:grenzAbstand , ivhb:gebaeudeAbstandGebaeude .
+ivhb:Hinweis_AngabeOderZugangFehlt ivhba:hinweisZu ivhb:ausnuetzungsziffer .
+ivhb:Hinweis_DachaufbautenWaende ivhba:hinweisZu ivhb:dachaufbautenAnteil , ivhb:flachdachAufbautenAnteil .
+ivhb:Hinweis_DachaufbauPruefen ivhba:hinweisZu ivhb:flachdachAufbautenAnteil .
+ivhb:Hinweis_OffeneTeileGanz ivhba:hinweisZu ivhb:baumassenziffer .
+ivhb:Ermitteln_FassadenhoeheBisBruestung ivhba:hinweisZu ivhb:fassadenHoehe .
+ivhb:H16_Dachaufbauten ivhba:hinweisZu ivhb:dachaufbautenAnteil , ivhb:flachdachAufbautenAnteil .
+ivhb:H18_Hoehenbeschraenkung ivhba:hinweisZu ivhb:gesamtHoehe .
+ivhb:H19_Balkone ivhba:hinweisZu ivhb:grenzAbstand .
+ivhb:H23_HwsZweifel ivhba:hinweisZu ivhb:grenzAbstand .

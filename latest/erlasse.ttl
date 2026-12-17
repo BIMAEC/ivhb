@@ -869,54 +869,54 @@ erl:BZO_Bassersdorf a owl:NamedIndividual;
     rdfs:comment "Fassung vom 20. Juni 2022, genehmigt mit BDV Nr. 0145/2023 vom 8. Mai 2023 (teilweise Nichtgenehmigung). Der Link führt zur ÖREB-Dokumentensammlung der Zone (enthält die BZO), keine Einzeldatei. Stand des Wortlauts: Festsetzung 20. Juni 2022 (Titelblatt)."@de;
     skos:editorialNote "Herkunft: Link aus der Antwort des Baurechtsbots Atlas, Feld «normDokument» der Zone «BZO 2-geschossige Wohnzone, locker 1.5»; Wortlaut aus 01_Literatur/01_Baureglemente/52_NP_Bauordnung_Bassersdorf.pdf."@de.
 erl:ErlassForm a sh:NodeShape;
-    sh:property _:n3-235.
-_:n3-235 sh:path rdfs:label;
+    sh:property _:n3-246.
+_:n3-246 sh:path rdfs:label;
     sh:minCount 1;
     sh:maxCount 1.
 erl:GesetzesstelleForm a sh:NodeShape;
     rdfs:comment "Jede Gesetzesstelle hat eine Bezeichnung und gehört zu genau einem Erlass mit Bezeichnung; ein Wortlaut steht nur mit seinem Stand."@de;
     sh:targetClass ivhb:Gesetzesstelle;
-    sh:property _:n3-226, _:n3-227, _:n3-228, _:n3-229, _:n3-230;
-    sh:or _:n3-231.
-_:n3-231 rdf:first _:n3-232;
-    rdf:rest _:n3-233.
-_:n3-233 rdf:first _:n3-234;
+    sh:property _:n3-237, _:n3-238, _:n3-239, _:n3-240, _:n3-241;
+    sh:or _:n3-242.
+_:n3-242 rdf:first _:n3-243;
+    rdf:rest _:n3-244.
+_:n3-244 rdf:first _:n3-245;
     rdf:rest rdf:nil.
-_:n3-234 sh:path ivhb:wortlautStand;
+_:n3-245 sh:path ivhb:wortlautStand;
     sh:minCount 1.
-_:n3-232 sh:path ivhb:wortlaut;
+_:n3-243 sh:path ivhb:wortlaut;
     sh:maxCount 0.
-_:n3-230 sh:path ivhb:wortlautStand;
+_:n3-241 sh:path ivhb:wortlautStand;
     sh:maxCount 1;
     sh:datatype xsd:date.
-_:n3-229 sh:path ivhb:wortlaut;
+_:n3-240 sh:path ivhb:wortlaut;
     sh:maxCount 1;
     sh:datatype rdf:langString.
-_:n3-228 sh:path dct:date;
+_:n3-239 sh:path dct:date;
     sh:maxCount 1;
     sh:datatype xsd:date.
-_:n3-227 sh:path dct:isPartOf;
+_:n3-238 sh:path dct:isPartOf;
     sh:minCount 1;
     sh:maxCount 1;
     sh:node erl:ErlassForm.
-_:n3-226 sh:path rdfs:label;
+_:n3-237 sh:path rdfs:label;
     sh:minCount 1;
     sh:maxCount 1.
 erl:RechtsgrundlageForm a sh:NodeShape;
     rdfs:comment "Jeder Grenzwert, Zuschlag und jede Vorlage zeigt auf mindestens eine Gesetzesstelle oder trägt eine Begründung (höchstens eine)."@de;
     sh:targetClass ivhb:Grenzwert, ivhb:Zuschlag, ivhb:Vorlage;
-    sh:or _:n3-220;
-    sh:property _:n3-224, _:n3-225.
-_:n3-225 sh:path ivhb:rechtsgrundlage;
+    sh:or _:n3-231;
+    sh:property _:n3-235, _:n3-236.
+_:n3-236 sh:path ivhb:rechtsgrundlage;
     sh:class ivhb:Gesetzesstelle.
-_:n3-224 sh:path ivhb:begruendung;
+_:n3-235 sh:path ivhb:begruendung;
     sh:maxCount 1;
     sh:datatype rdf:langString.
-_:n3-220 rdf:first _:n3-221;
-    rdf:rest _:n3-222.
-_:n3-222 rdf:first _:n3-223;
+_:n3-231 rdf:first _:n3-232;
+    rdf:rest _:n3-233.
+_:n3-233 rdf:first _:n3-234;
     rdf:rest rdf:nil.
-_:n3-223 sh:path ivhb:begruendung;
+_:n3-234 sh:path ivhb:begruendung;
     sh:minCount 1.
-_:n3-221 sh:path ivhb:rechtsgrundlage;
+_:n3-232 sh:path ivhb:rechtsgrundlage;
     sh:minCount 1.

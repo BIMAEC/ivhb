@@ -737,6 +737,28 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/geo3d#lotLinien",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "MULTIPOINT ZM aus geo3d:ueberEbene"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTILINESTRING Z: je Punkt mit M über 0 eine lotrechte Linie vom Terrain bis zur Ebene; ohne solchen Punkt leer"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Zeigt: wo und wie weit eine Ebene über dem Terrain liegt, als Linien zum Darstellen. Einheit: Koordinaten in m (EPSG:2056), Höhe in m ü. M. (LN02).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/geo3d#ueberEbene",
   "@type": [
    "https://w3id.org/ivhb/geo3d#Funktion"
@@ -781,6 +803,28 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/geo3d#traufRuecksprungLinie",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Umriss oben, Umriss unten, Schwelle eindeutige Längsachse, Höhe z"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Messlinie zu geo3d:traufRuecksprung: lotrecht von der Fassade oben bis zur Flucht unten, an der massgebenden Traufseite"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Zeigt: wo der Rücksprung der Traufseiten gemessen ist (Anzeige). Einheit: LINESTRING Z in LV95, Höhe z in m ü. M.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/geo3d#dachNeigung",
   "@type": [
    "https://w3id.org/ivhb/geo3d#Funktion"
@@ -798,6 +842,72 @@
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
     "@value": "Misst: mittlere Neigung der geneigten Dachflächen, nach Fläche gewichtet; ohne geneigte Fläche kein Wert. Einheit: Grad.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#strassenAbschnitt",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Parzelle, Strassengebiet (GEOMETRYCOLLECTION), Angrenzend (m), Länge (m), Knick (Grad), Nummer"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "LINESTRING: der Abschnitt mit dieser Nummer (ab 0) der Parzellengrenze an der Strasse; ohne ihn Fehler (kein Wert)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Teile der Parzellengrenze an der Strasse, geteilt an einem Knick der Sehnen über die Länge und wo die Strassenparzelle wechselt; eine Kurve bleibt ein Abschnitt. Einheit: Koordinaten in m (LV95).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#dachJePunkt",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Punkte MULTIPOINT, TINs (GEOMETRYCOLLECTION), Lücke (m)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT Z: je Punkt die Höhe der Dachoberseite als durchgehende Fläche (Auslegung, nicht amtlich bestätigt)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: je Punkt die höchste Höhe der Oberseiten im Grundriss höchstens die Lücke daneben, nie über den Ecken eines Dreiecks. Einheit: m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#pfettenNeigung",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "TINs (GEOMETRYCOLLECTION), Streckung"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "Neigung (Grad) eines Dachs aus waagrechten Pfetten, aus dem Anstieg der Oberkante (Auslegung, nicht amtlich bestätigt)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: Anstieg von der tiefsten zur höchsten Pfette über den waagrechten Abstand ihrer Achsen; nur wenn alle Elemente langgestreckt sind. Einheit: Grad.",
     "@language": "de"
    }
   ]
@@ -869,13 +979,35 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/geo3d#teilZurSeite",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Teil, Seite, Umriss, Schritt"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTIPOINT Z der Punkte des Teils, die der Seite am nächsten liegen"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: die Punkte eines Teils (Kanten in Schritten abgetastet), für die keine andere Seite des Umrisses näher liegt; leer, wenn sie nicht zwei Schritte entlang der Seite reichen. Einheit: Koordinaten in m (EPSG:2056).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/geo3d#restTeile",
   "@type": [
    "https://w3id.org/ivhb/geo3d#Funktion"
   ],
   "https://w3id.org/ivhb/geo3d#eingang": [
    {
-    "@value": "Geometrie a, Geometrie b, Mindestfläche"
+    "@value": "Geometrie a, Geometrie b, Mindestfläche, Schliessmass, Vereinfachungsmass, Berührungsspalt"
    }
   ],
   "https://w3id.org/ivhb/geo3d#ergebnis": [
@@ -1338,6 +1470,28 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/geo3d#grenzLinien",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Flucht einer Seite, alle Fluchten des Baukörpers («|»-getrennt), Parzelle, Verkehrsbaulinien (leer: keine), Art (0 oder 1), optional Rand im Streifen lotrecht vor der Seite (dann gehört jedes Teilstück mit Rand darin zur Seite, Linien nur dorthin, ohne Baulinie)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTILINESTRING: je Grenze (Folge von Teilstücken der Parzellengrenze, zu denen die Flucht am nächsten liegt) die kürzeste Linie, Punkt an der Flucht und Punkt an der Grenze (Art 0) oder an der Baulinie davor (Art 1); keine Linie: Fehler (kein Wert)"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: die kürzeste Linie von der Fassade zu jeder Grenze, zur Anzeige. Einheit: Koordinaten in m (LV95).",
+    "@language": "de"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/geo3d#kuerzesteLinie",
   "@type": [
    "https://w3id.org/ivhb/geo3d#Funktion"
@@ -1410,7 +1564,7 @@
   ],
   "https://w3id.org/ivhb/geo3d#eingang": [
    {
-    "@value": "Seite (LINESTRING), Umriss, Parzelle, Tiefe, angrenzend, Spiel, Strassengebiete (Sammlung), Verkehrsbaulinien (Sammlung)"
+    "@value": "Seite (LINESTRING), Umriss, Parzelle, Tiefe, angrenzend, Spiel, Strassengebiete (Sammlung), Verkehrsbaulinien (Sammlung), optional alle (xsd:boolean)"
    }
   ],
   "https://w3id.org/ivhb/geo3d#ergebnis": [
@@ -1421,6 +1575,28 @@
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
     "@value": "Misst: ob eine Seite an die Strasse grenzt und nicht an eine Nachbarparzelle: von fünf Prüfpunkten bei 10, 30, 50, 70 und 90 % der Seite treffen lotrecht mindestens drei das Strassengebiet (höchstens «angrenzend» entfernt) oder eine Verkehrsbaulinie. Einheit: Wahrheitswert; Abstände in m.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#ohneHinterLinie",
+  "@type": [
+   "https://w3id.org/ivhb/geo3d#Funktion"
+  ],
+  "https://w3id.org/ivhb/geo3d#eingang": [
+   {
+    "@value": "Rand vor der Seite (Linien), Seite (LINESTRING), Umriss, Verkehrsbaulinien (Sammlung), optional leer (xsd:boolean)"
+   }
+  ],
+  "https://w3id.org/ivhb/geo3d#ergebnis": [
+   {
+    "@value": "MULTILINESTRING; ohne Linien der Rand unverändert; bleibt nichts: der Rand unverändert, mit leer eine leere Geometrie"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Misst: welche Teile des Parzellenrands vor einer Seite nicht hinter einer Verkehrsbaulinie liegen, lotrecht zur Seite gesehen. Einheit: Koordinaten in m.",
     "@language": "de"
    }
   ]
@@ -1772,7 +1948,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Misst: Punkte ohne Höhe bekommen sie linear aus den Nachbarn mit Höhe (am Ende die des nächsten), wenn einer höchstens die Lücke entfernt ist. Einheit: m; Koordinaten in m (EPSG:2056).",
+    "@value": "Misst: Punkte ohne Höhe bekommen sie linear aus den Nachbarn mit Höhe (am Ende fortgesetzt mit der Neigung der zwei nächsten), wenn einer höchstens die Lücke entfernt ist. Einheit: m; Koordinaten in m (EPSG:2056).",
     "@language": "de"
    }
   ]

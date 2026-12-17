@@ -135,6 +135,10 @@ geo3d:probenUmriss a geo3d:Funktion ; geo3d:eingang "Polygone, Abstand (m)" ;
   geo3d:ergebnis "MULTIPOINT: Punkte entlang der äusseren Ringe, je Kante gleichmässig, höchstens im Abstand, Ecken eingeschlossen" ;
   rdfs:comment "Misst: Probepunkte entlang der äusseren Ringe, Ecken eingeschlossen. Einheit: Abstand in m; Koordinaten in m (EPSG:2056)."@de .
 
+geo3d:lotLinien a geo3d:Funktion ; geo3d:eingang "MULTIPOINT ZM aus geo3d:ueberEbene" ;
+  geo3d:ergebnis "MULTILINESTRING Z: je Punkt mit M über 0 eine lotrechte Linie vom Terrain bis zur Ebene; ohne solchen Punkt leer" ;
+  rdfs:comment "Zeigt: wo und wie weit eine Ebene über dem Terrain liegt, als Linien zum Darstellen. Einheit: Koordinaten in m (EPSG:2056), Höhe in m ü. M. (LN02)."@de .
+
 geo3d:ueberEbene a geo3d:Funktion ; geo3d:eingang "Punkte, Höhe der Ebene (m), Terrain TIN Z" ;
   geo3d:ergebnis "MULTIPOINT ZM: je Punkt das Terrain darunter (Z) und wie weit die Ebene darüber liegt (M, nie unter 0)" ;
   rdfs:comment "Misst: je Punkt die Terrainhöhe und wie weit eine Ebene darüber liegt. Einheit: Höhe in m ü. M. (LN02), Abstand in m (nie unter 0)."@de .
@@ -143,9 +147,25 @@ geo3d:traufRuecksprung a geo3d:Funktion ; geo3d:eingang "Umriss oben, Umriss unt
   geo3d:ergebnis "Rücksprung der Traufseiten (lange Seiten des kleinsten Rechtecks um oben) gegenüber unten, das Kleinere der beiden Seiten, nie unter 0" ;
   rdfs:comment "Misst: Rücksprung der Traufseiten oben gegenüber unten (§ 275 Abs. 4 PBG). Einheit: m, nie unter 0."@de .
 
+geo3d:traufRuecksprungLinie a geo3d:Funktion ; geo3d:eingang "Umriss oben, Umriss unten, Schwelle eindeutige Längsachse, Höhe z" ;
+  geo3d:ergebnis "Messlinie zu geo3d:traufRuecksprung: lotrecht von der Fassade oben bis zur Flucht unten, an der massgebenden Traufseite" ;
+  rdfs:comment "Zeigt: wo der Rücksprung der Traufseiten gemessen ist (Anzeige). Einheit: LINESTRING Z in LV95, Höhe z in m ü. M."@de .
+
 geo3d:dachNeigung a geo3d:Funktion ; geo3d:eingang "TINs (GEOMETRYCOLLECTION), Neigung ab (Grad), Neigung bis (Grad)" ;
   geo3d:ergebnis "Mittlere Neigung (Grad) der geneigten Dreiecke, nach Fläche gewichtet (Auslegung, nicht amtlich bestätigt)" ;
   rdfs:comment "Misst: mittlere Neigung der geneigten Dachflächen, nach Fläche gewichtet; ohne geneigte Fläche kein Wert. Einheit: Grad."@de .
+
+geo3d:strassenAbschnitt a geo3d:Funktion ; geo3d:eingang "Parzelle, Strassengebiet (GEOMETRYCOLLECTION), Angrenzend (m), Länge (m), Knick (Grad), Nummer" ;
+  geo3d:ergebnis "LINESTRING: der Abschnitt mit dieser Nummer (ab 0) der Parzellengrenze an der Strasse; ohne ihn Fehler (kein Wert)" ;
+  rdfs:comment "Misst: Teile der Parzellengrenze an der Strasse, geteilt an einem Knick der Sehnen über die Länge und wo die Strassenparzelle wechselt; eine Kurve bleibt ein Abschnitt. Einheit: Koordinaten in m (LV95)."@de .
+
+geo3d:dachJePunkt a geo3d:Funktion ; geo3d:eingang "Punkte MULTIPOINT, TINs (GEOMETRYCOLLECTION), Lücke (m)" ;
+  geo3d:ergebnis "MULTIPOINT Z: je Punkt die Höhe der Dachoberseite als durchgehende Fläche (Auslegung, nicht amtlich bestätigt)" ;
+  rdfs:comment "Misst: je Punkt die höchste Höhe der Oberseiten im Grundriss höchstens die Lücke daneben, nie über den Ecken eines Dreiecks. Einheit: m."@de .
+
+geo3d:pfettenNeigung a geo3d:Funktion ; geo3d:eingang "TINs (GEOMETRYCOLLECTION), Streckung" ;
+  geo3d:ergebnis "Neigung (Grad) eines Dachs aus waagrechten Pfetten, aus dem Anstieg der Oberkante (Auslegung, nicht amtlich bestätigt)" ;
+  rdfs:comment "Misst: Anstieg von der tiefsten zur höchsten Pfette über den waagrechten Abstand ihrer Achsen; nur wenn alle Elemente langgestreckt sind. Einheit: Grad."@de .
 
 geo3d:geneigtAnteil a geo3d:Funktion ; geo3d:eingang "TINs (GEOMETRYCOLLECTION), Neigung ab (Grad), Neigung bis (Grad)" ;
   geo3d:ergebnis "Anteil der geneigten an der ganzen Fläche der Dreiecke; steilere als «bis» zählen nicht" ;
@@ -157,7 +177,10 @@ geo3d:grundriss a geo3d:Funktion ; geo3d:eingang "TINs (GEOMETRYCOLLECTION)" ; g
 geo3d:differenz a geo3d:Funktion ; geo3d:eingang "Geometrie a, Geometrie b" ; geo3d:ergebnis "a ohne b im Grundriss" ;
   rdfs:comment "Misst: Geometrie a ohne Geometrie b, im Grundriss. Einheit: Koordinaten in m (EPSG:2056)."@de .
 
-geo3d:restTeile a geo3d:Funktion ; geo3d:eingang "Geometrie a, Geometrie b, Mindestfläche" ; geo3d:ergebnis "GEOMETRYCOLLECTION der Polygone von a ohne b, je ab der Mindestfläche" ;
+geo3d:teilZurSeite a geo3d:Funktion ; geo3d:eingang "Teil, Seite, Umriss, Schritt" ; geo3d:ergebnis "MULTIPOINT Z der Punkte des Teils, die der Seite am nächsten liegen" ;
+  rdfs:comment "Misst: die Punkte eines Teils (Kanten in Schritten abgetastet), für die keine andere Seite des Umrisses näher liegt; leer, wenn sie nicht zwei Schritte entlang der Seite reichen. Einheit: Koordinaten in m (EPSG:2056)."@de .
+
+geo3d:restTeile a geo3d:Funktion ; geo3d:eingang "Geometrie a, Geometrie b, Mindestfläche, Schliessmass, Vereinfachungsmass, Berührungsspalt" ; geo3d:ergebnis "GEOMETRYCOLLECTION der Polygone von a ohne b, je ab der Mindestfläche" ;
   rdfs:comment "Misst: die Teile von a, die b nicht überdeckt, im Grundriss, als einzelne Polygone; kleinere Teile fallen weg (Rechenreste an gemeinsamen Wänden). Einheit: Koordinaten in m (EPSG:2056), Fläche in m²."@de .
 
 geo3d:ohneVorspruenge a geo3d:Funktion ; geo3d:eingang "Umriss (Polygon), Tiefe (m), Anteil (Hälfte des Abschnitts)" ;
@@ -238,6 +261,10 @@ geo3d:abstand2D a geo3d:Funktion ; geo3d:eingang "Geometrie a (z. B. TIN Z), Geo
   geo3d:ergebnis "Abstand (xsd:double), 0 wenn sie sich schneiden" ;
   rdfs:comment "Misst: waagrechter Abstand zwischen a und b im Grundriss, etwa der Rückversatz der Absturzsicherung hinter der Fassadenflucht. Einheit: m."@de .
 
+geo3d:grenzLinien a geo3d:Funktion ; geo3d:eingang "Flucht einer Seite, alle Fluchten des Baukörpers («|»-getrennt), Parzelle, Verkehrsbaulinien (leer: keine), Art (0 oder 1), optional Rand im Streifen lotrecht vor der Seite (dann gehört jedes Teilstück mit Rand darin zur Seite, Linien nur dorthin, ohne Baulinie)" ;
+  geo3d:ergebnis "MULTILINESTRING: je Grenze (Folge von Teilstücken der Parzellengrenze, zu denen die Flucht am nächsten liegt) die kürzeste Linie, Punkt an der Flucht und Punkt an der Grenze (Art 0) oder an der Baulinie davor (Art 1); keine Linie: Fehler (kein Wert)" ;
+  rdfs:comment "Misst: die kürzeste Linie von der Fassade zu jeder Grenze, zur Anzeige. Einheit: Koordinaten in m (LV95)."@de .
+
 geo3d:kuerzesteLinie a geo3d:Funktion ; geo3d:eingang "Geometrie a, Geometrie b" ;
   geo3d:ergebnis "LINESTRING: Punkt auf a, Punkt auf b; liegt eine Geometrie in der anderen, Fehler (kein Wert)" ;
   rdfs:comment "Misst: die kürzeste Linie von a nach b im Grundriss; ihre Länge ist der Abstand (geof:distance). Einheit: Koordinaten in m (LV95)."@de .
@@ -250,9 +277,13 @@ geo3d:lotlinie a geo3d:Funktion ; geo3d:eingang "Punkte MULTIPOINT Z, Fuss (Höh
   geo3d:ergebnis "LINESTRING Z: Fuss, Punkt (lotrecht übereinander)" ;
   rdfs:comment "Misst: die lotrechte Linie vom Fuss (Höhe, Fassadenlinie oder Terrain) zum massgebenden Punkt einer Höhe. Einheit: m (LV95, LN02)."@de .
 
-geo3d:anStrasse a geo3d:Funktion ; geo3d:eingang "Seite (LINESTRING), Umriss, Parzelle, Tiefe, angrenzend, Spiel, Strassengebiete (Sammlung), Verkehrsbaulinien (Sammlung)" ;
+geo3d:anStrasse a geo3d:Funktion ; geo3d:eingang "Seite (LINESTRING), Umriss, Parzelle, Tiefe, angrenzend, Spiel, Strassengebiete (Sammlung), Verkehrsbaulinien (Sammlung), optional alle (xsd:boolean)" ;
   geo3d:ergebnis "xsd:boolean; ohne Treffer Fehler (kein Wert)" ;
   rdfs:comment "Misst: ob eine Seite an die Strasse grenzt und nicht an eine Nachbarparzelle: von fünf Prüfpunkten bei 10, 30, 50, 70 und 90 % der Seite treffen lotrecht mindestens drei das Strassengebiet (höchstens «angrenzend» entfernt) oder eine Verkehrsbaulinie. Einheit: Wahrheitswert; Abstände in m."@de .
+
+geo3d:ohneHinterLinie a geo3d:Funktion ; geo3d:eingang "Rand vor der Seite (Linien), Seite (LINESTRING), Umriss, Verkehrsbaulinien (Sammlung), optional leer (xsd:boolean)" ;
+  geo3d:ergebnis "MULTILINESTRING; ohne Linien der Rand unverändert; bleibt nichts: der Rand unverändert, mit leer eine leere Geometrie" ;
+  rdfs:comment "Misst: welche Teile des Parzellenrands vor einer Seite nicht hinter einer Verkehrsbaulinie liegen, lotrecht zur Seite gesehen. Einheit: Koordinaten in m."@de .
 
 geo3d:eckband a geo3d:Funktion ; geo3d:eingang "Linie (Seite), Fläche (Umriss), Tiefe" ;
   geo3d:ergebnis "POLYGON oder MULTIPOLYGON" ;
@@ -314,7 +345,7 @@ geo3d:traufTeil a geo3d:Funktion ; geo3d:eingang "Punkte MULTIPOINT Z in Reihe e
   rdfs:comment "Misst: die Strecken, in denen die Oberkante waagrecht läuft (flacher als die Neigung), ab der Mindestlänge; Enden an der Ecke oder am Schnitt mit der geneigten Nachbarstrecke, Höhen der Proben. Einheit: m; Koordinaten in m (EPSG:2056)."@de .
 geo3d:fuelleLuecken a geo3d:Funktion ; geo3d:eingang "Punkte MULTIPOINT Z in Reihe, Lücke (m)" ;
   geo3d:ergebnis "MULTIPOINT Z" ;
-  rdfs:comment "Misst: Punkte ohne Höhe bekommen sie linear aus den Nachbarn mit Höhe (am Ende die des nächsten), wenn einer höchstens die Lücke entfernt ist. Einheit: m; Koordinaten in m (EPSG:2056)."@de .
+  rdfs:comment "Misst: Punkte ohne Höhe bekommen sie linear aus den Nachbarn mit Höhe (am Ende fortgesetzt mit der Neigung der zwei nächsten), wenn einer höchstens die Lücke entfernt ist. Einheit: m; Koordinaten in m (EPSG:2056)."@de .
 
 geo3d:probenEntlang a geo3d:Funktion ; geo3d:eingang "Linie, Abstand, Rand (optional)" ;
   geo3d:ergebnis "MULTIPOINT" ;

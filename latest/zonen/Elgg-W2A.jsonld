@@ -55,22 +55,6 @@
     "@value": "Elgg"
    }
   ],
-  "https://w3id.org/ivhb#regelt": [
-   {
-    "@id": "https://w3id.org/ivhb#H04_Wohnanteil"
-   },
-   {
-    "@id": "https://w3id.org/ivhb#H03_Nutzweise"
-   }
-  ],
-  "https://w3id.org/ivhb#hinweisFundstelle": [
-   {
-    "@id": "_:n3-292"
-   },
-   {
-    "@id": "_:n3-293"
-   }
-  ],
   "https://w3id.org/ivhb#ueberbauungsart": [
    {
     "@id": "https://w3id.org/ivhb#GeschlosseneUeberbauung"
@@ -88,31 +72,16 @@
   ],
   "https://w3id.org/ivhb/regeldatei#nichtGeregelt": [
    {
-    "@id": "_:n3-294"
+    "@id": "_:n3-303"
    },
    {
-    "@id": "_:n3-295"
+    "@id": "_:n3-304"
    },
    {
-    "@id": "_:n3-296"
+    "@id": "_:n3-305"
    },
    {
-    "@id": "_:n3-297"
-   },
-   {
-    "@id": "_:n3-298"
-   },
-   {
-    "@id": "_:n3-299"
-   },
-   {
-    "@id": "_:n3-300"
-   },
-   {
-    "@id": "_:n3-301"
-   },
-   {
-    "@id": "_:n3-302"
+    "@id": "_:n3-306"
    },
    {
     "@id": "_:n3-307"
@@ -130,6 +99,44 @@
     "@id": "_:n3-311"
    },
    {
+    "@id": "_:n3-316"
+   },
+   {
+    "@id": "_:n3-317"
+   },
+   {
+    "@id": "_:n3-318"
+   },
+   {
+    "@id": "_:n3-319"
+   },
+   {
+    "@id": "_:n3-320"
+   },
+   {
+    "@id": "_:n3-321"
+   },
+   {
+    "@id": "_:n3-322"
+   },
+   {
+    "@id": "_:n3-323"
+   },
+   {
+    "@id": "_:n3-324"
+   },
+   {
+    "@id": "_:n3-325"
+   },
+   {
+    "@id": "_:n3-326"
+   },
+   {
+    "@id": "_:n3-327"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#nichtValidiert": [
+   {
     "@id": "_:n3-312"
    },
    {
@@ -140,75 +147,11 @@
    },
    {
     "@id": "_:n3-315"
-   },
-   {
-    "@id": "_:n3-316"
-   },
-   {
-    "@id": "_:n3-317"
-   },
-   {
-    "@id": "_:n3-318"
-   }
-  ],
-  "https://w3id.org/ivhb/regeldatei#nichtValidiert": [
-   {
-    "@id": "_:n3-303"
-   },
-   {
-    "@id": "_:n3-304"
-   },
-   {
-    "@id": "_:n3-305"
-   },
-   {
-    "@id": "_:n3-306"
    }
   ]
  },
  {
-  "@id": "_:n3-292",
-  "https://w3id.org/ivhb#hinweisart": [
-   {
-    "@id": "https://w3id.org/ivhb#H04_Wohnanteil"
-   }
-  ],
-  "https://w3id.org/ivhb#artikel": [
-   {
-    "@value": "BZO Elgg Art. 48"
-   }
-  ],
-  "https://w3id.org/ivhb/regeldatei#quelle": [
-   {
-    "@value": "BZO Elgg Art. 48"
-   }
-  ]
- },
- {
-  "@id": "_:n3-293",
-  "https://w3id.org/ivhb#hinweisart": [
-   {
-    "@id": "https://w3id.org/ivhb#H03_Nutzweise"
-   }
-  ],
-  "https://w3id.org/ivhb#artikel": [
-   {
-    "@value": "BZO Elgg Art. 48"
-   }
-  ],
-  "https://w3id.org/ivhb#randtitel": [
-   {
-    "@value": "Nutzweise, Wohnzonen W1, W2A, W2B"
-   }
-  ],
-  "https://w3id.org/ivhb/regeldatei#quelle": [
-   {
-    "@value": "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 3 von 3 Läufen"
-   }
-  ]
- },
- {
-  "@id": "_:n3-294",
+  "@id": "_:n3-303",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "grundabstand_herabsetzung"
@@ -232,7 +175,7 @@
   ]
  },
  {
-  "@id": "_:n3-295",
+  "@id": "_:n3-304",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "grundabstand_herabsetzung_grenze"
@@ -256,7 +199,7 @@
   ]
  },
  {
-  "@id": "_:n3-296",
+  "@id": "_:n3-305",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "gebaeudeabstand"
@@ -285,7 +228,7 @@
   ]
  },
  {
-  "@id": "_:n3-297",
+  "@id": "_:n3-306",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "mehrlaenge_klein_schwelle"
@@ -309,7 +252,7 @@
   ]
  },
  {
-  "@id": "_:n3-298",
+  "@id": "_:n3-307",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "mehrlaenge_klein_anteil"
@@ -333,7 +276,7 @@
   ]
  },
  {
-  "@id": "_:n3-299",
+  "@id": "_:n3-308",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "mehrlaenge_klein_hoechst"
@@ -357,7 +300,7 @@
   ]
  },
  {
-  "@id": "_:n3-300",
+  "@id": "_:n3-309",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "mehrlaenge_gross_schwelle"
@@ -381,7 +324,7 @@
   ]
  },
  {
-  "@id": "_:n3-301",
+  "@id": "_:n3-310",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "mehrlaenge_gross_anteil"
@@ -405,7 +348,7 @@
   ]
  },
  {
-  "@id": "_:n3-302",
+  "@id": "_:n3-311",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "mehrlaenge_gross_hoechst"
@@ -429,7 +372,7 @@
   ]
  },
  {
-  "@id": "_:n3-303",
+  "@id": "_:n3-312",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "hws_zweifel"
@@ -448,7 +391,7 @@
   ]
  },
  {
-  "@id": "_:n3-304",
+  "@id": "_:n3-313",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "breite_max"
@@ -467,7 +410,7 @@
   ]
  },
  {
-  "@id": "_:n3-305",
+  "@id": "_:n3-314",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "laenge_kleinbauten"
@@ -486,7 +429,7 @@
   ]
  },
  {
-  "@id": "_:n3-306",
+  "@id": "_:n3-315",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "zusammenrechnen_gebaeudelaenge"
@@ -505,7 +448,7 @@
   ]
  },
  {
-  "@id": "_:n3-307",
+  "@id": "_:n3-316",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "zusammenrechnen_mehrlaenge"
@@ -529,7 +472,7 @@
   ]
  },
  {
-  "@id": "_:n3-308",
+  "@id": "_:n3-317",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "gesamthoehe"
@@ -553,7 +496,7 @@
   ]
  },
  {
-  "@id": "_:n3-309",
+  "@id": "_:n3-318",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "giebel_zuschlag"
@@ -577,7 +520,7 @@
   ]
  },
  {
-  "@id": "_:n3-310",
+  "@id": "_:n3-319",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "attika_zuschlag"
@@ -606,7 +549,7 @@
   ]
  },
  {
-  "@id": "_:n3-311",
+  "@id": "_:n3-320",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "bruestung_zuschlag"
@@ -630,7 +573,7 @@
   ]
  },
  {
-  "@id": "_:n3-312",
+  "@id": "_:n3-321",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "dachgeschosse"
@@ -659,7 +602,7 @@
   ]
  },
  {
-  "@id": "_:n3-313",
+  "@id": "_:n3-322",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "attikageschosse"
@@ -688,7 +631,7 @@
   ]
  },
  {
-  "@id": "_:n3-314",
+  "@id": "_:n3-323",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "kniestock"
@@ -712,7 +655,7 @@
   ]
  },
  {
-  "@id": "_:n3-315",
+  "@id": "_:n3-324",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "raumhoehe"
@@ -741,7 +684,7 @@
   ]
  },
  {
-  "@id": "_:n3-316",
+  "@id": "_:n3-325",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "baumasse"
@@ -765,7 +708,7 @@
   ]
  },
  {
-  "@id": "_:n3-317",
+  "@id": "_:n3-326",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "ueberbauung"
@@ -789,7 +732,7 @@
   ]
  },
  {
-  "@id": "_:n3-318",
+  "@id": "_:n3-327",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "gruenflaeche"
@@ -1619,7 +1562,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-319"
+    "@id": "_:n3-328"
    }
   ],
   "https://w3id.org/ivhb#vorrangVor": [
@@ -1672,7 +1615,7 @@
   ]
  },
  {
-  "@id": "_:n3-319",
+  "@id": "_:n3-328",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextInKlasse"
@@ -1706,7 +1649,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-320"
+    "@id": "_:n3-329"
    }
   ],
   "https://w3id.org/ivhb#vorrangVor": [
@@ -1759,7 +1702,7 @@
   ]
  },
  {
-  "@id": "_:n3-320",
+  "@id": "_:n3-329",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextInKlasse"

@@ -75,12 +75,12 @@
   ],
   "https://w3id.org/ivhb/regeldatei#nichtGeregelt": [
    {
-    "@id": "_:n3-395"
+    "@id": "_:n3-404"
    }
   ]
  },
  {
-  "@id": "_:n3-395",
+  "@id": "_:n3-404",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "bruestung_zuschlag"

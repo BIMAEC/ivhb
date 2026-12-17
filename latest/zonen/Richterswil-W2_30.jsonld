@@ -83,39 +83,21 @@
   ],
   "https://w3id.org/ivhb#hinweisFundstelle": [
    {
-    "@id": "_:n3-363"
-   },
-   {
-    "@id": "_:n3-364"
-   },
-   {
-    "@id": "_:n3-365"
-   }
-  ],
-  "https://w3id.org/ivhb/regeldatei#nichtGeregelt": [
-   {
-    "@id": "_:n3-366"
-   },
-   {
-    "@id": "_:n3-367"
-   },
-   {
-    "@id": "_:n3-368"
-   },
-   {
-    "@id": "_:n3-369"
-   },
-   {
-    "@id": "_:n3-370"
-   },
-   {
-    "@id": "_:n3-371"
-   },
-   {
     "@id": "_:n3-372"
    },
    {
     "@id": "_:n3-373"
+   },
+   {
+    "@id": "_:n3-374"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#nichtGeregelt": [
+   {
+    "@id": "_:n3-375"
+   },
+   {
+    "@id": "_:n3-376"
    },
    {
     "@id": "_:n3-377"
@@ -136,6 +118,35 @@
     "@id": "_:n3-382"
    },
    {
+    "@id": "_:n3-386"
+   },
+   {
+    "@id": "_:n3-387"
+   },
+   {
+    "@id": "_:n3-388"
+   },
+   {
+    "@id": "_:n3-389"
+   },
+   {
+    "@id": "_:n3-390"
+   },
+   {
+    "@id": "_:n3-391"
+   },
+   {
+    "@id": "_:n3-392"
+   },
+   {
+    "@id": "_:n3-393"
+   },
+   {
+    "@id": "_:n3-394"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#nichtValidiert": [
+   {
     "@id": "_:n3-383"
    },
    {
@@ -144,21 +155,10 @@
    {
     "@id": "_:n3-385"
    }
-  ],
-  "https://w3id.org/ivhb/regeldatei#nichtValidiert": [
-   {
-    "@id": "_:n3-374"
-   },
-   {
-    "@id": "_:n3-375"
-   },
-   {
-    "@id": "_:n3-376"
-   }
   ]
  },
  {
-  "@id": "_:n3-363",
+  "@id": "_:n3-372",
   "https://w3id.org/ivhb#hinweisart": [
    {
     "@id": "https://w3id.org/ivhb#H11_Gestaltungsplan"
@@ -181,7 +181,7 @@
   ]
  },
  {
-  "@id": "_:n3-364",
+  "@id": "_:n3-373",
   "https://w3id.org/ivhb#hinweisart": [
    {
     "@id": "https://w3id.org/ivhb#H20_Messvorschriften"
@@ -197,9 +197,19 @@
     "@value": "Hangneigung nicht gemessen; talseits 8.1 m nach Art. 3 Abs. 1 Fn. 2 nicht geprüft"
    }
   ],
+  "https://w3id.org/ivhb#hinweisInhalt": [
+   {
+    "@value": "Am Hang gilt talseits eine Fassadenhöhe von 8,1 m. Die Hangneigung liegt nicht vor; die Prüfung prüft diese Höhe darum nicht."
+   }
+  ],
   "https://w3id.org/ivhb#mass": [
    {
     "@id": "https://w3id.org/ivhb#hangneigung"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#hinweisZu": [
+   {
+    "@id": "https://w3id.org/ivhb#fassadenHoehe"
    }
   ],
   "https://w3id.org/ivhb/regeldatei#quelle": [
@@ -209,7 +219,7 @@
   ]
  },
  {
-  "@id": "_:n3-365",
+  "@id": "_:n3-374",
   "https://w3id.org/ivhb#hinweisart": [
    {
     "@id": "https://w3id.org/ivhb#H22_Baubereich"
@@ -232,7 +242,7 @@
   ]
  },
  {
-  "@id": "_:n3-366",
+  "@id": "_:n3-375",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "grenzabstand_kleinbaute"
@@ -261,7 +271,7 @@
   ]
  },
  {
-  "@id": "_:n3-367",
+  "@id": "_:n3-376",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "grundabstand_herabsetzung"
@@ -285,7 +295,7 @@
   ]
  },
  {
-  "@id": "_:n3-368",
+  "@id": "_:n3-377",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "grundabstand_herabsetzung_grenze"
@@ -309,7 +319,7 @@
   ]
  },
  {
-  "@id": "_:n3-369",
+  "@id": "_:n3-378",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "gebaeudeabstand"
@@ -338,7 +348,7 @@
   ]
  },
  {
-  "@id": "_:n3-370",
+  "@id": "_:n3-379",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "mehrlaenge_klein_hoechst"
@@ -356,7 +366,7 @@
   ]
  },
  {
-  "@id": "_:n3-371",
+  "@id": "_:n3-380",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "mehrlaenge_gross_schwelle"
@@ -380,7 +390,7 @@
   ]
  },
  {
-  "@id": "_:n3-372",
+  "@id": "_:n3-381",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "mehrlaenge_gross_anteil"
@@ -404,7 +414,7 @@
   ]
  },
  {
-  "@id": "_:n3-373",
+  "@id": "_:n3-382",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "mehrlaenge_gross_hoechst"
@@ -428,7 +438,7 @@
   ]
  },
  {
-  "@id": "_:n3-374",
+  "@id": "_:n3-383",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "hws_zweifel"
@@ -447,7 +457,7 @@
   ]
  },
  {
-  "@id": "_:n3-375",
+  "@id": "_:n3-384",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "breite_max"
@@ -466,7 +476,7 @@
   ]
  },
  {
-  "@id": "_:n3-376",
+  "@id": "_:n3-385",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "zusammenrechnen_gebaeudelaenge"
@@ -485,7 +495,7 @@
   ]
  },
  {
-  "@id": "_:n3-377",
+  "@id": "_:n3-386",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "gesamthoehe"
@@ -509,7 +519,7 @@
   ]
  },
  {
-  "@id": "_:n3-378",
+  "@id": "_:n3-387",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "dachgeschosse"
@@ -538,7 +548,7 @@
   ]
  },
  {
-  "@id": "_:n3-379",
+  "@id": "_:n3-388",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "attikageschosse"
@@ -567,7 +577,7 @@
   ]
  },
  {
-  "@id": "_:n3-380",
+  "@id": "_:n3-389",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "kniestock"
@@ -591,7 +601,7 @@
   ]
  },
  {
-  "@id": "_:n3-381",
+  "@id": "_:n3-390",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "raumhoehe"
@@ -620,7 +630,7 @@
   ]
  },
  {
-  "@id": "_:n3-382",
+  "@id": "_:n3-391",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "baumasse"
@@ -644,7 +654,7 @@
   ]
  },
  {
-  "@id": "_:n3-383",
+  "@id": "_:n3-392",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "ueberbauung"
@@ -668,7 +678,7 @@
   ]
  },
  {
-  "@id": "_:n3-384",
+  "@id": "_:n3-393",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "gruenflaeche"
@@ -692,7 +702,7 @@
   ]
  },
  {
-  "@id": "_:n3-385",
+  "@id": "_:n3-394",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "strassenabstand"
@@ -1810,7 +1820,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-386"
+    "@id": "_:n3-395"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -1868,7 +1878,7 @@
   ]
  },
  {
-  "@id": "_:n3-386",
+  "@id": "_:n3-395",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
@@ -1983,7 +1993,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-387"
+    "@id": "_:n3-396"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -2031,7 +2041,7 @@
   ]
  },
  {
-  "@id": "_:n3-387",
+  "@id": "_:n3-396",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextInKlasse"
@@ -2065,7 +2075,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-388"
+    "@id": "_:n3-397"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -2113,7 +2123,7 @@
   ]
  },
  {
-  "@id": "_:n3-388",
+  "@id": "_:n3-397",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextInKlasse"
@@ -2147,7 +2157,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-389"
+    "@id": "_:n3-398"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -2195,7 +2205,7 @@
   ]
  },
  {
-  "@id": "_:n3-389",
+  "@id": "_:n3-398",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextInKlasse"
@@ -2229,7 +2239,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-390"
+    "@id": "_:n3-399"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -2277,7 +2287,7 @@
   ]
  },
  {
-  "@id": "_:n3-390",
+  "@id": "_:n3-399",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextInKlasse"
@@ -2311,10 +2321,10 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-391"
+    "@id": "_:n3-400"
    },
    {
-    "@id": "_:n3-392"
+    "@id": "_:n3-401"
    }
   ],
   "https://w3id.org/ivhb#vorrangVor": [
@@ -2373,7 +2383,7 @@
   ]
  },
  {
-  "@id": "_:n3-391",
+  "@id": "_:n3-400",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
@@ -2392,7 +2402,7 @@
   ]
  },
  {
-  "@id": "_:n3-392",
+  "@id": "_:n3-401",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftWahr"
@@ -2426,10 +2436,10 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-393"
+    "@id": "_:n3-402"
    },
    {
-    "@id": "_:n3-394"
+    "@id": "_:n3-403"
    }
   ],
   "https://w3id.org/ivhb#entfaellt": [
@@ -2477,7 +2487,7 @@
   ]
  },
  {
-  "@id": "_:n3-393",
+  "@id": "_:n3-402",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
@@ -2496,7 +2506,7 @@
   ]
  },
  {
-  "@id": "_:n3-394",
+  "@id": "_:n3-403",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftWahr"

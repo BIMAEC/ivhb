@@ -86,24 +86,7 @@
   ],
   "https://w3id.org/ivhb#hinweisFundstelle": [
    {
-    "@id": "_:n3-321"
-   },
-   {
-    "@id": "_:n3-322"
-   },
-   {
-    "@id": "_:n3-323"
-   },
-   {
-    "@id": "_:n3-324"
-   }
-  ],
-  "https://w3id.org/ivhb/regeldatei#nichtGeregelt": [
-   {
-    "@id": "_:n3-325"
-   },
-   {
-    "@id": "_:n3-326"
+    "@id": "_:n3-330"
    },
    {
     "@id": "_:n3-331"
@@ -113,13 +96,41 @@
    },
    {
     "@id": "_:n3-333"
-   },
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#nichtGeregelt": [
    {
     "@id": "_:n3-334"
    },
    {
     "@id": "_:n3-335"
    },
+   {
+    "@id": "_:n3-340"
+   },
+   {
+    "@id": "_:n3-341"
+   },
+   {
+    "@id": "_:n3-342"
+   },
+   {
+    "@id": "_:n3-343"
+   },
+   {
+    "@id": "_:n3-344"
+   },
+   {
+    "@id": "_:n3-345"
+   },
+   {
+    "@id": "_:n3-346"
+   },
+   {
+    "@id": "_:n3-347"
+   }
+  ],
+  "https://w3id.org/ivhb/regeldatei#nichtValidiert": [
    {
     "@id": "_:n3-336"
    },
@@ -128,25 +139,14 @@
    },
    {
     "@id": "_:n3-338"
-   }
-  ],
-  "https://w3id.org/ivhb/regeldatei#nichtValidiert": [
-   {
-    "@id": "_:n3-327"
    },
    {
-    "@id": "_:n3-328"
-   },
-   {
-    "@id": "_:n3-329"
-   },
-   {
-    "@id": "_:n3-330"
+    "@id": "_:n3-339"
    }
   ]
  },
  {
-  "@id": "_:n3-321",
+  "@id": "_:n3-330",
   "https://w3id.org/ivhb#hinweisart": [
    {
     "@id": "https://w3id.org/ivhb#H23_HwsZweifel"
@@ -164,7 +164,7 @@
   ]
  },
  {
-  "@id": "_:n3-322",
+  "@id": "_:n3-331",
   "https://w3id.org/ivhb#hinweisart": [
    {
     "@id": "https://w3id.org/ivhb#H03_Nutzweise"
@@ -187,7 +187,7 @@
   ]
  },
  {
-  "@id": "_:n3-323",
+  "@id": "_:n3-332",
   "https://w3id.org/ivhb#hinweisart": [
    {
     "@id": "https://w3id.org/ivhb#H20_Messvorschriften"
@@ -203,6 +203,22 @@
     "@value": "Kleinbauten und Anbauten: Fassadenlängen unter 4.00 m Abstand zusammenrechnen"
    }
   ],
+  "https://w3id.org/ivhb#hinweisInhalt": [
+   {
+    "@value": "Kleinbauten und Anbauten, die weniger als 4 m voneinander entfernt sind, werden für die Fassadenlänge zusammengerechnet. Die Prüfung rechnet sie nicht zusammen; das Urteil zum Grenzabstand von 2 m kann darum abweichen."
+   }
+  ],
+  "https://w3id.org/ivhb#nurMitKleinbauten": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#hinweisZu": [
+   {
+    "@id": "https://w3id.org/ivhb#gebaeudeLaenge"
+   }
+  ],
   "https://w3id.org/ivhb/regeldatei#quelle": [
    {
     "@value": "BZO Embrach Art. 45 Abs. 2"
@@ -210,7 +226,7 @@
   ]
  },
  {
-  "@id": "_:n3-324",
+  "@id": "_:n3-333",
   "https://w3id.org/ivhb#hinweisart": [
    {
     "@id": "https://w3id.org/ivhb#H09_Arealueberbauung"
@@ -233,7 +249,7 @@
   ]
  },
  {
-  "@id": "_:n3-325",
+  "@id": "_:n3-334",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "grundabstand_herabsetzung"
@@ -257,7 +273,7 @@
   ]
  },
  {
-  "@id": "_:n3-326",
+  "@id": "_:n3-335",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "grundabstand_herabsetzung_grenze"
@@ -281,7 +297,7 @@
   ]
  },
  {
-  "@id": "_:n3-327",
+  "@id": "_:n3-336",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "gebaeudeabstand"
@@ -310,7 +326,7 @@
   ]
  },
  {
-  "@id": "_:n3-328",
+  "@id": "_:n3-337",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "breite_max"
@@ -329,7 +345,7 @@
   ]
  },
  {
-  "@id": "_:n3-329",
+  "@id": "_:n3-338",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "laenge_kleinbauten"
@@ -348,7 +364,7 @@
   ]
  },
  {
-  "@id": "_:n3-330",
+  "@id": "_:n3-339",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "zusammenrechnen_gebaeudelaenge"
@@ -367,7 +383,7 @@
   ]
  },
  {
-  "@id": "_:n3-331",
+  "@id": "_:n3-340",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "gesamthoehe"
@@ -391,7 +407,7 @@
   ]
  },
  {
-  "@id": "_:n3-332",
+  "@id": "_:n3-341",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "dachgeschosse"
@@ -415,7 +431,7 @@
   ]
  },
  {
-  "@id": "_:n3-333",
+  "@id": "_:n3-342",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "attikageschosse"
@@ -439,7 +455,7 @@
   ]
  },
  {
-  "@id": "_:n3-334",
+  "@id": "_:n3-343",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "kniestock"
@@ -463,7 +479,7 @@
   ]
  },
  {
-  "@id": "_:n3-335",
+  "@id": "_:n3-344",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "raumhoehe"
@@ -492,7 +508,7 @@
   ]
  },
  {
-  "@id": "_:n3-336",
+  "@id": "_:n3-345",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "ausnuetzung"
@@ -516,7 +532,7 @@
   ]
  },
  {
-  "@id": "_:n3-337",
+  "@id": "_:n3-346",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "ueberbauung"
@@ -540,7 +556,7 @@
   ]
  },
  {
-  "@id": "_:n3-338",
+  "@id": "_:n3-347",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "strassenabstand"
@@ -777,7 +793,7 @@
   ],
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-339"
+    "@id": "_:n3-348"
    }
   ],
   "https://w3id.org/ivhb#fundstelle": [
@@ -819,7 +835,7 @@
   ]
  },
  {
-  "@id": "_:n3-339",
+  "@id": "_:n3-348",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -1426,7 +1442,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-340"
+    "@id": "_:n3-349"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -1480,7 +1496,7 @@
   ]
  },
  {
-  "@id": "_:n3-340",
+  "@id": "_:n3-349",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
@@ -1700,7 +1716,7 @@
   ],
   "https://w3id.org/ivhb#ausnahme": [
    {
-    "@id": "_:n3-341"
+    "@id": "_:n3-350"
    }
   ],
   "https://w3id.org/ivhb#fundstelle": [
@@ -1736,7 +1752,7 @@
   ]
  },
  {
-  "@id": "_:n3-341",
+  "@id": "_:n3-350",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -1834,7 +1850,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-342"
+    "@id": "_:n3-351"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -1888,7 +1904,7 @@
   ]
  },
  {
-  "@id": "_:n3-342",
+  "@id": "_:n3-351",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextInKlasse"
@@ -1922,7 +1938,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-343"
+    "@id": "_:n3-352"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -1976,7 +1992,7 @@
   ]
  },
  {
-  "@id": "_:n3-343",
+  "@id": "_:n3-352",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextInKlasse"
@@ -2010,7 +2026,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-344"
+    "@id": "_:n3-353"
    }
   ],
   "https://w3id.org/ivhb#vorrangVor": [
@@ -2069,7 +2085,7 @@
   ]
  },
  {
-  "@id": "_:n3-344",
+  "@id": "_:n3-353",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassHoechstensSchwelle"

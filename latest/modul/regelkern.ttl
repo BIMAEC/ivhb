@@ -220,12 +220,13 @@ ivhb:Regeln
 
 ivhb:Hinweis_GeschossOhneRaeume a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_Flaechenart, ivhb:Einstufen_NachEinstufungsregel, ivhb:Einstufen_Restklasse, ivhb:Ermitteln_GeschosseZaehlen ;
   sh:order 411 ; rdfs:label "Hinweis · Geschoss ohne Räume nicht gezählt"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
-CONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
+CONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?h . ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?g ; <https://w3id.org/ivhb/ableitung#hinweisText> ?h ; <https://w3id.org/ivhb/ableitung#hinweisElement> ?st } WHERE {
   ?m ivhb:zaehltNurMit ?q ; ivhb:zaehlt ?kz ; rdfs:label ?l . FILTER(LANG(?l) = "de")
   ?g ?m ?n .
   ?st ivhb:geschossVon ?g ; a ?kz . FILTER NOT EXISTS { ?st bot:hasSpace ?r }
   OPTIONAL { ?st rdfs:label ?sn }
-  BIND(CONCAT(STR(?l), ": Geschoss ", COALESCE(CONCAT("«", STR(?sn), "» (", STR(?st), ")"), STR(?st)), " ohne Räume, nicht gezählt") AS ?h)
+  BIND(CONCAT(STR(?l), ": Geschoss ", COALESCE(CONCAT("«", STR(?sn), "»"), "ohne Namen"), " ohne Räume, nicht gezählt") AS ?h)
+  BIND(IRI(CONCAT("urn:hinweiszu:", MD5(CONCAT(STR(?g), "|", ?h)))) AS ?hz)
 }""" .
 
 ivhb:Regeln
@@ -252,12 +253,20 @@ ivhb:Regeln
 
 ivhb:Einstufen_NameWidersprichtKlasse a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_NachEinstufungsregel, ivhb:Einstufen_Restklasse ;
   sh:order 404 ; rdfs:label "Einstufen · Namenshinweis"@de ; ivhba:regelart ivhba:Einstufen ; sh:prefixes ivhb:Regeln ; sh:construct """
-CONSTRUCT { ?t <https://w3id.org/ivhb/ableitung#hinweis> ?txt } WHERE {
+CONSTRUCT { ?t <https://w3id.org/ivhb/ableitung#hinweis> ?txt . ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?t ; <https://w3id.org/ivhb/ableitung#hinweisText> ?txt ; <https://w3id.org/ivhb/ableitung#hinweisZu> ?zm } WHERE {
   ?r a ivhb:Einstufungsregel ; ivhb:setztKlasse ?kl ; ivhb:anKlasse ?k ; ivhb:namenshinweis ?mu .
   ?t a ?k ; rdfs:label ?nm . FILTER(REGEX(STR(?nm), ?mu, "i"))
   FILTER NOT EXISTS { ?t a ?kl }
+  # steht am Geschoss schon der Grund der Einstufung (ivhba:geschossAnzeige, sh:order 403), entfällt der Namenshinweis
+  FILTER NOT EXISTS { ?t <https://w3id.org/ivhb/ableitung#geschossAnzeige> ?ga }
   ?kl rdfs:label ?kn . FILTER(LANG(?kn) = "de")
-  BIND(CONCAT("Name «", STR(?nm), "» deutet auf ", STR(?kn), ", die Geometrie erfüllt die Einstufung nicht") AS ?txt)
+  # der Grund, wo eine frühere Regel ihn am Träger nennt (ivhba:einstufungGrund, Anzeige); er betrifft eine Bedingung «Mass ≥ Anteil
+  #   × Bezugsmass», darum nur am Hinweis einer Einstufungsregel mit einer solchen Bedingung
+  OPTIONAL { ?t <https://w3id.org/ivhb/ableitung#einstufungGrund> ?gr . FILTER EXISTS { ?r (ivhb:auswahl|ivhb:ausnahme)/ivhb:art ivhb:MassMindestensAnteilVon } }
+  BIND(CONCAT("Name «", STR(?nm), "» deutet auf ", STR(?kn), ", die Geometrie erfüllt die Einstufung nicht", IF(BOUND(?gr), CONCAT(". ", STR(?gr)), "")) AS ?txt)
+  # Zuordnung (Anzeige): die Masse, die die genannte Klasse oder eine Klasse des Trägers zählen (z. B. Untergeschoss- und Vollgeschosszahl)
+  OPTIONAL { { ?zm ivhb:zaehlt ?kl } UNION { ?t a ?kt . ?zm ivhb:zaehlt ?kt } ?zm a ivhb:Pruefgroesse }
+  BIND(IF(BOUND(?zm), IRI(CONCAT("urn:hinweiszu:", MD5(CONCAT(STR(?t), "|", ?txt)))), ?ohne) AS ?hz)
 }""" .
 
 ivhb:Regeln
@@ -567,7 +576,7 @@ ivhb:Regeln
 
 ivhb:Hinweis_BedingungsmassFehlt a sh:SPARQLRule ; ivhba:braucht ivhb:Ermitteln_Kontext, ivhb:Einstufen_NachEinstufungsregel, ivhb:Einstufen_Restklasse, ivhb:Einstufen_Flaechenart, ivhb:Grenze_Gruppieren, ivhb:Grenze_Anwendbar, ivhb:Grenze_MitZuschlaegen, ivhb:Grenze_AusAnderemMass ;
   sh:order 1208 ; rdfs:label "Hinweis · Mass der Bedingung fehlt"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
-CONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
+CONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h . ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?f ; <https://w3id.org/ivhb/ableitung#hinweisText> ?h ; <https://w3id.org/ivhb/ableitung#hinweisZu> ?pp } WHERE {
   { SELECT DISTINCT ?f ?pp ?w ?bm WHERE {
       ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp .
       ?w a ivhb:Grenzwert ; ivhb:fuerMass ?pp ; ivhb:gruppe ?wg ; (ivhb:auswahl|ivhb:ausnahme) ?b . FILTER NOT EXISTS { ?w ivhb:entfaellt true }
@@ -579,6 +588,7 @@ CONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
   ?pp rdfs:label ?l . FILTER(LANG(?l) = "de") ?bm rdfs:label ?bl . FILTER(LANG(?bl) = "de")
   OPTIONAL { ?w ivhb:fundstelle ?fs }
   BIND(CONCAT(STR(?l), ": Wert ", COALESCE(CONCAT("nach ", STR(?fs)), STR(?w)), " nicht angewandt, weil ", STR(?bl), " fehlt (Bedingung des Werts); geprüft ist ein anderer Wert") AS ?h)
+  BIND(IRI(CONCAT("urn:hinweiszu:", MD5(CONCAT(STR(?f), "|", ?h)))) AS ?hz)   # Zuordnung zur Prüfgrösse (Anzeige)
 }""" .
 
 ivhb:Regeln
@@ -589,13 +599,14 @@ ivhb:Regeln
 
 ivhb:Hinweis_Ausblick a sh:SPARQLRule ; ivhba:braucht ivhb:Ermitteln_Kontext, ivhb:Einstufen_NachEinstufungsregel, ivhb:Einstufen_Restklasse ;
   sh:order 1202 ; rdfs:label "Hinweis · Ausblick"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
-CONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {
+CONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h . ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?f ; <https://w3id.org/ivhb/ableitung#hinweisText> ?h ; <https://w3id.org/ivhb/ableitung#hinweisZu> ?p } WHERE {
   ?p a ivhb:Pruefgroesse ; <https://w3id.org/ivhb/regeldatei#nichtValidiert> ?nv ; ivhb:gemessenAn ?k ; rdfs:label ?l . FILTER(LANG(?l) = "de")
   ?f a ?k . ?w a ivhb:Grenzwert ; ivhb:fuerMass ?p . FILTER NOT EXISTS { ?w ivhb:entfaellt true }   # die BZO nennt ausdrücklich keinen Wert
   FILTER(NOT EXISTS { ?w ivhb:inZone ?zx } || EXISTS { ?w ivhb:inZone ?zone . ?f ivhb:kontext ?t .
          { ?t ivhb:massgebendeZone ?zone } UNION { ?t ivhb:stehtAuf/ivhb:massgebendeZone ?zone } })
   OPTIONAL { ?w ivhb:fundstelle ?fs }
   BIND(CONCAT(STR(?l), IF(BOUND(?fs), CONCAT(" nach ", STR(?fs)), ""), " nicht geprüft (Ausblick)") AS ?h)
+  BIND(IRI(CONCAT("urn:hinweiszu:", MD5(CONCAT(STR(?f), "|", ?h)))) AS ?hz)   # Zuordnung zur Prüfgrösse (Anzeige)
 }""" .
 
 ivhb:Regeln
@@ -621,25 +632,60 @@ ivhb:Regeln
 
 ivhb:Hinweis_ZoneOderKanton a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_NachEinstufungsregel ;
   sh:order 1206 ; rdfs:label "Hinweis · Zone oder Kanton"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
-CONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?txt } WHERE {
+CONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?txt . ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?g ; <https://w3id.org/ivhb/ableitung#hinweisText> ?txt ; <https://w3id.org/ivhb/ableitung#hinweisZu> ?zu } WHERE {
   { ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?z ivhb:regelt ?h . ?h ivhb:hinweisText ?t .
-    OPTIONAL { ?z ivhb:hinweisFundstelle ?f . ?f ivhb:hinweisart ?h ; ivhb:artikel ?a . OPTIONAL { ?f ivhb:randtitel ?rt } }
-    BIND(IF(BOUND(?a), CONCAT(STR(?t), " (", STR(?a), IF(BOUND(?rt), CONCAT(" «", STR(?rt), "»"), ""), ")"), STR(?t)) AS ?txt)
+    OPTIONAL { ?z ivhb:hinweisFundstelle ?f . ?f ivhb:hinweisart ?h ; ivhb:artikel ?a . OPTIONAL { ?f ivhb:randtitel ?rt } OPTIONAL { ?f ivhb:hinweisInhalt ?inh }
+               OPTIONAL { ?f <https://w3id.org/ivhb/ableitung#hinweisZu> ?zf } }
+    # mit ivhb:hinweisInhalt sagt der Hinweis, was die BZO regelt und was die Prüfung tut, statt des allgemeinen Texts der Hinweisart
+    BIND(IF(BOUND(?inh), CONCAT(STR(?inh), " (", STR(?a), ")"),
+         IF(BOUND(?a), CONCAT(STR(?t), " (", STR(?a), IF(BOUND(?rt), CONCAT(" «", STR(?rt), "»"), ""), ")"), STR(?t))) AS ?txt)
+    # eine Fundstelle mit ivhb:nurMitKleinbauten gilt nur, wenn das Modell mindestens zwei Kleinbauten oder Anbauten hat
+    FILTER(!BOUND(?f) || NOT EXISTS { ?f ivhb:nurMitKleinbauten true } || EXISTS { ?gk a bot:Building . { ?gk a ivhb:Anbaute } UNION { ?gk ivhb:istKleinbaute true }
+                                                                                    ?gk2 a bot:Building . { ?gk2 a ivhb:Anbaute } UNION { ?gk2 ivhb:istKleinbaute true } FILTER(?gk2 != ?gk) })
     # Auslegung, nicht amtlich bestätigt: Zweifelsregel nur, wenn das Gebäude eine Hauptwohnseite braucht (Einstufen_HauptwohnseitePflicht) und nicht genau eine hat
     FILTER(NOT EXISTS { ?h ivhb:nurBeiUnklarerHauptwohnseite true } || (EXISTS { ?g ivhb:hauptwohnseitePflicht true } &&
       (NOT EXISTS { ?s0 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true } ||
-       EXISTS { ?s1 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true . ?s2 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true . FILTER(?s1 != ?s2) })))
+       EXISTS { ?s1 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true . ?s2 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true . FILTER NOT EXISTS { ?s1 ivhb:hausseiteMit ?s2 } })))
     # Auslegung, nicht amtlich bestätigt: eine Fundstelle mit ivhb:mass gilt nur, wenn das Grundstück des Gebäudes dieses Mass nicht trägt (z. B. Hangneigung nicht gemessen)
     FILTER(!BOUND(?f) || NOT EXISTS { ?f ivhb:mass ?fm } || NOT EXISTS { ?f ivhb:mass ?fm2 . ?g ivhb:stehtAuf ?gp . ?gp ?fm2 ?fv }) }
   UNION
   { ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?h a ivhb:Hinweisart ; ivhb:hinweisTextKanton ?tk .
     FILTER NOT EXISTS { ?z ivhb:regelt ?h }
+    FILTER NOT EXISTS { ?h <https://w3id.org/ivhb/ableitung#hinweisKurz> ?hk }   # gesammelt in einem Hinweis (Hinweis_NichtGeprueft)
     # die Eigenschaft am Gebäude oder am Grundstück, auf dem es steht (z. B. keine Gewässerabstandslinie in den Daten)
     FILTER(NOT EXISTS { ?h ivhb:kantonNurWenn ?e } || EXISTS { ?h ivhb:kantonNurWenn ?e2 . ?g ?e2 true } || EXISTS { ?h ivhb:kantonNurWenn ?e3 . ?g ivhb:stehtAuf ?gp . ?gp ?e3 true })
     BIND(STR(?tk) AS ?txt) }
   FILTER NOT EXISTS { ?g a ivhb:Anbaute }
   FILTER NOT EXISTS { ?g ivhb:istKleinbaute true }
+  # Zuordnung zur Prüfgrösse (Anzeige): von der Fundstelle, sonst von der Hinweisart; ohne beide keine (allgemeine Liste)
+  OPTIONAL { ?h <https://w3id.org/ivhb/ableitung#hinweisZu> ?zh }
+  BIND(IF(BOUND(?zf), ?zf, ?zh) AS ?zu)
+  BIND(IF(BOUND(?zu), IRI(CONCAT("urn:hinweiszu:", MD5(CONCAT(STR(?g), "|", ?txt)))), ?ohne) AS ?hz)
 }""" .
+
+# Hinweis_NichtGeprueft: die Kantonstexte der Hinweisarten mit ivhba:hinweisKurz (nicht messbar, nicht geprüft) als ein kurzer Hinweis je Gebäude;
+# die ganzen Texte stehen als Einzelheiten am Knoten des Hinweises (ivhba:hinweisDetail), die Anzeige klappt sie auf.
+ivhb:Regeln sh:rule ivhb:Hinweis_NichtGeprueft .
+ivhb:Hinweis_NichtGeprueft a sh:SPARQLRule ; ivhba:braucht ivhb:Hinweis_ZoneOderKanton ;
+  sh:order 1207 ; rdfs:label "Hinweis · nicht geprüft (gesammelt)"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
+CONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?txt . ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?g ; <https://w3id.org/ivhb/ableitung#hinweisText> ?txt ; <https://w3id.org/ivhb/ableitung#hinweisDetail> ?tk2 } WHERE {
+  { SELECT ?g (GROUP_CONCAT(?kurz; separator=", ") AS ?liste) WHERE {
+      { SELECT DISTINCT ?g ?h ?kurz WHERE {
+          ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?h a ivhb:Hinweisart ; ivhb:hinweisTextKanton ?tk ; <https://w3id.org/ivhb/ableitung#hinweisKurz> ?k .
+          FILTER NOT EXISTS { ?z ivhb:regelt ?h }
+          FILTER(NOT EXISTS { ?h ivhb:kantonNurWenn ?e } || EXISTS { ?h ivhb:kantonNurWenn ?e2 . ?g ?e2 true } || EXISTS { ?h ivhb:kantonNurWenn ?e3 . ?g ivhb:stehtAuf ?gp . ?gp ?e3 true })
+          FILTER NOT EXISTS { ?g a ivhb:Anbaute } FILTER NOT EXISTS { ?g ivhb:istKleinbaute true }
+          BIND(STR(?k) AS ?kurz) } ORDER BY ?g ?h } } GROUP BY ?g }
+  BIND(CONCAT("Nicht geprüft: ", ?liste, ".") AS ?txt)
+  BIND(IRI(CONCAT("urn:hinweiszu:", MD5(CONCAT(STR(?g), "|", ?txt)))) AS ?hz)
+  { SELECT ?g ?tk2 WHERE {
+      ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?h a ivhb:Hinweisart ; ivhb:hinweisTextKanton ?tk ; <https://w3id.org/ivhb/ableitung#hinweisKurz> ?k .
+          FILTER NOT EXISTS { ?z ivhb:regelt ?h }
+          FILTER(NOT EXISTS { ?h ivhb:kantonNurWenn ?e } || EXISTS { ?h ivhb:kantonNurWenn ?e2 . ?g ?e2 true } || EXISTS { ?h ivhb:kantonNurWenn ?e3 . ?g ivhb:stehtAuf ?gp . ?gp ?e3 true })
+          FILTER NOT EXISTS { ?g a ivhb:Anbaute } FILTER NOT EXISTS { ?g ivhb:istKleinbaute true }
+      BIND(STR(?tk) AS ?tk2) } }
+}""" .
+
 
 ivhb:Regeln
 
@@ -863,7 +909,9 @@ CONSTRUCT { ?f ivhb:nichtPruefbar ?grund } WHERE {
     FILTER NOT EXISTS { ?mx a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?bx }
     FILTER NOT EXISTS { ?mbg ivhb:bezugGrenze ?bgx . FILTER(STRSTARTS(STR(?mbg), CONCAT(STR(?f), "__", STRAFTER(STR(?pp), "#"), "__"))) }  # Grenze_MitZuschlaegen
     ?pp rdfs:label ?l . FILTER(LANG(?l) = "de") ?bx rdfs:label ?lb . FILTER(LANG(?lb) = "de")
-    BIND(CONCAT(STR(?l), ": Grenze fehlt, weil ", STR(?lb), " an diesem Fokus nicht geprüft ist") AS ?grund) }
+    BIND(IF(?bx = ivhb:grenzAbstand && EXISTS { ?f ivhb:baulinienAbstand ?blx . FILTER(?blx < 0) },   # Seite über der Verkehrsbaulinie (§ 264 Abs. 1 PBG)
+         CONCAT(STR(?l), " nicht beurteilt: die Seite liegt über der Verkehrsbaulinie, dort gilt die Baulinie (kein Grenzabstand)"),
+         CONCAT(STR(?l), ": Grenze fehlt, weil ", STR(?lb), " an diesem Fokus nicht geprüft ist")) AS ?grund) }
   UNION
   # Ein gezähltes Geschoss, dessen Räume die nötige Angabe nicht tragen (Ermitteln_GeschosseZaehlen zählt dann nicht)
   { ?mp a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?m . FILTER NOT EXISTS { ?mp ivhb:ist ?ix } BIND(?f AS ?g)
@@ -1114,6 +1162,10 @@ ivhba:linieVon a owl:AnnotationProperty ; rdfs:label "Linie von (Mass)"@de ;
 #    ivhba:flaecheVon für Flächenmasse. Keine Regel liest sie.
 ivhba:flaecheVon a owl:AnnotationProperty ; rdfs:label "Fläche von (Mass)"@de ;
   rdfs:comment "Verbindet eine Flächen-Eigenschaft mit dem Mass, das sie zeigt (wie ivhba:linieVon). Die Prüfung gibt sie weiter; keine Regel liest sie."@de .
+
+ivhba:einstufungGrund a owl:DatatypeProperty ; rdfs:range xsd:string ; rdfs:label "Grund der Einstufung (Anzeige)"@de ;
+  rdfs:comment "Am Träger einer Einstufung: warum die Geometrie die Einstufung nicht erfüllt, mit Zahlen und Fundstelle; der Namenshinweis hängt ihn an. Nur Anzeige."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: nennt im Hinweis den Grund der Einstufung. Kein Erlass regelt sie."@de .
 
 ivhba:elementVon a owl:AnnotationProperty ; rdfs:label "Element von (Mass)"@de ;
   rdfs:comment "Verbindet eine Eigenschaft, die auf Bauteile zeigt, mit dem Mass, das an ihnen gemessen ist (wie ivhba:linieVon). Die Prüfung gibt sie weiter; keine Regel liest sie."@de .
@@ -1409,6 +1461,38 @@ ivhb:hinweisFundstelle a owl:ObjectProperty ; rdfs:domain ivhb:Bauzone ; rdfs:la
 ivhb:artikel a owl:DatatypeProperty ; rdfs:label "Artikel der BZO"@de .
 
 ivhb:randtitel a owl:DatatypeProperty ; rdfs:label "Randtitel des Artikels"@de .
+
+ivhba:hinweisZu a owl:ObjectProperty ; rdfs:range ivhb:Pruefgroesse ; rdfs:label "Hinweis gehört zu"@de ;
+  rdfs:comment "An einer Hinweisregel, einer Hinweisart oder einer Fundstelle eines Hinweises: bei welcher Prüfgrösse die Anzeige den Hinweis zeigt. Am Knoten eines Hinweises (ivhba:hinweisFokus, ivhba:hinweisText): die Zuordnung dieses Hinweises. Ohne sie steht der Hinweis in der allgemeinen Liste."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: zeigt einen Hinweis beim Prüfpunkt, zu dem er gehört, ohne dass die Anzeige selbst zuordnet. Kein Erlass regelt sie."@de .
+
+ivhba:hinweisFokus a owl:ObjectProperty ; rdfs:label "Fokus des Hinweises"@de ;
+  rdfs:comment "Am Knoten eines Hinweises: der Fokus, an dem der Hinweis (ivhba:hinweis) steht."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Hilfsbegriff, der einen Hinweis mit seiner Zuordnung verbindet. Kein Erlass regelt sie."@de .
+
+ivhba:hinweisText a owl:DatatypeProperty ; rdfs:label "Text des Hinweises"@de ;
+  rdfs:comment "Am Knoten eines Hinweises: der Text, wie er an ivhba:hinweis steht."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Hilfsbegriff, der einen Hinweis mit seiner Zuordnung verbindet. Kein Erlass regelt sie."@de .
+
+ivhba:hinweisElement a owl:ObjectProperty ; rdfs:label "Bauteil des Hinweises"@de ;
+  rdfs:comment "Am Knoten eines Hinweises: ein Bauteil oder Raum, den der Hinweis nennt. Der Text nennt nur den Namen; die Anzeige verlinkt das Bauteil."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Texte ohne Kennungen; das Bauteil steht als eigene Angabe beim Hinweis. Kein Erlass regelt sie."@de .
+
+ivhba:hinweisDetail a owl:DatatypeProperty ; rdfs:label "Einzelheit des Hinweises"@de ;
+  rdfs:comment "Am Knoten eines Hinweises: ein längerer Text, den die Anzeige aufklappt (z. B. der ganze Text einer gesammelten Hinweisart)."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: hält den Hinweis kurz und die Einzelheiten erreichbar. Kein Erlass regelt sie."@de .
+
+ivhba:hinweisKurz a owl:DatatypeProperty ; rdfs:domain ivhb:Hinweisart ; rdfs:label "kurze Angabe der Hinweisart"@de ;
+  rdfs:comment "An einer Hinweisart, die nicht geprüft wird: die kurze Angabe mit Fundstelle. Gilt der Kantonstext, sammelt ein Hinweis je Gebäude diese Angaben («Nicht geprüft: …»)."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: mehrere allgemeine Hinweise in einem kurzen Satz. Kein Erlass regelt sie."@de .
+
+ivhb:hinweisInhalt a owl:DatatypeProperty ; rdfs:label "Inhalt eines Hinweises"@de ;
+  rdfs:comment "An der Fundstelle eines Hinweises: was die BZO dort regelt und was die Prüfung davon tut, als ganzer Satz. Ersetzt im Hinweis den allgemeinen Text der Hinweisart."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: ein Hinweis soll sagen, was gilt und was nicht geprüft ist, nicht nur, dass etwas anders ist."@de .
+
+ivhb:nurMitKleinbauten a owl:DatatypeProperty ; rdfs:range xsd:boolean ; rdfs:label "Hinweis nur mit mehreren Kleinbauten oder Anbauten"@de ;
+  rdfs:comment "An der Fundstelle eines Hinweises: wahr, wenn der Hinweis nur erscheint, wo das Modell mindestens zwei Kleinbauten oder Anbauten hat."@de ;
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: ein Hinweis zu Kleinbauten ist ohne Kleinbaute nicht hilfreich."@de .
 
 ivhb:hinweisFundstelle dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Angabe zu Hinweisen im Bericht: trennt Hinweise ohne Urteil von Urteilen und nennt, wann ein Hinweis erscheint."@de .
 

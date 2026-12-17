@@ -77,28 +77,10 @@
   ],
   "https://w3id.org/ivhb#hinweisFundstelle": [
    {
-    "@id": "_:n3-345"
+    "@id": "_:n3-354"
    }
   ],
   "https://w3id.org/ivhb/regeldatei#nichtGeregelt": [
-   {
-    "@id": "_:n3-346"
-   },
-   {
-    "@id": "_:n3-347"
-   },
-   {
-    "@id": "_:n3-348"
-   },
-   {
-    "@id": "_:n3-352"
-   },
-   {
-    "@id": "_:n3-353"
-   },
-   {
-    "@id": "_:n3-354"
-   },
    {
     "@id": "_:n3-355"
    },
@@ -107,22 +89,40 @@
    },
    {
     "@id": "_:n3-357"
+   },
+   {
+    "@id": "_:n3-361"
+   },
+   {
+    "@id": "_:n3-362"
+   },
+   {
+    "@id": "_:n3-363"
+   },
+   {
+    "@id": "_:n3-364"
+   },
+   {
+    "@id": "_:n3-365"
+   },
+   {
+    "@id": "_:n3-366"
    }
   ],
   "https://w3id.org/ivhb/regeldatei#nichtValidiert": [
    {
-    "@id": "_:n3-349"
+    "@id": "_:n3-358"
    },
    {
-    "@id": "_:n3-350"
+    "@id": "_:n3-359"
    },
    {
-    "@id": "_:n3-351"
+    "@id": "_:n3-360"
    }
   ]
  },
  {
-  "@id": "_:n3-345",
+  "@id": "_:n3-354",
   "https://w3id.org/ivhb#hinweisart": [
    {
     "@id": "https://w3id.org/ivhb#H10_Bautypen"
@@ -145,7 +145,7 @@
   ]
  },
  {
-  "@id": "_:n3-346",
+  "@id": "_:n3-355",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "grundabstand_herabsetzung"
@@ -169,7 +169,7 @@
   ]
  },
  {
-  "@id": "_:n3-347",
+  "@id": "_:n3-356",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "grundabstand_herabsetzung_grenze"
@@ -193,7 +193,7 @@
   ]
  },
  {
-  "@id": "_:n3-348",
+  "@id": "_:n3-357",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "gebaeudeabstand"
@@ -222,7 +222,7 @@
   ]
  },
  {
-  "@id": "_:n3-349",
+  "@id": "_:n3-358",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "hws_zweifel"
@@ -241,7 +241,7 @@
   ]
  },
  {
-  "@id": "_:n3-350",
+  "@id": "_:n3-359",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "breite_max"
@@ -260,7 +260,7 @@
   ]
  },
  {
-  "@id": "_:n3-351",
+  "@id": "_:n3-360",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "zusammenrechnen_mehrlaenge"
@@ -279,7 +279,7 @@
   ]
  },
  {
-  "@id": "_:n3-352",
+  "@id": "_:n3-361",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "gesamthoehe"
@@ -303,7 +303,7 @@
   ]
  },
  {
-  "@id": "_:n3-353",
+  "@id": "_:n3-362",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "kniestock"
@@ -327,7 +327,7 @@
   ]
  },
  {
-  "@id": "_:n3-354",
+  "@id": "_:n3-363",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "raumhoehe"
@@ -356,7 +356,7 @@
   ]
  },
  {
-  "@id": "_:n3-355",
+  "@id": "_:n3-364",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "baumasse"
@@ -380,7 +380,7 @@
   ]
  },
  {
-  "@id": "_:n3-356",
+  "@id": "_:n3-365",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "ueberbauung"
@@ -404,7 +404,7 @@
   ]
  },
  {
-  "@id": "_:n3-357",
+  "@id": "_:n3-366",
   "https://w3id.org/ivhb/regeldatei#punkt": [
    {
     "@value": "gruenflaeche"
@@ -1281,10 +1281,10 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-358"
+    "@id": "_:n3-367"
    },
    {
-    "@id": "_:n3-359"
+    "@id": "_:n3-368"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -1338,7 +1338,7 @@
   ]
  },
  {
-  "@id": "_:n3-358",
+  "@id": "_:n3-367",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
@@ -1357,7 +1357,7 @@
   ]
  },
  {
-  "@id": "_:n3-359",
+  "@id": "_:n3-368",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#EigenschaftNichtWahr"
@@ -1702,7 +1702,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-360"
+    "@id": "_:n3-369"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -1764,7 +1764,7 @@
   ]
  },
  {
-  "@id": "_:n3-360",
+  "@id": "_:n3-369",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#MassUeberSchwelle"
@@ -1868,7 +1868,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-361"
+    "@id": "_:n3-370"
    }
   ],
   "https://w3id.org/ivhb#vorrangVor": [
@@ -1921,7 +1921,7 @@
   ]
  },
  {
-  "@id": "_:n3-361",
+  "@id": "_:n3-370",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextInKlasse"
@@ -1955,7 +1955,7 @@
   ],
   "https://w3id.org/ivhb#auswahl": [
    {
-    "@id": "_:n3-362"
+    "@id": "_:n3-371"
    }
   ],
   "https://w3id.org/ivhb#vorrangVor": [
@@ -2008,7 +2008,7 @@
   ]
  },
  {
-  "@id": "_:n3-362",
+  "@id": "_:n3-371",
   "https://w3id.org/ivhb#art": [
    {
     "@id": "https://w3id.org/ivhb#KontextInKlasse"
