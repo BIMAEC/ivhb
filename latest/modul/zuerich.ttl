@@ -2457,10 +2457,12 @@ ivhb:Regeln
   # Das Urteil bleibt beim Merkmal.
   sh:rule ivhb:Hinweis_HauptwohnseiteFastGleich .
 
-ivhb:Hinweis_HauptwohnseiteFastGleich a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_Hausseite, ivhb:Einstufen_HauptwohnseiteMerkmal ;
+ivhb:Hinweis_HauptwohnseiteFastGleich a sh:SPARQLRule ; ivhba:braucht ivhb:Einstufen_Hausseite, ivhb:Einstufen_NachEinstufungsregel, ivhb:Einstufen_HauptwohnseiteMerkmal ;
   sh:order 611 ; rdfs:label "Hinweis · Hauptwohnseite: Werte fast gleich"@de ; ivhba:regelart ivhba:Hinweis ; sh:prefixes ivhb:Regeln ; sh:construct """
 CONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?txt } WHERE {
   ?g ivhb:hwsMerkmal ivhb:MA_NurHinweis .
+  FILTER NOT EXISTS { ?g a ivhb:Anbaute }
+  FILTER NOT EXISTS { ?g ivhb:istKleinbaute true }  # Kleinbauten und Anbauten haben keine Hauptwohnseite, also keinen Hinweis dazu
   { SELECT ?g ?m ?s (SUM(?w) AS ?v) WHERE {
       { SELECT DISTINCT ?g ?m ?s ?e ?w WHERE {
           ?g ivhb:hwsMerkmal ?m . FILTER(?m = ivhb:MA_LaengereSeite || ?m = ivhb:MA_Fensterflaeche)

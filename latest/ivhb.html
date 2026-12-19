@@ -54,7 +54,7 @@ svg{max-width:100%;height:auto}
 </nav>
 <main>
 <h1>IVHB: Begriffe, Messvorschriften und Prüfregeln (Grundlage)</h1>
-<p class="unter">Version 1.0.1, Stand 2026-12-17 · Nicht amtlich</p>
+<p class="unter">Version 1.0.1, Stand 2026-12-19 · Nicht amtlich</p>
 <dl class="kopf">
 <dt>Autoren</dt><dd>Liane Keller (<a href="https://github.com/DPPIP3">@DPPIP3</a>) und David Müller (<a href="https://github.com/BIMAEC">@BIMAEC</a>), MSc VDC FHNW, HS 2026.</dd>
 <dt>Diese Version</dt><dd><a href="../1.0.1/ivhb.html">https://w3id.org/ivhb/1.0.1</a></dd>
@@ -69,7 +69,7 @@ svg{max-width:100%;height:auto}
 <p>Maschinenlesbare Fassung der harmonisierten Baubegriffe der Schweiz (IVHB, Anhang 1). Dazu gehören die Messweisen, mit denen ein Mass aus einem IFC-Modell entsteht, die Regeln des Kantons Zürich (PBG, ABV) und die IFC-Merkmale, die eine automatische Prüfung eines Baugesuchs aus einem BIM-Modell braucht.</p>
 <p>IVHB-Grundontologie für die IFC-Prüfung (nicht amtlich), mit den Begriffen aus Anhang 1 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe</p>
 <h2 id="abschnitt-1">1. Status</h2>
-<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 1.0.1, Stand 2026-12-17.</p>
+<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 1.0.1, Stand 2026-12-19.</p>
 <p>Die Version 1.0.1 ist ein eingefrorener Stand. Spätere Änderungen erscheinen unter einer neuen Version.</p>
 <p>Status in der Ontologie: Vorschlag</p>
 <p>Grenze: Die französischen Bezeichnungen und Definitionen (@fr, AIHC Annexe 1) sind nicht gegen den amtlichen Text geprüft; massgebend ist der deutsche.</p>
@@ -12559,7 +12559,7 @@ CONSTRUCT { ?g &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; &quot;Glas nicht 
 <p class="typ">a <a href="http://www.w3.org/ns/shacl#SPARQLRule">sh:SPARQLRule</a></p>
 <p><em>Hinweis · Hauptwohnseite: Werte fast gleich</em></p>
 <div class="t"><table><tbody>
-<tr><th>ivhba:braucht</th><td><a href="ivhb.html#Einstufen_Hausseite">ivhb:Einstufen_Hausseite</a><br><a href="ivhb.html#Einstufen_HauptwohnseiteMerkmal">ivhb:Einstufen_HauptwohnseiteMerkmal</a></td></tr>
+<tr><th>ivhba:braucht</th><td><a href="ivhb.html#Einstufen_Hausseite">ivhb:Einstufen_Hausseite</a><br><a href="ivhb.html#Einstufen_NachEinstufungsregel">ivhb:Einstufen_NachEinstufungsregel</a><br><a href="ivhb.html#Einstufen_HauptwohnseiteMerkmal">ivhb:Einstufen_HauptwohnseiteMerkmal</a></td></tr>
 <tr><th>sh:order</th><td>611</td></tr>
 <tr><th>ivhba:regelart</th><td><a href="ableitung.html#Hinweis">ivhba:Hinweis</a></td></tr>
 <tr><th>sh:prefixes</th><td><a href="ivhb.html#Regeln">ivhb:Regeln</a></td></tr>
@@ -12567,6 +12567,8 @@ CONSTRUCT { ?g &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; &quot;Glas nicht 
   ?g ivh …</summary><pre>
 CONSTRUCT { ?g &lt;https://w3id.org/ivhb/ableitung#hinweis&gt; ?txt } WHERE {
   ?g ivhb:hwsMerkmal ivhb:MA_NurHinweis .
+  FILTER NOT EXISTS { ?g a ivhb:Anbaute }
+  FILTER NOT EXISTS { ?g ivhb:istKleinbaute true }  # Kleinbauten und Anbauten haben keine Hauptwohnseite, also keinen Hinweis dazu
   { SELECT ?g ?m ?s (SUM(?w) AS ?v) WHERE {
       { SELECT DISTINCT ?g ?m ?s ?e ?w WHERE {
           ?g ivhb:hwsMerkmal ?m . FILTER(?m = ivhb:MA_LaengereSeite || ?m = ivhb:MA_Fensterflaeche)
