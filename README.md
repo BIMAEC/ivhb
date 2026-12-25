@@ -4,7 +4,7 @@ Maschinenlesbare Fassung der harmonisierten Baubegriffe der Schweiz (IVHB, Anhan
 Mass aus einem IFC-Modell entsteht, die Regeln des Kantons Zürich (PBG, ABV) und die IFC-Merkmale, die eine automatische Prüfung
 eines Baugesuchs aus einem BIM-Modell braucht.
 
-Version 1.0, Stand 11.12.2026. Autoren: Liane Keller ([@DPPIP3](https://github.com/DPPIP3)) und David Müller ([@BIMAEC](https://github.com/BIMAEC)), MSc VDC FHNW, HS 2026.
+Eingefroren: Version 1.0 (11.12.2026). Neueste Fassung unter `latest/`: 1.0.1 (19.12.2026). Autoren: Liane Keller ([@DPPIP3](https://github.com/DPPIP3)) und David Müller ([@BIMAEC](https://github.com/BIMAEC)), MSc VDC FHNW, HS 2026.
 
 Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den
 SIA wieder. Massgebend ist immer der Rechtstext.
@@ -18,7 +18,7 @@ SIA wieder. Massgebend ist immer der Rechtstext.
 ## Für wen?
 Für alle, die Baurecht und BIM verbinden wollen: Forschende, Softwareentwickelnde und Behörden. Die Ontologie trennt Begriffe,
 Messweisen und Recht von der Software. Wer eine andere Prüfsoftware baut, kann dieselbe Ontologie nutzen.
-Ein Beispiel für die Anwendung ist der [IVHB-IFC-Checker](https://github.com/BIMAEC/IVHB-IFC-Checker).
+Ein Beispiel für die Anwendung ist [IVHB-Check](https://github.com/BIMAEC/ivhb-viewer), online unter <https://ivhb-check.ch>.
 
 ## Adresse
 Der Namensraum der Begriffe ist `https://w3id.org/ivhb#` (Präfix `ivhb:`). Die Adressen `https://w3id.org/ivhb/…` sind dauerhafte
@@ -63,8 +63,7 @@ Die Angaben zum Zitieren stehen auch in `CITATION.cff`. GitHub zeigt sie über �
   (`dct:source`). 37 Begriffe haben einen französischen Namen.
 - **Stand.** Die Version 1.0 ist ein eingefrorener Stand. Spätere Änderungen erscheinen unter einer neuen Version.
 
-Genauer beschreibt die Grenzen der Ontologie und ihrer Anwendung das README des
-[IVHB-IFC-Checkers](https://github.com/BIMAEC/IVHB-IFC-Checker).
+Die Grenzen der Prüfung selbst beschreibt das README von [IVHB-Check](https://github.com/BIMAEC/ivhb-viewer#grenzen).
 
 ## Neue Zone beitragen
 Die Ontologie enthält sechs Zürcher Zonen. Eine weitere Zone kommt so dazu:
@@ -76,7 +75,7 @@ Die Ontologie enthält sechs Zürcher Zonen. Eine weitere Zone kommt so dazu:
 2. **Einreichen.** Ein [Issue](https://github.com/BIMAEC/ivhb/issues) in diesem Repository eröffnen,
    die Zonendatei (`.ttl`) anhängen und die Links zur BZO angeben.
 3. **Aufnahme.** Die Werte werden noch einmal gegen die Rechtstexte gelesen. Danach kommt die Zone in die Ontologie und
-   erscheint mit der nächsten Version unter `latest/zonen/`.
+   erscheint unter `latest/zonen/`. Viewer und Kommandozeile nutzen sie dann ohne Update.
 
 Bis zur Aufnahme ist die Zone nur eine lokale Datei und nicht Teil der Ontologie.
 
@@ -85,7 +84,7 @@ Die Ontologie steht unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.
 Die zitierten Rechtstexte (IVHB, PBG, ABV, BZO der Gemeinden) sind amtliche Erlasse. Normtexte wie die SIA 416 sind nur mit Begriff
 und Fundstelle genannt. Nicht enthalten ist die lokale Kopie der IFC-4.3-Klassen aus dem buildingSMART Data Dictionary (bSDD); sie hat
 eine eigene Lizenz, und das Quellenregister nennt sie.
-Die Software, die diese Ontologie nutzt (IVHB-IFC-Checker), steht unter MIT, die Viewer-Teile unter MPL-2.0; das gilt nicht für dieses Repository.
+Die Software IVHB-Check, die diese Ontologie nutzt, steht unter MPL-2.0; das gilt nicht für dieses Repository.
 
 ## Kontakt
 Fragen, Fehler und Vorschläge bitte als [Issue auf GitHub](https://github.com/BIMAEC/ivhb/issues). Es gibt keine E-Mail-Adresse.
