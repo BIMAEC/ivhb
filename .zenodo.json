@@ -13,6 +13,6 @@
   "keywords": ["IVHB", "Baurecht", "Ontologie", "IFC", "BIM", "SHACL", "Kanton Zürich"],
   "related_identifiers": [
     { "relation": "isIdenticalTo", "identifier": "https://w3id.org/ivhb", "scheme": "url" },
-    { "relation": "isSupplementedBy", "identifier": "https://github.com/BIMAEC/ivhb-viewer", "scheme": "url", "resource_type": "software" }
+    { "relation": "isSupplementedBy", "identifier": "https://github.com/BIMAEC/ivhb-check", "scheme": "url", "resource_type": "software" }
   ]
 }

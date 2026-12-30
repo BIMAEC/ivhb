@@ -18,7 +18,7 @@ SIA wieder. Massgebend ist immer der Rechtstext.
 ## Für wen?
 Für alle, die Baurecht und BIM verbinden wollen: Forschende, Softwareentwickelnde und Behörden. Die Ontologie trennt Begriffe,
 Messweisen und Recht von der Software. Wer eine andere Prüfsoftware baut, kann dieselbe Ontologie nutzen.
-Ein Beispiel für die Anwendung ist [IVHB-Check](https://github.com/BIMAEC/ivhb-viewer), online unter <https://ivhb-check.ch>.
+Ein Beispiel für die Anwendung ist [IVHB-Check](https://github.com/BIMAEC/ivhb-check), online unter <https://ivhb-check.ch>.
 
 ## Adresse
 Der Namensraum der Begriffe ist `https://w3id.org/ivhb#` (Präfix `ivhb:`). Die Adressen `https://w3id.org/ivhb/…` sind dauerhafte
@@ -123,7 +123,7 @@ Die Angaben zum Zitieren stehen auch in `CITATION.cff`. GitHub zeigt sie über �
   (`dct:source`). 37 Begriffe haben einen französischen Namen.
 - **Stand.** Die Version 1.0 ist ein eingefrorener Stand. Spätere Änderungen erscheinen unter einer neuen Version.
 
-Die Grenzen der Prüfung selbst beschreibt das README von [IVHB-Check](https://github.com/BIMAEC/ivhb-viewer#grenzen).
+Die Grenzen der Prüfung selbst beschreibt das README von [IVHB-Check](https://github.com/BIMAEC/ivhb-check#grenzen).
 
 ## Neue Zone beitragen
 Die Ontologie enthält sechs Zürcher Zonen: Bassersdorf W2L 1.5, Dürnten W 2.9, Elgg W2A, Embrach W3, Neftenbach WG2/45 und
