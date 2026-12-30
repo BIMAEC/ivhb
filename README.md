@@ -25,6 +25,30 @@ Der Namensraum der Begriffe ist `https://w3id.org/ivhb#` (Präfix `ivhb:`). Die 
 Bezeichner (w3id.org). Sie leiten auf die Seiten dieses Repositories weiter, je nach gewünschtem Format als Turtle, JSON-LD oder HTML.
 
 ## Aufbau
+![Aufbau der Ontologie: drei Rechtsebenen und die Werkzeugmodule](bilder/aufbau.png)
+
+Die Ontologie hat drei Rechtsebenen und dazu Werkzeugmodule. Jede Ebene baut auf der darüber auf.
+
+| Ebene | Modul | Inhalt |
+|---|---|---|
+| **IVHB** | `ivhb` | Begriffe und Messvorschriften der IVHB, SIA 416, Wortlaut. Keine Grenzwerte. Gilt für jeden Kanton mit den Begriffen der IVHB. |
+| **Kanton Zürich** | `zuerich` | PBG und ABV: Vorlagen, kantonale Werte und Regeln, Wortlaut |
+| **Gemeinde** | `gemeinden` und die Zonendateien unter `zonen/` | Bau- und Zonenordnung (BZO): Grenzwerte je Zone, Wortlaut |
+
+Die Werkzeugmodule gehören zu keiner Rechtsebene, alle nutzen sie gemeinsam:
+
+| Werkzeugmodul | Datei | Inhalt |
+|---|---|---|
+| **Merkmale** | `merkmale` | Eigenschaften aus dem IFC-Modell |
+| **Erkennung** | `erkennung` | Begriffe im IFC-Modell finden |
+| **Kontext** | `kontext`, `quellen` | Geodaten der Parzelle zuordnen, Quellen der Daten |
+| **3D-Geometrie** | `geo3d`, `geo3d-funktionen` | Funktionen für die Messung (Vorschlag im Stil von GeoSPARQL, kein Standard) |
+| **Regelkern** | `regelkern` | Bedingung, Vorrang, Zuschlag, Urteil |
+| **Kontrolle der Erlasse** | `erlasse-kontrolle` | prüft die Fundstellen, nicht das Gebäude |
+
+Für Gebäude und Geschosse verwendet die Ontologie die Building Topology Ontology (BOT).
+
+### Wo liegt was?
 | Pfad | Inhalt |
 |---|---|
 | `latest/` | Neueste Fassung: je Modul `<modul>.ttl`, `<modul>.jsonld` und `<modul>.html` |
@@ -33,20 +57,56 @@ Bezeichner (w3id.org). Sie leiten auf die Seiten dieses Repositories weiter, je 
 | `1.0/` | Eingefrorene Version 1.0 (`https://w3id.org/ivhb/1.0/…`) |
 | `index.html` | Übersicht aller Module |
 
-Die Module unter `latest/modul/` gehören zu vier Gruppen. Die Rechtsebenen bauen aufeinander auf (Gemeinde → Zürich → IVHB);
-IVHB und Werkzeuge verweisen gegenseitig aufeinander. Ein anderer Kanton ersetzt `zuerich` und `gemeinden`.
-
-| Schicht | Modul | Inhalt |
-|---|---|---|
-| 1 Kern | `ivhb` | Begriffe der IVHB und Prüfmodell, Messvorschriften, IVHB-Regeln, SIA 416, Wortlaut IVHB |
-| 2 Werkzeug | `regelkern`, `geo3d`, `geo3d-funktionen` | Allgemeiner Regelkern und Vokabular der Messung; 3D-Geometrie als Funktionen und ihre Beschreibung (Vorschlag im Stil von GeoSPARQL, kein Standard) |
-| 2 Werkzeug | `erkennung`, `merkmale`, `kontext`, `erlasse-kontrolle`, `quellen` | Erkennung der Begriffe im IFC; Merkmale aus dem IFC; Kontext der Parzelle; Kontrolle der Gesetzesstellen; Quellen der Daten |
-| 3 Kanton | `zuerich` | Zürcher Begriffe, Vorlagen, Zahlen, Messparameter und Regeln (PBG, ABV), Wortlaut |
-| 4 Gemeinde | `gemeinden` | Werte der Gemeinden ohne eigene Zonendatei, Wortlaut der Bau- und Zonenordnungen |
-
 Je Namensraum gibt es unter `latest/` eine Seite mit allen seinen Begriffen: `ivhb`, `ableitung`, `baukasten`, `sia416`, `geo3d`,
 `ifcm`, `ifcp`, `merkmale`, `erlasse`, `regeln`, `regeldatei` und `quelle`.
 
+## Beispiel: Grenzabstand in Elgg
+In der Zone W2A in Elgg gelten drei Grenzabstände. So stehen sie in der Ontologie:
+
+![Graph der drei Grenzabstände der Zone W2A in Elgg mit Vorlage, Bedingung und Messabfrage](bilder/beispiel-grenzabstand-elgg.png)
+
+Von rechts nach links gelesen:
+
+- **Grau, Gemeinde:** Die Zonendatei nennt nur die Zahl, die Zone und den Artikel, hier 4.0 m nach BZO Elgg, Art. 47.
+- **Dunkelblau, Kanton:** Die Vorlage sagt, was die Zahl bedeutet und wo sie gilt. Der grosse Grenzabstand (8.0 m) gilt an der Hauptwohnseite,
+  der kleine (4.0 m) an den übrigen Seiten. Der Wert für Kleinbauten (3.5 m) geht vor.
+- **Hellblau, IVHB:** Der Begriff Grenzabstand trägt die Definition (IVHB 7.1) und die Messabfrage in SPARQL.
+- **Orange, Werkzeug:** Die 3D-Geometrie liefert den Baukörper, an dem gemessen wird.
+
+In der Zonendatei sieht der kleine Grenzabstand so aus (gekürzt):
+
+```turtle
+rd:Zone_Elgg_W2A__grenzabstand_klein a ivhb:Grenzwert ;
+  ivhb:inZone rd:Zone_Elgg_W2A ;
+  ivhb:vorlage ivhb:ZH_KleinerGrundabstand ;
+  ivhb:wert "4.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Elgg, Art. 47" ;
+  rd:pruefstand "durchgesehen" .
+```
+
+## Ontologie erweitern
+Immer auf der tiefsten Ebene ergänzen, die ausreicht. So bleibt gleich, was für alle gilt.
+
+| Was fehlt? | Wo ergänzen? | Was ist zu tun? | Programm ändern? |
+|---|---|---|---|
+| **Eine Zone** einer Zürcher Gemeinde | neue Zonendatei | Werte mit Fundstelle eintragen, siehe [Neue Zone beitragen](#neue-zone-beitragen) | nein |
+| **Eine Bestimmung**, für die es noch keine Vorlage gibt | `zuerich` | Vorlage anlegen: für welches Mass, mindestens oder höchstens, unter welcher Bedingung, mit welcher Ausnahme und welchem Vorrang | nein, solange die Bedingung schon vorgesehen ist |
+| **Ein Mass** oder Begriff der IVHB | `ivhb` | Begriff mit Definition und Ziffer anlegen, dazu die Messabfrage in SPARQL | nur, wenn eine Geometriefunktion fehlt |
+| **Ein anderer Kanton** | eigenes Kantonsmodul und eigene Zonendateien statt `zuerich` und `gemeinden` | Vorlagen, Werte und Messparameter des Kantons; `ivhb` und die meisten Werkzeugmodule bleiben | ja, für die Geodienste des Kantons |
+
+Dabei gilt:
+
+1. **Jeder Wert hat eine Fundstelle** (`ivhb:fundstelle`) mit Artikel und Absatz. Wo die BZO nichts regelt, wird auch das festgehalten.
+2. **Keine Grenzwerte im IVHB-Modul.** Zahlen gehören zum Kanton oder zur Gemeinde.
+3. **Bestehende Begriffe nicht umdeuten.** Lieber einen neuen Begriff anlegen. Eine veröffentlichte Version bleibt unverändert.
+4. **Auslegungen kennzeichnen** (`skos:editorialNote`), damit sichtbar ist, was nicht wörtlich im Gesetz steht.
+5. **Prüfen.** Mit einem Modell testen, dessen Ergebnis man vorher von Hand hergeleitet hat, je einmal eingehalten und einmal verletzt.
+
+Braucht eine Bestimmung eine neue Vorlage, müssen die bestehenden Zonendateien um den neuen Wert ergänzt werden.
+Vorschläge bitte als [Issue](https://github.com/BIMAEC/ivhb/issues) einreichen.
+
+**Wie weit reicht das Vokabular?** Für je eine Wohnzone der 63 Zürcher Gemeinden mit harmonisierter BZO wurden die Festlegungen mit dem
+Baurechtsassistenten Atlas abgefragt. Es fehlte kein Begriff. Nicht abbildbar war nur das halbe anrechenbare Untergeschoss in Oberrieden.
 
 ## Zitierweise
 Keller, L., Müller, D., 2026. IVHB Grundontologie für IFC-Prüfung + Erweiterungen Kanton Zürich, Version 1.0.
@@ -66,7 +126,8 @@ Die Angaben zum Zitieren stehen auch in `CITATION.cff`. GitHub zeigt sie über �
 Die Grenzen der Prüfung selbst beschreibt das README von [IVHB-Check](https://github.com/BIMAEC/ivhb-viewer#grenzen).
 
 ## Neue Zone beitragen
-Die Ontologie enthält sechs Zürcher Zonen. Eine weitere Zone kommt so dazu:
+Die Ontologie enthält sechs Zürcher Zonen: Bassersdorf W2L 1.5, Dürnten W 2.9, Elgg W2A, Embrach W3, Neftenbach WG2/45 und
+Richterswil W2/30. Eine weitere Zone kommt so dazu:
 
 1. **Erzeugen.** Im Viewer die Funktion «Neue Zone erkunden» öffnen. Sie fragt den Baurechtsbot Atlas dreimal.
    Jeden Wert mit der Bau- und Zonenordnung (BZO), dem kantonalen Recht und der IVHB vergleichen.
