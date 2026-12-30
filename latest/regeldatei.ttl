@@ -2319,7 +2319,8 @@ _:n3-380 <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_gross_schwelle";
     <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-08"^^xsd:date.
 _:n3-379 <https://w3id.org/ivhb/regeldatei#punkt> "mehrlaenge_klein_hoechst";
     <https://w3id.org/ivhb/regeldatei#quelle> "BZO Richterswil, Art. 5 Abs. 1: kein Höchstwert für den Zuschlag allein; die 10 m begrenzen den Grundabstand samt Zuschlag (grundabstand_klein_hoechst)";
-    <https://w3id.org/ivhb/regeldatei#pruefstand> "entwurf".
+    <https://w3id.org/ivhb/regeldatei#pruefstand> "durchgesehen";
+    <https://w3id.org/ivhb/regeldatei#geprueftAm> "2026-12-29"^^xsd:date.
 _:n3-378 <https://w3id.org/ivhb/regeldatei#punkt> "gebaeudeabstand";
     <https://w3id.org/ivhb/regeldatei#quelle> "BZO Richterswil, Art. 3 Abs. 1 (Grundmasse der Zone) ohne Gebäudeabstand";
     <https://w3id.org/ivhb/regeldatei#folge> "es gilt der Kanton (§ 271 PBG)";
