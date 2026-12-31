@@ -39,10 +39,11 @@ svg{max-width:100%;height:auto}
 <p>Inhalt</p>
 <ol>
 <li><a href="#abschnitt-1">1. Status</a></li>
-<li><a href="#abschnitt-2">2. Namensräume (12)</a></li>
-<li><a href="#abschnitt-3">3. Module (11)</a></li>
-<li><a href="#abschnitt-4">4. Zonendateien (7)</a></li>
-<li><a href="#abschnitt-5">5. Lizenz</a></li>
+<li><a href="#abschnitt-2">2. Funktionsweise</a></li>
+<li><a href="#abschnitt-3">3. Namensräume (12)</a></li>
+<li><a href="#abschnitt-4">4. Module (11)</a></li>
+<li><a href="#abschnitt-5">5. Zonendateien (7)</a></li>
+<li><a href="#abschnitt-6">6. Lizenz</a></li>
 </ol>
 </nav>
 <main>
@@ -62,7 +63,17 @@ svg{max-width:100%;height:auto}
 <h2 id="abschnitt-1">1. Status</h2>
 <p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 1.0, Stand 2026-12-31.</p>
 <p>Die Version 1.0 ist ein eingefrorener Stand. Spätere Änderungen erscheinen unter einer neuen Version.</p>
-<h2 id="abschnitt-2">2. Namensräume (12)</h2>
+<h2 id="abschnitt-2">2. Funktionsweise</h2>
+<h3>Aufbau</h3>
+<p>Die IVHB liefert die Begriffe und sagt, wie gemessen wird. Der Kanton ergänzt seine Regeln, die Gemeinde die Zahlen ihrer Zone. Die Werkzeugmodule dienen dem Messen und Vergleichen.</p>
+<p><a href="bilder/aufbau.png"><img src="bilder/aufbau.png" alt="Aufbau: drei Rechtsebenen und die Werkzeugmodule" style="max-width:100%;height:auto"></a></p>
+<h3>Darstellung einer Vorschrift</h3>
+<p>Rechts stehen die Zahlen der Gemeinde Elgg: 3.5, 8 und 4 m. Jede Zahl verweist auf eine Vorlage des Kantons, die sagt, wo sie gilt. Alle drei gehören zum selben Begriff der IVHB, dem Grenzabstand.</p>
+<p><a href="bilder/beispiel-grenzabstand-elgg.png"><img src="bilder/beispiel-grenzabstand-elgg.png" alt="Graph der drei Grenzabstände der Zone W2A in Elgg" style="max-width:100%;height:auto"></a></p>
+<h3>Nachvollziehbarkeit eines Urteils</h3>
+<p>Eine Gebäudeseite steht 3.974 m von der Grenze entfernt, verlangt sind 4 m. Die dicken Linien zeigen den Weg vom Urteil zurück: links zum Gebäude, in der Mitte zur Messabfrage, rechts zum Artikel der Gemeinde.</p>
+<p><a href="bilder/weg-eines-urteils.png"><img src="bilder/weg-eines-urteils.png" alt="Graph eines Urteils mit dem Weg zurück zu Gebäude, Artikel und Messabfrage" style="max-width:100%;height:auto"></a></p>
+<h2 id="abschnitt-3">3. Namensräume (12)</h2>
 <div class="t"><table><thead><tr><th>Modul</th><th>Bezeichnung</th><th>Schicht</th><th>HTML</th><th>Turtle</th><th>JSON-LD</th></tr></thead><tbody>
 <tr><td>ivhb</td><td>IVHB: Begriffe, Messvorschriften und Prüfregeln (Grundlage)</td><td></td><td><a href="latest/ivhb.html">ivhb.html</a></td><td><a href="latest/ivhb.ttl">ivhb.ttl</a></td><td><a href="latest/ivhb.jsonld">ivhb.jsonld</a></td></tr>
 <tr><td>ableitung</td><td>Namensraum ableitung</td><td></td><td><a href="latest/ableitung.html">ableitung.html</a></td><td><a href="latest/ableitung.ttl">ableitung.ttl</a></td><td><a href="latest/ableitung.jsonld">ableitung.jsonld</a></td></tr>
@@ -77,7 +88,7 @@ svg{max-width:100%;height:auto}
 <tr><td>regeldatei</td><td>Namensraum regeldatei</td><td></td><td><a href="latest/regeldatei.html">regeldatei.html</a></td><td><a href="latest/regeldatei.ttl">regeldatei.ttl</a></td><td><a href="latest/regeldatei.jsonld">regeldatei.jsonld</a></td></tr>
 <tr><td>quelle</td><td>Namensraum quelle</td><td></td><td><a href="latest/quelle.html">quelle.html</a></td><td><a href="latest/quelle.ttl">quelle.ttl</a></td><td><a href="latest/quelle.jsonld">quelle.jsonld</a></td></tr>
 </tbody></table></div>
-<h2 id="abschnitt-3">3. Module (11)</h2>
+<h2 id="abschnitt-4">4. Module (11)</h2>
 <div class="t"><table><thead><tr><th>Datei</th><th>Bezeichnung</th><th>Schicht</th><th>HTML</th><th>Turtle</th><th>JSON-LD</th></tr></thead><tbody>
 <tr><td>ivhb</td><td>IVHB: Begriffe, Messvorschriften und Prüfregeln (Grundlage)</td><td></td><td><a href="latest/modul/ivhb.html">ivhb.html</a></td><td><a href="latest/modul/ivhb.ttl">ivhb.ttl</a></td><td><a href="latest/modul/ivhb.jsonld">ivhb.jsonld</a></td></tr>
 <tr><td>zuerich</td><td>Kanton Zürich: Begriffe, Parameter, Regeln und Wortlaut PBG/ABV (Erweiterung der IVHB)</td><td></td><td><a href="latest/modul/zuerich.html">zuerich.html</a></td><td><a href="latest/modul/zuerich.ttl">zuerich.ttl</a></td><td><a href="latest/modul/zuerich.jsonld">zuerich.jsonld</a></td></tr>
@@ -91,7 +102,7 @@ svg{max-width:100%;height:auto}
 <tr><td>erlasse-kontrolle</td><td>Werkzeug: Kontrolle der Gesetzesstellen</td><td></td><td><a href="latest/modul/erlasse-kontrolle.html">erlasse-kontrolle.html</a></td><td><a href="latest/modul/erlasse-kontrolle.ttl">erlasse-kontrolle.ttl</a></td><td><a href="latest/modul/erlasse-kontrolle.jsonld">erlasse-kontrolle.jsonld</a></td></tr>
 <tr><td>quellen</td><td>Quellen der Geodaten und Dienste</td><td></td><td><a href="latest/modul/quellen.html">quellen.html</a></td><td><a href="latest/modul/quellen.ttl">quellen.ttl</a></td><td><a href="latest/modul/quellen.jsonld">quellen.jsonld</a></td></tr>
 </tbody></table></div>
-<h2 id="abschnitt-4">4. Zonendateien (7)</h2>
+<h2 id="abschnitt-5">5. Zonendateien (7)</h2>
 <div class="t"><table><thead><tr><th>Datei</th><th>Bezeichnung</th><th>Schicht</th><th>HTML</th><th>Turtle</th><th>JSON-LD</th></tr></thead><tbody>
 <tr><td>Bassersdorf-W2L_1_5</td><td></td><td></td><td><a href="latest/zonen/Bassersdorf-W2L_1_5.html">Bassersdorf-W2L_1_5.html</a></td><td><a href="latest/zonen/Bassersdorf-W2L_1_5.ttl">Bassersdorf-W2L_1_5.ttl</a></td><td><a href="latest/zonen/Bassersdorf-W2L_1_5.jsonld">Bassersdorf-W2L_1_5.jsonld</a></td></tr>
 <tr><td>Durnten-W_2_9</td><td></td><td></td><td><a href="latest/zonen/Durnten-W_2_9.html">Durnten-W_2_9.html</a></td><td><a href="latest/zonen/Durnten-W_2_9.ttl">Durnten-W_2_9.ttl</a></td><td><a href="latest/zonen/Durnten-W_2_9.jsonld">Durnten-W_2_9.jsonld</a></td></tr>
@@ -101,7 +112,7 @@ svg{max-width:100%;height:auto}
 <tr><td>Richterswil-W2_30</td><td></td><td></td><td><a href="latest/zonen/Richterswil-W2_30.html">Richterswil-W2_30.html</a></td><td><a href="latest/zonen/Richterswil-W2_30.ttl">Richterswil-W2_30.ttl</a></td><td><a href="latest/zonen/Richterswil-W2_30.jsonld">Richterswil-W2_30.jsonld</a></td></tr>
 <tr><td>Testzone</td><td></td><td></td><td><a href="latest/zonen/Testzone.html">Testzone.html</a></td><td><a href="latest/zonen/Testzone.ttl">Testzone.ttl</a></td><td><a href="latest/zonen/Testzone.jsonld">Testzone.jsonld</a></td></tr>
 </tbody></table></div>
-<h2 id="abschnitt-5">5. Lizenz</h2>
+<h2 id="abschnitt-6">6. Lizenz</h2>
 <p>Die Ontologie steht unter <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a> (Namensnennung).</p>
 </main>
 </body>

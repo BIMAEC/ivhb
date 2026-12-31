@@ -85,6 +85,14 @@ rd:Zone_Elgg_W2A__grenzabstand_klein a ivhb:Grenzwert ;
   rd:pruefstand "durchgesehen" .
 ```
 
+## Beispiel: Nachvollziehbarkeit eines Urteils
+Eine Seite eines Wohnhauses in Elgg steht 3.974 m von der Grenze entfernt, verlangt sind 4 m. Das Urteil lautet «verletzt».
+
+![Graph eines Urteils zum Grenzabstand mit dem Weg zurück zu Gebäude, Artikel und Messabfrage](bilder/weg-eines-urteils.png)
+
+Die dicken Linien zeigen den Weg vom Urteil zurück: links zur Gebäudeseite und zum Gebäude, in der Mitte zum Begriff der IVHB und
+zur Messabfrage, rechts zum Grenzwert und zum Artikel der Gemeinde. So lässt sich jedes Urteil nachprüfen.
+
 ## Ontologie erweitern
 Immer auf der tiefsten Ebene ergänzen, die ausreicht. So bleibt gleich, was für alle gilt.
 
@@ -124,7 +132,7 @@ Die Angaben zum Zitieren stehen auch in `CITATION.cff`. GitHub zeigt sie über �
   (`dct:source`). 37 Begriffe haben einen französischen Namen.
 - **Stand.** Die Version 1.0 ist ein eingefrorener Stand. Spätere Änderungen erscheinen unter einer neuen Version.
 
-Die Grenzen der Prüfung selbst beschreibt das README von [IVHB-Check](https://github.com/BIMAEC/ivhb-check#grenzen).
+Die Grenzen der Prüfung selbst beschreibt die Seite [Grenzen von IVHB-Check](https://github.com/BIMAEC/ivhb-check/blob/main/docs/grenzen.md).
 
 ## Neue Zone beitragen
 Die Ontologie enthält sechs Zürcher Zonen: Bassersdorf W2L 1.5, Dürnten W 2.9, Elgg W2A, Embrach W3, Neftenbach WG2/45 und
