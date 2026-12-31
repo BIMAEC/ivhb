@@ -753,7 +753,8 @@ ivhba:Fassadenflucht_Rezept ivhba:ruecksprungTiefe ivhb:ZH_MP_UnbedeutendRuecksp
 #    Grad im Uhrzeigersinn ab Norden). Der Wert je Gebäude (unten) ist das Maximum je Art. Braucht das massgebende Terrain, darum
 #    nach dem Terrain (ivhba:benoetigt ivhb:MassgebendesTerrain).
 ivhba:fassadenHoeheSeite a owl:AnnotationProperty ; rdfs:label "Fassadenhöhe je Fassadenabschnitt (Regelknoten)"@de ;
-  ivhba:benoetigt ivhb:giebelseite , ivhb:MassgebendesTerrain , ivhb:absturzsicherungAn , ivhb:dachNeigung ; ivhba:geo3d ivhba:fassadenHoeheSeiteRezept .
+  ivhba:benoetigt ivhb:giebelseite , ivhb:MassgebendesTerrain , ivhb:absturzsicherungAn , ivhb:dachNeigung ; ivhba:geo3d ivhba:fassadenHoeheSeiteRezept ;
+  rdfs:comment "Steht für die Messung der Fassadenhöhe an einem einzelnen Fassadenabschnitt. Der Wert des Gebäudes folgt daraus."@de .
 
 ivhba:azGeschossflaecheRezept a ivhba:Rezept ; ivhba:verfahren ivhba:Geo3dAbfrage ; ivhba:regel ivhba:azGeschossflaeche_Regel .
 
@@ -1131,7 +1132,8 @@ ivhb:MoeglicherWert a ivhb:WertStatus ; rdfs:label "möglicher Wert (Rückfall)"
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Einordnung der Rechtswerte nach ihrer Sicherheit, kein Rechtsbegriff."@de .
 
 ivhb:wertStatus a owl:ObjectProperty ; rdfs:domain ivhb:Grenzwert ; rdfs:range ivhb:WertStatus ; rdfs:label "Status des Werts"@de ;
-  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Einordnung der Rechtswerte nach ihrer Sicherheit, kein Rechtsbegriff."@de .
+  dct:source "Eigene Festlegung"@de ; skos:editorialNote "Einordnung der Rechtswerte nach ihrer Sicherheit, kein Rechtsbegriff."@de ;
+  rdfs:comment "Sagt im Bericht, wie sicher ein Grenzwert ist. Fehlt die Angabe, stammt er aus dem Gesetzestext."@de .
 
 ivhb:gewaesserAbstand a owl:DatatypeProperty , ivhb:Pruefgroesse ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M ; ivhb:gemessenAn ivhb:Fassadenabschnitt ;
   rdfs:label "Gewässerabstand"@de ;

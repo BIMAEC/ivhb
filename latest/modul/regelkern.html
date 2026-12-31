@@ -53,7 +53,7 @@ svg{max-width:100%;height:auto}
 </nav>
 <main>
 <h1>Werkzeug: allgemeiner Regelkern und Vokabular der Messung</h1>
-<p class="unter">Version 1.0.1, Stand 2026-12-19 · Nicht amtlich</p>
+<p class="unter">Version 1.0.1, Stand 2026-12-31 · Nicht amtlich</p>
 <dl class="kopf">
 <dt>Autoren</dt><dd>Liane Keller (<a href="https://github.com/DPPIP3">@DPPIP3</a>) und David Müller (<a href="https://github.com/BIMAEC">@BIMAEC</a>), MSc VDC FHNW, HS 2026.</dd>
 <dt>Diese Version</dt><dd><a href="../../1.0.1/modul/regelkern.html">https://w3id.org/ivhb/1.0.1/modul/regelkern</a></dd>
@@ -65,9 +65,9 @@ svg{max-width:100%;height:auto}
 <dt>Lizenz</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a></dd>
 </dl>
 <h2 id="abschnitt-zusammenfassung">Zusammenfassung</h2>
-<p>Werkzeug: allgemeiner Regelkern und Vokabular der Messung Teil der Ontologie in Schicht 2 Werkzeug.</p>
+<p>Werkzeug: allgemeiner Regelkern und Vokabular der Messung</p>
 <h2 id="abschnitt-1">1. Status</h2>
-<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 1.0.1, Stand 2026-12-19.</p>
+<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 1.0.1, Stand 2026-12-31.</p>
 <p>Die Version 1.0.1 ist ein eingefrorener Stand. Spätere Änderungen erscheinen unter einer neuen Version.</p>
 <p>Status in der Ontologie: Vorschlag</p>
 <h2 id="abschnitt-2">2. Übersicht</h2>
@@ -88,7 +88,7 @@ svg{max-width:100%;height:auto}
 <h3>3.1 bk:Operation</h3>
 <p><code>https://w3id.org/ivhb/baukasten#Operation</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
-<p><em>Basisoperation des Geometrie-Baukastens</em> – <em>Definition fehlt</em></p>
+<p><em>Basisoperation des Geometrie-Baukastens</em> – Einfacher Geometrieschritt, aus dem die Messungen zusammengesetzt sind, zum Beispiel die Projektion eines Bauteils in den Grundriss.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
@@ -100,11 +100,10 @@ svg{max-width:100%;height:auto}
 <h3>4.1 ivhb:hinweisFundstelle</h3>
 <p><code>https://w3id.org/ivhb#hinweisFundstelle</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>Fundstelle eines Hinweises</em> – <em>Definition fehlt</em></p>
+<p><em>Fundstelle eines Hinweises</em> – Knoten mit ivhb:hinweisart, ivhb:artikel, ivhb:randtitel.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Bauzone">ivhb:Bauzone</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Knoten mit ivhb:hinweisart, ivhb:artikel, ivhb:randtitel.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe zu Hinweisen im Bericht: trennt Hinweise ohne Urteil von Urteilen und nennt, wann ein Hinweis erscheint.</td></tr>
 </tbody></table></div>
 </section>
@@ -112,11 +111,10 @@ svg{max-width:100%;height:auto}
 <h3>4.2 ivhba:angerechnet</h3>
 <p><code>https://w3id.org/ivhb/ableitung#angerechnet</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>angerechnete Geschosse</em> – <em>Definition fehlt</em></p>
+<p><em>angerechnete Geschosse</em> – Knoten mit ivhb:mass (gezähltes Mass) und ivhb:wert: so viele Geschosse dieses Masses sind einem anderen Mass angerechnet (Betragsart ivhb:Anrechnung). Gerechnet von einer Regel des Kantons, einmal je Gebäude.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="https://w3id.org/bot#Building">bot:Building</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Knoten mit ivhb:mass (gezähltes Mass) und ivhb:wert: so viele Geschosse dieses Masses sind einem anderen Mass angerechnet (Betragsart ivhb:Anrechnung). Gerechnet von einer Regel des Kantons, einmal je Gebäude.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar.</td></tr>
 </tbody></table></div>
 </section>
@@ -124,10 +122,9 @@ svg{max-width:100%;height:auto}
 <h3>4.3 ivhba:hinweisElement</h3>
 <p><code>https://w3id.org/ivhb/ableitung#hinweisElement</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>Bauteil des Hinweises</em> – <em>Definition fehlt</em></p>
+<p><em>Bauteil des Hinweises</em> – Am Knoten eines Hinweises: ein Bauteil oder Raum, den der Hinweis nennt. Der Text nennt nur den Namen; die Anzeige verlinkt das Bauteil.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Am Knoten eines Hinweises: ein Bauteil oder Raum, den der Hinweis nennt. Der Text nennt nur den Namen; die Anzeige verlinkt das Bauteil.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Texte ohne Kennungen; das Bauteil steht als eigene Angabe beim Hinweis. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -135,10 +132,9 @@ svg{max-width:100%;height:auto}
 <h3>4.4 ivhba:hinweisFokus</h3>
 <p><code>https://w3id.org/ivhb/ableitung#hinweisFokus</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>Fokus des Hinweises</em> – <em>Definition fehlt</em></p>
+<p><em>Fokus des Hinweises</em> – Am Knoten eines Hinweises: der Fokus, an dem der Hinweis (ivhba:hinweis) steht.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Am Knoten eines Hinweises: der Fokus, an dem der Hinweis (ivhba:hinweis) steht.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff, der einen Hinweis mit seiner Zuordnung verbindet. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -146,11 +142,10 @@ svg{max-width:100%;height:auto}
 <h3>4.5 ivhba:hinweisZu</h3>
 <p><code>https://w3id.org/ivhb/ableitung#hinweisZu</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>Hinweis gehört zu</em> – <em>Definition fehlt</em></p>
+<p><em>Hinweis gehört zu</em> – An einer Hinweisregel, einer Hinweisart oder einer Fundstelle eines Hinweises: bei welcher Prüfgrösse die Anzeige den Hinweis zeigt. Am Knoten eines Hinweises (ivhba:hinweisFokus, ivhba:hinweisText): die Zuordnung dieses Hinweises. Ohne sie steht der Hinweis in der allgemeinen Liste.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="../ivhb.html#Pruefgroesse">ivhb:Pruefgroesse</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>An einer Hinweisregel, einer Hinweisart oder einer Fundstelle eines Hinweises: bei welcher Prüfgrösse die Anzeige den Hinweis zeigt. Am Knoten eines Hinweises (ivhba:hinweisFokus, ivhba:hinweisText): die Zuordnung dieses Hinweises. Ohne sie steht der Hinweis in der allgemeinen Liste.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: zeigt einen Hinweis beim Prüfpunkt, zu dem er gehört, ohne dass die Anzeige selbst zuordnet. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -160,7 +155,7 @@ svg{max-width:100%;height:auto}
 <h3>5.1 ivhb:artikel</h3>
 <p><code>https://w3id.org/ivhb#artikel</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Artikel der BZO</em> – <em>Definition fehlt</em></p>
+<p><em>Artikel der BZO</em> – Nummer des Artikels der Bau- und Zonenordnung, auf den sich ein Hinweis bezieht.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe zu Fundstellen und Rechtswerten (Artikel, Randtitel, Status); macht die Herkunft eines Werts im Bericht lesbar.</td></tr>
@@ -170,10 +165,9 @@ svg{max-width:100%;height:auto}
 <h3>5.2 ivhb:hinweisInhalt</h3>
 <p><code>https://w3id.org/ivhb#hinweisInhalt</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Inhalt eines Hinweises</em> – <em>Definition fehlt</em></p>
+<p><em>Inhalt eines Hinweises</em> – An der Fundstelle eines Hinweises: was die BZO dort regelt und was die Prüfung davon tut, als ganzer Satz. Ersetzt im Hinweis den allgemeinen Text der Hinweisart.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>An der Fundstelle eines Hinweises: was die BZO dort regelt und was die Prüfung davon tut, als ganzer Satz. Ersetzt im Hinweis den allgemeinen Text der Hinweisart.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: ein Hinweis soll sagen, was gilt und was nicht geprüft ist, nicht nur, dass etwas anders ist.</td></tr>
 </tbody></table></div>
 </section>
@@ -181,11 +175,10 @@ svg{max-width:100%;height:auto}
 <h3>5.3 ivhb:nurMitKleinbauten</h3>
 <p><code>https://w3id.org/ivhb#nurMitKleinbauten</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Hinweis nur mit mehreren Kleinbauten oder Anbauten</em> – <em>Definition fehlt</em></p>
+<p><em>Hinweis nur mit mehreren Kleinbauten oder Anbauten</em> – An der Fundstelle eines Hinweises: wahr, wenn der Hinweis nur erscheint, wo das Modell mindestens zwei Kleinbauten oder Anbauten hat.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>An der Fundstelle eines Hinweises: wahr, wenn der Hinweis nur erscheint, wo das Modell mindestens zwei Kleinbauten oder Anbauten hat.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: ein Hinweis zu Kleinbauten ist ohne Kleinbaute nicht hilfreich.</td></tr>
 </tbody></table></div>
 </section>
@@ -193,7 +186,7 @@ svg{max-width:100%;height:auto}
 <h3>5.4 ivhb:randtitel</h3>
 <p><code>https://w3id.org/ivhb#randtitel</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Randtitel des Artikels</em> – <em>Definition fehlt</em></p>
+<p><em>Randtitel des Artikels</em> – Überschrift des Artikels, wie sie am Rand der Bau- und Zonenordnung steht.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe zu Fundstellen und Rechtswerten (Artikel, Randtitel, Status); macht die Herkunft eines Werts im Bericht lesbar.</td></tr>
@@ -203,11 +196,10 @@ svg{max-width:100%;height:auto}
 <h3>5.5 ivhba:einstufungGrund</h3>
 <p><code>https://w3id.org/ivhb/ableitung#einstufungGrund</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Grund der Einstufung (Anzeige)</em> – <em>Definition fehlt</em></p>
+<p><em>Grund der Einstufung (Anzeige)</em> – Am Träger einer Einstufung: warum die Geometrie die Einstufung nicht erfüllt, mit Zahlen und Fundstelle; der Namenshinweis hängt ihn an. Nur Anzeige.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Am Träger einer Einstufung: warum die Geometrie die Einstufung nicht erfüllt, mit Zahlen und Fundstelle; der Namenshinweis hängt ihn an. Nur Anzeige.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: nennt im Hinweis den Grund der Einstufung. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -215,10 +207,9 @@ svg{max-width:100%;height:auto}
 <h3>5.6 ivhba:hinweisDetail</h3>
 <p><code>https://w3id.org/ivhb/ableitung#hinweisDetail</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Einzelheit des Hinweises</em> – <em>Definition fehlt</em></p>
+<p><em>Einzelheit des Hinweises</em> – Am Knoten eines Hinweises: ein längerer Text, den die Anzeige aufklappt (z. B. der ganze Text einer gesammelten Hinweisart).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Am Knoten eines Hinweises: ein längerer Text, den die Anzeige aufklappt (z. B. der ganze Text einer gesammelten Hinweisart).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: hält den Hinweis kurz und die Einzelheiten erreichbar. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -226,11 +217,10 @@ svg{max-width:100%;height:auto}
 <h3>5.7 ivhba:hinweisKurz</h3>
 <p><code>https://w3id.org/ivhb/ableitung#hinweisKurz</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>kurze Angabe der Hinweisart</em> – <em>Definition fehlt</em></p>
+<p><em>kurze Angabe der Hinweisart</em> – An einer Hinweisart, die nicht geprüft wird: die kurze Angabe mit Fundstelle. Gilt der Kantonstext, sammelt ein Hinweis je Gebäude diese Angaben («Nicht geprüft: …»).</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Hinweisart">ivhb:Hinweisart</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>An einer Hinweisart, die nicht geprüft wird: die kurze Angabe mit Fundstelle. Gilt der Kantonstext, sammelt ein Hinweis je Gebäude diese Angaben («Nicht geprüft: …»).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: mehrere allgemeine Hinweise in einem kurzen Satz. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -238,10 +228,9 @@ svg{max-width:100%;height:auto}
 <h3>5.8 ivhba:hinweisText</h3>
 <p><code>https://w3id.org/ivhb/ableitung#hinweisText</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Text des Hinweises</em> – <em>Definition fehlt</em></p>
+<p><em>Text des Hinweises</em> – Am Knoten eines Hinweises: der Text, wie er an ivhba:hinweis steht.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Am Knoten eines Hinweises: der Text, wie er an ivhba:hinweis steht.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff, der einen Hinweis mit seiner Zuordnung verbindet. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -347,10 +336,9 @@ svg{max-width:100%;height:auto}
 <h3>7.1 ivhb:massArt</h3>
 <p><code>https://w3id.org/ivhb#massArt</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Definition fehlt</em></p>
+<p>max (Höchstmass), min (Mindestmass), Anteil max (Höchstanteil), Zuschlag (Erhöhung eines anderen Masses).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>max (Höchstmass), min (Mindestmass), Anteil max (Höchstanteil), Zuschlag (Erhöhung eines anderen Masses).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Beschreibt, wie ein kantonales Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung).</td></tr>
 </tbody></table></div>
 </section>
@@ -358,10 +346,9 @@ svg{max-width:100%;height:auto}
 <h3>7.2 ivhb:massBegriff</h3>
 <p><code>https://w3id.org/ivhb#massBegriff</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Definition fehlt</em></p>
+<p>Der IVHB-Begriff, zu dem das Mass gehört.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Der IVHB-Begriff, zu dem das Mass gehört.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Beschreibt, wie ein kantonales Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung).</td></tr>
 </tbody></table></div>
 </section>
@@ -369,10 +356,9 @@ svg{max-width:100%;height:auto}
 <h3>7.3 ivhb:massBezug</h3>
 <p><code>https://w3id.org/ivhb#massBezug</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Definition fehlt</em></p>
+<p>Wofür oder worauf sich der Wert bezieht (Messweise, Bezugsgrösse).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Wofür oder worauf sich der Wert bezieht (Messweise, Bezugsgrösse).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Beschreibt, wie ein kantonales Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung).</td></tr>
 </tbody></table></div>
 </section>
@@ -380,10 +366,9 @@ svg{max-width:100%;height:auto}
 <h3>7.4 ivhb:massEinheit</h3>
 <p><code>https://w3id.org/ivhb#massEinheit</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Definition fehlt</em></p>
+<p>m, m2 oder Anteil (0 bis 1, bezogen auf ivhb:massBezug).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>m, m2 oder Anteil (0 bis 1, bezogen auf ivhb:massBezug).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Beschreibt, wie ein kantonales Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung).</td></tr>
 </tbody></table></div>
 </section>
@@ -391,10 +376,9 @@ svg{max-width:100%;height:auto}
 <h3>7.5 ivhb:massWert</h3>
 <p><code>https://w3id.org/ivhb#massWert</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Definition fehlt</em></p>
+<p>Zahlenwert in der Einheit ivhb:massEinheit.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Zahlenwert in der Einheit ivhb:massEinheit.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Beschreibt, wie ein kantonales Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung).</td></tr>
 </tbody></table></div>
 </section>
@@ -402,10 +386,9 @@ svg{max-width:100%;height:auto}
 <h3>7.6 ivhba:ableitung</h3>
 <p><code>https://w3id.org/ivhb/ableitung#ableitung</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>wird abgeleitet durch</em> – <em>Definition fehlt</em></p>
+<p><em>wird abgeleitet durch</em> – Am Mass. Mehrere Ableitungen: der Fokus nimmt die mit der kleinsten Stufe, deren Vorbedingung er erfüllt.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Am Mass. Mehrere Ableitungen: der Fokus nimmt die mit der kleinsten Stufe, deren Vorbedingung er erfüllt.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -413,7 +396,7 @@ svg{max-width:100%;height:auto}
 <h3>7.7 ivhba:abstand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#abstand</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Abstand (m)</em> – <em>Definition fehlt</em></p>
+<p><em>Abstand (m)</em> – Nennt den Messparameter mit dem Abstand in m, der bei einem Geometrieschritt gilt.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
@@ -423,7 +406,7 @@ svg{max-width:100%;height:auto}
 <h3>7.8 ivhba:auf</h3>
 <p><code>https://w3id.org/ivhb/ableitung#auf</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>angewendet auf</em> – <em>Definition fehlt</em></p>
+<p><em>angewendet auf</em> – Nennt die Bauteile, auf die ein Geometrieschritt angewendet wird, zum Beispiel die Aussenwände.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
@@ -433,10 +416,9 @@ svg{max-width:100%;height:auto}
 <h3>7.9 ivhba:aufloesung</h3>
 <p><code>https://w3id.org/ivhb/ableitung#aufloesung</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Auflösung</em> – <em>Definition fehlt</em></p>
+<p><em>Auflösung</em> – Istwert einmal beim Schreiben runden. Auflösung 1 mm.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Istwert einmal beim Schreiben runden. Auflösung 1 mm.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -444,16 +426,14 @@ svg{max-width:100%;height:auto}
 <h3>7.10 ivhba:auswahl</h3>
 <p><code>https://w3id.org/ivhb/ableitung#auswahl</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Auswahl</em> – <em>Definition fehlt</em></p>
-<div class="t"><table><tbody>
-<tr><th>rdfs:comment</th><td>Auswahl: an einer Kontextebene als Text, welche Objekte der Ebene genommen werden; an einem Gruppenknoten der Messung der Begriff mit ivhba:elemente.</td></tr>
-</tbody></table></div>
+<p><em>Auswahl</em> – Auswahl: an einer Kontextebene als Text, welche Objekte der Ebene genommen werden; an einem Gruppenknoten der Messung der Begriff mit ivhba:elemente.</p>
+
 </section>
 <section id="azAnrechenbar">
 <h3>7.11 ivhba:azAnrechenbar</h3>
 <p><code>https://w3id.org/ivhb/ableitung#azAnrechenbar</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>für die AZ anrechenbar</em> – <em>Definition fehlt</em></p>
+<p><em>für die AZ anrechenbar</em> – Wahr, wenn die Fläche des Raums zur Ausnützungsziffer zählt.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhba:imPruefeingang</th><td>true</td></tr>
@@ -466,10 +446,9 @@ svg{max-width:100%;height:auto}
 <h3>7.12 ivhba:benoetigt</h3>
 <p><code>https://w3id.org/ivhb/ableitung#benoetigt</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>benötigt</em> – <em>Definition fehlt</em></p>
+<p><em>benötigt</em> – Andere Masse, die vorher abgeleitet sein müssen.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Andere Masse, die vorher abgeleitet sein müssen.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -477,10 +456,9 @@ svg{max-width:100%;height:auto}
 <h3>7.13 ivhba:bestimmtDurch</h3>
 <p><code>https://w3id.org/ivhb/ableitung#bestimmtDurch</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>bestimmt durch</em> – <em>Definition fehlt</em></p>
+<p><em>bestimmt durch</em> – Messvorschrift eines Messpunkts: Basisoperation, worauf, mit welchen Parametern.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Messvorschrift eines Messpunkts: Basisoperation, worauf, mit welchen Parametern.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -488,11 +466,10 @@ svg{max-width:100%;height:auto}
 <h3>7.14 ivhba:bodenUeberTerrain</h3>
 <p><code>https://w3id.org/ivhb/ableitung#bodenUeberTerrain</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Boden über dem massgebenden Terrain</em> – <em>Definition fehlt</em></p>
+<p><em>Boden über dem massgebenden Terrain</em> – Hilfsmass für die Geschossart (IVHB 6.2, Untergeschoss).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhb:gemessenAn</th><td><a href="https://w3id.org/bot#Storey">bot:Storey</a></td></tr>
-<tr><th>rdfs:comment</th><td>Hilfsmass für die Geschossart (IVHB 6.2, Untergeschoss).</td></tr>
 <tr><th>ivhba:ableitung</th><td><a href="../ableitung.html#bodenUeberTerrain_B1">ivhba:bodenUeberTerrain_B1</a></td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
@@ -501,18 +478,17 @@ svg{max-width:100%;height:auto}
 <h3>7.15 ivhba:brauchtNutzungsangabe</h3>
 <p><code>https://w3id.org/ivhb/ableitung#brauchtNutzungsangabe</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>braucht die Nutzungsangabe je HNF-Raum</em> – <em>Definition fehlt</em></p>
+<p><em>braucht die Nutzungsangabe je HNF-Raum</em> – Das Mass rechnet mit der Nutzungsangabe der HNF-Räume. Die Meldung «nicht prüfbar» nennt dann die HNF-Räume ohne Angabe; ein Gebäude ganz ohne Räume mit Angabe bekommt «Nutzung je Raum fehlt», wo ein Grenzwert gilt.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Umsetzung: Ermitteln_GewerbeanteilRaum, Urteil_NichtPruefbarGruende.<br>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
-<tr><th>rdfs:comment</th><td>Das Mass rechnet mit der Nutzungsangabe der HNF-Räume. Die Meldung «nicht prüfbar» nennt dann die HNF-Räume ohne Angabe; ein Gebäude ganz ohne Räume mit Angabe bekommt «Nutzung je Raum fehlt», wo ein Grenzwert gilt.</td></tr>
 </tbody></table></div>
 </section>
 <section id="darueber">
 <h3>7.16 ivhba:darueber</h3>
 <p><code>https://w3id.org/ivhb/ableitung#darueber</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Elemente darüber</em> – <em>Definition fehlt</em></p>
+<p><em>Elemente darüber</em> – Nennt Bauteile, die über dem betrachteten Bauteil liegen.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
@@ -522,10 +498,9 @@ svg{max-width:100%;height:auto}
 <h3>7.17 ivhba:ddKategorie</h3>
 <p><code>https://w3id.org/ivhb/ableitung#ddKategorie</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Kategorie im Data Dictionary</em> – <em>Definition fehlt</em></p>
+<p><em>Kategorie im Data Dictionary</em> – Gruppe des Masses im Data Dictionary (PropertySet im bSDD-Export), wo die IVHB-Ziffer in der Fundstelle sie nicht ergibt.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Gruppe des Masses im Data Dictionary (PropertySet im bSDD-Export), wo die IVHB-Ziffer in der Fundstelle sie nicht ergibt.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe für das Data Dictionary, ohne Wirkung auf die Prüfung.</td></tr>
 </tbody></table></div>
 </section>
@@ -533,10 +508,9 @@ svg{max-width:100%;height:auto}
 <h3>7.18 ivhba:elementVon</h3>
 <p><code>https://w3id.org/ivhb/ableitung#elementVon</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Element von (Mass)</em> – <em>Definition fehlt</em></p>
+<p><em>Element von (Mass)</em> – Verbindet eine Eigenschaft, die auf Bauteile zeigt, mit dem Mass, das an ihnen gemessen ist (wie ivhba:linieVon). Die Prüfung gibt sie weiter; keine Regel liest sie.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Verbindet eine Eigenschaft, die auf Bauteile zeigt, mit dem Mass, das an ihnen gemessen ist (wie ivhba:linieVon). Die Prüfung gibt sie weiter; keine Regel liest sie.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -544,10 +518,9 @@ svg{max-width:100%;height:auto}
 <h3>7.19 ivhba:elemente</h3>
 <p><code>https://w3id.org/ivhb/ableitung#elemente</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Elemente</em> – <em>Definition fehlt</em></p>
+<p><em>Elemente</em> – Abfrage, welche Elemente des Gebäudes einen Messpunkt oder eine Elementmenge bilden.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Abfrage, welche Elemente des Gebäudes einen Messpunkt oder eine Elementmenge bilden.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -555,7 +528,7 @@ svg{max-width:100%;height:auto}
 <h3>7.20 ivhba:fensterBegrenztRaum</h3>
 <p><code>https://w3id.org/ivhb/ableitung#fensterBegrenztRaum</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Fenster begrenzt den Raum</em> – <em>Definition fehlt</em></p>
+<p><em>Fenster begrenzt den Raum</em> – Verbindet ein Fenster mit dem Raum, den es belichtet.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhb:gemessenAn</th><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow">ifc43:IfcWindow</a></td></tr>
@@ -567,7 +540,7 @@ svg{max-width:100%;height:auto}
 <h3>7.21 ivhba:flaecheInnerhalbAussenwaende</h3>
 <p><code>https://w3id.org/ivhb/ableitung#flaecheInnerhalbAussenwaende</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Fläche innerhalb der Aussenwände</em> – <em>Definition fehlt</em></p>
+<p><em>Fläche innerhalb der Aussenwände</em> – Fläche eines Geschosses innerhalb der Aussenwände, in m².</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhb:gemessenAn</th><td><a href="https://w3id.org/bot#Storey">bot:Storey</a></td></tr>
@@ -582,10 +555,9 @@ svg{max-width:100%;height:auto}
 <h3>7.22 ivhba:flaecheInnerhalbAussenwaendeGeometrisch</h3>
 <p><code>https://w3id.org/ivhb/ableitung#flaecheInnerhalbAussenwaendeGeometrisch</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Fläche innerhalb der Aussenwände, geometrisch (Gegencheck)</em> – <em>Definition fehlt</em></p>
+<p><em>Fläche innerhalb der Aussenwände, geometrisch (Gegencheck)</em> – Wie ivhba:flaecheInnerhalbAussenwaende, aber mit allen Aussenwänden des Gebäudes, die auf halber Geschosshöhe stehen, gleich welchem Geschoss sie zugeordnet sind. Weichen beide ab, gilt für die Geschossfläche der grössere Wert (ivhba:azGeschossflaeche_Regel).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Wie ivhba:flaecheInnerhalbAussenwaende, aber mit allen Aussenwänden des Gebäudes, die auf halber Geschosshöhe stehen, gleich welchem Geschoss sie zugeordnet sind. Weichen beide ab, gilt für die Geschossfläche der grössere Wert (ivhba:azGeschossflaeche_Regel).</td></tr>
 <tr><th>ivhb:gemessenAn</th><td><a href="https://w3id.org/bot#Storey">bot:Storey</a></td></tr>
 <tr><th>ivhba:aufloesung</th><td>0.001</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Gegencheck zur Geschosszuordnung: Wände über mehrere Geschosse sind in Autorenwerkzeugen üblich; ohne sie schliesst der Umriss eines Geschosses nicht und seine Fläche wird 0.</td></tr>
@@ -595,10 +567,9 @@ svg{max-width:100%;height:auto}
 <h3>7.23 ivhba:flaecheVon</h3>
 <p><code>https://w3id.org/ivhb/ableitung#flaecheVon</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Fläche von (Mass)</em> – <em>Definition fehlt</em></p>
+<p><em>Fläche von (Mass)</em> – Verbindet eine Flächen-Eigenschaft mit dem Mass, das sie zeigt (wie ivhba:linieVon). Die Prüfung gibt sie weiter; keine Regel liest sie.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Verbindet eine Flächen-Eigenschaft mit dem Mass, das sie zeigt (wie ivhba:linieVon). Die Prüfung gibt sie weiter; keine Regel liest sie.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -606,10 +577,9 @@ svg{max-width:100%;height:auto}
 <h3>7.24 ivhba:fokusFilter</h3>
 <p><code>https://w3id.org/ivhb/ableitung#fokusFilter</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Fokusfilter</em> – <em>Definition fehlt</em></p>
+<p><em>Fokusfilter</em> – Bedingung an den gemessenen Gegenstand; schränkt ivhb:gemessenAn ein.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Bedingung an den gemessenen Gegenstand; schränkt ivhb:gemessenAn ein.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -617,10 +587,9 @@ svg{max-width:100%;height:auto}
 <h3>7.25 ivhba:gegenprobe</h3>
 <p><code>https://w3id.org/ivhb/ableitung#gegenprobe</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Gegenprobe</em> – <em>Definition fehlt</em></p>
+<p><em>Gegenprobe</em> – Am Mass: eine Ableitung aus einem IFC-Wert, die das Mass nicht bestimmt, aber als Herkunft oder zum Vergleich benannt wird. Höhen werden gemessen.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Am Mass: eine Ableitung aus einem IFC-Wert, die das Mass nicht bestimmt, aber als Herkunft oder zum Vergleich benannt wird. Höhen werden gemessen.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -628,10 +597,9 @@ svg{max-width:100%;height:auto}
 <h3>7.26 ivhba:geo3d</h3>
 <p><code>https://w3id.org/ivhb/ableitung#geo3d</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Messung mit geo3d</em> – <em>Definition fehlt</em></p>
+<p><em>Messung mit geo3d</em> – Am Mass: Knoten mit dem Verfahren ivhba:Geo3dAbfrage und einer Abfrage als Regel. Kein ivhba:Ableitung: er läuft als Messabfrage, nicht je Fokus.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Am Mass: Knoten mit dem Verfahren ivhba:Geo3dAbfrage und einer Abfrage als Regel. Kein ivhba:Ableitung: er läuft als Messabfrage, nicht je Fokus.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -639,10 +607,9 @@ svg{max-width:100%;height:auto}
 <h3>7.27 ivhba:geometrie</h3>
 <p><code>https://w3id.org/ivhb/ableitung#geometrie</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Gruppe braucht Geometrie (TIN Z)</em> – <em>Definition fehlt</em></p>
+<p><em>Gruppe braucht Geometrie (TIN Z)</em> – true: die Prüfung schreibt für jedes Element der Gruppe geo:hasGeometry/geo:asWKT.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>true: die Prüfung schreibt für jedes Element der Gruppe geo:hasGeometry/geo:asWKT.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -650,11 +617,10 @@ svg{max-width:100%;height:auto}
 <h3>7.28 ivhba:geschossart</h3>
 <p><code>https://w3id.org/ivhb/ableitung#geschossart</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Geschossart</em> – <em>Definition fehlt</em></p>
+<p><em>Geschossart</em> – Hilfsmass: Ergebnis ist die Klasse des Geschosses (ivhb:Vollgeschoss, ivhb:Dachgeschoss, ivhb:Attikageschoss, ivhb:Untergeschoss).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhb:gemessenAn</th><td><a href="https://w3id.org/bot#Storey">bot:Storey</a></td></tr>
-<tr><th>rdfs:comment</th><td>Hilfsmass: Ergebnis ist die Klasse des Geschosses (ivhb:Vollgeschoss, ivhb:Dachgeschoss, ivhb:Attikageschoss, ivhb:Untergeschoss).</td></tr>
 <tr><th>ivhba:ableitung</th><td><a href="../ableitung.html#geschossart_B1">ivhba:geschossart_B1</a></td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
@@ -663,10 +629,9 @@ svg{max-width:100%;height:auto}
 <h3>7.29 ivhba:gruppe</h3>
 <p><code>https://w3id.org/ivhb/ableitung#gruppe</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Gruppe</em> – <em>Definition fehlt</em></p>
+<p><em>Gruppe</em> – Gruppe: an einer Regel oder Abbildung der Text «A» (aus IFC-Klasse und Merkmal) oder «B» (aus der Messung); an einem Element die Elementgruppe, zu der es gehört (z. B. ivhba:Aussenwaende).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Gruppe: an einer Regel oder Abbildung der Text «A» (aus IFC-Klasse und Merkmal) oder «B» (aus der Messung); an einem Element die Elementgruppe, zu der es gehört (z. B. ivhba:Aussenwaende).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -674,10 +639,9 @@ svg{max-width:100%;height:auto}
 <h3>7.30 ivhba:hausAbstand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#hausAbstand</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Abstand zur Fassadenflucht des Hauses</em> – <em>Definition fehlt</em></p>
+<p><em>Abstand zur Fassadenflucht des Hauses</em> – An der Messvorschrift der Dachprojektion: der Messparameter (ivhba:MP_Nebenbau_Haus_Abstand).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>An der Messvorschrift der Dachprojektion: der Messparameter (ivhba:MP_Nebenbau_Haus_Abstand).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -685,11 +649,10 @@ svg{max-width:100%;height:auto}
 <h3>7.31 ivhba:hinweis</h3>
 <p><code>https://w3id.org/ivhb/ableitung#hinweis</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Hinweis im Bericht</em> – <em>Definition fehlt</em></p>
+<p><em>Hinweis im Bericht</em> – Hinweis im Bericht. An der Messvorschrift eine Abfrage der Elemente des Gebäudes: für jedes gefundene Element gibt der Bericht den Hinweis in rdfs:label aus, das Mass wird trotzdem bestimmt. Am Raum der Hinweis selbst, als Messwert im Prüfeingang.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhb:gemessenAn</th><td><a href="https://w3id.org/bot#Space">bot:Space</a></td></tr>
-<tr><th>rdfs:comment</th><td>Hinweis im Bericht. An der Messvorschrift eine Abfrage der Elemente des Gebäudes: für jedes gefundene Element gibt der Bericht den Hinweis in rdfs:label aus, das Mass wird trotzdem bestimmt. Am Raum der Hinweis selbst, als Messwert im Prüfeingang.</td></tr>
 <tr><th>ivhba:imPruefeingang</th><td>true</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
@@ -698,10 +661,9 @@ svg{max-width:100%;height:auto}
 <h3>7.32 ivhba:imPruefeingang</h3>
 <p><code>https://w3id.org/ivhb/ableitung#imPruefeingang</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>im Prüfeingang</em> – <em>Definition fehlt</em></p>
+<p><em>im Prüfeingang</em> – true: die Prüfung gibt den Messwert vom Messgraphen in den Prüfgraphen (pruefEingang). Der Knoten folgt aus ivhb:gemessenAn und rdfs:domain: Gebäude, Seite oder Raum; nennt ein Mass Gebäude und Seite, geht der Wert der Seite; nennt es keinen der drei, bricht die Prüfung ab.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>true: die Prüfung gibt den Messwert vom Messgraphen in den Prüfgraphen (pruefEingang). Der Knoten folgt aus ivhb:gemessenAn und rdfs:domain: Gebäude, Seite oder Raum; nennt ein Mass Gebäude und Seite, geht der Wert der Seite; nennt es keinen der drei, bricht die Prüfung ab.</td></tr>
 <tr><th>skos:editorialNote</th><td>Die Liste der übergebenen Masse folgt aus diesen Angaben.<br>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -709,10 +671,9 @@ svg{max-width:100%;height:auto}
 <h3>7.33 ivhba:inGruppe</h3>
 <p><code>https://w3id.org/ivhb/ableitung#inGruppe</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Element gehört zur Gruppe</em> – <em>Definition fehlt</em></p>
+<p><em>Element gehört zur Gruppe</em> – Von der Prüfung geschrieben: vom Element zum Gruppenknoten mit ivhba:gruppe.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Von der Prüfung geschrieben: vom Element zum Gruppenknoten mit ivhba:gruppe.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -720,10 +681,9 @@ svg{max-width:100%;height:auto}
 <h3>7.34 ivhba:linieVon</h3>
 <p><code>https://w3id.org/ivhb/ableitung#linieVon</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Linie von (Mass)</em> – <em>Definition fehlt</em></p>
+<p><em>Linie von (Mass)</em> – Verbindet eine Linien-Eigenschaft mit dem Mass, das sie zeigt. Die Prüfung gibt jede so verbundene Eigenschaft weiter; es gibt keine weitere Liste.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Verbindet eine Linien-Eigenschaft mit dem Mass, das sie zeigt. Die Prüfung gibt jede so verbundene Eigenschaft weiter; es gibt keine weitere Liste.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -731,7 +691,7 @@ svg{max-width:100%;height:auto}
 <h3>7.35 ivhba:mindesthoehe</h3>
 <p><code>https://w3id.org/ivhb/ableitung#mindesthoehe</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Mindesthöhe</em> – <em>Definition fehlt</em></p>
+<p><em>Mindesthöhe</em> – Nennt die lichte Höhe, ab der eine Fläche mitgezählt wird.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
@@ -741,7 +701,7 @@ svg{max-width:100%;height:auto}
 <h3>7.36 ivhba:operation</h3>
 <p><code>https://w3id.org/ivhb/ableitung#operation</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Basisoperation</em> – <em>Definition fehlt</em></p>
+<p><em>Basisoperation</em> – Nennt den Geometrieschritt, den eine Messvorschrift verwendet.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
@@ -751,7 +711,7 @@ svg{max-width:100%;height:auto}
 <h3>7.37 ivhba:quelle</h3>
 <p><code>https://w3id.org/ivhb/ableitung#quelle</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Datenquelle</em> – <em>Definition fehlt</em></p>
+<p><em>Datenquelle</em> – Nennt die Daten, aus denen ein Schritt liest, zum Beispiel das Terrain.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
@@ -759,10 +719,9 @@ svg{max-width:100%;height:auto}
 <h3>7.37 https://w3id.org/ivhb/regeldatei#quelle</h3>
 <p><code>https://w3id.org/ivhb/regeldatei#quelle</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Quelle</em> – <em>Definition fehlt</em></p>
+<p><em>Quelle</em> – Woher die Angabe stammt: Artikel der Bau- und Zonenordnung oder Begründung.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Woher die Angabe stammt: Artikel der Bau- und Zonenordnung oder Begründung.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist.</td></tr>
 </tbody></table></div>
 </section>
@@ -770,10 +729,9 @@ svg{max-width:100%;height:auto}
 <h3>7.38 ivhba:raster</h3>
 <p><code>https://w3id.org/ivhb/ableitung#raster</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Raster (m)</em> – <em>Definition fehlt</em></p>
+<p><em>Raster (m)</em> – Rasterweite des Raycastings.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Rasterweite des Raycastings.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -781,7 +739,7 @@ svg{max-width:100%;height:auto}
 <h3>7.39 ivhba:raumflaeche</h3>
 <p><code>https://w3id.org/ivhb/ableitung#raumflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Raumfläche</em> – <em>Definition fehlt</em></p>
+<p><em>Raumfläche</em> – Grundrissfläche eines Raums in m².</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhba:imPruefeingang</th><td>true</td></tr>
@@ -799,19 +757,16 @@ svg{max-width:100%;height:auto}
 <h3>7.40 ivhba:regel</h3>
 <p><code>https://w3id.org/ivhb/ableitung#regel</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Regel</em> – <em>Definition fehlt</em></p>
-<div class="t"><table><tbody>
-<tr><th>rdfs:comment</th><td>Regel eines Knotens: an einer Messvorschrift oder einem Messverfahren die SHACL-AF-Regel (sh:SPARQLRule, Fokus = der geprüfte Knoten), an einer IDS-Spezifikation ihre Erkennungsregel.</td></tr>
-</tbody></table></div>
+<p><em>Regel</em> – Regel eines Knotens: an einer Messvorschrift oder einem Messverfahren die SHACL-AF-Regel (sh:SPARQLRule, Fokus = der geprüfte Knoten), an einer IDS-Spezifikation ihre Erkennungsregel.</p>
+
 </section>
 <section id="stufe">
 <h3>7.41 ivhba:stufe</h3>
 <p><code>https://w3id.org/ivhb/ableitung#stufe</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Stufe</em> – <em>Definition fehlt</em></p>
+<p><em>Stufe</em> – 1 und 1.5 = A (Wert aus dem IFC), 2 und 2.5 = B (Geometrie oder Rechnung). Reihenfolge der Kaskade.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>1 und 1.5 = A (Wert aus dem IFC), 2 und 2.5 = B (Geometrie oder Rechnung). Reihenfolge der Kaskade.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -819,10 +774,9 @@ svg{max-width:100%;height:auto}
 <h3>7.42 ivhba:teilKlasse</h3>
 <p><code>https://w3id.org/ivhb/ableitung#teilKlasse</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Klasse der Teile, die zählen</em> – <em>Definition fehlt</em></p>
+<p><em>Klasse der Teile, die zählen</em> – An einer Auswahl von Elementen: nur Teile (bot:hasSubElement) dieser IFC-Klassen (samt Unterklassen) zählen.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>An einer Auswahl von Elementen: nur Teile (bot:hasSubElement) dieser IFC-Klassen (samt Unterklassen) zählen.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -830,10 +784,9 @@ svg{max-width:100%;height:auto}
 <h3>7.43 ivhba:toleranz</h3>
 <p><code>https://w3id.org/ivhb/ableitung#toleranz</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Toleranz</em> – <em>Definition fehlt</em></p>
+<p><em>Toleranz</em> – An der Messvorschrift der Dachprojektion: der Messparameter (ivhba:MP_Nebenbau_Traeger_Toleranz).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>An der Messvorschrift der Dachprojektion: der Messparameter (ivhba:MP_Nebenbau_Traeger_Toleranz).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -841,12 +794,11 @@ svg{max-width:100%;height:auto}
 <h3>7.44 ivhba:tuerBegrenztRaum</h3>
 <p><code>https://w3id.org/ivhb/ableitung#tuerBegrenztRaum</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Tür begrenzt den Raum</em> – <em>Definition fehlt</em></p>
+<p><em>Tür begrenzt den Raum</em> – Welche Räume eine Tür verbindet, für den Zugang: zuerst bot:adjacentElement (aus der Geometrie gemessen), gibt es im Geschoss keines, die Räume im selben Geschoss höchstens ivhba:MP_RaumTuer_Abstand von der Tür (Projektion).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhb:gemessenAn</th><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDoor">ifc43:IfcDoor</a></td></tr>
 <tr><th>skos:editorialNote</th><td>Umsetzung: Ermitteln_Zugang.<br>Begründung: Die Raumbegrenzung aus dem IFC (IfcRelSpaceBoundary) wird nicht gelesen; die Zuordnung über den Abstand ist eine eigene Festlegung.</td></tr>
-<tr><th>rdfs:comment</th><td>Welche Räume eine Tür verbindet, für den Zugang: zuerst bot:adjacentElement (aus der Geometrie gemessen), gibt es im Geschoss keines, die Räume im selben Geschoss höchstens ivhba:MP_RaumTuer_Abstand von der Tür (Projektion).</td></tr>
 <tr><th>ivhba:geo3d</th><td><a href="../ableitung.html#tuerBegrenztRaumRezept">ivhba:tuerBegrenztRaumRezept</a></td></tr>
 </tbody></table></div>
 </section>
@@ -854,10 +806,9 @@ svg{max-width:100%;height:auto}
 <h3>7.45 ivhba:vereinfachtDurch</h3>
 <p><code>https://w3id.org/ivhb/ableitung#vereinfachtDurch</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>vereinfacht bestimmt durch</em> – <em>Definition fehlt</em></p>
+<p><em>vereinfacht bestimmt durch</em> – Gekennzeichnete Vereinfachung: die Quelle steht für den Begriff, ist ihm aber nicht gleich.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Gekennzeichnete Vereinfachung: die Quelle steht für den Begriff, ist ihm aber nicht gleich.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -865,7 +816,7 @@ svg{max-width:100%;height:auto}
 <h3>7.46 ivhba:verfahren</h3>
 <p><code>https://w3id.org/ivhb/ableitung#verfahren</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Verfahren</em> – <em>Definition fehlt</em></p>
+<p><em>Verfahren</em> – Nennt das Verfahren, mit dem ein Rechenschritt seinen Wert bestimmt.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
@@ -875,7 +826,7 @@ svg{max-width:100%;height:auto}
 <h3>7.47 ivhba:von</h3>
 <p><code>https://w3id.org/ivhb/ableitung#von</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Gruppe gehört zum Gebäude</em> – <em>Definition fehlt</em></p>
+<p><em>Gruppe gehört zum Gebäude</em> – Verbindet eine Gruppe von Bauteilen mit dem Gebäude, zu dem sie gehört.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
@@ -885,10 +836,9 @@ svg{max-width:100%;height:auto}
 <h3>7.48 ivhba:vorbedingung</h3>
 <p><code>https://w3id.org/ivhb/ableitung#vorbedingung</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Vorbedingung</em> – <em>Definition fehlt</em></p>
+<p><em>Vorbedingung</em> – Datenqualitätsregel (sh:NodeShape): nur Fokusknoten, die diese Form erfüllen, nehmen die Ableitung.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Datenqualitätsregel (sh:NodeShape): nur Fokusknoten, die diese Form erfüllen, nehmen die Ableitung.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -896,7 +846,7 @@ svg{max-width:100%;height:auto}
 <h3>7.49 ivhba:wandBegrenztRaum</h3>
 <p><code>https://w3id.org/ivhb/ableitung#wandBegrenztRaum</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>begrenzt den Raum</em> – <em>Definition fehlt</em></p>
+<p><em>begrenzt den Raum</em> – Verbindet eine Wand mit einem Raum, den sie begrenzt.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhb:gemessenAn</th><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall">ifc43:IfcWall</a></td></tr>
@@ -909,10 +859,9 @@ svg{max-width:100%;height:auto}
 <h3>7.50 ivhba:wandzone</h3>
 <p><code>https://w3id.org/ivhb/ableitung#wandzone</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Wandzone</em> – <em>Definition fehlt</em></p>
+<p><em>Wandzone</em> – An der Messvorschrift der Dachprojektion: der Messparameter (ivhba:MP_Nebenbau_Wandzone).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>An der Messvorschrift der Dachprojektion: der Messparameter (ivhba:MP_Nebenbau_Wandzone).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -920,10 +869,9 @@ svg{max-width:100%;height:auto}
 <h3>7.51 https://w3id.org/ivhb/regeldatei#anmerkung</h3>
 <p><code>https://w3id.org/ivhb/regeldatei#anmerkung</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Anmerkung</em> – <em>Definition fehlt</em></p>
+<p><em>Anmerkung</em> – Hinweis zu einem Punkt, der nicht als Wert eingetragen ist.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Hinweis zu einem Punkt, der nicht als Wert eingetragen ist.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist.</td></tr>
 </tbody></table></div>
 </section>
@@ -931,10 +879,9 @@ svg{max-width:100%;height:auto}
 <h3>7.52 https://w3id.org/ivhb/regeldatei#anmerkung_ueberbauungsart</h3>
 <p><code>https://w3id.org/ivhb/regeldatei#anmerkung_ueberbauungsart</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Anmerkung zur Überbauungsart</em> – <em>Definition fehlt</em></p>
+<p><em>Anmerkung zur Überbauungsart</em> – Hinweis zur Regelung der offenen oder geschlossenen Überbauung.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Hinweis zur Regelung der offenen oder geschlossenen Überbauung.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist.</td></tr>
 </tbody></table></div>
 </section>
@@ -942,10 +889,9 @@ svg{max-width:100%;height:auto}
 <h3>7.53 https://w3id.org/ivhb/regeldatei#bzoFassung</h3>
 <p><code>https://w3id.org/ivhb/regeldatei#bzoFassung</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Fassung der BZO</em> – <em>Definition fehlt</em></p>
+<p><em>Fassung der BZO</em> – Fassung der Bau- und Zonenordnung, gegen die die Zone gelesen ist.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Fassung der Bau- und Zonenordnung, gegen die die Zone gelesen ist.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist.</td></tr>
 </tbody></table></div>
 </section>
@@ -953,10 +899,9 @@ svg{max-width:100%;height:auto}
 <h3>7.54 https://w3id.org/ivhb/regeldatei#folge</h3>
 <p><code>https://w3id.org/ivhb/regeldatei#folge</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Folge</em> – <em>Definition fehlt</em></p>
+<p><em>Folge</em> – Was gilt, wenn die Zone den Punkt nicht regelt (z. B. der kantonale Wert).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Was gilt, wenn die Zone den Punkt nicht regelt (z. B. der kantonale Wert).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist.</td></tr>
 </tbody></table></div>
 </section>
@@ -964,10 +909,9 @@ svg{max-width:100%;height:auto}
 <h3>7.55 https://w3id.org/ivhb/regeldatei#fundstelle_ueberbauungsart</h3>
 <p><code>https://w3id.org/ivhb/regeldatei#fundstelle_ueberbauungsart</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Fundstelle der Überbauungsart</em> – <em>Definition fehlt</em></p>
+<p><em>Fundstelle der Überbauungsart</em> – Artikel der Bau- und Zonenordnung zur offenen oder geschlossenen Überbauung.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Artikel der Bau- und Zonenordnung zur offenen oder geschlossenen Überbauung.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist.</td></tr>
 </tbody></table></div>
 </section>
@@ -975,10 +919,9 @@ svg{max-width:100%;height:auto}
 <h3>7.56 https://w3id.org/ivhb/regeldatei#gemeinde</h3>
 <p><code>https://w3id.org/ivhb/regeldatei#gemeinde</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Gemeinde</em> – <em>Definition fehlt</em></p>
+<p><em>Gemeinde</em> – Name der Gemeinde der Zone.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Name der Gemeinde der Zone.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist.</td></tr>
 </tbody></table></div>
 </section>
@@ -986,10 +929,9 @@ svg{max-width:100%;height:auto}
 <h3>7.57 https://w3id.org/ivhb/regeldatei#geprueftAm</h3>
 <p><code>https://w3id.org/ivhb/regeldatei#geprueftAm</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>geprüft am</em> – <em>Definition fehlt</em></p>
+<p><em>geprüft am</em> – Datum der Durchsicht gegen die Bau- und Zonenordnung.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Datum der Durchsicht gegen die Bau- und Zonenordnung.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist.</td></tr>
 </tbody></table></div>
 </section>
@@ -997,10 +939,9 @@ svg{max-width:100%;height:auto}
 <h3>7.58 https://w3id.org/ivhb/regeldatei#geprueftVon</h3>
 <p><code>https://w3id.org/ivhb/regeldatei#geprueftVon</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>geprüft von</em> – <em>Definition fehlt</em></p>
+<p><em>geprüft von</em> – Wer den Wert durchgesehen hat.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Wer den Wert durchgesehen hat.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist.</td></tr>
 </tbody></table></div>
 </section>
@@ -1008,10 +949,9 @@ svg{max-width:100%;height:auto}
 <h3>7.59 https://w3id.org/ivhb/regeldatei#nichtGeregelt</h3>
 <p><code>https://w3id.org/ivhb/regeldatei#nichtGeregelt</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>nicht geregelt</em> – <em>Definition fehlt</em></p>
+<p><em>nicht geregelt</em> – Ein Punkt, den die Bau- und Zonenordnung der Zone nicht regelt; ein leerer Knoten mit rd:punkt und Quelle.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Ein Punkt, den die Bau- und Zonenordnung der Zone nicht regelt; ein leerer Knoten mit rd:punkt und Quelle.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist.</td></tr>
 </tbody></table></div>
 </section>
@@ -1019,10 +959,9 @@ svg{max-width:100%;height:auto}
 <h3>7.60 https://w3id.org/ivhb/regeldatei#nichtValidiert</h3>
 <p><code>https://w3id.org/ivhb/regeldatei#nichtValidiert</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>nicht validiert</em> – <em>Definition fehlt</em></p>
+<p><em>nicht validiert</em> – Ein Punkt, dessen Wert nicht gegen den Wortlaut geprüft ist; ein leerer Knoten mit rd:punkt. An der Prüfgrösse trägt er kein Urteil (Ausblick); an einer Zone dient er nur der Dokumentation.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Ein Punkt, dessen Wert nicht gegen den Wortlaut geprüft ist; ein leerer Knoten mit rd:punkt. An der Prüfgrösse trägt er kein Urteil (Ausblick); an einer Zone dient er nur der Dokumentation.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist.</td></tr>
 </tbody></table></div>
 </section>
@@ -1030,10 +969,9 @@ svg{max-width:100%;height:auto}
 <h3>7.61 https://w3id.org/ivhb/regeldatei#pruefstand</h3>
 <p><code>https://w3id.org/ivhb/regeldatei#pruefstand</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Prüfstand</em> – <em>Definition fehlt</em></p>
+<p><em>Prüfstand</em> – Stand der Durchsicht eines Werts: entwurf, durchgesehen oder fiktiv (Testzone).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Stand der Durchsicht eines Werts: entwurf, durchgesehen oder fiktiv (Testzone).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist.</td></tr>
 </tbody></table></div>
 </section>
@@ -1041,10 +979,9 @@ svg{max-width:100%;height:auto}
 <h3>7.62 https://w3id.org/ivhb/regeldatei#punkt</h3>
 <p><code>https://w3id.org/ivhb/regeldatei#punkt</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Punkt</em> – <em>Definition fehlt</em></p>
+<p><em>Punkt</em> – Kennung des geregelten oder nicht geregelten Gegenstands (z. B. grenzabstand_klein).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Kennung des geregelten oder nicht geregelten Gegenstands (z. B. grenzabstand_klein).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Angabe der Regeldatei einer Zone (Herkunft, Prüfstand, nicht geregelte oder nicht validierte Punkte); macht sichtbar, wie sicher ein Zonenwert ist.</td></tr>
 </tbody></table></div>
 </section>

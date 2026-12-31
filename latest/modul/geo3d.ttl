@@ -35,9 +35,11 @@
 geo3d:Funktion a owl:Class ; rdfs:label "SPARQL-Funktion von geo3d"@de ;
   rdfs:comment "Funktion zur Geometrie, die eine Abfrage als geo3d:<name>(…) aufruft; die Argumente sind Geometrien (geo:wktLiteral, EPSG:2056) oder Zahlen."@de .
 
-geo3d:eingang a owl:AnnotationProperty ; rdfs:label "Eingang"@de .
+geo3d:eingang a owl:AnnotationProperty ; rdfs:label "Eingang"@de ;
+  rdfs:comment "Beschreibt, welche Angaben eine Messfunktion braucht."@de .
 
-geo3d:ergebnis a owl:AnnotationProperty ; rdfs:label "Ergebnis"@de .
+geo3d:ergebnis a owl:AnnotationProperty ; rdfs:label "Ergebnis"@de ;
+  rdfs:comment "Beschreibt, was eine Messfunktion liefert."@de .
 
 geo3d:setztUm a owl:AnnotationProperty ; rdfs:label "setzt die Basisoperation um"@de ;
   rdfs:comment "Die Basisoperation des Geometrie-Baukastens (bk:), die eine Funktion umsetzt."@de .
@@ -247,7 +249,8 @@ geo3d:azimut a geo3d:Funktion ; geo3d:eingang "Linie (Seite), Fläche (Umriss)" 
   rdfs:comment "Misst: Richtung der nach aussen zeigenden Normale einer Seite. Einheit: Grad im Uhrzeigersinn ab Norden, 0 bis 360."@de .
 
 geo3d:fassadenHoeheRoh a owl:DatatypeProperty ; rdfs:range xsd:double ;
-  rdfs:label "Fassadenhöhe der Seite, ungerundet (der Wert je Gebäude rundet das Maximum einmal)"@de .
+  rdfs:label "Fassadenhöhe der Seite, ungerundet (der Wert je Gebäude rundet das Maximum einmal)"@de ;
+  rdfs:comment "Fassadenhöhe einer Seite in m, ohne Rundung."@de .
 
 geo3d:nachFlaeche a geo3d:Funktion ; geo3d:eingang "Sammlung" ;
   geo3d:ergebnis "dieselben Teile nach Fläche absteigend, bei gleicher Fläche nach kleinstem e, dann n (stabile Nummern)" ;
@@ -384,9 +387,11 @@ geo3d:Baukoerper a owl:Class ; rdfs:label "Baukörper"@de ;
   rdfs:comment "Teil eines Gebäudes mit eigener Fassadenflucht aus den Aussenwänden; als Aussenwand gilt ein Element mit IsExternal."@de ;
   skos:editorialNote "Grenze: angebaute Teile im gemeinsamen Umriss werden nur getrennt, wenn ihre Aussenwände an einem Raum mit nur Nebennutzfläche innerhalb der Masse der Kleinbauten und Anbauten liegen (geo3d:anbauWand); sonst zählen sie zum Hauptgebäude (z. B. ein Wintergarten am Hauptbau)."@de .
 
-geo3d:nr a owl:DatatypeProperty ; rdfs:label "Nummer des Baukörpers oder der Seite"@de .
+geo3d:nr a owl:DatatypeProperty ; rdfs:label "Nummer des Baukörpers oder der Seite"@de ;
+  rdfs:comment "Laufende Nummer, die Baukörper und Seiten unterscheidet."@de .
 
-geo3d:umriss a owl:DatatypeProperty ; rdfs:domain geo3d:Baukoerper ; rdfs:range geo:wktLiteral ; rdfs:label "Fassadenflucht (POLYGON)"@de .
+geo3d:umriss a owl:DatatypeProperty ; rdfs:domain geo3d:Baukoerper ; rdfs:range geo:wktLiteral ; rdfs:label "Fassadenflucht (POLYGON)"@de ;
+  rdfs:comment "Umriss eines Baukörpers von oben, gebildet aus der Flucht seiner Aussenwände oder, bei Nebenbauten ohne geschlossene Wände, aus dem Dach."@de .
 
 geo3d:zone a owl:DatatypeProperty ; rdfs:domain geo3d:Baukoerper ; rdfs:range geo:wktLiteral ; rdfs:label "Umriss + 3 m"@de ;
   rdfs:comment "Bereich, in dem Dach- und Wandelemente zum Baukörper gehören."@de .
@@ -394,25 +399,31 @@ geo3d:zone a owl:DatatypeProperty ; rdfs:domain geo3d:Baukoerper ; rdfs:range ge
 geo3d:zoneBoden a owl:DatatypeProperty ; rdfs:domain geo3d:Baukoerper ; rdfs:range geo:wktLiteral ; rdfs:label "Umriss + 0.5 m"@de ;
   rdfs:comment "Bereich, in dem Geschossböden zum Baukörper zählen (Kniestock)."@de .
 
-geo3d:zurueck a owl:DatatypeProperty ; rdfs:domain geo3d:Baukoerper ; rdfs:range geo:wktLiteral ; rdfs:label "zurückversetzte Ringe (Attika)"@de .
+geo3d:zurueck a owl:DatatypeProperty ; rdfs:domain geo3d:Baukoerper ; rdfs:range geo:wktLiteral ; rdfs:label "zurückversetzte Ringe (Attika)"@de ;
+  rdfs:comment "Innere Ränder des Baukörpers, die nicht auf seinem Umriss liegen, zum Beispiel ein zurückversetztes Attikageschoss oder ein Innenhof."@de .
 
 geo3d:seite a owl:ObjectProperty ; rdfs:domain geo3d:Baukoerper ; rdfs:label "Seite der Fassadenflucht"@de ;
   rdfs:comment "Seite der Fassadenflucht; ihre Lage steht in geo:asWKT (LINESTRING)."@de .
 
-geo3d:laenge a owl:DatatypeProperty ; rdfs:range xsd:double ; rdfs:label "Länge der Seite (m)"@de .
+geo3d:laenge a owl:DatatypeProperty ; rdfs:range xsd:double ; rdfs:label "Länge der Seite (m)"@de ;
+  rdfs:comment "Länge der Gebäudeseite im Grundriss, in m."@de .
 
 geo3d:zusammengebautMit a owl:ObjectProperty , owl:SymmetricProperty ; rdfs:domain geo3d:Baukoerper ; rdfs:range geo3d:Baukoerper ;
   rdfs:label "zusammengebaut mit"@de ;
   rdfs:comment "Zwei Baukörper mit Hauptnutzfläche oder grösser, bei denen eine Seite des einen an einer Seite des andern anliegt (§ 31 Abs. 2 ABV «einseitig oder mehrseitig»). Eine Ecke allein genügt nicht."@de .
 
-geo3d:umrissQuelle a owl:DatatypeProperty ; rdfs:domain geo3d:Baukoerper ; rdfs:label "Herkunft des Umrisses («Dachprojektion»; ohne = Fassadenflucht)"@de .
+geo3d:umrissQuelle a owl:DatatypeProperty ; rdfs:domain geo3d:Baukoerper ; rdfs:label "Herkunft des Umrisses («Dachprojektion»; ohne = Fassadenflucht)"@de ;
+  rdfs:comment "Sagt, dass der Umriss aus dem Dach bestimmt ist. Fehlt die Angabe, stammt er aus den Aussenwänden."@de .
 
-geo3d:dachElement a owl:ObjectProperty ; rdfs:domain geo3d:Baukoerper ; rdfs:label "eigenes Dachelement eines Baukörpers aus der Dachprojektion"@de .
+geo3d:dachElement a owl:ObjectProperty ; rdfs:domain geo3d:Baukoerper ; rdfs:label "eigenes Dachelement eines Baukörpers aus der Dachprojektion"@de ;
+  rdfs:comment "Verbindet einen Baukörper, dessen Umriss aus dem Dach bestimmt ist, mit einem Bauteil seines Dachs."@de .
 
 geo3d:vorsprungTeil a owl:DatatypeProperty ; rdfs:domain ivhb:Fassadenabschnitt ; rdfs:range geo:wktLiteral ;
-  rdfs:label "Teile vor der Seite ausserhalb der Fassadenflucht, die zum Gebäude zählen: tiefer als ivhba:MP_Vorsprung_Tiefe alle (Platten, Dach), breiter als ivhba:MP_Vorsprung_Anteil der Seite die Platten (lotrecht vor der Seite; Regel ivhba:vorsprungRezept)"@de .
+  rdfs:label "Teile vor der Seite ausserhalb der Fassadenflucht, die zum Gebäude zählen: tiefer als ivhba:MP_Vorsprung_Tiefe alle (Platten, Dach), breiter als ivhba:MP_Vorsprung_Anteil der Seite die Platten (lotrecht vor der Seite; Regel ivhba:vorsprungRezept)"@de ;
+  rdfs:comment "Fläche vor der Fassade, die wegen ihrer Tiefe oder Breite zum Gebäude zählt, zum Beispiel ein tiefer Balkon."@de .
 
-geo3d:wandzone a owl:DatatypeProperty ; rdfs:domain geo3d:Baukoerper ; rdfs:range geo:wktLiteral ; rdfs:label "Umriss + ivhba:MP_Nebenbau_Wandzone (Krone)"@de .
+geo3d:wandzone a owl:DatatypeProperty ; rdfs:domain geo3d:Baukoerper ; rdfs:range geo:wktLiteral ; rdfs:label "Umriss + ivhba:MP_Nebenbau_Wandzone (Krone)"@de ;
+  rdfs:comment "Umriss eines Baukörpers aus dem Dach, um eine kleine Zugabe erweitert. Damit werden die Wände gefunden, deren Krone zu ihm gehört."@de .
 
 geo3d:dach a owl:ObjectProperty ; rdfs:domain geo3d:Baukoerper ; rdfs:label "Dachelement, das zum Baukörper zählt"@de ;
   rdfs:comment "Dachelement, das zum Baukörper zählt."@de .
@@ -455,12 +466,15 @@ geo3d:anbauRaum a owl:ObjectProperty ; rdfs:domain ivhb:Aussenwand ; rdfs:label 
 geo3d:nebenbauKandidat a owl:DatatypeProperty ; rdfs:range xsd:boolean ; rdfs:label "Dachelement ausserhalb der Fassadenflucht, Projektion berührt die Flucht nicht (oder Dach einer Anbauwand)"@de ;
   rdfs:comment "Wahr für ein Dachelement ausserhalb der Fassadenflucht, dessen Projektion die Flucht nicht berührt, oder für das Dach einer Anbauwand."@de .
 
-geo3d:aussen a owl:DatatypeProperty ; rdfs:range geo:wktLiteral ; rdfs:label "äussere Ringe der Fassadenflucht (GEOMETRYCOLLECTION)"@de .
+geo3d:aussen a owl:DatatypeProperty ; rdfs:range geo:wktLiteral ; rdfs:label "äussere Ringe der Fassadenflucht (GEOMETRYCOLLECTION)"@de ;
+  rdfs:comment "Äussere Ränder der Fassadenflucht aller Baukörper, von oben gesehen."@de .
 
-geo3d:innen a owl:DatatypeProperty ; rdfs:range geo:wktLiteral ; rdfs:label "innere Ringe der Fassadenflucht (GEOMETRYCOLLECTION)"@de .
+geo3d:innen a owl:DatatypeProperty ; rdfs:range geo:wktLiteral ; rdfs:label "innere Ringe der Fassadenflucht (GEOMETRYCOLLECTION)"@de ;
+  rdfs:comment "Innere Ränder der Fassadenflucht, zum Beispiel die Wände eines zurückversetzten Attikageschosses oder eines Innenhofs."@de .
 
 geo3d:dachLbFalsch a owl:DatatypeProperty ; rdfs:domain geo3d:Baukoerper ; rdfs:range xsd:integer ;
-  rdfs:label "Zahl der gezählten Dachelemente ohne LoadBearing = wahr (Hinweis)"@de .
+  rdfs:label "Zahl der gezählten Dachelemente ohne LoadBearing = wahr (Hinweis)"@de ;
+  rdfs:comment "Zahl der mitgezählten Dachbauteile, die im Modell nicht als tragend gekennzeichnet sind. Grundlage für einen Hinweis."@de .
 
 # ---- Fassadenflucht als Baukasten-Operation ------------------------------------
 bk:Fassadenflucht a bk:Operation ; rdfs:label "Fassadenflucht aus den Aussenwänden"@de ;
@@ -469,18 +483,24 @@ bk:Fassadenflucht a bk:Operation ; rdfs:label "Fassadenflucht aus den Aussenwän
 bk:Dachprojektion a bk:Operation ; rdfs:label "Umrisse aus der Projektion getragener Netze"@de ;
   rdfs:comment "Umrisse aus der Projektion getragener Dachnetze ausserhalb der Fassadenflucht; sich schneidende Projektionen werden vereinigt, zu kleine Teile fallen weg."@de .
 
-ivhba:schliessen a owl:AnnotationProperty ; rdfs:label "Spalten schliessen bis (m)"@de .
+ivhba:schliessen a owl:AnnotationProperty ; rdfs:label "Spalten schliessen bis (m)"@de ;
+  rdfs:comment "Nennt den Messparameter, bis zu welcher Breite Spalten zwischen Wänden geschlossen werden."@de .
 
-ivhba:vereinfachen a owl:AnnotationProperty ; rdfs:label "Toleranz der Vereinfachung (m)"@de .
+ivhba:vereinfachen a owl:AnnotationProperty ; rdfs:label "Toleranz der Vereinfachung (m)"@de ;
+  rdfs:comment "Nennt den Messparameter, wie stark der Umriss beim Glätten kleiner Knicke abweichen darf."@de .
 
-ivhba:mindestflaeche a owl:AnnotationProperty ; rdfs:label "kleinste Fläche eines Baukörpers (m²)"@de .
+ivhba:mindestflaeche a owl:AnnotationProperty ; rdfs:label "kleinste Fläche eines Baukörpers (m²)"@de ;
+  rdfs:comment "Nennt den Messparameter, ab welcher Fläche ein Umriss als eigener Baukörper zählt."@de .
 
-ivhba:beruehrung a owl:AnnotationProperty ; rdfs:label "sich berührende offene Wandzüge verbinden bis (m)"@de .
+ivhba:beruehrung a owl:AnnotationProperty ; rdfs:label "sich berührende offene Wandzüge verbinden bis (m)"@de ;
+  rdfs:comment "Nennt den Messparameter, bis zu welcher Lücke sich fast berührende Wandzüge als verbunden gelten."@de .
 
 # ---- Unbedeutende Rücksprünge (§ 6d Abs. 2 ABV) ----
-ivhba:ruecksprungTiefe a owl:AnnotationProperty ; rdfs:label "unbedeutende Rücksprünge schliessen bis zur Tiefe (m)"@de .
+ivhba:ruecksprungTiefe a owl:AnnotationProperty ; rdfs:label "unbedeutende Rücksprünge schliessen bis zur Tiefe (m)"@de ;
+  rdfs:comment "Nennt den Messparameter, bis zu welcher Tiefe ein Rücksprung als unbedeutend gilt."@de .
 
-ivhba:ruecksprungAnteil a owl:AnnotationProperty ; rdfs:label "unbedeutende Rücksprünge schliessen bis zum Anteil des Fassadenabschnitts"@de .
+ivhba:ruecksprungAnteil a owl:AnnotationProperty ; rdfs:label "unbedeutende Rücksprünge schliessen bis zum Anteil des Fassadenabschnitts"@de ;
+  rdfs:comment "Nennt den Messparameter, bis zu welchem Anteil des Fassadenabschnitts ein Rücksprung als unbedeutend gilt."@de .
 
 # ---- Richtungen und Anteile ----
 geo3d:anteilAb a geo3d:Funktion ; geo3d:eingang "Messpunkte mit lichter Höhe (MULTIPOINT ZM, M = Höhe), Bodenpunkte, Grenze" ;
@@ -516,12 +536,14 @@ ifcm:schicht a owl:ObjectProperty ; rdfs:label "hat Schicht"@de ; rdfs:comment "
 ifcm:vonOben a owl:DatatypeProperty ; rdfs:range xsd:integer ; rdfs:label "Rang von oben"@de ;
   rdfs:comment "Rang der Schicht von oben, nach der Richtung des Schichtaufbaus (DirectionSense von IfcMaterialLayerSetUsage)."@de .
 
-ifcm:vonUnten a owl:DatatypeProperty ; rdfs:range xsd:integer ; rdfs:label "Rang von unten"@de .
+ifcm:vonUnten a owl:DatatypeProperty ; rdfs:range xsd:integer ; rdfs:label "Rang von unten"@de ;
+  rdfs:comment "Platz einer Bauteilschicht in der Reihenfolge von unten nach oben."@de .
 
 ifcm:name a owl:DatatypeProperty ; rdfs:range xsd:string ; rdfs:label "Name von Schicht und Material"@de ;
   rdfs:comment "Name von Schicht und Material."@de .
 
-ifcm:dicke a owl:DatatypeProperty ; rdfs:range xsd:decimal ; rdfs:label "Dicke (m)"@de .
+ifcm:dicke a owl:DatatypeProperty ; rdfs:range xsd:decimal ; rdfs:label "Dicke (m)"@de ;
+  rdfs:comment "Dicke einer Bauteilschicht in m."@de .
 
 # ---- Herkunft der Begriffe ohne Rechtsquelle (eigene Festlegung, mit Begründung) ----
 geo3d:Funktion dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn."@de .

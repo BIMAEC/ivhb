@@ -87,6 +87,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Beschreibt, welche Angaben eine Messfunktion braucht.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -108,6 +114,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Ergebnis",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Beschreibt, was eine Messfunktion liefert.",
     "@language": "de"
    }
   ],
@@ -3609,6 +3621,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Fassadenhöhe einer Seite in m, ohne Rundung.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -5737,6 +5755,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Laufende Nummer, die Baukörper und Seiten unterscheidet.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -5768,6 +5792,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Fassadenflucht (POLYGON)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Umriss eines Baukörpers von oben, gebildet aus der Flucht seiner Aussenwände oder, bei Nebenbauten ohne geschlossene Wände, aus dem Dach.",
     "@language": "de"
    }
   ],
@@ -5901,6 +5931,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Innere Ränder des Baukörpers, die nicht auf seinem Umriss liegen, zum Beispiel ein zurückversetztes Attikageschoss oder ein Innenhof.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -5962,6 +5998,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Länge der Seite (m)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Länge der Gebäudeseite im Grundriss, in m.",
     "@language": "de"
    }
   ],
@@ -6048,6 +6090,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Sagt, dass der Umriss aus dem Dach bestimmt ist. Fehlt die Angabe, stammt er aus den Aussenwänden.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -6087,6 +6135,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet einen Baukörper, dessen Umriss aus dem Dach bestimmt ist, mit einem Bauteil seines Dachs.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -6121,6 +6175,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Fläche vor der Fassade, die wegen ihrer Tiefe oder Breite zum Gebäude zählt, zum Beispiel ein tiefer Balkon.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -6152,6 +6212,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Umriss + ivhba:MP_Nebenbau_Wandzone (Krone)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Umriss eines Baukörpers aus dem Dach, um eine kleine Zugabe erweitert. Damit werden die Wände gefunden, deren Krone zu ihm gehört.",
     "@language": "de"
    }
   ],
@@ -6659,6 +6725,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Äussere Ränder der Fassadenflucht aller Baukörper, von oben gesehen.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -6685,6 +6757,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "innere Ringe der Fassadenflucht (GEOMETRYCOLLECTION)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Innere Ränder der Fassadenflucht, zum Beispiel die Wände eines zurückversetzten Attikageschosses oder eines Innenhofs.",
     "@language": "de"
    }
   ],
@@ -6719,6 +6797,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Zahl der gezählten Dachelemente ohne LoadBearing = wahr (Hinweis)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Zahl der mitgezählten Dachbauteile, die im Modell nicht als tragend gekennzeichnet sind. Grundlage für einen Hinweis.",
     "@language": "de"
    }
   ],
@@ -6782,6 +6866,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Messparameter, bis zu welcher Breite Spalten zwischen Wänden geschlossen werden.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -6803,6 +6893,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Toleranz der Vereinfachung (m)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Messparameter, wie stark der Umriss beim Glätten kleiner Knicke abweichen darf.",
     "@language": "de"
    }
   ],
@@ -6830,6 +6926,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Messparameter, ab welcher Fläche ein Umriss als eigener Baukörper zählt.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -6851,6 +6953,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "sich berührende offene Wandzüge verbinden bis (m)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Messparameter, bis zu welcher Lücke sich fast berührende Wandzüge als verbunden gelten.",
     "@language": "de"
    }
   ],
@@ -6878,6 +6986,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Messparameter, bis zu welcher Tiefe ein Rücksprung als unbedeutend gilt.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -6899,6 +7013,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "unbedeutende Rücksprünge schliessen bis zum Anteil des Fassadenabschnitts",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Messparameter, bis zu welchem Anteil des Fassadenabschnitts ein Rücksprung als unbedeutend gilt.",
     "@language": "de"
    }
   ],
@@ -7436,6 +7556,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Platz einer Bauteilschicht in der Reihenfolge von unten nach oben.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -7497,6 +7623,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Dicke (m)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Dicke einer Bauteilschicht in m.",
     "@language": "de"
    }
   ],

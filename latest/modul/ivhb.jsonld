@@ -2517,6 +2517,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Fläche der Parzelle in m², wie sie die amtliche Vermessung nennt.",
+    "@language": "de"
+   }
+  ],
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Rohfakt aus den Kontextdaten (amtliche Vermessung, Nutzungsplanung); trennt die gelieferte Angabe vom Begriff der IVHB, der daraus folgt.",
@@ -4154,6 +4160,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Endpunkt einer Messung, zum Beispiel das massgebende Terrain bei der Gesamthöhe.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -4208,6 +4220,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Sagt, wessen Umriss eine Linie ist, zum Beispiel die projizierte Fassadenlinie der Umriss des Gebäudes.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -4230,6 +4248,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Sagt, von welcher Linie oder Fläche etwas ein Teilstück ist, zum Beispiel der Fassadenabschnitt von der projizierten Fassadenlinie.",
     "@language": "de"
    }
   ]
@@ -4256,6 +4280,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt das Gegenüber, zu dem ein Abstand gemessen wird, zum Beispiel die Parzellengrenze gegenüber einem Fassadenabschnitt.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -4278,6 +4308,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Sagt, wovon eine Linie der Rand ist, zum Beispiel die Parzellengrenze vom Grundstück.",
     "@language": "de"
    }
   ]
@@ -4334,6 +4370,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt, was bei einer Anzahl gezählt wird, zum Beispiel Vollgeschosse.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -4388,6 +4430,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt das Mass über dem Bruchstrich einer Ziffer, zum Beispiel das Bauvolumen bei der Baumassenziffer.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -4410,6 +4458,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt das Mass unter dem Bruchstrich einer Ziffer, zum Beispiel die anrechenbare Grundstücksfläche.",
     "@language": "de"
    }
   ]
@@ -4436,6 +4490,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt, wo ein Mass endet, zum Beispiel das Bauvolumen am massgebenden Terrain.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -4458,6 +4518,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt Flächen oder Bauteile, die nach dem Recht zu einem Mass zählen, zum Beispiel die Hauszufahrt zur anrechenbaren Grundstücksfläche.",
     "@language": "de"
    }
   ]
@@ -5861,6 +5927,12 @@
     "@value": "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Winkel der Himmelsrichtung in Grad, im Uhrzeigersinn ab Norden.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -6071,6 +6143,12 @@
     "@value": "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet eine Gebäudeseite mit dem Gebäude, zu dem sie gehört.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -6098,6 +6176,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet ein Gebäude mit einer seiner Seiten. Umkehrung von ivhb:seiteVon.",
     "@language": "de"
    }
   ]
@@ -6214,6 +6298,12 @@
     "@value": "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet ein Gebäude mit dem Grundstück, auf dem es steht.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -6248,6 +6338,12 @@
     "@value": "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet ein Geschoss mit dem Gebäude, zu dem es gehört.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -6280,6 +6376,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet ein Grundstück mit der Bauzone, deren Vorschriften für die Prüfung gelten.",
     "@language": "de"
    }
   ]
@@ -6555,6 +6657,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Himmelsrichtung, in die die Seite blickt, als Winkel in Grad im Uhrzeigersinn ab Norden (Osten = 90).",
+    "@language": "de"
+   }
+  ],
   "https://w3id.org/ivhb/ableitung#imPruefeingang": [
    {
     "@value": "true",
@@ -6594,6 +6702,12 @@
     "@value": "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wahr, wenn die Seite als Hauptwohnseite gilt. An ihr verlangen viele Bau- und Zonenordnungen den grossen Grenzabstand.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -6626,6 +6740,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wahr, wenn die Seite unter dem Giebel eines Schrägdachs liegt, sonst falsch.",
     "@language": "de"
    }
   ],
@@ -6690,6 +6810,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wahr, wenn das oberste Geschoss über einem Flachdach auf dieser Seite nicht hinter die Fassade zurückversetzt ist.",
+    "@language": "de"
+   }
+  ],
   "https://w3id.org/ivhb/ableitung#imPruefeingang": [
    {
     "@value": "true",
@@ -6722,6 +6848,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wahr, wenn eine Brüstung oder ein Geländer auf dem Flachdach in der Flucht der Fassade steht und nicht zurückversetzt ist.",
     "@language": "de"
    }
   ],
@@ -6977,6 +7109,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Breite aller gezählten Aufbauten auf einem Flachdach zusammen, gemessen entlang der Seite, in m.",
+    "@language": "de"
+   }
+  ],
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Zählgrösse oder Messgrösse am Gebäude, aus der Messung; die IVHB nennt die Begriffe, die Zahl als eigene Grösse legt die Prüfung fest.",
@@ -7008,6 +7146,12 @@
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Breite aller gezählten Dachaufbauten zusammen, gemessen entlang der Seite, in m.",
     "@language": "de"
    }
   ],
@@ -7633,6 +7777,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt die Messweise, nach der eine Prüfgrösse gemessen wird.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -7655,6 +7805,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Art des Vergleichs zwischen Istwert und Grenzwert: höchstens oder mindestens.",
     "@language": "de"
    }
   ]
@@ -7786,6 +7942,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Zeichen des Vergleichs für die Anzeige: ≤ oder ≥.",
     "@language": "de"
    }
   ]
@@ -8135,6 +8297,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Zahl aus einem Erlass, die ein Mass nicht überschreiten oder nicht unterschreiten darf, zum Beispiel der kleine Grenzabstand einer Zone.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -8293,6 +8461,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet einen Rechtswert mit seiner Vorlage. Sie liefert, was der Wert nicht selbst nennt, zum Beispiel Mass und Vergleich. Ihre Bedingungen gelten zusätzlich.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -8356,6 +8530,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt die Art des Erlasses, aus dem ein Rechtswert oder eine Einstufungsregel stammt. Daraus folgt der Vorrang bei mehreren Werten.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -8378,6 +8558,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Beschränkt einen Rechtswert, eine Regel oder einen Messparameter auf eine Bauzone. Ohne diese Angabe gilt er in jeder Zone.",
     "@language": "de"
    }
   ]
@@ -8409,6 +8595,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Zahl eines Rechtswerts, in der Einheit des Masses, oder Zahl eines Messparameters.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -8431,6 +8623,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Stelle im Erlass, aus der eine Angabe stammt, zum Beispiel Art. 47 der Bau- und Zonenordnung.",
     "@language": "de"
    }
   ]
@@ -8868,6 +9066,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Sagt, wie sich der Betrag eines Zuschlags ergibt, zum Beispiel als fester Betrag oder als Anteil des Masses über einer Schwelle.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -8895,6 +9099,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt die Betragsart eines Zuschlags. Fehlt sie, ist der Zuschlag ein fester Betrag.",
     "@language": "de"
    }
   ]
@@ -9069,6 +9279,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt das Mass, das eine Bedingung prüft oder aus dem sich ein Zuschlag berechnet, zum Beispiel die Fassadenlänge.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -9098,6 +9314,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Zahl, ab der ein Zuschlag wirkt oder mit der eine Bedingung ein Mass vergleicht.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -9125,6 +9347,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Faktor, mit dem ein Mass in einen Zuschlag oder eine Bedingung eingeht. 0.5 bedeutet die Hälfte des Masses.",
     "@language": "de"
    }
   ]
@@ -9191,6 +9419,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Zweites Mass, auf das sich ein Zuschlag oder eine Bedingung bezieht, zum Beispiel der Grenzabstand beim Gebäudeabstand.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -9220,6 +9454,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Betrag, um den sich die Grenze je fehlende Einheit des Bezugsmasses ändert, zum Beispiel je weggelassenes Vollgeschoss.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -9247,6 +9487,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Untergrenze, unter die ein herabgesetzter Grenzwert nicht sinken darf.",
     "@language": "de"
    }
   ]
@@ -9351,6 +9597,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Voraussetzung, die an einem Gebäude, einer Seite oder einem Raum erfüllt sein muss, damit ein Rechtswert oder eine Einstufung gilt.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -9373,6 +9625,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Sagt, wie eine Bedingung geprüft wird, zum Beispiel ob eine Eigenschaft wahr ist oder ein Mass über einer Schwelle liegt.",
     "@language": "de"
    }
   ]
@@ -9524,6 +9782,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt die Bedingungsart, also wie die Bedingung geprüft wird.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -9551,6 +9815,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt die Eigenschaft, die eine Bedingung prüft, zum Beispiel ob eine Seite die Hauptwohnseite ist.",
     "@language": "de"
    }
   ]
@@ -10465,6 +10735,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Das Objekt, zu dem die Begründung eines Zustands gehört, zum Beispiel die Seite, die sich nicht prüfen lässt.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -10497,6 +10773,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Das Mass, zu dem die Begründung eines Zustands gehört.",
     "@language": "de"
    }
   ]
@@ -10575,6 +10857,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Begründung eines Zustands in einem Satz, zum Beispiel welche Angabe im Modell fehlt.",
     "@language": "de"
    }
   ]
@@ -10666,6 +10954,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt die Klasse, auf die sich die Bedingung bezieht. Je nach Bedingungsart muss das Objekt dazugehören oder darf es nicht.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -10698,6 +10992,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Textmuster, zu dem der Wert der Eigenschaft passen muss. Gross- und Kleinschreibung spielen keine Rolle.",
     "@language": "de"
    }
   ]
@@ -10759,6 +11059,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt die Eigenschaft, die wahr wird, wenn alle Bedingungen der Einstufungsregel erfüllt sind.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -10786,6 +11092,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Klasse der Objekte, für die die Einstufungsregel gilt, zum Beispiel Gebäude oder Raum.",
     "@language": "de"
    }
   ]
@@ -11059,6 +11371,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt die Messweise, zu der ein Messparameter oder eine Vorlage gehört.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -11123,6 +11441,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wert eines Messparameters, der keine Zahl ist, zum Beispiel ein Wort, nach dem in Bezeichnungen gesucht wird.",
     "@language": "de"
    }
   ]
@@ -11261,6 +11585,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet ein Objekt mit einem Rechtswert, dessen Bedingungen dort erfüllt sind. Welcher anwendbare Wert gilt, entscheidet danach der Vorrang.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -11283,6 +11613,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet ein Objekt mit dem Rechtswert, der dort nach dem Vorrang der Erlasse massgebend ist.",
     "@language": "de"
    }
   ]
@@ -11349,6 +11685,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet ein Objekt mit einem Rechtswert, der dort kein eigenes Urteil gibt, aber für die Grenze eines anderen Masses gebraucht wird.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -11371,6 +11713,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wie ivhb:gilt, aber nur als Bezug für die Grenze eines anderen Masses. Ein eigenes Urteil gibt es dafür nicht.",
     "@language": "de"
    }
   ]
@@ -11431,6 +11779,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Das Objekt, für das die Prüfung gilt, zum Beispiel das Gebäude, eine Seite oder ein Raum.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -11465,6 +11819,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet eine Prüfung mit dem Grenzwert, der am geprüften Objekt gilt, noch ohne Zuschläge.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -11492,6 +11852,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Zahl des geltenden Grenzwerts, bevor Zuschläge dazukommen.",
     "@language": "de"
    }
   ]
@@ -11523,6 +11889,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Summe aller Zuschläge, die am geprüften Objekt für dieses Mass gelten, ohne Anrechnungen am Istwert.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -11550,6 +11922,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Zahl, mit der der Istwert verglichen wird: der geltende Grenzwert samt anrechenbaren Zuschlägen.",
     "@language": "de"
    }
   ]
@@ -11581,6 +11959,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Am Modell gemessener Wert, der mit der Grenze verglichen wird. Anrechnungen sind berücksichtigt.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -11608,6 +11992,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Die Grenze einer Prüfung mit Höchstmass. Der Istwert darf nicht darüber liegen.",
     "@language": "de"
    }
   ]
@@ -11639,6 +12029,12 @@
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Die Grenze einer Prüfung mit Mindestmass. Der Istwert darf nicht darunter liegen.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -11661,6 +12057,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet ein geprüftes Objekt mit sich selbst und mit allem, wozu es gehört: Geschoss, Gebäude und Grundstück. Dort werden Bedingungen gesucht.",
     "@language": "de"
    }
   ]
@@ -11720,6 +12122,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Begründung, warum sich am Objekt eine Vorschrift nicht prüfen lässt, zum Beispiel weil im Modell eine Angabe fehlt.",
     "@language": "de"
    }
   ]
@@ -11888,6 +12296,12 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet ein Baugrundstück mit den Parzellen, aus denen es besteht.",
     "@language": "de"
    }
   ]
@@ -13281,6 +13695,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt die Hinweisart, zu der eine Fundstelle in der Bau- und Zonenordnung gehört.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -13312,6 +13732,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Hinweis nur, wenn das Gebäude nicht genau eine Hauptwohnseite hat",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wahr, wenn der Hinweis nur erscheint, sofern das Gebäude keine oder mehrere Hauptwohnseiten hat.",
     "@language": "de"
    }
   ],
@@ -13620,6 +14046,12 @@
     "@value": "SIA 416",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Oberbegriff der Flächen, in die die Norm SIA 416 Gebäude und Grundstück einteilt.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -13763,6 +14195,12 @@
    {
     "@id": "https://w3id.org/ivhb/sia416#Konstruktionsflaeche"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Teil der Konstruktionsfläche mit tragenden Bauteilen, zum Beispiel tragenden Wänden und Stützen.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -13790,6 +14228,12 @@
   "https://w3id.org/ivhb/sia416#teilVon": [
    {
     "@id": "https://w3id.org/ivhb/sia416#Konstruktionsflaeche"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Teil der Konstruktionsfläche mit nicht tragenden Bauteilen, zum Beispiel leichten Trennwänden.",
+    "@language": "de"
    }
   ]
  },
@@ -14020,6 +14464,12 @@
     "@value": "SIA 416",
     "@language": "de"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Fläche des Grundstücks. Sie besteht aus der Gebäudegrundfläche und der Umgebungsfläche.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -14053,6 +14503,12 @@
   "https://w3id.org/ivhb/sia416#teilVon": [
    {
     "@id": "https://w3id.org/ivhb/sia416#Grundstuecksflaeche"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Teil des Grundstücks, der von Gebäuden oder Gebäudeteilen durchdrungen wird.",
+    "@language": "de"
    }
   ]
  },
@@ -14088,6 +14544,12 @@
    {
     "@id": "https://w3id.org/ivhb/sia416#Grundstuecksflaeche"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Teil des Grundstücks, der nicht von Gebäuden durchdrungen wird.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -14121,6 +14583,12 @@
   "https://w3id.org/ivhb/sia416#teilVon": [
    {
     "@id": "https://w3id.org/ivhb/sia416#Umgebungsflaeche"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Teil der Umgebungsfläche, dessen Oberfläche durch Bauarbeiten gestaltet ist.",
+    "@language": "de"
    }
   ]
  },
@@ -14156,6 +14624,12 @@
    {
     "@id": "https://w3id.org/ivhb/sia416#Umgebungsflaeche"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Teil der Umgebungsfläche, dessen Oberfläche nicht durch Bauarbeiten gestaltet ist.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -14166,6 +14640,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Ableitung (eine Stufe der Messvorschrift)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Ein Rechenschritt, der aus Angaben des Modells oder aus anderen Massen einen neuen Wert bestimmt.",
     "@language": "de"
    }
   ],
@@ -14190,6 +14670,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Verfahren einer Ableitung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Art, wie ein Rechenschritt seinen Wert bestimmt: aus dem Modell gelesen, aus anderen Massen berechnet oder an der Geometrie gemessen.",
     "@language": "de"
    }
   ],
@@ -17688,6 +18174,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Volumen des Gebäudes über dem massgebenden Terrain in m³. Offene, überdeckte Teile sind mitgezählt.",
+    "@language": "de"
+   }
+  ],
   "https://w3id.org/ivhb/ableitung#benoetigt": [
    {
     "@id": "https://w3id.org/ivhb#MassgebendesTerrain"
@@ -17781,6 +18273,12 @@
     "@id": "https://w3id.org/bot#Building"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet einen überdeckten Teil mit dem Gebäude, zu dem er gehört.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -17812,6 +18310,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Anteil des Umrisses an einem Abschluss",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Anteil des Rands eines überdeckten Teils, der durch Wände oder andere Abschlüsse geschlossen ist. 0 heisst ganz offen, 1 ganz geschlossen.",
     "@language": "de"
    }
   ],
@@ -17848,6 +18352,12 @@
     "@id": "http://qudt.org/vocab/unit/M3"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Volumen des überdeckten Teils in m³.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -17879,6 +18389,12 @@
   "http://qudt.org/schema/qudt/hasUnit": [
    {
     "@id": "http://qudt.org/vocab/unit/M2"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Grundrissfläche des überdeckten Teils in m².",
+    "@language": "de"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -17917,6 +18433,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Bauvolumen über dem Umriss",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Volumen des Gebäudes über dem massgebenden Terrain in m³, nur innerhalb des Gebäudeumrisses gezählt.",
     "@language": "de"
    }
   ],
@@ -17976,6 +18498,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Umriss des ganzen Gebäudes von oben: die Umrisse aller Baukörper mit Dach zu einer Fläche vereinigt.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -18010,6 +18538,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wahr, wenn mindestens die Hälfte des überdeckten Teils innerhalb des Gebäudeumrisses liegt, zum Beispiel bei einer Loggia.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -18041,6 +18575,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "überdeckter Teil hat aussen einen Abschluss",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wahr, wenn ein überdeckter Teil ausserhalb des Gebäudeumrisses auf seiner Aussenseite einen Abschluss hat, zum Beispiel eine Wand.",
     "@language": "de"
    }
   ],
@@ -18161,6 +18701,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Bezeichnung der Bodenbedeckung, wie sie in den Geodaten steht, zum Beispiel Gartenanlage.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -18197,6 +18743,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Parzelle ohne die Umrisse der Baukörper (m²)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Fläche der Parzelle in m², die von keinem Baukörper des Modells bedeckt ist.",
     "@language": "de"
    }
   ],

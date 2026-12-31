@@ -3718,6 +3718,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Fläche der Parzelle in m², die von keinem Baukörper des Modells bedeckt ist.",
+    "@language": "de"
+   }
+  ],
   "https://w3id.org/ivhb/ableitung#aufloesung": [
    {
     "@value": "0.01",
@@ -3765,6 +3771,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Art der Bodenbedeckung, wie die Quelle sie nennt",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Bezeichnung der Bodenbedeckung, wie sie in den Geodaten steht, zum Beispiel Gartenanlage.",
     "@language": "de"
    }
   ],
@@ -3891,6 +3903,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wahr, wenn ein überdeckter Teil ausserhalb des Gebäudeumrisses auf seiner Aussenseite einen Abschluss hat, zum Beispiel eine Wand.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -3925,6 +3943,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wahr, wenn mindestens die Hälfte des überdeckten Teils innerhalb des Gebäudeumrisses liegt, zum Beispiel bei einer Loggia.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -3956,6 +3980,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Umriss des Gebäudes (vereinigte Umrisse der Baukörper)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Umriss des ganzen Gebäudes von oben: die Umrisse aller Baukörper mit Dach zu einer Fläche vereinigt.",
     "@language": "de"
    }
   ],
@@ -3995,6 +4025,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Bauvolumen über dem Umriss",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Volumen des Gebäudes über dem massgebenden Terrain in m³, nur innerhalb des Gebäudeumrisses gezählt.",
     "@language": "de"
    }
   ],
@@ -4053,6 +4089,12 @@
     "@id": "http://qudt.org/vocab/unit/M2"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Grundrissfläche des überdeckten Teils in m².",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -4084,6 +4126,12 @@
   "http://qudt.org/schema/qudt/hasUnit": [
    {
     "@id": "http://qudt.org/vocab/unit/M3"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Volumen des überdeckten Teils in m³.",
+    "@language": "de"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -4120,6 +4168,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Anteil des Rands eines überdeckten Teils, der durch Wände oder andere Abschlüsse geschlossen ist. 0 heisst ganz offen, 1 ganz geschlossen.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -4146,6 +4200,12 @@
   "http://www.w3.org/2000/01/rdf-schema#range": [
    {
     "@id": "https://w3id.org/bot#Building"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet einen überdeckten Teil mit dem Gebäude, zu dem er gehört.",
+    "@language": "de"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -4230,6 +4290,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Volumen über dem massgebenden Terrain, mit offenen Teilen (m³)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Volumen des Gebäudes über dem massgebenden Terrain in m³. Offene, überdeckte Teile sind mitgezählt.",
     "@language": "de"
    }
   ],
@@ -4404,6 +4470,12 @@
   "https://w3id.org/ivhb/ableitung#ableitung": [
    {
     "@id": "_:n3-205"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Fläche eines Geschosses innerhalb der Aussenwände, in m².",
+    "@language": "de"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -7656,6 +7728,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Art, wie ein Rechenschritt seinen Wert bestimmt: aus dem Modell gelesen, aus anderen Massen berechnet oder an der Geometrie gemessen.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -7677,6 +7755,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Ableitung (eine Stufe der Messvorschrift)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Ein Rechenschritt, der aus Angaben des Modells oder aus anderen Massen einen neuen Wert bestimmt.",
     "@language": "de"
    }
   ],
@@ -7938,6 +8022,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Breite aller gezählten Dachaufbauten zusammen, gemessen entlang der Seite, in m.",
+    "@language": "de"
+   }
+  ],
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Zählgrösse oder Messgrösse am Gebäude, aus der Messung; die IVHB nennt die Begriffe, die Zahl als eigene Grösse legt die Prüfung fest.",
@@ -7969,6 +8059,12 @@
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Breite aller gezählten Aufbauten auf einem Flachdach zusammen, gemessen entlang der Seite, in m.",
     "@language": "de"
    }
   ],
@@ -8210,6 +8306,12 @@
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Fläche der Parzelle in m², wie sie die amtliche Vermessung nennt.",
     "@language": "de"
    }
   ],
@@ -10693,6 +10795,12 @@
     "@value": "FILTER EXISTS { ?this a ivhba:Nutzungsraum }"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wahr, wenn die Fläche des Raums zur Ausnützungsziffer zählt.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -11025,6 +11133,12 @@
   "https://w3id.org/ivhb/ableitung#geo3d": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#fassadenHoeheSeiteRezept"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Steht für die Messung der Fassadenhöhe an einem einzelnen Fassadenabschnitt. Der Wert des Gebäudes folgt daraus.",
+    "@language": "de"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -11774,6 +11888,12 @@
     "@id": "https://w3id.org/ivhb/ableitung#fensterBegrenztRaumRezept"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet ein Fenster mit dem Raum, den es belichtet.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -11972,6 +12092,12 @@
    },
    {
     "@id": "https://w3id.org/ivhb/ableitung#wandBegrenztRaum_B1"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet eine Wand mit einem Raum, den sie begrenzt.",
+    "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#geo3d": [
@@ -12231,6 +12357,12 @@
     "@id": "https://w3id.org/ivhb/ableitung#raumflaeche_B1"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Grundrissfläche eines Raums in m².",
+    "@language": "de"
+   }
+  ],
   "https://w3id.org/ivhb/ableitung#geo3d": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#raumflaecheRezept"
@@ -12410,6 +12542,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Gruppe gehört zum Gebäude",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet eine Gruppe von Bauteilen mit dem Gebäude, zu dem sie gehört.",
     "@language": "de"
    }
   ],
@@ -12691,6 +12829,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt Bauteile, die über dem betrachteten Bauteil liegen.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -12712,6 +12856,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Mindesthöhe",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt die lichte Höhe, ab der eine Fläche mitgezählt wird.",
     "@language": "de"
    }
   ],
@@ -12829,6 +12979,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Messparameter mit dem Abstand in m, der bei einem Geometrieschritt gilt.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -12850,6 +13006,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Datenquelle",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt die Daten, aus denen ein Schritt liest, zum Beispiel das Terrain.",
     "@language": "de"
    }
   ],
@@ -12877,6 +13039,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt die Bauteile, auf die ein Geometrieschritt angewendet wird, zum Beispiel die Aussenwände.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -12898,6 +13066,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Basisoperation",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Geometrieschritt, den eine Messvorschrift verwendet.",
     "@language": "de"
    }
   ],
@@ -13075,6 +13249,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt das Verfahren, mit dem ein Rechenschritt seinen Wert bestimmt.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -13228,6 +13408,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Messparameter, bis zu welchem Anteil des Fassadenabschnitts ein Rücksprung als unbedeutend gilt.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -13249,6 +13435,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "unbedeutende Rücksprünge schliessen bis zur Tiefe (m)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Messparameter, bis zu welcher Tiefe ein Rücksprung als unbedeutend gilt.",
     "@language": "de"
    }
   ],
@@ -13276,6 +13468,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Messparameter, bis zu welcher Lücke sich fast berührende Wandzüge als verbunden gelten.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -13297,6 +13495,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "kleinste Fläche eines Baukörpers (m²)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Messparameter, ab welcher Fläche ein Umriss als eigener Baukörper zählt.",
     "@language": "de"
    }
   ],
@@ -13324,6 +13528,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Messparameter, wie stark der Umriss beim Glätten kleiner Knicke abweichen darf.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -13345,6 +13555,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Spalten schliessen bis (m)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Messparameter, bis zu welcher Breite Spalten zwischen Wänden geschlossen werden.",
     "@language": "de"
    }
   ],

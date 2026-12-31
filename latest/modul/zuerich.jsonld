@@ -4075,6 +4075,12 @@
     "@id": "https://w3id.org/ivhb/ableitung#fassadenHoeheSeiteRezept"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Steht für die Messung der Fassadenhöhe an einem einzelnen Fassadenabschnitt. Der Wert des Gebäudes folgt daraus.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -6421,6 +6427,12 @@
    },
    {
     "@value": "Begründung: Angabe zu Fundstellen und Rechtswerten (Artikel, Randtitel, Status); macht die Herkunft eines Werts im Bericht lesbar.",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Sagt im Bericht, wie sicher ein Grenzwert ist. Fehlt die Angabe, stammt er aus dem Gesetzestext.",
     "@language": "de"
    }
   ]

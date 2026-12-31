@@ -4,7 +4,7 @@ Maschinenlesbare Fassung der harmonisierten Baubegriffe der Schweiz (IVHB, Anhan
 Mass aus einem IFC-Modell entsteht, die Regeln des Kantons Zürich (PBG, ABV) und die IFC-Merkmale, die eine automatische Prüfung
 eines Baugesuchs aus einem BIM-Modell braucht.
 
-Eingefroren: Version 1.0 (11.12.2026). Neueste Fassung unter `latest/`: 1.0.1 (19.12.2026). Autoren: Liane Keller ([@DPPIP3](https://github.com/DPPIP3)) und David Müller ([@BIMAEC](https://github.com/BIMAEC)), MSc VDC FHNW, HS 2026.
+Eingefroren: Version 1.0 (11.12.2026). Neueste Fassung unter `latest/`: 1.0.1 (31.12.2026). Autoren: Liane Keller ([@DPPIP3](https://github.com/DPPIP3)) und David Müller ([@BIMAEC](https://github.com/BIMAEC)), MSc VDC FHNW, HS 2026.
 
 Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den
 SIA wieder. Massgebend ist immer der Rechtstext.

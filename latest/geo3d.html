@@ -51,7 +51,7 @@ svg{max-width:100%;height:auto}
 </nav>
 <main>
 <h1>Werkzeug: 3D-Geometrie als Funktionen und Baukörper</h1>
-<p class="unter">Version 1.0.1, Stand 2026-12-19 · Nicht amtlich</p>
+<p class="unter">Version 1.0.1, Stand 2026-12-31 · Nicht amtlich</p>
 <dl class="kopf">
 <dt>Autoren</dt><dd>Liane Keller (<a href="https://github.com/DPPIP3">@DPPIP3</a>) und David Müller (<a href="https://github.com/BIMAEC">@BIMAEC</a>), MSc VDC FHNW, HS 2026.</dd>
 <dt>Diese Version</dt><dd><a href="../1.0.1/geo3d.html">https://w3id.org/ivhb/1.0.1/geo3d</a></dd>
@@ -63,9 +63,9 @@ svg{max-width:100%;height:auto}
 <dt>Lizenz</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a></dd>
 </dl>
 <h2 id="abschnitt-zusammenfassung">Zusammenfassung</h2>
-<p>Werkzeug: 3D-Geometrie als Funktionen und Baukörper Teil der Ontologie in Schicht 2 Werkzeug.</p>
+<p>Werkzeug: 3D-Geometrie als Funktionen und Baukörper</p>
 <h2 id="abschnitt-1">1. Status</h2>
-<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 1.0.1, Stand 2026-12-19.</p>
+<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 1.0.1, Stand 2026-12-31.</p>
 <p>Die Version 1.0.1 ist ein eingefrorener Stand. Spätere Änderungen erscheinen unter einer neuen Version.</p>
 <p>Status in der Ontologie: Vorschlag</p>
 <h2 id="abschnitt-2">2. Übersicht</h2>
@@ -84,10 +84,9 @@ svg{max-width:100%;height:auto}
 <h3>3.1 geo3d:Baukoerper</h3>
 <p><code>https://w3id.org/ivhb/geo3d#Baukoerper</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
-<p><em>Baukörper</em> – <em>Definition fehlt</em></p>
+<p><em>Baukörper</em> – Teil eines Gebäudes mit eigener Fassadenflucht aus den Aussenwänden; als Aussenwand gilt ein Element mit IsExternal.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Teil eines Gebäudes mit eigener Fassadenflucht aus den Aussenwänden; als Aussenwand gilt ein Element mit IsExternal.</td></tr>
 <tr><th>skos:editorialNote</th><td>Grenze: angebaute Teile im gemeinsamen Umriss werden nur getrennt, wenn ihre Aussenwände an einem Raum mit nur Nebennutzfläche innerhalb der Masse der Kleinbauten und Anbauten liegen (geo3d:anbauWand); sonst zählen sie zum Hauptgebäude (z. B. ein Wintergarten am Hauptbau).<br>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 <tr><th>ivhba:benoetigt</th><td><a href="geo3d.html#umrissQuelle">geo3d:umrissQuelle</a></td></tr>
 <tr><th>ivhba:geo3d</th><td><a href="ableitung.html#baukoerperRezept">ivhba:baukoerperRezept</a></td></tr>
@@ -97,10 +96,9 @@ svg{max-width:100%;height:auto}
 <h3>3.2 geo3d:Funktion</h3>
 <p><code>https://w3id.org/ivhb/geo3d#Funktion</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
-<p><em>SPARQL-Funktion von geo3d</em> – <em>Definition fehlt</em></p>
+<p><em>SPARQL-Funktion von geo3d</em> – Funktion zur Geometrie, die eine Abfrage als geo3d:&lt;name&gt;(…) aufruft; die Argumente sind Geometrien (geo:wktLiteral, EPSG:2056) oder Zahlen.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Funktion zur Geometrie, die eine Abfrage als geo3d:&lt;name&gt;(…) aufruft; die Argumente sind Geometrien (geo:wktLiteral, EPSG:2056) oder Zahlen.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -110,21 +108,19 @@ svg{max-width:100%;height:auto}
 <h3>4.1 geo3d:anbauRaum</h3>
 <p><code>https://w3id.org/ivhb/geo3d#anbauRaum</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>Raum mit nur Nebennutzfläche, an dem eine Anbauwand liegt</em> – <em>Definition fehlt</em></p>
+<p><em>Raum mit nur Nebennutzfläche, an dem eine Anbauwand liegt</em> – Verbindet eine geo3d:anbauWand mit ihrem Raum; Wände und Räume ergeben zusammen den Grundriss des angebauten Teils.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="ivhb.html#Aussenwand">ivhb:Aussenwand</a></td></tr>
-<tr><th>rdfs:comment</th><td>Verbindet eine geo3d:anbauWand mit ihrem Raum; Wände und Räume ergeben zusammen den Grundriss des angebauten Teils.</td></tr>
 </tbody></table></div>
 </section>
 <section id="dach">
 <h3>4.2 geo3d:dach</h3>
 <p><code>https://w3id.org/ivhb/geo3d#dach</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>Dachelement, das zum Baukörper zählt</em> – <em>Definition fehlt</em></p>
+<p><em>Dachelement, das zum Baukörper zählt</em> – Dachelement, das zum Baukörper zählt.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="geo3d.html#Baukoerper">geo3d:Baukoerper</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Dachelement, das zum Baukörper zählt.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 <tr><th>ivhba:benoetigt</th><td><a href="geo3d.html#Baukoerper">geo3d:Baukoerper</a></td></tr>
 <tr><th>ivhba:geo3d</th><td><a href="ableitung.html#dachRezept">ivhba:dachRezept</a></td></tr>
@@ -134,7 +130,7 @@ svg{max-width:100%;height:auto}
 <h3>4.3 geo3d:dachElement</h3>
 <p><code>https://w3id.org/ivhb/geo3d#dachElement</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>eigenes Dachelement eines Baukörpers aus der Dachprojektion</em> – <em>Definition fehlt</em></p>
+<p><em>eigenes Dachelement eines Baukörpers aus der Dachprojektion</em> – Verbindet einen Baukörper, dessen Umriss aus dem Dach bestimmt ist, mit einem Bauteil seines Dachs.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="geo3d.html#Baukoerper">geo3d:Baukoerper</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
@@ -145,11 +141,10 @@ svg{max-width:100%;height:auto}
 <h3>4.4 geo3d:kroneWand</h3>
 <p><code>https://w3id.org/ivhb/geo3d#kroneWand</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>Aussenwand, deren Krone beim Baukörper zählt</em> – <em>Definition fehlt</em></p>
+<p><em>Aussenwand, deren Krone beim Baukörper zählt</em> – Aussenwand, deren Krone beim Baukörper zählt.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="geo3d.html#Baukoerper">geo3d:Baukoerper</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Aussenwand, deren Krone beim Baukörper zählt.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 <tr><th>ivhba:benoetigt</th><td><a href="geo3d.html#Baukoerper">geo3d:Baukoerper</a></td></tr>
 <tr><th>ivhba:geo3d</th><td><a href="ableitung.html#kroneWandRezept">ivhba:kroneWandRezept</a></td></tr>
@@ -159,11 +154,10 @@ svg{max-width:100%;height:auto}
 <h3>4.5 geo3d:seite</h3>
 <p><code>https://w3id.org/ivhb/geo3d#seite</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>Seite der Fassadenflucht</em> – <em>Definition fehlt</em></p>
+<p><em>Seite der Fassadenflucht</em> – Seite der Fassadenflucht; ihre Lage steht in geo:asWKT (LINESTRING).</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="geo3d.html#Baukoerper">geo3d:Baukoerper</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Seite der Fassadenflucht; ihre Lage steht in geo:asWKT (LINESTRING).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -171,12 +165,11 @@ svg{max-width:100%;height:auto}
 <h3>4.6 geo3d:zusammengebautMit</h3>
 <p><code>https://w3id.org/ivhb/geo3d#zusammengebautMit</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a>, <a href="http://www.w3.org/2002/07/owl#SymmetricProperty">owl:SymmetricProperty</a></p>
-<p><em>zusammengebaut mit</em> – <em>Definition fehlt</em></p>
+<p><em>zusammengebaut mit</em> – Zwei Baukörper mit Hauptnutzfläche oder grösser, bei denen eine Seite des einen an einer Seite des andern anliegt (§ 31 Abs. 2 ABV «einseitig oder mehrseitig»). Eine Ecke allein genügt nicht.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="geo3d.html#Baukoerper">geo3d:Baukoerper</a></td></tr>
 <tr><th>Range</th><td><a href="geo3d.html#Baukoerper">geo3d:Baukoerper</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Zwei Baukörper mit Hauptnutzfläche oder grösser, bei denen eine Seite des einen an einer Seite des andern anliegt (§ 31 Abs. 2 ABV «einseitig oder mehrseitig»). Eine Ecke allein genügt nicht.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 <tr><th>ivhba:benoetigt</th><td><a href="geo3d.html#Baukoerper">geo3d:Baukoerper</a>, <a href="ivhb.html#Anbaute">ivhb:Anbaute</a></td></tr>
 <tr><th>ivhba:geo3d</th><td><a href="ableitung.html#zusammengebautRezept">ivhba:zusammengebautRezept</a></td></tr>
@@ -186,10 +179,9 @@ svg{max-width:100%;height:auto}
 <h3>4.7 ifcm:schicht</h3>
 <p><code>https://w3id.org/ivhb/ifcm#schicht</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>hat Schicht</em> – <em>Definition fehlt</em></p>
+<p><em>hat Schicht</em> – Verbindet ein Element mit einer seiner Materialschichten.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Verbindet ein Element mit einer seiner Materialschichten.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -199,11 +191,10 @@ svg{max-width:100%;height:auto}
 <h3>5.1 geo3d:anbauWand</h3>
 <p><code>https://w3id.org/ivhb/geo3d#anbauWand</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Aussenwand eines angebauten Teils im gemeinsamen Umriss (Anbaute, nicht in der Fassadenflucht des Hauptgebäudes)</em> – <em>Definition fehlt</em></p>
+<p><em>Aussenwand eines angebauten Teils im gemeinsamen Umriss (Anbaute, nicht in der Fassadenflucht des Hauptgebäudes)</em> – Wahr für eine Aussenwand an einem Raum mit nur Nebennutzfläche, innerhalb der Masse der Kleinbauten und Anbauten; der Teil wird ein eigener Baukörper (ivhba:anbauWandRezept).</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
 <tr><th>Fundstelle</th><td>IVHB Anhang 1, Ziffer 2.3; § 2a Abs. 2 ABV</td></tr>
-<tr><th>rdfs:comment</th><td>Wahr für eine Aussenwand an einem Raum mit nur Nebennutzfläche, innerhalb der Masse der Kleinbauten und Anbauten; der Teil wird ein eigener Baukörper (ivhba:anbauWandRezept).</td></tr>
 <tr><th>ivhba:benoetigt</th><td><a href="ableitung.html#azAnrechenbar">ivhba:azAnrechenbar</a></td></tr>
 <tr><th>ivhba:geo3d</th><td><a href="ableitung.html#anbauWandRezept">ivhba:anbauWandRezept</a></td></tr>
 </tbody></table></div>
@@ -212,7 +203,7 @@ svg{max-width:100%;height:auto}
 <h3>5.2 geo3d:aussen</h3>
 <p><code>https://w3id.org/ivhb/geo3d#aussen</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>äussere Ringe der Fassadenflucht (GEOMETRYCOLLECTION)</em> – <em>Definition fehlt</em></p>
+<p><em>äussere Ringe der Fassadenflucht (GEOMETRYCOLLECTION)</em> – Äussere Ränder der Fassadenflucht aller Baukörper, von oben gesehen.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
@@ -223,11 +214,10 @@ svg{max-width:100%;height:auto}
 <h3>5.3 geo3d:bodenTreffer</h3>
 <p><code>https://w3id.org/ivhb/geo3d#bodenTreffer</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Bodentreffer je Rasterpunkt eines Raums (MULTIPOINT Z)</em> – <em>Definition fehlt</em></p>
+<p><em>Bodentreffer je Rasterpunkt eines Raums (MULTIPOINT Z)</em> – Höhe des Bodens je Rasterpunkt eines Raums, für die lichte Höhe.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Höhe des Bodens je Rasterpunkt eines Raums, für die lichte Höhe.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -235,7 +225,7 @@ svg{max-width:100%;height:auto}
 <h3>5.4 geo3d:dachLbFalsch</h3>
 <p><code>https://w3id.org/ivhb/geo3d#dachLbFalsch</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Zahl der gezählten Dachelemente ohne LoadBearing = wahr (Hinweis)</em> – <em>Definition fehlt</em></p>
+<p><em>Zahl der gezählten Dachelemente ohne LoadBearing = wahr (Hinweis)</em> – Zahl der mitgezählten Dachbauteile, die im Modell nicht als tragend gekennzeichnet sind. Grundlage für einen Hinweis.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="geo3d.html#Baukoerper">geo3d:Baukoerper</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#integer">xsd:integer</a></td></tr>
@@ -247,11 +237,10 @@ svg{max-width:100%;height:auto}
 <h3>5.5 geo3d:deckeTreffer</h3>
 <p><code>https://w3id.org/ivhb/geo3d#deckeTreffer</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Deckentreffer über den Bodentreffern (MULTIPOINT ZM, M = Abstand)</em> – <em>Definition fehlt</em></p>
+<p><em>Deckentreffer über den Bodentreffern (MULTIPOINT ZM, M = Abstand)</em> – Höhe der Decke über den Bodentreffern, mit dem Abstand als M-Wert (lichte Höhe).</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Höhe der Decke über den Bodentreffern, mit dem Abstand als M-Wert (lichte Höhe).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 <tr><th>ivhba:geo3d</th><td><a href="ableitung.html#lichteTrefferRezept">ivhba:lichteTrefferRezept</a></td></tr>
 </tbody></table></div>
@@ -260,7 +249,7 @@ svg{max-width:100%;height:auto}
 <h3>5.6 geo3d:fassadenHoeheRoh</h3>
 <p><code>https://w3id.org/ivhb/geo3d#fassadenHoeheRoh</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Fassadenhöhe der Seite, ungerundet (der Wert je Gebäude rundet das Maximum einmal)</em> – <em>Definition fehlt</em></p>
+<p><em>Fassadenhöhe der Seite, ungerundet (der Wert je Gebäude rundet das Maximum einmal)</em> – Fassadenhöhe einer Seite in m, ohne Rundung.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#double">xsd:double</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
@@ -271,7 +260,7 @@ svg{max-width:100%;height:auto}
 <h3>5.7 geo3d:innen</h3>
 <p><code>https://w3id.org/ivhb/geo3d#innen</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>innere Ringe der Fassadenflucht (GEOMETRYCOLLECTION)</em> – <em>Definition fehlt</em></p>
+<p><em>innere Ringe der Fassadenflucht (GEOMETRYCOLLECTION)</em> – Innere Ränder der Fassadenflucht, zum Beispiel die Wände eines zurückversetzten Attikageschosses oder eines Innenhofs.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
@@ -282,7 +271,7 @@ svg{max-width:100%;height:auto}
 <h3>5.8 geo3d:laenge</h3>
 <p><code>https://w3id.org/ivhb/geo3d#laenge</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Länge der Seite (m)</em> – <em>Definition fehlt</em></p>
+<p><em>Länge der Seite (m)</em> – Länge der Gebäudeseite im Grundriss, in m.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#double">xsd:double</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
@@ -293,11 +282,10 @@ svg{max-width:100%;height:auto}
 <h3>5.9 geo3d:nebenbauKandidat</h3>
 <p><code>https://w3id.org/ivhb/geo3d#nebenbauKandidat</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Dachelement ausserhalb der Fassadenflucht, Projektion berührt die Flucht nicht (oder Dach einer Anbauwand)</em> – <em>Definition fehlt</em></p>
+<p><em>Dachelement ausserhalb der Fassadenflucht, Projektion berührt die Flucht nicht (oder Dach einer Anbauwand)</em> – Wahr für ein Dachelement ausserhalb der Fassadenflucht, dessen Projektion die Flucht nicht berührt, oder für das Dach einer Anbauwand.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Wahr für ein Dachelement ausserhalb der Fassadenflucht, dessen Projektion die Flucht nicht berührt, oder für das Dach einer Anbauwand.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 <tr><th>ivhba:benoetigt</th><td><a href="geo3d.html#umriss">geo3d:umriss</a></td></tr>
 <tr><th>ivhba:geo3d</th><td><a href="ableitung.html#nebenbauKandidatRezept">ivhba:nebenbauKandidatRezept</a></td></tr>
@@ -307,11 +295,10 @@ svg{max-width:100%;height:auto}
 <h3>5.10 geo3d:nebenbauWand</h3>
 <p><code>https://w3id.org/ivhb/geo3d#nebenbauWand</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Aussenwand, die ein Dach ausserhalb des ersten Wandumrisses trägt (Wand eines Anbaus, nicht in der Fassadenflucht)</em> – <em>Definition fehlt</em></p>
+<p><em>Aussenwand, die ein Dach ausserhalb des ersten Wandumrisses trägt (Wand eines Anbaus, nicht in der Fassadenflucht)</em> – Wahr für eine Aussenwand eines Anbaus, die ein Dach ausserhalb des ersten Wandumrisses trägt.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Wahr für eine Aussenwand eines Anbaus, die ein Dach ausserhalb des ersten Wandumrisses trägt.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 <tr><th>ivhba:geo3d</th><td><a href="ableitung.html#nebenbauWandRezept">ivhba:nebenbauWandRezept</a></td></tr>
 </tbody></table></div>
@@ -320,7 +307,7 @@ svg{max-width:100%;height:auto}
 <h3>5.11 geo3d:nr</h3>
 <p><code>https://w3id.org/ivhb/geo3d#nr</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Nummer des Baukörpers oder der Seite</em> – <em>Definition fehlt</em></p>
+<p><em>Nummer des Baukörpers oder der Seite</em> – Laufende Nummer, die Baukörper und Seiten unterscheidet.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
@@ -330,11 +317,10 @@ svg{max-width:100%;height:auto}
 <h3>5.12 geo3d:oberkante</h3>
 <p><code>https://w3id.org/ivhb/geo3d#oberkante</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Oberkante der Dachkonstruktion entlang der Seite (MULTIPOINT Z)</em> – <em>Definition fehlt</em></p>
+<p><em>Oberkante der Dachkonstruktion entlang der Seite (MULTIPOINT Z)</em> – Oberkante der Dachkonstruktion entlang einer Seite, nur an Seiten, die für die Höhe zählen.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Oberkante der Dachkonstruktion entlang einer Seite, nur an Seiten, die für die Höhe zählen.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -342,11 +328,10 @@ svg{max-width:100%;height:auto}
 <h3>5.13 geo3d:oberkanteTrauf</h3>
 <p><code>https://w3id.org/ivhb/geo3d#oberkanteTrauf</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Oberkante über den Traufteilen einer giebelseitigen Seite (MULTILINESTRING Z)</em> – <em>Definition fehlt</em></p>
+<p><em>Oberkante über den Traufteilen einer giebelseitigen Seite (MULTILINESTRING Z)</em> – Die Strecken einer giebelseitigen Seite, über denen die Oberkante der Dachkonstruktion waagrecht läuft (geo3d:traufTeil), mit der Höhe der Proben.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Die Strecken einer giebelseitigen Seite, über denen die Oberkante der Dachkonstruktion waagrecht läuft (geo3d:traufTeil), mit der Höhe der Proben.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -354,7 +339,7 @@ svg{max-width:100%;height:auto}
 <h3>5.14 geo3d:umriss</h3>
 <p><code>https://w3id.org/ivhb/geo3d#umriss</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Fassadenflucht (POLYGON)</em> – <em>Definition fehlt</em></p>
+<p><em>Fassadenflucht (POLYGON)</em> – Umriss eines Baukörpers von oben, gebildet aus der Flucht seiner Aussenwände oder, bei Nebenbauten ohne geschlossene Wände, aus dem Dach.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="geo3d.html#Baukoerper">geo3d:Baukoerper</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
@@ -368,7 +353,7 @@ svg{max-width:100%;height:auto}
 <h3>5.15 geo3d:umrissQuelle</h3>
 <p><code>https://w3id.org/ivhb/geo3d#umrissQuelle</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Herkunft des Umrisses («Dachprojektion»; ohne = Fassadenflucht)</em> – <em>Definition fehlt</em></p>
+<p><em>Herkunft des Umrisses («Dachprojektion»; ohne = Fassadenflucht)</em> – Sagt, dass der Umriss aus dem Dach bestimmt ist. Fehlt die Angabe, stammt er aus den Aussenwänden.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="geo3d.html#Baukoerper">geo3d:Baukoerper</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
@@ -381,11 +366,10 @@ svg{max-width:100%;height:auto}
 <h3>5.16 geo3d:umrissVorlaeufig</h3>
 <p><code>https://w3id.org/ivhb/geo3d#umrissVorlaeufig</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>erster Umriss (POLYGON), nur für den Abruf des Terrains</em> – <em>Definition fehlt</em></p>
+<p><em>erster Umriss (POLYGON), nur für den Abruf des Terrains</em> – Umriss wie geo3d:umriss, aber aus allen Aussenwänden, auch denen unter dem Terrain. Nur für den Abruf des Terrains und der Nachbarn; keine Messung liest ihn.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Umriss wie geo3d:umriss, aber aus allen Aussenwänden, auch denen unter dem Terrain. Nur für den Abruf des Terrains und der Nachbarn; keine Messung liest ihn.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung; das Terrain wird über den Umriss geholt, der endgültige Umriss braucht aber das Terrain.</td></tr>
 <tr><th>ivhba:benoetigt</th><td><a href="geo3d.html#nebenbauWand">geo3d:nebenbauWand</a></td></tr>
 <tr><th>ivhba:geo3d</th><td><a href="ableitung.html#umrissVorlaeufigRezept">ivhba:umrissVorlaeufigRezept</a></td></tr>
@@ -395,11 +379,10 @@ svg{max-width:100%;height:auto}
 <h3>5.17 geo3d:unterniveauTeil</h3>
 <p><code>https://w3id.org/ivhb/geo3d#unterniveauTeil</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Aussenwand oder Platte, die höchstens das zulässige Mass einer Unterniveaubaute über das Terrain ragt (nicht in der Fassadenflucht, kein Vorsprung)</em> – <em>Definition fehlt</em></p>
+<p><em>Aussenwand oder Platte, die höchstens das zulässige Mass einer Unterniveaubaute über das Terrain ragt (nicht in der Fassadenflucht, kein Vorsprung)</em> – Wahr für eine Aussenwand oder Platte, deren Oberkante an keiner Probe mehr als ivhb:ZH_Unterniveaubaute_Ueberragen über dem massgebenden Terrain liegt. Die Wand bildet keine Fassadenflucht, die Platte keinen Vorsprung; der Baukörper ist das Gebäude darüber.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
 <tr><th>Fundstelle</th><td>§ 2c ABV</td></tr>
-<tr><th>rdfs:comment</th><td>Wahr für eine Aussenwand oder Platte, deren Oberkante an keiner Probe mehr als ivhb:ZH_Unterniveaubaute_Ueberragen über dem massgebenden Terrain liegt. Die Wand bildet keine Fassadenflucht, die Platte keinen Vorsprung; der Baukörper ist das Gebäude darüber.</td></tr>
 <tr><th>skos:editorialNote</th><td>Auslegung, nicht amtlich bestätigt: Teile eines Gebäudes, die nur bis zum Mass einer Unterniveaubaute über das Terrain ragen (z. B. eine Tiefgarage unter dem Haus), bestimmen die Fassadenflucht nicht.</td></tr>
 <tr><th>ivhba:benoetigt</th><td><a href="geo3d.html#umrissVorlaeufig">geo3d:umrissVorlaeufig</a><br><a href="ivhb.html#MassgebendesTerrain">ivhb:MassgebendesTerrain</a></td></tr>
 <tr><th>ivhba:geo3d</th><td><a href="ableitung.html#unterniveauTeilRezept">ivhba:unterniveauTeilRezept</a></td></tr>
@@ -409,7 +392,7 @@ svg{max-width:100%;height:auto}
 <h3>5.18 geo3d:vorsprungTeil</h3>
 <p><code>https://w3id.org/ivhb/geo3d#vorsprungTeil</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Teile vor der Seite ausserhalb der Fassadenflucht, die zum Gebäude zählen: tiefer als ivhba:MP_Vorsprung_Tiefe alle (Platten, Dach), breiter als ivhba:MP_Vorsprung_Anteil der Seite die Platten (lotrecht vor der Seite; Regel ivhba:vorsprungRezept)</em> – <em>Definition fehlt</em></p>
+<p><em>Teile vor der Seite ausserhalb der Fassadenflucht, die zum Gebäude zählen: tiefer als ivhba:MP_Vorsprung_Tiefe alle (Platten, Dach), breiter als ivhba:MP_Vorsprung_Anteil der Seite die Platten (lotrecht vor der Seite; Regel ivhba:vorsprungRezept)</em> – Fläche vor der Fassade, die wegen ihrer Tiefe oder Breite zum Gebäude zählt, zum Beispiel ein tiefer Balkon.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
@@ -421,7 +404,7 @@ svg{max-width:100%;height:auto}
 <h3>5.19 geo3d:wandzone</h3>
 <p><code>https://w3id.org/ivhb/geo3d#wandzone</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Umriss + ivhba:MP_Nebenbau_Wandzone (Krone)</em> – <em>Definition fehlt</em></p>
+<p><em>Umriss + ivhba:MP_Nebenbau_Wandzone (Krone)</em> – Umriss eines Baukörpers aus dem Dach, um eine kleine Zugabe erweitert. Damit werden die Wände gefunden, deren Krone zu ihm gehört.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="geo3d.html#Baukoerper">geo3d:Baukoerper</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
@@ -433,12 +416,11 @@ svg{max-width:100%;height:auto}
 <h3>5.20 geo3d:zone</h3>
 <p><code>https://w3id.org/ivhb/geo3d#zone</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Umriss + 3 m</em> – <em>Definition fehlt</em></p>
+<p><em>Umriss + 3 m</em> – Bereich, in dem Dach- und Wandelemente zum Baukörper gehören.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="geo3d.html#Baukoerper">geo3d:Baukoerper</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Bereich, in dem Dach- und Wandelemente zum Baukörper gehören.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -446,12 +428,11 @@ svg{max-width:100%;height:auto}
 <h3>5.21 geo3d:zoneBoden</h3>
 <p><code>https://w3id.org/ivhb/geo3d#zoneBoden</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Umriss + 0.5 m</em> – <em>Definition fehlt</em></p>
+<p><em>Umriss + 0.5 m</em> – Bereich, in dem Geschossböden zum Baukörper zählen (Kniestock).</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="geo3d.html#Baukoerper">geo3d:Baukoerper</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Bereich, in dem Geschossböden zum Baukörper zählen (Kniestock).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -459,7 +440,7 @@ svg{max-width:100%;height:auto}
 <h3>5.22 geo3d:zurueck</h3>
 <p><code>https://w3id.org/ivhb/geo3d#zurueck</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>zurückversetzte Ringe (Attika)</em> – <em>Definition fehlt</em></p>
+<p><em>zurückversetzte Ringe (Attika)</em> – Innere Ränder des Baukörpers, die nicht auf seinem Umriss liegen, zum Beispiel ein zurückversetztes Attikageschoss oder ein Innenhof.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="geo3d.html#Baukoerper">geo3d:Baukoerper</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
@@ -471,7 +452,7 @@ svg{max-width:100%;height:auto}
 <h3>5.23 ifcm:dicke</h3>
 <p><code>https://w3id.org/ivhb/ifcm#dicke</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Dicke (m)</em> – <em>Definition fehlt</em></p>
+<p><em>Dicke (m)</em> – Dicke einer Bauteilschicht in m.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
@@ -482,11 +463,10 @@ svg{max-width:100%;height:auto}
 <h3>5.24 ifcm:name</h3>
 <p><code>https://w3id.org/ivhb/ifcm#name</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Name von Schicht und Material</em> – <em>Definition fehlt</em></p>
+<p><em>Name von Schicht und Material</em> – Name von Schicht und Material.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Name von Schicht und Material.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -494,11 +474,10 @@ svg{max-width:100%;height:auto}
 <h3>5.25 ifcm:vonOben</h3>
 <p><code>https://w3id.org/ivhb/ifcm#vonOben</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Rang von oben</em> – <em>Definition fehlt</em></p>
+<p><em>Rang von oben</em> – Rang der Schicht von oben, nach der Richtung des Schichtaufbaus (DirectionSense von IfcMaterialLayerSetUsage).</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#integer">xsd:integer</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Rang der Schicht von oben, nach der Richtung des Schichtaufbaus (DirectionSense von IfcMaterialLayerSetUsage).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -506,7 +485,7 @@ svg{max-width:100%;height:auto}
 <h3>5.26 ifcm:vonUnten</h3>
 <p><code>https://w3id.org/ivhb/ifcm#vonUnten</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Rang von unten</em> – <em>Definition fehlt</em></p>
+<p><em>Rang von unten</em> – Platz einer Bauteilschicht in der Reihenfolge von unten nach oben.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#integer">xsd:integer</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
@@ -519,19 +498,15 @@ svg{max-width:100%;height:auto}
 <h3>6.1 bk:Dachprojektion</h3>
 <p><code>https://w3id.org/ivhb/baukasten#Dachprojektion</code></p>
 <p class="typ">a <a href="baukasten.html#Operation">bk:Operation</a></p>
-<p><em>Umrisse aus der Projektion getragener Netze</em></p>
-<div class="t"><table><tbody>
-<tr><th>rdfs:comment</th><td>Umrisse aus der Projektion getragener Dachnetze ausserhalb der Fassadenflucht; sich schneidende Projektionen werden vereinigt, zu kleine Teile fallen weg.</td></tr>
-</tbody></table></div>
+<p><em>Umrisse aus der Projektion getragener Netze</em> – Umrisse aus der Projektion getragener Dachnetze ausserhalb der Fassadenflucht; sich schneidende Projektionen werden vereinigt, zu kleine Teile fallen weg.</p>
+
 </section>
 <section id="Fassadenflucht">
 <h3>6.2 bk:Fassadenflucht</h3>
 <p><code>https://w3id.org/ivhb/baukasten#Fassadenflucht</code></p>
 <p class="typ">a <a href="baukasten.html#Operation">bk:Operation</a></p>
-<p><em>Fassadenflucht aus den Aussenwänden</em></p>
-<div class="t"><table><tbody>
-<tr><th>rdfs:comment</th><td>Umriss der Aussenwände im Grundriss: offene Wandzüge zu Ringen verbunden, kleine Spalten geschlossen, vereinfacht; zu kleine Teile fallen weg.</td></tr>
-</tbody></table></div>
+<p><em>Fassadenflucht aus den Aussenwänden</em> – Umriss der Aussenwände im Grundriss: offene Wandzüge zu Ringen verbunden, kleine Spalten geschlossen, vereinfacht; zu kleine Teile fallen weg.</p>
+
 </section>
 <section id="abstand2D">
 <h3>6.3 geo3d:abstand2D</h3>
@@ -1972,7 +1947,7 @@ svg{max-width:100%;height:auto}
 <h3>7.1 ivhba:beruehrung</h3>
 <p><code>https://w3id.org/ivhb/ableitung#beruehrung</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>sich berührende offene Wandzüge verbinden bis (m)</em> – <em>Definition fehlt</em></p>
+<p><em>sich berührende offene Wandzüge verbinden bis (m)</em> – Nennt den Messparameter, bis zu welcher Lücke sich fast berührende Wandzüge als verbunden gelten.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
@@ -1982,7 +1957,7 @@ svg{max-width:100%;height:auto}
 <h3>7.2 ivhba:mindestflaeche</h3>
 <p><code>https://w3id.org/ivhb/ableitung#mindestflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>kleinste Fläche eines Baukörpers (m²)</em> – <em>Definition fehlt</em></p>
+<p><em>kleinste Fläche eines Baukörpers (m²)</em> – Nennt den Messparameter, ab welcher Fläche ein Umriss als eigener Baukörper zählt.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
@@ -1992,7 +1967,7 @@ svg{max-width:100%;height:auto}
 <h3>7.3 ivhba:ruecksprungAnteil</h3>
 <p><code>https://w3id.org/ivhb/ableitung#ruecksprungAnteil</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>unbedeutende Rücksprünge schliessen bis zum Anteil des Fassadenabschnitts</em> – <em>Definition fehlt</em></p>
+<p><em>unbedeutende Rücksprünge schliessen bis zum Anteil des Fassadenabschnitts</em> – Nennt den Messparameter, bis zu welchem Anteil des Fassadenabschnitts ein Rücksprung als unbedeutend gilt.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
@@ -2002,7 +1977,7 @@ svg{max-width:100%;height:auto}
 <h3>7.4 ivhba:ruecksprungTiefe</h3>
 <p><code>https://w3id.org/ivhb/ableitung#ruecksprungTiefe</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>unbedeutende Rücksprünge schliessen bis zur Tiefe (m)</em> – <em>Definition fehlt</em></p>
+<p><em>unbedeutende Rücksprünge schliessen bis zur Tiefe (m)</em> – Nennt den Messparameter, bis zu welcher Tiefe ein Rücksprung als unbedeutend gilt.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
@@ -2012,7 +1987,7 @@ svg{max-width:100%;height:auto}
 <h3>7.5 ivhba:schliessen</h3>
 <p><code>https://w3id.org/ivhb/ableitung#schliessen</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Spalten schliessen bis (m)</em> – <em>Definition fehlt</em></p>
+<p><em>Spalten schliessen bis (m)</em> – Nennt den Messparameter, bis zu welcher Breite Spalten zwischen Wänden geschlossen werden.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
@@ -2022,7 +1997,7 @@ svg{max-width:100%;height:auto}
 <h3>7.6 ivhba:vereinfachen</h3>
 <p><code>https://w3id.org/ivhb/ableitung#vereinfachen</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Toleranz der Vereinfachung (m)</em> – <em>Definition fehlt</em></p>
+<p><em>Toleranz der Vereinfachung (m)</em> – Nennt den Messparameter, wie stark der Umriss beim Glätten kleiner Knicke abweichen darf.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
@@ -2032,7 +2007,7 @@ svg{max-width:100%;height:auto}
 <h3>7.7 geo3d:eingang</h3>
 <p><code>https://w3id.org/ivhb/geo3d#eingang</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Eingang</em> – <em>Definition fehlt</em></p>
+<p><em>Eingang</em> – Beschreibt, welche Angaben eine Messfunktion braucht.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
@@ -2042,7 +2017,7 @@ svg{max-width:100%;height:auto}
 <h3>7.8 geo3d:ergebnis</h3>
 <p><code>https://w3id.org/ivhb/geo3d#ergebnis</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Ergebnis</em> – <em>Definition fehlt</em></p>
+<p><em>Ergebnis</em> – Beschreibt, was eine Messfunktion liefert.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
@@ -2052,10 +2027,9 @@ svg{max-width:100%;height:auto}
 <h3>7.9 geo3d:setztUm</h3>
 <p><code>https://w3id.org/ivhb/geo3d#setztUm</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>setzt die Basisoperation um</em> – <em>Definition fehlt</em></p>
+<p><em>setzt die Basisoperation um</em> – Die Basisoperation des Geometrie-Baukastens (bk:), die eine Funktion umsetzt.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Die Basisoperation des Geometrie-Baukastens (bk:), die eine Funktion umsetzt.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>

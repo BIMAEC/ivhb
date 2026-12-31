@@ -643,6 +643,7 @@ ivhba:unbebauteParzellenflaeche a owl:DatatypeProperty;
     rdfs:range xsd:decimal;
     qudt:hasUnit unit:M2;
     rdfs:label "Parzelle ohne die Umrisse der Baukörper (m²)"@de;
+    rdfs:comment "Fläche der Parzelle in m², die von keinem Baukörper des Modells bedeckt ist."@de;
     ivhba:aufloesung 0.01;
     ivhba:benoetigt geo3d:Baukoerper;
     ivhba:geo3d ivhba:unbebauteParzellenflaecheRezept;
@@ -652,6 +653,7 @@ ivhba:bodenArt a owl:DatatypeProperty;
     rdfs:domain ivhba:Bodenflaeche;
     rdfs:range xsd:string;
     rdfs:label "Art der Bodenbedeckung, wie die Quelle sie nennt"@de;
+    rdfs:comment "Bezeichnung der Bodenbedeckung, wie sie in den Geodaten steht, zum Beispiel Gartenanlage."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:Bodenflaeche a owl:Class;
@@ -672,18 +674,21 @@ ivhba:abschlussAussen a owl:DatatypeProperty;
     rdfs:domain ivhba:UeberdeckterTeil;
     rdfs:range xsd:boolean;
     rdfs:label "überdeckter Teil hat aussen einen Abschluss"@de;
+    rdfs:comment "Wahr, wenn ein überdeckter Teil ausserhalb des Gebäudeumrisses auf seiner Aussenseite einen Abschluss hat, zum Beispiel eine Wand."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:imUmriss a owl:DatatypeProperty;
     rdfs:domain ivhba:UeberdeckterTeil;
     rdfs:range xsd:boolean;
     rdfs:label "überdeckter Teil liegt im Umriss"@de;
+    rdfs:comment "Wahr, wenn mindestens die Hälfte des überdeckten Teils innerhalb des Gebäudeumrisses liegt, zum Beispiel bei einer Loggia."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:gebaeudeUmriss a owl:DatatypeProperty;
     rdfs:domain bot:Building;
     rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral>;
     rdfs:label "Umriss des Gebäudes (vereinigte Umrisse der Baukörper)"@de;
+    rdfs:comment "Umriss des ganzen Gebäudes von oben: die Umrisse aller Baukörper mit Dach zu einer Fläche vereinigt."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:volumenUmriss a owl:DatatypeProperty;
@@ -691,6 +696,7 @@ ivhba:volumenUmriss a owl:DatatypeProperty;
     rdfs:range xsd:decimal;
     qudt:hasUnit unit:M3;
     rdfs:label "Bauvolumen über dem Umriss"@de;
+    rdfs:comment "Volumen des Gebäudes über dem massgebenden Terrain in m³, nur innerhalb des Gebäudeumrisses gezählt."@de;
     ivhba:benoetigt ivhb:MassgebendesTerrain, geo3d:umriss, geo3d:dach;
     ivhba:aufloesung 0.001;
     ivhba:geo3d ivhba:volumenUmrissRezept;
@@ -700,23 +706,27 @@ ivhba:teilFlaeche a owl:DatatypeProperty;
     rdfs:domain ivhba:UeberdeckterTeil;
     rdfs:range xsd:decimal;
     qudt:hasUnit unit:M2;
+    rdfs:comment "Grundrissfläche des überdeckten Teils in m²."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:teilVolumen a owl:DatatypeProperty;
     rdfs:domain ivhba:UeberdeckterTeil;
     rdfs:range xsd:decimal;
     qudt:hasUnit unit:M3;
+    rdfs:comment "Volumen des überdeckten Teils in m³."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:umgrenzungsanteil a owl:DatatypeProperty;
     rdfs:domain ivhba:UeberdeckterTeil;
     rdfs:range xsd:decimal;
     rdfs:label "Anteil des Umrisses an einem Abschluss"@de;
+    rdfs:comment "Anteil des Rands eines überdeckten Teils, der durch Wände oder andere Abschlüsse geschlossen ist. 0 heisst ganz offen, 1 ganz geschlossen."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:teilVon a owl:ObjectProperty;
     rdfs:domain ivhba:UeberdeckterTeil;
     rdfs:range bot:Building;
+    rdfs:comment "Verbindet einen überdeckten Teil mit dem Gebäude, zu dem er gehört."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:UeberdeckterTeil a owl:Class;
@@ -732,6 +742,7 @@ ivhba:huellvolumen a owl:DatatypeProperty;
     rdfs:range xsd:decimal;
     qudt:hasUnit unit:M3;
     rdfs:label "Volumen über dem massgebenden Terrain, mit offenen Teilen (m³)"@de;
+    rdfs:comment "Volumen des Gebäudes über dem massgebenden Terrain in m³. Offene, überdeckte Teile sind mitgezählt."@de;
     ivhba:benoetigt ivhb:MassgebendesTerrain, geo3d:umriss;
     ivhba:aufloesung 0.001;
     ivhba:geo3d ivhba:huellvolumenRezept;
@@ -1311,10 +1322,12 @@ ivhba:Rezept a owl:Class;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:Verfahren a owl:Class;
     rdfs:label "Verfahren einer Ableitung"@de;
+    rdfs:comment "Art, wie ein Rechenschritt seinen Wert bestimmt: aus dem Modell gelesen, aus anderen Massen berechnet oder an der Geometrie gemessen."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:Ableitung a owl:Class;
     rdfs:label "Ableitung (eine Stufe der Messvorschrift)"@de;
+    rdfs:comment "Ein Rechenschritt, der aus Angaben des Modells oder aus anderen Massen einen neuen Wert bestimmt."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:Urteil a ivhba:Regelart;
@@ -1359,12 +1372,14 @@ ivhba:dachaufbautenBreite a owl:DatatypeProperty;
     qudt:hasUnit unit:M;
     rdfs:label "Gesamtbreite der Dachaufbauten an der Seite"@de;
     dct:source "Eigene Festlegung"@de;
+    rdfs:comment "Breite aller gezählten Dachaufbauten zusammen, gemessen entlang der Seite, in m."@de;
     skos:editorialNote "Begründung: Zählgrösse oder Messgrösse am Gebäude, aus der Messung; die IVHB nennt die Begriffe, die Zahl als eigene Grösse legt die Prüfung fest."@de.
 ivhba:flachdachAufbautenBreite a owl:DatatypeProperty;
     rdfs:range xsd:decimal;
     qudt:hasUnit unit:M;
     rdfs:label "Gesamtbreite der Dachaufbauten bei Flachdach an der Seite"@de;
     dct:source "Eigene Festlegung"@de;
+    rdfs:comment "Breite aller gezählten Aufbauten auf einem Flachdach zusammen, gemessen entlang der Seite, in m."@de;
     skos:editorialNote "Begründung: Zählgrösse oder Messgrösse am Gebäude, aus der Messung; die IVHB nennt die Begriffe, die Zahl als eigene Grösse legt die Prüfung fest."@de.
 ivhba:bruestungOberkante a owl:DatatypeProperty;
     rdfs:domain ivhb:Fassadenabschnitt;
@@ -1406,6 +1421,7 @@ ivhba:flaeche a owl:DatatypeProperty;
     qudt:hasUnit unit:M2;
     rdfs:label "Fläche der Parzelle (amtliche Vermessung)"@de;
     dct:source "Eigene Festlegung"@de;
+    rdfs:comment "Fläche der Parzelle in m², wie sie die amtliche Vermessung nennt."@de;
     skos:editorialNote "Begründung: Rohfakt aus den Kontextdaten (amtliche Vermessung, Nutzungsplanung); trennt die gelieferte Angabe vom Begriff der IVHB, der daraus folgt."@de.
 ivhba:AVGebaeude a owl:Class;
     rdfs:label "Gebäude der amtlichen Vermessung"@de;
@@ -1839,6 +1855,7 @@ ivhba:fassadenHoeheSeite a owl:AnnotationProperty;
     rdfs:label "Fassadenhöhe je Fassadenabschnitt (Regelknoten)"@de;
     ivhba:benoetigt ivhb:giebelseite, ivhb:MassgebendesTerrain, ivhb:absturzsicherungAn, ivhb:dachNeigung;
     ivhba:geo3d ivhba:fassadenHoeheSeiteRezept;
+    rdfs:comment "Steht für die Messung der Fassadenhöhe an einem einzelnen Fassadenabschnitt. Der Wert des Gebäudes folgt daraus."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar."@de.
 ivhba:Fassadenflucht_Rezept ivhba:ruecksprungTiefe ivhb:ZH_MP_UnbedeutendRueckspringend_Tiefe;
@@ -1962,6 +1979,7 @@ ivhba:fensterBegrenztRaum a owl:AnnotationProperty;
     rdfs:label "Fenster begrenzt den Raum"@de;
     ivhb:gemessenAn ifc43:IfcWindow;
     ivhba:geo3d ivhba:fensterBegrenztRaumRezept;
+    rdfs:comment "Verbindet ein Fenster mit dem Raum, den es belichtet."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:DQ_GrundstuecksflaecheAusAV a sh:NodeShape;
@@ -1988,6 +2006,7 @@ ivhba:flaecheInnerhalbAussenwaende a owl:AnnotationProperty;
     ivhba:benoetigt ivhb:istAussenwand;
     ivhba:aufloesung 0.001;
     ivhba:ableitung _:n3-205;
+    rdfs:comment "Fläche eines Geschosses innerhalb der Aussenwände, in m²."@de;
     ivhba:benoetigt geo3d:Baukoerper;
     ivhba:geo3d ivhba:flaecheInnerhalbAussenwaendeRezept;
     dct:source "Eigene Festlegung"@de;
@@ -2006,6 +2025,7 @@ ivhba:wandBegrenztRaum a owl:AnnotationProperty;
     rdfs:label "begrenzt den Raum"@de;
     ivhb:gemessenAn ifc43:IfcWall;
     ivhba:ableitung ivhba:wandBegrenztRaum_A1, ivhba:wandBegrenztRaum_B1;
+    rdfs:comment "Verbindet eine Wand mit einem Raum, den sie begrenzt."@de;
     ivhba:geo3d ivhba:wandBegrenztRaumRezept;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
@@ -2050,6 +2070,7 @@ ivhba:raumflaeche ivhba:imPruefeingang true;
     ivhba:fokusFilter "FILTER EXISTS { ?this a ivhba:Nutzungsraum }";
     ivhba:aufloesung 0.001;
     ivhba:ableitung ivhba:raumflaeche_B1;
+    rdfs:comment "Grundrissfläche eines Raums in m²."@de;
     ivhba:geo3d ivhba:raumflaecheRezept;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
@@ -2058,6 +2079,7 @@ ivhba:azAnrechenbar ivhba:imPruefeingang true;
     rdfs:label "für die AZ anrechenbar"@de;
     ivhb:gemessenAn bot:Space;
     ivhba:fokusFilter "FILTER EXISTS { ?this a ivhba:Nutzungsraum }";
+    rdfs:comment "Wahr, wenn die Fläche des Raums zur Ausnützungsziffer zählt."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:imPruefeingang a owl:AnnotationProperty;
@@ -2088,6 +2110,7 @@ ivhba:inGruppe a owl:AnnotationProperty;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:von a owl:AnnotationProperty;
     rdfs:label "Gruppe gehört zum Gebäude"@de;
+    rdfs:comment "Verbindet eine Gruppe von Bauteilen mit dem Gebäude, zu dem sie gehört."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:auswahl a owl:AnnotationProperty;
@@ -2131,10 +2154,12 @@ ivhba:raster a owl:AnnotationProperty;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:darueber a owl:AnnotationProperty;
     rdfs:label "Elemente darüber"@de;
+    rdfs:comment "Nennt Bauteile, die über dem betrachteten Bauteil liegen."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:mindesthoehe a owl:AnnotationProperty;
     rdfs:label "Mindesthöhe"@de;
+    rdfs:comment "Nennt die lichte Höhe, ab der eine Fläche mitgezählt wird."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:wandzone a owl:AnnotationProperty;
@@ -2154,18 +2179,22 @@ ivhba:hausAbstand a owl:AnnotationProperty;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:abstand a owl:AnnotationProperty;
     rdfs:label "Abstand (m)"@de;
+    rdfs:comment "Nennt den Messparameter mit dem Abstand in m, der bei einem Geometrieschritt gilt."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:quelle a owl:AnnotationProperty;
     rdfs:label "Datenquelle"@de;
+    rdfs:comment "Nennt die Daten, aus denen ein Schritt liest, zum Beispiel das Terrain."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:auf a owl:AnnotationProperty;
     rdfs:label "angewendet auf"@de;
+    rdfs:comment "Nennt die Bauteile, auf die ein Geometrieschritt angewendet wird, zum Beispiel die Aussenwände."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:operation a owl:AnnotationProperty;
     rdfs:label "Basisoperation"@de;
+    rdfs:comment "Nennt den Geometrieschritt, den eine Messvorschrift verwendet."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:bestimmtDurch a owl:AnnotationProperty;
@@ -2195,6 +2224,7 @@ ivhba:benoetigt a owl:AnnotationProperty;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:verfahren a owl:AnnotationProperty;
     rdfs:label "Verfahren"@de;
+    rdfs:comment "Nennt das Verfahren, mit dem ein Rechenschritt seinen Wert bestimmt."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:regel a owl:AnnotationProperty;
@@ -2217,26 +2247,32 @@ ivhba:ableitung a owl:AnnotationProperty;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 ivhba:ruecksprungAnteil a owl:AnnotationProperty;
     rdfs:label "unbedeutende Rücksprünge schliessen bis zum Anteil des Fassadenabschnitts"@de;
+    rdfs:comment "Nennt den Messparameter, bis zu welchem Anteil des Fassadenabschnitts ein Rücksprung als unbedeutend gilt."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn."@de.
 ivhba:ruecksprungTiefe a owl:AnnotationProperty;
     rdfs:label "unbedeutende Rücksprünge schliessen bis zur Tiefe (m)"@de;
+    rdfs:comment "Nennt den Messparameter, bis zu welcher Tiefe ein Rücksprung als unbedeutend gilt."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn."@de.
 ivhba:beruehrung a owl:AnnotationProperty;
     rdfs:label "sich berührende offene Wandzüge verbinden bis (m)"@de;
+    rdfs:comment "Nennt den Messparameter, bis zu welcher Lücke sich fast berührende Wandzüge als verbunden gelten."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn."@de.
 ivhba:mindestflaeche a owl:AnnotationProperty;
     rdfs:label "kleinste Fläche eines Baukörpers (m²)"@de;
+    rdfs:comment "Nennt den Messparameter, ab welcher Fläche ein Umriss als eigener Baukörper zählt."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn."@de.
 ivhba:vereinfachen a owl:AnnotationProperty;
     rdfs:label "Toleranz der Vereinfachung (m)"@de;
+    rdfs:comment "Nennt den Messparameter, wie stark der Umriss beim Glätten kleiner Knicke abweichen darf."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn."@de.
 ivhba:schliessen a owl:AnnotationProperty;
     rdfs:label "Spalten schliessen bis (m)"@de;
+    rdfs:comment "Nennt den Messparameter, bis zu welcher Breite Spalten zwischen Wänden geschlossen werden."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn."@de.
 ivhba:ids_10 a ivhba:IdsSpezifikation;

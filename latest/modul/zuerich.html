@@ -53,7 +53,7 @@ svg{max-width:100%;height:auto}
 </nav>
 <main>
 <h1>Kanton Zürich: Begriffe, Parameter, Regeln und Wortlaut PBG/ABV (Erweiterung der IVHB)</h1>
-<p class="unter">Version 1.0.1, Stand 2026-12-19 · Nicht amtlich</p>
+<p class="unter">Version 1.0.1, Stand 2026-12-31 · Nicht amtlich</p>
 <dl class="kopf">
 <dt>Autoren</dt><dd>Liane Keller (<a href="https://github.com/DPPIP3">@DPPIP3</a>) und David Müller (<a href="https://github.com/BIMAEC">@BIMAEC</a>), MSc VDC FHNW, HS 2026.</dd>
 <dt>Diese Version</dt><dd><a href="../../1.0.1/modul/zuerich.html">https://w3id.org/ivhb/1.0.1/modul/zuerich</a></dd>
@@ -65,9 +65,9 @@ svg{max-width:100%;height:auto}
 <dt>Lizenz</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a></dd>
 </dl>
 <h2 id="abschnitt-zusammenfassung">Zusammenfassung</h2>
-<p>Kanton Zürich: Begriffe, Parameter, Regeln und Wortlaut PBG/ABV (Erweiterung der IVHB) Teil der Ontologie in Schicht 3 Kanton.</p>
+<p>Kanton Zürich: Begriffe, Parameter, Regeln und Wortlaut PBG/ABV (Erweiterung der IVHB)</p>
 <h2 id="abschnitt-1">1. Status</h2>
-<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 1.0.1, Stand 2026-12-19.</p>
+<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 1.0.1, Stand 2026-12-31.</p>
 <p>Die Version 1.0.1 ist ein eingefrorener Stand. Spätere Änderungen erscheinen unter einer neuen Version.</p>
 <p>Status in der Ontologie: Vorschlag</p>
 <h2 id="abschnitt-2">2. Übersicht</h2>
@@ -145,10 +145,9 @@ svg{max-width:100%;height:auto}
 <h3>3.6 ivhb:KantonaleAbweichung</h3>
 <p><code>https://w3id.org/ivhb#KantonaleAbweichung</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
-<p><em>Kantonale Abweichung</em> – <em>Definition fehlt</em></p>
+<p><em>Kantonale Abweichung</em> – Ein kantonaler Begriff, der anstelle eines harmonisierten IVHB-Regelungsgegenstands verwendet wird, ohne diesem zu widersprechen. Grundlage im Kanton Zürich: Beschluss des Interkantonalen Organs (IOHB) vom 15. Januar 2009 (Leitfaden ZH 2017 S. 45).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Ein kantonaler Begriff, der anstelle eines harmonisierten IVHB-Regelungsgegenstands verwendet wird, ohne diesem zu widersprechen. Grundlage im Kanton Zürich: Beschluss des Interkantonalen Organs (IOHB) vom 15. Januar 2009 (Leitfaden ZH 2017 S. 45).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung).</td></tr>
 </tbody></table></div>
 </section>
@@ -156,23 +155,21 @@ svg{max-width:100%;height:auto}
 <h3>3.7 ivhb:Kernzone ⊑ ivhb:Bauzone</h3>
 <p><code>https://w3id.org/ivhb#Kernzone</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
-<p><em>Kernzone</em> – <em>Definition fehlt</em></p>
+<p><em>Kernzone</em> – Angabe der Zonendatei (aus der BZO). Nur für die lichte Höhe, § 304 Abs. 2 und 3 PBG.</p>
 <div class="t"><table><tbody>
 <tr><th>Oberklasse</th><td><a href="../ivhb.html#Bauzone">ivhb:Bauzone</a></td></tr>
 <tr><th>Fundstelle</th><td>§ 50 PBG</td></tr>
-<tr><th>rdfs:comment</th><td>Angabe der Zonendatei (aus der BZO). Nur für die lichte Höhe, § 304 Abs. 2 und 3 PBG.</td></tr>
 </tbody></table></div>
 </section>
 <section id="Sanitaerraum">
 <h3>3.8 ivhb:Sanitaerraum ⊑ sia416:Flaechenart</h3>
 <p><code>https://w3id.org/ivhb#Sanitaerraum</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
-<p><em>Sanitärraum</em> – <em>Definition fehlt</em></p>
+<p><em>Sanitärraum</em> – Bad, Dusche, WC ausserhalb einer Wohnung: Teil der NNF (7.1); für die Zürcher AZ trotzdem anrechenbar (§ 255 Abs. 2 PBG). Ein Sanitärraum in der Wohnung ist Hauptnutzfläche (HNF 1.1) und wird als HNF klassiert.</p>
 <div class="t"><table><tbody>
 <tr><th>Oberklasse</th><td><a href="../sia416.html#Flaechenart">sia416:Flaechenart</a></td></tr>
 <tr><th>Fundstelle</th><td>SIA d0165, NNF 7.1; Richtlinie Flächennachweis, Baudirektion Kanton Zürich, HBA-IMA, V1.1 vom 28.8.2025, S. 5</td></tr>
 <tr><th>sia416:teilVon</th><td><a href="../sia416.html#Nebennutzflaeche">sia416:Nebennutzflaeche</a></td></tr>
-<tr><th>rdfs:comment</th><td>Bad, Dusche, WC ausserhalb einer Wohnung: Teil der NNF (7.1); für die Zürcher AZ trotzdem anrechenbar (§ 255 Abs. 2 PBG). Ein Sanitärraum in der Wohnung ist Hauptnutzfläche (HNF 1.1) und wird als HNF klassiert.</td></tr>
 </tbody></table></div>
 </section>
 <section id="Ueberbauungsart">
@@ -211,10 +208,9 @@ svg{max-width:100%;height:auto}
 <h3>3.12 ivhb:WertStatus</h3>
 <p><code>https://w3id.org/ivhb#WertStatus</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
-<p><em>Status eines Werts</em> – <em>Definition fehlt</em></p>
+<p><em>Status eines Werts</em> – Wie sicher ein Rechtswert ist. Ohne Angabe: aus dem Gesetzestext übernommen.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Wie sicher ein Rechtswert ist. Ohne Angabe: aus dem Gesetzestext übernommen.</td></tr>
 <tr><th>skos:editorialNote</th><td>Einordnung der Rechtswerte nach ihrer Sicherheit, kein Rechtsbegriff.<br>Begründung: Angabe zu Fundstellen und Rechtswerten (Artikel, Randtitel, Status); macht die Herkunft eines Werts im Bericht lesbar.</td></tr>
 </tbody></table></div>
 </section>
@@ -222,10 +218,9 @@ svg{max-width:100%;height:auto}
 <h3>3.13 ivhb:ZuercherMass</h3>
 <p><code>https://w3id.org/ivhb#ZuercherMass</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
-<p><em>Zürcher Mass</em> – <em>Definition fehlt</em></p>
+<p><em>Zürcher Mass</em> – Ein Zahlenwert, den das Zürcher Recht (PBG, ABV) für ein «zulässiges Mass» der IVHB festlegt. Referenz und Dokumentation, kein Grenzwert der Prüfung: geprüft wird gegen die Grenzwerte (ivhb:Grenzwert) des Kantons und der Gemeinden.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Ein Zahlenwert, den das Zürcher Recht (PBG, ABV) für ein «zulässiges Mass» der IVHB festlegt. Referenz und Dokumentation, kein Grenzwert der Prüfung: geprüft wird gegen die Grenzwerte (ivhb:Grenzwert) des Kantons und der Gemeinden.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung).</td></tr>
 </tbody></table></div>
 </section>
@@ -233,35 +228,32 @@ svg{max-width:100%;height:auto}
 <h3>3.14 ivhba:GewaesserabstandslinieGis ⊑ ivhb:Gewaesserabstandslinie</h3>
 <p><code>https://w3id.org/ivhb/ableitung#GewaesserabstandslinieGis</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
-<p><em>Gewässerabstandslinie (Rohfakt aus Geodaten)</em> – <em>Definition fehlt</em></p>
+<p><em>Gewässerabstandslinie (Rohfakt aus Geodaten)</em> – Rohfakt: Gewässerabstandslinie in Kraft aus der Umgebung der Parzelle (GIS-ZH OGDZHWFS), LINESTRING in EPSG:2056, das Gewässer (Seite der Wirksamkeit) links («rechts» umgedreht). Laden, nicht Messen.</p>
 <div class="t"><table><tbody>
 <tr><th>Oberklasse</th><td><a href="../ivhb.html#Gewaesserabstandslinie">ivhb:Gewaesserabstandslinie</a></td></tr>
 <tr><th>Fundstelle</th><td>§ 67 PBG</td></tr>
 <tr><th>skos:editorialNote</th><td>Umsetzung: Ebene nach ivhba:Kontext_gewaesserabstandslinien.<br>Offen: In den 6 Gemeinden keine Linie, Richtung und Attribute darum nicht an Daten geprüft.<br>Abgrenzung und Messweise sind eine eigene Festlegung.</td></tr>
-<tr><th>rdfs:comment</th><td>Rohfakt: Gewässerabstandslinie in Kraft aus der Umgebung der Parzelle (GIS-ZH OGDZHWFS), LINESTRING in EPSG:2056, das Gewässer (Seite der Wirksamkeit) links («rechts» umgedreht). Laden, nicht Messen.</td></tr>
 </tbody></table></div>
 </section>
 <section id="WaldabstandslinieGis">
 <h3>3.15 ivhba:WaldabstandslinieGis ⊑ ivhb:Waldabstandslinie</h3>
 <p><code>https://w3id.org/ivhb/ableitung#WaldabstandslinieGis</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
-<p><em>Waldabstandslinie (Rohfakt aus Geodaten)</em> – <em>Definition fehlt</em></p>
+<p><em>Waldabstandslinie (Rohfakt aus Geodaten)</em> – Rohfakt: Waldabstandslinie in Kraft um die Parzelle (GIS-ZH), LINESTRING in EPSG:2056, so gerichtet, dass der Wald (Seite der Wirksamkeit) links liegt; «rechts» wird umgedreht. Laden, nicht Messen.</p>
 <div class="t"><table><tbody>
 <tr><th>Oberklasse</th><td><a href="../ivhb.html#Waldabstandslinie">ivhb:Waldabstandslinie</a></td></tr>
 <tr><th>Fundstelle</th><td>§ 66 PBG</td></tr>
 <tr><th>skos:editorialNote</th><td>Umsetzung: Ebene nach ivhba:Kontext_waldabstandslinien.<br>Auslegung, nicht amtlich bestätigt: Nicht als Unterklasse von ivhb:Baulinie geführt (§ 66 PBG nennt sie Abstandslinie).<br>D.8<br>Abgrenzung und Messweise sind eine eigene Festlegung.</td></tr>
-<tr><th>rdfs:comment</th><td>Rohfakt: Waldabstandslinie in Kraft um die Parzelle (GIS-ZH), LINESTRING in EPSG:2056, so gerichtet, dass der Wald (Seite der Wirksamkeit) links liegt; «rechts» wird umgedreht. Laden, nicht Messen.</td></tr>
 </tbody></table></div>
 </section>
 <section id="Waldgrenze">
 <h3>3.16 ivhba:Waldgrenze</h3>
 <p><code>https://w3id.org/ivhb/ableitung#Waldgrenze</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#Class">owl:Class</a></p>
-<p><em>Waldgrenze (forstrechtlich)</em> – <em>Definition fehlt</em></p>
+<p><em>Waldgrenze (forstrechtlich)</em> – Rohfakt: forstrechtliche Waldgrenze in Kraft aus der Umgebung der Parzelle (GIS-ZH OGDZHWFS), LINESTRING in EPSG:2056, Richtung wie geliefert (die Ebene hat keine Wirksamkeit). Bezug für ivhb:waldAbstand, wo keine Waldabstandslinie gilt. Laden, nicht Messen.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>§ 262 Abs. 1 PBG</td></tr>
 <tr><th>skos:editorialNote</th><td>Umsetzung: Ebene nach ivhba:Kontext_waldgrenzen., Abgrenzung und Messweise sind eine eigene Festlegung.</td></tr>
-<tr><th>rdfs:comment</th><td>Rohfakt: forstrechtliche Waldgrenze in Kraft aus der Umgebung der Parzelle (GIS-ZH OGDZHWFS), LINESTRING in EPSG:2056, Richtung wie geliefert (die Ebene hat keine Wirksamkeit). Bezug für ivhb:waldAbstand, wo keine Waldabstandslinie gilt. Laden, nicht Messen.</td></tr>
 </tbody></table></div>
 </section>
 <h2 id="abschnitt-4">4. Objekteigenschaften (7)</h2>
@@ -270,12 +262,11 @@ svg{max-width:100%;height:auto}
 <h3>4.1 ivhb:nurUeberVerkehrsraum</h3>
 <p><code>https://w3id.org/ivhb#nurUeberVerkehrsraum</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>Gebäudeabstand nur über Verkehrsraum</em> – <em>Definition fehlt</em></p>
+<p><em>Gebäudeabstand nur über Verkehrsraum</em> – An der Seite, je Gebäudeabstandsmass: alle Abstände dieser Art messen über den durch Verkehrsbaulinien gesicherten Raum (ivhb:ueberVerkehrsraum), und die Seite steht nicht über einer Verkehrsbaulinie. Das Mass ist an der Seite «nicht anwendbar».</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
 <tr><th>Range</th><td><a href="../ivhb.html#Pruefgroesse">ivhb:Pruefgroesse</a></td></tr>
 <tr><th>Fundstelle</th><td>§ 272 PBG</td></tr>
-<tr><th>rdfs:comment</th><td>An der Seite, je Gebäudeabstandsmass: alle Abstände dieser Art messen über den durch Verkehrsbaulinien gesicherten Raum (ivhb:ueberVerkehrsraum), und die Seite steht nicht über einer Verkehrsbaulinie. Das Mass ist an der Seite «nicht anwendbar».</td></tr>
 <tr><th>skos:editorialNote</th><td>Abgrenzung und Messweise sind eine eigene Festlegung.</td></tr>
 </tbody></table></div>
 </section>
@@ -283,19 +274,18 @@ svg{max-width:100%;height:auto}
 <h3>4.2 ivhb:ueberbauungsart</h3>
 <p><code>https://w3id.org/ivhb#ueberbauungsart</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>Überbauungsart</em> – <em>Definition fehlt</em></p>
+<p><em>Überbauungsart</em> – Was die BZO für die Zone festlegt (Bau- und Zonenordnung). Fehlt die Angabe, gilt ivhb:OffeneUeberbauung (§ 286 Abs. 1 PBG).</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Bauzone">ivhb:Bauzone</a></td></tr>
 <tr><th>Range</th><td><a href="../ivhb.html#Ueberbauungsart">ivhb:Ueberbauungsart</a></td></tr>
 <tr><th>Fundstelle</th><td>§ 286 PBG</td></tr>
-<tr><th>rdfs:comment</th><td>Was die BZO für die Zone festlegt (Bau- und Zonenordnung). Fehlt die Angabe, gilt ivhb:OffeneUeberbauung (§ 286 Abs. 1 PBG).</td></tr>
 </tbody></table></div>
 </section>
 <section id="wertStatus">
 <h3>4.3 ivhb:wertStatus</h3>
 <p><code>https://w3id.org/ivhb#wertStatus</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>Status des Werts</em> – <em>Definition fehlt</em></p>
+<p><em>Status des Werts</em> – Sagt im Bericht, wie sicher ein Grenzwert ist. Fehlt die Angabe, stammt er aus dem Gesetzestext.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Grenzwert">ivhb:Grenzwert</a></td></tr>
 <tr><th>Range</th><td><a href="../ivhb.html#WertStatus">ivhb:WertStatus</a></td></tr>
@@ -307,11 +297,10 @@ svg{max-width:100%;height:auto}
 <h3>4.4 ivhba:dachaufbauAusgenommen</h3>
 <p><code>https://w3id.org/ivhb/ableitung#dachaufbauAusgenommen</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>ausgenommene Wand über dem Dach</em> – <em>Definition fehlt</em></p>
+<p><em>ausgenommene Wand über dem Dach</em> – An der Seite: jede Wand, die wie ein Dachaufbau über dem Dach steht, aber nach ihrem Namen (ivhba:MP_Dachaufbau_Ausnahme) nicht zählt.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>An der Seite: jede Wand, die wie ein Dachaufbau über dem Dach steht, aber nach ihrem Namen (ivhba:MP_Dachaufbau_Ausnahme) nicht zählt.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: nennt die Bauteile, die ein Mass ausnimmt, damit das Urteil am Modell nachprüfbar ist. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -319,11 +308,10 @@ svg{max-width:100%;height:auto}
 <h3>4.5 ivhba:dachaufbauPruefen</h3>
 <p><code>https://w3id.org/ivhb/ableitung#dachaufbauPruefen</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>Element über dem Flachdach zum Prüfen</em> – <em>Definition fehlt</em></p>
+<p><em>Element über dem Flachdach zum Prüfen</em> – An der Seite: jedes Element, das über dem Flachdach steht, aber weder als Aussenwand gezählt noch als Kamin, Solaranlage oder technisch bedingter Aufbau ausgenommen ist. Ob es ein Dachaufbau ist, prüft der Mensch; kein Urteil.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>An der Seite: jedes Element, das über dem Flachdach steht, aber weder als Aussenwand gezählt noch als Kamin, Solaranlage oder technisch bedingter Aufbau ausgenommen ist. Ob es ein Dachaufbau ist, prüft der Mensch; kein Urteil.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: zeigt Elemente über dem Flachdach, die die Prüfung nicht einordnen kann, damit der Mensch sie prüft. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -331,12 +319,11 @@ svg{max-width:100%;height:auto}
 <h3>4.6 ivhba:dachaufbauWand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#dachaufbauWand</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>gezählte Wand eines Dachaufbaus</em> – <em>Definition fehlt</em></p>
+<p><em>gezählte Wand eines Dachaufbaus</em> – An der Seite: jede Wand, die als Dachaufbau in ivhb:dachaufbautenAnteil zählt.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhba:elementVon</th><td><a href="../ivhb.html#dachaufbautenAnteil">ivhb:dachaufbautenAnteil</a></td></tr>
-<tr><th>rdfs:comment</th><td>An der Seite: jede Wand, die als Dachaufbau in ivhb:dachaufbautenAnteil zählt.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: nennt die Bauteile, die in ein Mass eingehen, damit das Urteil am Modell nachprüfbar ist. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -344,12 +331,11 @@ svg{max-width:100%;height:auto}
 <h3>4.7 ivhba:teilVorSeite</h3>
 <p><code>https://w3id.org/ivhb/ableitung#teilVorSeite</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>Seite vor dem Teil</em> – <em>Definition fehlt</em></p>
+<p><em>Seite vor dem Teil</em> – Am überdeckten Teil ausserhalb des Umrisses: die Seite seines Gebäudes mit dem kleinsten Abstand (geo3d:abstand2D). Nur Anzeige.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ableitung.html#UeberdeckterTeil">ivhba:UeberdeckterTeil</a></td></tr>
 <tr><th>Range</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Am überdeckten Teil ausserhalb des Umrisses: die Seite seines Gebäudes mit dem kleinsten Abstand (geo3d:abstand2D). Nur Anzeige.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: ordnet einen Vorsprung im Bauvolumen seiner Seite zu. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -428,14 +414,13 @@ svg{max-width:100%;height:auto}
 <h3>5.4 ivhb:azGeschossflaecheAngerechnet</h3>
 <p><code>https://w3id.org/ivhb#azGeschossflaecheAngerechnet</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>an die AZ angerechnete Geschossfläche (nach § 255 Abs. 3)</em> – <em>Definition fehlt</em></p>
+<p><em>an die AZ angerechnete Geschossfläche (nach § 255 Abs. 3)</em> – Angerechnete Fläche je Geschoss: in Vollgeschossen die ganze ivhb:azGeschossflaeche, in Dach-, Attika- und Untergeschossen nur den Teil über der Normalgeschossfläche; ein Geschoss, das als Vollgeschoss angerechnet ist, ganz (§ 9 ABV). Ohne zulässige AZ oder Vollgeschosszahl die ganze Fläche.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="https://w3id.org/bot#Storey">bot:Storey</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
 <tr><th>Fundstelle</th><td>PBG ZH § 255 Abs. 3</td></tr>
 <tr><th>qudt:hasUnit</th><td><a href="http://qudt.org/vocab/unit/M2">unit:M2</a></td></tr>
 <tr><th>skos:editorialNote</th><td>Umsetzung: Rechnen_AZ_Geschossflaeche.</td></tr>
-<tr><th>rdfs:comment</th><td>Angerechnete Fläche je Geschoss: in Vollgeschossen die ganze ivhb:azGeschossflaeche, in Dach-, Attika- und Untergeschossen nur den Teil über der Normalgeschossfläche; ein Geschoss, das als Vollgeschoss angerechnet ist, ganz (§ 9 ABV). Ohne zulässige AZ oder Vollgeschosszahl die ganze Fläche.</td></tr>
 <tr><th>ivhba:benoetigt</th><td><a href="../ivhb.html#azGeschossflaeche">ivhb:azGeschossflaeche</a><br><a href="../ivhb.html#Dachgeschoss">ivhb:Dachgeschoss</a><br><a href="../ivhb.html#Attikageschoss">ivhb:Attikageschoss</a><br><a href="../ivhb.html#Untergeschoss">ivhb:Untergeschoss</a><br><a href="../ableitung.html#azAnrechenbar">ivhba:azAnrechenbar</a><br><a href="../ivhb.html#anrechenbareGrundstuecksflaeche">ivhb:anrechenbareGrundstuecksflaeche</a></td></tr>
 <tr><th>ivhb:bezugMass</th><td><a href="../ivhb.html#ausnuetzungsziffer">ivhb:ausnuetzungsziffer</a><br><a href="../ivhb.html#vollgeschossZahl">ivhb:vollgeschossZahl</a></td></tr>
 </tbody></table></div>
@@ -444,13 +429,12 @@ svg{max-width:100%;height:auto}
 <h3>5.5 ivhb:baulinieVorSeite</h3>
 <p><code>https://w3id.org/ivhb#baulinieVorSeite</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Verkehrsbaulinie vor der Seite</em> – <em>Definition fehlt</em></p>
+<p><em>Verkehrsbaulinie vor der Seite</em> – Messwert je Seite: zwischen der Seite und dem Parzellenrand davor liegt auf der ganzen Seite eine Verkehrsbaulinie. Dann ist der Grenzabstand an der Seite nicht massgebend (§ 264 Abs. 1 PBG). Nur «wahr» steht im Graphen.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
 <tr><th>Fundstelle</th><td>§ 264 Abs. 1 PBG</td></tr>
 <tr><th>Rolle im Data Dictionary</th><td>Messgrösse</td></tr>
-<tr><th>rdfs:comment</th><td>Messwert je Seite: zwischen der Seite und dem Parzellenrand davor liegt auf der ganzen Seite eine Verkehrsbaulinie. Dann ist der Grenzabstand an der Seite nicht massgebend (§ 264 Abs. 1 PBG). Nur «wahr» steht im Graphen.</td></tr>
 <tr><th>ivhba:imPruefeingang</th><td>true</td></tr>
 <tr><th>ivhba:benoetigt</th><td><a href="../geo3d.html#Baukoerper">geo3d:Baukoerper</a><br><a href="../ivhb.html#baulinienAbstand">ivhb:baulinienAbstand</a></td></tr>
 <tr><th>ivhba:geo3d</th><td><a href="../ableitung.html#baulinieVorSeiteRezept">ivhba:baulinieVorSeiteRezept</a></td></tr>
@@ -542,12 +526,11 @@ svg{max-width:100%;height:auto}
 <h3>5.10 ivhb:gebaeudeAbstandUeberEcke</h3>
 <p><code>https://w3id.org/ivhb#gebaeudeAbstandUeberEcke</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Gebäudeabstand zu Gebäuden über die Ecke</em> – <em>Definition fehlt</em></p>
+<p><em>Gebäudeabstand zu Gebäuden über die Ecke</em> – An der Seite: der kürzeste Gebäudeabstand zu Gebäuden (ivhb:gebaeudeAbstandGebaeude) misst über die Gebäudeecke; jeder Abstand je Ziel mit diesem Wert trägt ivhb:ueberEcke. Dann gilt als eigener Anteil ivhb:grenzeUeberEcke an Stelle der Grenze des Grenzabstands.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
 <tr><th>Fundstelle</th><td>§ 22 Abs. 2, § 23 Abs. 2, § 26 ABV</td></tr>
-<tr><th>rdfs:comment</th><td>An der Seite: der kürzeste Gebäudeabstand zu Gebäuden (ivhb:gebaeudeAbstandGebaeude) misst über die Gebäudeecke; jeder Abstand je Ziel mit diesem Wert trägt ivhb:ueberEcke. Dann gilt als eigener Anteil ivhb:grenzeUeberEcke an Stelle der Grenze des Grenzabstands.</td></tr>
 <tr><th>skos:editorialNote</th><td>Abgrenzung und Messweise sind eine eigene Festlegung.</td></tr>
 <tr><th>ivhba:benoetigt</th><td><a href="../ivhb.html#gebaeudeAbstandGebaeude">ivhb:gebaeudeAbstandGebaeude</a><br><a href="../ivhb.html#baulinienAbstand">ivhb:baulinienAbstand</a><br><a href="../ivhb.html#ueberEcke">ivhb:ueberEcke</a><br><a href="../ivhb.html#ueberVerkehrsraum">ivhb:ueberVerkehrsraum</a><br><a href="../ivhb.html#abstandsfrei">ivhb:abstandsfrei</a><br><a href="../ivhb.html#istKleinbaute">ivhb:istKleinbaute</a></td></tr>
 </tbody></table></div>
@@ -567,12 +550,11 @@ svg{max-width:100%;height:auto}
 <h3>5.12 ivhb:geschlossenUeberbaut</h3>
 <p><code>https://w3id.org/ivhb#geschlossenUeberbaut</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Seite geschlossen überbaut (an ein anderes Gebäude angebaut)</em> – <em>Definition fehlt</em></p>
+<p><em>Seite geschlossen überbaut (an ein anderes Gebäude angebaut)</em> – Gilt in Zonen mit geschlossener Überbauung, wenn an die Seite ein anderes Gebäude angebaut ist (Gebäudeabstand zu einem Gebäude höchstens ZH_MP_Grenzbau_Toleranz). Grenz- und Gebäudeabstände dieser Seite tragen die Bedingung «nicht geschlossen überbaut».</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
 <tr><th>Fundstelle</th><td>§ 31 Abs. 2 ABV</td></tr>
-<tr><th>rdfs:comment</th><td>Gilt in Zonen mit geschlossener Überbauung, wenn an die Seite ein anderes Gebäude angebaut ist (Gebäudeabstand zu einem Gebäude höchstens ZH_MP_Grenzbau_Toleranz). Grenz- und Gebäudeabstände dieser Seite tragen die Bedingung «nicht geschlossen überbaut».</td></tr>
 <tr><th>skos:editorialNote</th><td>Grenze: Abgebildet ist nur die geschlossene Überbauung mit angebautem Nachbargebäude (Reihenhäuser). Ein freistehendes Gebäude, auch auf der Grenze, wird voll geprüft; Zustimmung des Nachbarn und gleichzeitiges Bauen sind nicht am Modell prüfbar.</td></tr>
 </tbody></table></div>
 </section>
@@ -580,13 +562,12 @@ svg{max-width:100%;height:auto}
 <h3>5.13 ivhb:geschossHoeheBisDach</h3>
 <p><code>https://w3id.org/ivhb#geschossHoeheBisDach</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Höhe des Geschosses bis zur Oberkante des Dachs darüber</em> – <em>Definition fehlt</em></p>
+<p><em>Höhe des Geschosses bis zur Oberkante des Dachs darüber</em> – Hilfsmass für die Geschossart (Attikageschoss: Rückversetzung als Anteil dieser Höhe).</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="https://w3id.org/bot#Storey">bot:Storey</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
 <tr><th>Fundstelle</th><td>§ 275 Abs. 4 PBG; Leitfaden S. 34</td></tr>
 <tr><th>qudt:hasUnit</th><td><a href="http://qudt.org/vocab/unit/M">unit:M</a></td></tr>
-<tr><th>rdfs:comment</th><td>Hilfsmass für die Geschossart (Attikageschoss: Rückversetzung als Anteil dieser Höhe).</td></tr>
 <tr><th>skos:editorialNote</th><td>Auslegung, nicht amtlich bestätigt: Messweise nicht abschliessend festgelegt.</td></tr>
 </tbody></table></div>
 </section>
@@ -594,14 +575,13 @@ svg{max-width:100%;height:auto}
 <h3>5.14 ivhb:gewaesserAbstand</h3>
 <p><code>https://w3id.org/ivhb#gewaesserAbstand</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a>, <a href="../ivhb.html#Pruefgroesse">ivhb:Pruefgroesse</a></p>
-<p><em>Gewässerabstand</em> – <em>Definition fehlt</em></p>
+<p><em>Gewässerabstand</em> – Kleinster Abstand der projizierten Fassadenlinie der Seite zu einem öffentlichen Oberflächengewässer. Geprüft nur, wo die BZO einen Wert nennt; eine Gewässerabstandslinie (§ 67 PBG) gilt zusätzlich. Ohne Messung.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
 <tr><th>Fundstelle</th><td>§ 67 PBG; BZO der Gemeinden</td></tr>
 <tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
 <tr><th>qudt:hasUnit</th><td><a href="http://qudt.org/vocab/unit/M">unit:M</a></td></tr>
 <tr><th>ivhb:gemessenAn</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
-<tr><th>rdfs:comment</th><td>Kleinster Abstand der projizierten Fassadenlinie der Seite zu einem öffentlichen Oberflächengewässer. Geprüft nur, wo die BZO einen Wert nennt; eine Gewässerabstandslinie (§ 67 PBG) gilt zusätzlich. Ohne Messung.</td></tr>
 <tr><th>ivhb:operator</th><td><a href="../ivhb.html#Mindestens">ivhb:Mindestens</a></td></tr>
 <tr><th>ivhba:ddKategorie</th><td>IVHB_Abstaende</td></tr>
 </tbody></table></div>
@@ -708,13 +688,12 @@ svg{max-width:100%;height:auto}
 <h3>5.20 ivhb:grenzeAnStrasse</h3>
 <p><code>https://w3id.org/ivhb#grenzeAnStrasse</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Rand vor der Seite grenzt an die Strasse</em> – <em>Definition fehlt</em></p>
+<p><em>Rand vor der Seite grenzt an die Strasse</em> – Hilfsmerkmal für den Hinweis Näherbaurecht (§ 270 Abs. 3 PBG gilt gegenüber Nachbarn).</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
 <tr><th>Fundstelle</th><td>§ 270 Abs. 3 PBG</td></tr>
 <tr><th>Rolle im Data Dictionary</th><td>Messgrösse</td></tr>
-<tr><th>rdfs:comment</th><td>Hilfsmerkmal für den Hinweis Näherbaurecht (§ 270 Abs. 3 PBG gilt gegenüber Nachbarn).</td></tr>
 <tr><th>skos:editorialNote</th><td>Auslegung, nicht amtlich bestätigt: Messweise nicht abschliessend festgelegt.<br>Abgrenzung und Messweise sind eine eigene Festlegung.</td></tr>
 <tr><th>ivhba:imPruefeingang</th><td>true</td></tr>
 <tr><th>ivhba:benoetigt</th><td><a href="../geo3d.html#Baukoerper">geo3d:Baukoerper</a></td></tr>
@@ -726,12 +705,11 @@ svg{max-width:100%;height:auto}
 <h3>5.21 ivhb:inKernzone</h3>
 <p><code>https://w3id.org/ivhb#inKernzone</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>in Kernzone</em> – <em>Definition fehlt</em></p>
+<p><em>in Kernzone</em> – Wahr, wenn die massgebende Zone des Grundstücks eine ivhb:Kernzone ist. Bedingung der lichten Höhe 2,3 m (§ 304 Abs. 2 PBG).</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Grundstueck">ivhb:Grundstueck</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Wahr, wenn die massgebende Zone des Grundstücks eine ivhb:Kernzone ist. Bedingung der lichten Höhe 2,3 m (§ 304 Abs. 2 PBG).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar.</td></tr>
 </tbody></table></div>
 </section>
@@ -739,12 +717,11 @@ svg{max-width:100%;height:auto}
 <h3>5.22 ivhb:istHauptwohnraum</h3>
 <p><code>https://w3id.org/ivhb#istHauptwohnraum</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>ist Hauptwohnraum</em> – <em>Definition fehlt</em></p>
+<p><em>ist Hauptwohnraum</em> – Folgt aus den Einstufungsregeln des Kantons; eine Zone kann sie ersetzen.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="https://w3id.org/bot#Space">bot:Space</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
 <tr><th>Fundstelle</th><td>BZO der Gemeinden</td></tr>
-<tr><th>rdfs:comment</th><td>Folgt aus den Einstufungsregeln des Kantons; eine Zone kann sie ersetzen.</td></tr>
 <tr><th>skos:editorialNote</th><td>Abgrenzung und Messweise sind eine eigene Festlegung.</td></tr>
 </tbody></table></div>
 </section>
@@ -772,12 +749,11 @@ svg{max-width:100%;height:auto}
 <h3>5.24 ivhb:ueberEcke</h3>
 <p><code>https://w3id.org/ivhb#ueberEcke</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Gebäudeabstand über die Gebäudeecke</em> – <em>Definition fehlt</em></p>
+<p><em>Gebäudeabstand über die Gebäudeecke</em> – Am rdf:Statement der Seite zum Ziel (ivhb:gebaeudeAbstandZu): die Messlinie (ivhba:gebaeudeAbstandMesslinie) beginnt an einem Ende der Seite (höchstens 0.01 m davon) und steht nicht rechtwinklig zur Seite (Abweichung über 1°), misst also radial über die Ecke. Nur «wahr» wird geschrieben.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement">rdf:Statement</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
 <tr><th>Fundstelle</th><td>§ 22 Abs. 1 ABV: «… rechtwinklig zur projizierten Fassadenlinie und radial über die Gebäudeecken gemessen.»</td></tr>
-<tr><th>rdfs:comment</th><td>Am rdf:Statement der Seite zum Ziel (ivhb:gebaeudeAbstandZu): die Messlinie (ivhba:gebaeudeAbstandMesslinie) beginnt an einem Ende der Seite (höchstens 0.01 m davon) und steht nicht rechtwinklig zur Seite (Abweichung über 1°), misst also radial über die Ecke. Nur «wahr» wird geschrieben.</td></tr>
 <tr><th>skos:editorialNote</th><td>Auslegung, nicht amtlich bestätigt: Näherung: Schwellen 0.01 m und 1° fest; eine Linie von einem Vorsprung aus zählt nicht als Ecke.<br>Abgrenzung und Messweise sind eine eigene Festlegung.</td></tr>
 </tbody></table></div>
 </section>
@@ -785,12 +761,11 @@ svg{max-width:100%;height:auto}
 <h3>5.25 ivhb:ueberVerkehrsraum</h3>
 <p><code>https://w3id.org/ivhb#ueberVerkehrsraum</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Gebäudeabstand über Verkehrsraum</em> – <em>Definition fehlt</em></p>
+<p><em>Gebäudeabstand über Verkehrsraum</em> – Am rdf:Statement der Seite zum Ziel (ivhb:gebaeudeAbstandZu): die kürzeste Linie von der Seite zum Ziel berührt oder kreuzt eine Verkehrsbaulinie (ivhba:Verkehrsbaulinie), misst also über den durch sie gesicherten Raum. Nur «wahr» wird geschrieben.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement">rdf:Statement</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
 <tr><th>Fundstelle</th><td>§ 272 PBG: «Über den durch Verkehrsbaulinien oder sie ersetzenden Baubegrenzungslinien gesicherten Raum wird kein Gebäudeabstand gemessen, ausser wenn eine Neubaute über die betreffende Linie hinausgestellt wird.»</td></tr>
-<tr><th>rdfs:comment</th><td>Am rdf:Statement der Seite zum Ziel (ivhb:gebaeudeAbstandZu): die kürzeste Linie von der Seite zum Ziel berührt oder kreuzt eine Verkehrsbaulinie (ivhba:Verkehrsbaulinie), misst also über den durch sie gesicherten Raum. Nur «wahr» wird geschrieben.</td></tr>
 <tr><th>skos:editorialNote</th><td>Offen: Berührt die Linie die Verkehrsbaulinie nur am Ziel, zählt das auch; ersetzende Baubegrenzungslinien sind nicht in den Daten.</td></tr>
 </tbody></table></div>
 </section>
@@ -798,13 +773,12 @@ svg{max-width:100%;height:auto}
 <h3>5.26 ivhb:ugAusragungMaximum</h3>
 <p><code>https://w3id.org/ivhb#ugAusragungMaximum</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Ausragung über die Fassadenlinie höchstens (Untergeschoss)</em> – <em>Definition fehlt</em></p>
+<p><em>Ausragung über die Fassadenlinie höchstens (Untergeschoss)</em> – Hilfsmass für die Geschossart: die grösste Stelle desselben Masses.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="https://w3id.org/bot#Storey">bot:Storey</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
 <tr><th>Fundstelle</th><td>§ 275 Abs. 3 PBG</td></tr>
 <tr><th>qudt:hasUnit</th><td><a href="http://qudt.org/vocab/unit/M">unit:M</a></td></tr>
-<tr><th>rdfs:comment</th><td>Hilfsmass für die Geschossart: die grösste Stelle desselben Masses.</td></tr>
 </tbody></table></div>
 </section>
 <section id="waldAbstand">
@@ -871,38 +845,35 @@ svg{max-width:100%;height:auto}
 <h3>5.30 ivhb:zuHochFuerKleinbaute</h3>
 <p><code>https://w3id.org/ivhb#zuHochFuerKleinbaute</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>zu hoch für eine Kleinbaute</em> – <em>Definition fehlt</em></p>
+<p><em>zu hoch für eine Kleinbaute</em> – Wahr, wenn das Gebäude alle Masse einer Kleinbaute oder Anbaute erfüllt ausser der Gesamthöhe (§ 2a ABV).</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="https://w3id.org/bot#Building">bot:Building</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
 <tr><th>Fundstelle</th><td>§ 2a Abs. 1 und 2 ABV</td></tr>
-<tr><th>rdfs:comment</th><td>Wahr, wenn das Gebäude alle Masse einer Kleinbaute oder Anbaute erfüllt ausser der Gesamthöhe (§ 2a ABV).</td></tr>
 </tbody></table></div>
 </section>
 <section id="azGewerbeflaeche">
 <h3>5.31 ivhba:azGewerbeflaeche</h3>
 <p><code>https://w3id.org/ivhb/ableitung#azGewerbeflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>angerechnete Geschossfläche Gewerbe</em> – <em>Definition fehlt</em></p>
+<p><em>angerechnete Geschossfläche Gewerbe</em> – Auf Gewerbe entfallender Teil der angerechneten Geschossfläche des Gebäudes.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="https://w3id.org/bot#Building">bot:Building</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>qudt:hasUnit</th><td><a href="http://qudt.org/vocab/unit/M2">unit:M2</a></td></tr>
 <tr><th>skos:editorialNote</th><td>Umsetzung: Rechnen_AZ_GewerbeanteilGebaeude.<br>Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar.</td></tr>
-<tr><th>rdfs:comment</th><td>Auf Gewerbe entfallender Teil der angerechneten Geschossfläche des Gebäudes.</td></tr>
 </tbody></table></div>
 </section>
 <section id="baulinieUeberbautFlaeche">
 <h3>5.32 ivhba:baulinieUeberbautFlaeche</h3>
 <p><code>https://w3id.org/ivhb/ableitung#baulinieUeberbautFlaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Gebäude zwischen Verkehrsbaulinie und Strasse</em> – <em>Definition fehlt</em></p>
+<p><em>Gebäude zwischen Verkehrsbaulinie und Strasse</em> – Am Gebäude: der Teil des Grundrisses zwischen der Verkehrsbaulinie und der Strasse (POLYGON oder MULTIPOLYGON, LV95), nur wenn er grösser als 0 ist. Nur Anzeige.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhba:flaecheVon</th><td><a href="../ivhb.html#baulinienUeberschreitung">ivhb:baulinienUeberschreitung</a></td></tr>
-<tr><th>rdfs:comment</th><td>Am Gebäude: der Teil des Grundrisses zwischen der Verkehrsbaulinie und der Strasse (POLYGON oder MULTIPOLYGON, LV95), nur wenn er grösser als 0 ist. Nur Anzeige.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: zeigt im 3D, welcher Teil des Gebäudes über die Baulinie ragt. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -910,12 +881,11 @@ svg{max-width:100%;height:auto}
 <h3>5.33 ivhba:baulinienAbstandMesslinie</h3>
 <p><code>https://w3id.org/ivhb/ableitung#baulinienAbstandMesslinie</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Messlinie des Abstands zur Verkehrsbaulinie</em> – <em>Definition fehlt</em></p>
+<p><em>Messlinie des Abstands zur Verkehrsbaulinie</em> – An der Seite: Linie, auf der ivhb:baulinienAbstand gemessen ist, Länge = Betrag des Werts; bei einer Überschreitung vom am weitesten eingedrungenen Punkt zur Verkehrsbaulinie (LINESTRING, LV95; erster Punkt an der Fassade). Am Gebäude: dieselbe Linie der Seite mit dem kleinsten Abstand.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhba:linieVon</th><td><a href="../ivhb.html#baulinienAbstand">ivhb:baulinienAbstand</a><br><a href="../ivhb.html#baulinienUeberschreitung">ivhb:baulinienUeberschreitung</a></td></tr>
-<tr><th>rdfs:comment</th><td>An der Seite: Linie, auf der ivhb:baulinienAbstand gemessen ist, Länge = Betrag des Werts; bei einer Überschreitung vom am weitesten eingedrungenen Punkt zur Verkehrsbaulinie (LINESTRING, LV95; erster Punkt an der Fassade). Am Gebäude: dieselbe Linie der Seite mit dem kleinsten Abstand.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Messlinie oder Messfläche für den Bericht: zeigt, wo und woran gemessen wurde, damit das Urteil am Modell nachprüfbar ist. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -923,13 +893,12 @@ svg{max-width:100%;height:auto}
 <h3>5.34 ivhba:dachaufbautenMessflaeche</h3>
 <p><code>https://w3id.org/ivhb/ableitung#dachaufbautenMessflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Messfläche der Dachaufbauten</em> – <em>Definition fehlt</em></p>
+<p><em>Messfläche der Dachaufbauten</em> – An der Seite: der Grundriss der gezählten Wände der Dachaufbauten, dessen Breite entlang der Seite ivhba:dachaufbautenBreite ist (POLYGON oder MULTIPOLYGON, LV95). Ohne Dachaufbauten (0) keine Fläche.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhba:flaecheVon</th><td><a href="../ivhb.html#dachaufbautenAnteil">ivhb:dachaufbautenAnteil</a></td></tr>
-<tr><th>rdfs:comment</th><td>An der Seite: der Grundriss der gezählten Wände der Dachaufbauten, dessen Breite entlang der Seite ivhba:dachaufbautenBreite ist (POLYGON oder MULTIPOLYGON, LV95). Ohne Dachaufbauten (0) keine Fläche.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Messlinie oder Messfläche für den Bericht: zeigt, wo und woran gemessen wurde, damit das Urteil am Modell nachprüfbar ist. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -937,24 +906,22 @@ svg{max-width:100%;height:auto}
 <h3>5.35 ivhba:geschossGewerbeanteil</h3>
 <p><code>https://w3id.org/ivhb/ableitung#geschossGewerbeanteil</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Gewerbeanteil des Geschosses</em> – <em>Definition fehlt</em></p>
+<p><em>Gewerbeanteil des Geschosses</em> – 0 bis 1: Gewerbeanteil der anrechenbaren Räume und ihrer Innenwände im Geschoss; Grundlage für den Wohn- und Gewerbeanteil und für den Gewerbeanteil der Geschossfläche des Gebäudes.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="https://w3id.org/bot#Storey">bot:Storey</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#double">xsd:double</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Umsetzung: Ermitteln_GewerbeanteilGeschoss, Ermitteln_WohnGewerbeanteil, Rechnen_AZ_GewerbeanteilGebaeude.<br>Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar.</td></tr>
-<tr><th>rdfs:comment</th><td>0 bis 1: Gewerbeanteil der anrechenbaren Räume und ihrer Innenwände im Geschoss; Grundlage für den Wohn- und Gewerbeanteil und für den Gewerbeanteil der Geschossfläche des Gebäudes.</td></tr>
 </tbody></table></div>
 </section>
 <section id="gewaesserabstandslinieAnzeige">
 <h3>5.36 ivhba:gewaesserabstandslinieAnzeige</h3>
 <p><code>https://w3id.org/ivhb/ableitung#gewaesserabstandslinieAnzeige</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Gewässerabstandslinie (Anzeige)</em> – <em>Definition fehlt</em></p>
+<p><em>Gewässerabstandslinie (Anzeige)</em> – An der Parzelle: die Gewässerabstandslinie selbst (LINESTRING, LV95, Gewässer links), wenn sie die Parzelle schneidet. Nur Anzeige.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>An der Parzelle: die Gewässerabstandslinie selbst (LINESTRING, LV95, Gewässer links), wenn sie die Parzelle schneidet. Nur Anzeige.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: zeigt die Linie im 3D zur nicht bebaubaren Fläche. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -962,12 +929,11 @@ svg{max-width:100%;height:auto}
 <h3>5.37 ivhba:gewaesserabstandslinieSperrflaeche</h3>
 <p><code>https://w3id.org/ivhb/ableitung#gewaesserabstandslinieSperrflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>nicht bebaubare Fläche hinter der Gewässerabstandslinie</em> – <em>Definition fehlt</em></p>
+<p><em>nicht bebaubare Fläche hinter der Gewässerabstandslinie</em> – An der Parzelle: der Teil der Parzelle zwischen der Gewässerabstandslinie und dem Gewässer (POLYGON oder MULTIPOLYGON, LV95), je Linie, die die Parzelle schneidet. Nur Anzeige.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhba:flaecheVon</th><td><a href="../ivhb.html#gewaesserabstandslinienUeberschreitung">ivhb:gewaesserabstandslinienUeberschreitung</a></td></tr>
-<tr><th>rdfs:comment</th><td>An der Parzelle: der Teil der Parzelle zwischen der Gewässerabstandslinie und dem Gewässer (POLYGON oder MULTIPOLYGON, LV95), je Linie, die die Parzelle schneidet. Nur Anzeige.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: zeigt im 3D, wo nach der Linie nicht gebaut werden darf. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -975,12 +941,11 @@ svg{max-width:100%;height:auto}
 <h3>5.38 ivhba:gewaesserabstandslinieUeberbautFlaeche</h3>
 <p><code>https://w3id.org/ivhb/ableitung#gewaesserabstandslinieUeberbautFlaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Gebäude in der Fläche hinter der Gewässerabstandslinie</em> – <em>Definition fehlt</em></p>
+<p><em>Gebäude in der Fläche hinter der Gewässerabstandslinie</em> – Am Gebäude: der Teil des Grundrisses in der nicht bebaubaren Fläche hinter der Gewässerabstandslinie (POLYGON oder MULTIPOLYGON, LV95), nur wenn er grösser als 0 ist. Nur Anzeige.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhba:flaecheVon</th><td><a href="../ivhb.html#gewaesserabstandslinienUeberschreitung">ivhb:gewaesserabstandslinienUeberschreitung</a></td></tr>
-<tr><th>rdfs:comment</th><td>Am Gebäude: der Teil des Grundrisses in der nicht bebaubaren Fläche hinter der Gewässerabstandslinie (POLYGON oder MULTIPOLYGON, LV95), nur wenn er grösser als 0 ist. Nur Anzeige.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: zeigt im 3D, welcher Teil des Gebäudes in die nicht bebaubare Fläche ragt. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -988,12 +953,11 @@ svg{max-width:100%;height:auto}
 <h3>5.39 ivhba:gewaesserabstandslinienAbstandMesslinie</h3>
 <p><code>https://w3id.org/ivhb/ableitung#gewaesserabstandslinienAbstandMesslinie</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Messlinie des Abstands zur Gewässerabstandslinie</em> – <em>Definition fehlt</em></p>
+<p><em>Messlinie des Abstands zur Gewässerabstandslinie</em> – Linie, auf der ivhb:gewaesserabstandslinienAbstand gemessen ist (Länge = Betrag des Werts; bei Überschreitung vom am weitesten eingedrungenen Punkt zur Linie; LINESTRING, LV95, erster Punkt an der Fassade). Am Gebäude die Linie der Seite mit dem kleinsten Abstand.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhba:linieVon</th><td><a href="../ivhb.html#gewaesserabstandslinienAbstand">ivhb:gewaesserabstandslinienAbstand</a><br><a href="../ivhb.html#gewaesserabstandslinienUeberschreitung">ivhb:gewaesserabstandslinienUeberschreitung</a></td></tr>
-<tr><th>rdfs:comment</th><td>Linie, auf der ivhb:gewaesserabstandslinienAbstand gemessen ist (Länge = Betrag des Werts; bei Überschreitung vom am weitesten eingedrungenen Punkt zur Linie; LINESTRING, LV95, erster Punkt an der Fassade). Am Gebäude die Linie der Seite mit dem kleinsten Abstand.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Messlinie oder Messfläche für den Bericht: zeigt, wo und woran gemessen wurde, damit das Urteil am Modell nachprüfbar ist. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -1001,13 +965,12 @@ svg{max-width:100%;height:auto}
 <h3>5.40 ivhba:gewaesserraumMessflaeche</h3>
 <p><code>https://w3id.org/ivhb/ableitung#gewaesserraumMessflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Messfläche der Überschneidung mit dem Gewässerraum</em> – <em>Definition fehlt</em></p>
+<p><em>Messfläche der Überschneidung mit dem Gewässerraum</em> – Am Gebäude: der Teil des Umrisses (projizierte Fassadenlinie) im Gewässerraum, dessen Fläche der Istwert ist (POLYGON oder MULTIPOLYGON, LV95). Nur bei einer Fläche grösser 0.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="https://w3id.org/bot#Building">bot:Building</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhba:flaecheVon</th><td><a href="../ivhb.html#gewaesserraumUeberschneidung">ivhb:gewaesserraumUeberschneidung</a></td></tr>
-<tr><th>rdfs:comment</th><td>Am Gebäude: der Teil des Umrisses (projizierte Fassadenlinie) im Gewässerraum, dessen Fläche der Istwert ist (POLYGON oder MULTIPOLYGON, LV95). Nur bei einer Fläche grösser 0.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: zeigt im 3D, wo das Gebäude den Gewässerraum überschneidet. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -1015,13 +978,12 @@ svg{max-width:100%;height:auto}
 <h3>5.41 ivhba:strassenAbstandMesslinie</h3>
 <p><code>https://w3id.org/ivhb/ableitung#strassenAbstandMesslinie</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Messlinie des Strassenabstands</em> – <em>Definition fehlt</em></p>
+<p><em>Messlinie des Strassenabstands</em> – An der Seite: kürzeste Linie von der Fassadenlinie (oder dem zählenden Vorsprung) zum Strassengebiet (LINESTRING, LV95; erster Punkt an der Fassade).</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhba:linieVon</th><td><a href="../ivhb.html#strassenAbstand">ivhb:strassenAbstand</a></td></tr>
-<tr><th>rdfs:comment</th><td>An der Seite: kürzeste Linie von der Fassadenlinie (oder dem zählenden Vorsprung) zum Strassengebiet (LINESTRING, LV95; erster Punkt an der Fassade).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Messlinie oder Messfläche für den Bericht: zeigt, wo und woran gemessen wurde, damit das Urteil am Modell nachprüfbar ist. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -1029,13 +991,12 @@ svg{max-width:100%;height:auto}
 <h3>5.42 ivhba:strassenLinie</h3>
 <p><code>https://w3id.org/ivhb/ableitung#strassenLinie</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Linie zur Strasse</em> – <em>Definition fehlt</em></p>
+<p><em>Linie zur Strasse</em> – An der Seite: je Strassenabschnitt, dem sie gegenübersteht, die kürzeste Linie lotrecht vor der Seite zum Strassengebiet davor. Nur Anzeige; das Urteil ist eines je Abschnitt.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhba:linieVon</th><td><a href="../ableitung.html#Strassengebiet">ivhba:Strassengebiet</a></td></tr>
-<tr><th>rdfs:comment</th><td>An der Seite: je Strassenabschnitt, dem sie gegenübersteht, die kürzeste Linie lotrecht vor der Seite zum Strassengebiet davor. Nur Anzeige; das Urteil ist eines je Abschnitt.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Messlinie oder Messfläche für den Bericht: zeigt, wo und woran gemessen wurde, damit das Urteil am Modell nachprüfbar ist. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -1043,12 +1004,11 @@ svg{max-width:100%;height:auto}
 <h3>5.43 ivhba:teilAngerechnet</h3>
 <p><code>https://w3id.org/ivhb/ableitung#teilAngerechnet</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Teil ausserhalb des Umrisses zählt zum Bauvolumen</em> – <em>Definition fehlt</em></p>
+<p><em>Teil ausserhalb des Umrisses zählt zum Bauvolumen</em> – Wahr am überdeckten Teil ausserhalb des Umrisses mit Abschluss aussen ab der Schwelle der Umgrenzung, so wie die Berechnung des Bauvolumens ihn dazuzählt. Nur Anzeige: die Anzeige färbt ihn mit dem Volumen ein.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ableitung.html#UeberdeckterTeil">ivhba:UeberdeckterTeil</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a></td></tr>
 <tr><th>Fundstelle</th><td>§ 258 PBG</td></tr>
-<tr><th>rdfs:comment</th><td>Wahr am überdeckten Teil ausserhalb des Umrisses mit Abschluss aussen ab der Schwelle der Umgrenzung, so wie die Berechnung des Bauvolumens ihn dazuzählt. Nur Anzeige: die Anzeige färbt ihn mit dem Volumen ein.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: zeigt im 3D, was ausserhalb des Umrisses zum Bauvolumen zählt.</td></tr>
 </tbody></table></div>
 </section>
@@ -1056,24 +1016,22 @@ svg{max-width:100%;height:auto}
 <h3>5.44 ivhba:teilGewerbeanteil</h3>
 <p><code>https://w3id.org/ivhb/ableitung#teilGewerbeanteil</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Gewerbeanteil des Teils</em> – <em>Definition fehlt</em></p>
+<p><em>Gewerbeanteil des Teils</em> – 0 bis 1: welcher Teil der Fläche eines anrechenbaren Raums oder einer Innenwand zum Gewerbe zählt, der Rest zum Wohnen.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#double">xsd:double</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>skos:editorialNote</th><td>Umsetzung: Ermitteln_GewerbeanteilRaum, Ermitteln_GewerbeanteilWand.<br>Begründung: Zürcher Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar.</td></tr>
-<tr><th>rdfs:comment</th><td>0 bis 1: welcher Teil der Fläche eines anrechenbaren Raums oder einer Innenwand zum Gewerbe zählt, der Rest zum Wohnen.</td></tr>
 </tbody></table></div>
 </section>
 <section id="vorsprungBegruendung">
 <h3>5.45 ivhba:vorsprungBegruendung</h3>
 <p><code>https://w3id.org/ivhb/ableitung#vorsprungBegruendung</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Begründung des Vorsprungs (Anzeige)</em> – <em>Definition fehlt</em></p>
+<p><em>Begründung des Vorsprungs (Anzeige)</em> – An der Seite: warum ein Vorsprung, der zum Bauvolumen zählt, nicht zum Grenzabstand zählt (Tiefe × Breite, § 6c Abs. 1 ABV). Nur Anzeige, grau in der Zeile des Vorsprungs.</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a></td></tr>
 <tr><th>Fundstelle</th><td>§ 6c Abs. 1 ABV; § 258 PBG</td></tr>
-<tr><th>rdfs:comment</th><td>An der Seite: warum ein Vorsprung, der zum Bauvolumen zählt, nicht zum Grenzabstand zählt (Tiefe × Breite, § 6c Abs. 1 ABV). Nur Anzeige, grau in der Zeile des Vorsprungs.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: erklärt in der Anzeige den Vorsprung.</td></tr>
 </tbody></table></div>
 </section>
@@ -1081,13 +1039,12 @@ svg{max-width:100%;height:auto}
 <h3>5.46 ivhba:waldAbstandMesslinie</h3>
 <p><code>https://w3id.org/ivhb/ableitung#waldAbstandMesslinie</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Messlinie des Waldabstands</em> – <em>Definition fehlt</em></p>
+<p><em>Messlinie des Waldabstands</em> – An der Seite: kürzeste Linie von der Fassadenlinie (oder dem zählenden Vorsprung) zur Waldgrenze (LINESTRING, LV95; erster Punkt an der Fassade).</p>
 <div class="t"><table><tbody>
 <tr><th>Domain</th><td><a href="../ivhb.html#Fassadenabschnitt">ivhb:Fassadenabschnitt</a></td></tr>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhba:linieVon</th><td><a href="../ivhb.html#waldAbstand">ivhb:waldAbstand</a></td></tr>
-<tr><th>rdfs:comment</th><td>An der Seite: kürzeste Linie von der Fassadenlinie (oder dem zählenden Vorsprung) zur Waldgrenze (LINESTRING, LV95; erster Punkt an der Fassade).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Messlinie oder Messfläche für den Bericht: zeigt, wo und woran gemessen wurde, damit das Urteil am Modell nachprüfbar ist. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -1095,11 +1052,10 @@ svg{max-width:100%;height:auto}
 <h3>5.47 ivhba:waldabstandslinieAnzeige</h3>
 <p><code>https://w3id.org/ivhb/ableitung#waldabstandslinieAnzeige</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Waldabstandslinie (Anzeige)</em> – <em>Definition fehlt</em></p>
+<p><em>Waldabstandslinie (Anzeige)</em> – An der Parzelle: die Waldabstandslinie selbst (LINESTRING, LV95, Wald links), wenn sie die Parzelle schneidet. Nur Anzeige.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>An der Parzelle: die Waldabstandslinie selbst (LINESTRING, LV95, Wald links), wenn sie die Parzelle schneidet. Nur Anzeige.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: zeigt die Linie im 3D zur nicht bebaubaren Fläche. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -1107,12 +1063,11 @@ svg{max-width:100%;height:auto}
 <h3>5.48 ivhba:waldabstandslinieSperrflaeche</h3>
 <p><code>https://w3id.org/ivhb/ableitung#waldabstandslinieSperrflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>nicht bebaubare Fläche hinter der Waldabstandslinie</em> – <em>Definition fehlt</em></p>
+<p><em>nicht bebaubare Fläche hinter der Waldabstandslinie</em> – An der Parzelle: der Teil der Parzelle zwischen der Waldabstandslinie und dem Wald (POLYGON oder MULTIPOLYGON, LV95), je Linie, die die Parzelle schneidet. Nur Anzeige.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhba:flaecheVon</th><td><a href="../ivhb.html#waldabstandslinienUeberschreitung">ivhb:waldabstandslinienUeberschreitung</a></td></tr>
-<tr><th>rdfs:comment</th><td>An der Parzelle: der Teil der Parzelle zwischen der Waldabstandslinie und dem Wald (POLYGON oder MULTIPOLYGON, LV95), je Linie, die die Parzelle schneidet. Nur Anzeige.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: zeigt im 3D, wo nach der Linie nicht gebaut werden darf. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -1120,12 +1075,11 @@ svg{max-width:100%;height:auto}
 <h3>5.49 ivhba:waldabstandslinieUeberbautFlaeche</h3>
 <p><code>https://w3id.org/ivhb/ableitung#waldabstandslinieUeberbautFlaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Gebäude in der Fläche hinter der Waldabstandslinie</em> – <em>Definition fehlt</em></p>
+<p><em>Gebäude in der Fläche hinter der Waldabstandslinie</em> – Am Gebäude: der Teil des Grundrisses in der nicht bebaubaren Fläche hinter der Waldabstandslinie (POLYGON oder MULTIPOLYGON, LV95), nur wenn er grösser als 0 ist. Nur Anzeige.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhba:flaecheVon</th><td><a href="../ivhb.html#waldabstandslinienUeberschreitung">ivhb:waldabstandslinienUeberschreitung</a></td></tr>
-<tr><th>rdfs:comment</th><td>Am Gebäude: der Teil des Grundrisses in der nicht bebaubaren Fläche hinter der Waldabstandslinie (POLYGON oder MULTIPOLYGON, LV95), nur wenn er grösser als 0 ist. Nur Anzeige.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: zeigt im 3D, welcher Teil des Gebäudes in die nicht bebaubare Fläche ragt. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -1133,12 +1087,11 @@ svg{max-width:100%;height:auto}
 <h3>5.50 ivhba:waldabstandslinienAbstandMesslinie</h3>
 <p><code>https://w3id.org/ivhb/ableitung#waldabstandslinienAbstandMesslinie</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Messlinie des Abstands zur Waldabstandslinie</em> – <em>Definition fehlt</em></p>
+<p><em>Messlinie des Abstands zur Waldabstandslinie</em> – An der Seite: Linie, auf der ivhb:waldabstandslinienAbstand gemessen ist, Länge = Betrag des Werts; bei einer Überschreitung vom am weitesten eingedrungenen Punkt zur Waldabstandslinie (LINESTRING, LV95; erster Punkt an der Fassade). Am Gebäude: dieselbe Linie der Seite mit dem kleinsten Abstand.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.opengis.net/ont/geosparql#wktLiteral">http://www.opengis.net/ont/geosparql#wktLiteral</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhba:linieVon</th><td><a href="../ivhb.html#waldabstandslinienAbstand">ivhb:waldabstandslinienAbstand</a><br><a href="../ivhb.html#waldabstandslinienUeberschreitung">ivhb:waldabstandslinienUeberschreitung</a></td></tr>
-<tr><th>rdfs:comment</th><td>An der Seite: Linie, auf der ivhb:waldabstandslinienAbstand gemessen ist, Länge = Betrag des Werts; bei einer Überschreitung vom am weitesten eingedrungenen Punkt zur Waldabstandslinie (LINESTRING, LV95; erster Punkt an der Fassade). Am Gebäude: dieselbe Linie der Seite mit dem kleinsten Abstand.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Messlinie oder Messfläche für den Bericht: zeigt, wo und woran gemessen wurde, damit das Urteil am Modell nachprüfbar ist. Kein Erlass regelt sie.</td></tr>
 </tbody></table></div>
 </section>
@@ -1148,14 +1101,13 @@ svg{max-width:100%;height:auto}
 <h3>6.1 ivhb:BUND_Gewaesserraum</h3>
 <p><code>https://w3id.org/ivhb#BUND_Gewaesserraum</code></p>
 <p class="typ">a <a href="../ivhb.html#Grenzwert">ivhb:Grenzwert</a></p>
-<p><em>Gewässerraum</em></p>
+<p><em>Gewässerraum</em> – Gebäude dürfen den Gewässerraum nicht überschneiden. Ausnahmen nach Art. 41c Abs. 1 lit. a–d GSchV (z. B. dicht überbaute Gebiete) und der Bestandesschutz nach Abs. 2 werden nicht geprüft; dazu ein Hinweis.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#gewaesserraumUeberschneidung">ivhb:gewaesserraumUeberschneidung</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#Bundesrecht">ivhb:Bundesrecht</a></td></tr>
 <tr><th>ivhb:wert</th><td>0.0</td></tr>
 <tr><th>ivhb:fundstelle</th><td>Art. 41c Abs. 1 GSchV</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#GSchV_41c_Abs1">erl:GSchV_41c_Abs1</a></td></tr>
-<tr><th>rdfs:comment</th><td>Gebäude dürfen den Gewässerraum nicht überschneiden. Ausnahmen nach Art. 41c Abs. 1 lit. a–d GSchV (z. B. dicht überbaute Gebiete) und der Bestandesschutz nach Abs. 2 werden nicht geprüft; dazu ein Hinweis.</td></tr>
 <tr><th>rdfs:seeAlso</th><td><a href="https://www.fedlex.admin.ch/eli/cc/1998/2863_2863_2863/de#art_41_c">https://www.fedlex.admin.ch/eli/cc/1998/2863_2863_2863/de#art_41_c</a></td></tr>
 </tbody></table></div>
 </section>
@@ -1189,7 +1141,7 @@ svg{max-width:100%;height:auto}
 <h3>6.4 ivhb:H02_Laerm</h3>
 <p><code>https://w3id.org/ivhb#H02_Laerm</code></p>
 <p class="typ">a <a href="../ivhb.html#Hinweisart">ivhb:Hinweisart</a></p>
-<p><em>Lärm, Immissionen, Empfindlichkeitsstufe</em></p>
+<p><em>Lärm, Immissionen, Empfindlichkeitsstufe</em> – Der Hinweis nennt die Empfindlichkeitsstufe, wenn der GIS-Zonenplan sie liefert; Modelle und Messwerte liefern sie nicht.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhba:hinweisKurz</th><td>Lärmschutz (LSV)</td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
@@ -1198,7 +1150,6 @@ svg{max-width:100%;height:auto}
 <tr><th>ivhb:hinweisTextKanton</th><td>Für den Lärmschutz gilt Bundesrecht (Lärmschutz-Verordnung). Die Empfindlichkeitsstufe der Zone liegt nicht vor. Der Lärmschutznachweis ist nicht Teil der Prüfung; bitte separat nachweisen.</td></tr>
 <tr><th>ivhb:fundstelle</th><td>Lärmschutz-Verordnung des Bundes; BZO</td></tr>
 <tr><th>ivhb:begruendung</th><td>BZO der Gemeinde: die Stelle steht am Grenzwert der Zone. Der Lärmschutznachweis ist nicht Teil der Prüfung (Eigene Festlegung).</td></tr>
-<tr><th>rdfs:comment</th><td>Der Hinweis nennt die Empfindlichkeitsstufe, wenn der GIS-Zonenplan sie liefert; Modelle und Messwerte liefern sie nicht.</td></tr>
 <tr><th>skos:editorialNote</th><td>Grenze: Lärmschutz (Lärmschutz-Verordnung, Bundesrecht) ist ausgeklammert; die Ontologie führt weder Erlass noch Gesetzesstelle dazu.</td></tr>
 </tbody></table></div>
 </section>
@@ -1250,7 +1201,7 @@ svg{max-width:100%;height:auto}
 <h3>6.9 ivhb:H07_Wohnhygiene</h3>
 <p><code>https://w3id.org/ivhb#H07_Wohnhygiene</code></p>
 <p class="typ">a <a href="../ivhb.html#Hinweisart">ivhb:Hinweisart</a></p>
-<p><em>Wohnhygiene: Fensterfläche</em></p>
+<p><em>Wohnhygiene: Fensterfläche</em> – Nur bei Gebäuden mit Hauptnutzfläche, als Näherung für «Wohnräume im Modell».</p>
 <div class="t"><table><tbody>
 <tr><th>ivhba:hinweisKurz</th><td>Fensterfläche der Wohn- und Schlafräume (§ 302 PBG)</td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
@@ -1259,7 +1210,6 @@ svg{max-width:100%;height:auto}
 <tr><th>ivhb:kantonNurWenn</th><td><a href="../ivhb.html#hatHauptnutzflaeche">ivhb:hatHauptnutzflaeche</a></td></tr>
 <tr><th>ivhb:fundstelle</th><td>§ 302 Abs. 2 PBG</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_302_Abs2">erl:PBG_302_Abs2</a></td></tr>
-<tr><th>rdfs:comment</th><td>Nur bei Gebäuden mit Hauptnutzfläche, als Näherung für «Wohnräume im Modell».</td></tr>
 <tr><th>skos:editorialNote</th><td>Auslegung, nicht amtlich bestätigt: Gebäude mit Hauptnutzfläche als Näherung für «Wohnräume im Modell».</td></tr>
 </tbody></table></div>
 </section>
@@ -1411,12 +1361,11 @@ svg{max-width:100%;height:auto}
 <h3>6.22 ivhb:H20_Messvorschriften</h3>
 <p><code>https://w3id.org/ivhb#H20_Messvorschriften</code></p>
 <p class="typ">a <a href="../ivhb.html#Hinweisart">ivhb:Hinweisart</a></p>
-<p><em>Besondere Messvorschriften</em></p>
+<p><em>Besondere Messvorschriften</em> – An der Fundstelle sagt ivhb:hinweisInhalt, was die BZO regelt und was die Prüfung tut; der allgemeine Text gilt nur ohne ihn.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#BauUndZonenordnung">ivhb:BauUndZonenordnung</a></td></tr>
 <tr><th>ivhb:merkmalArt</th><td><a href="../ivhb.html#MA_NurHinweis">ivhb:MA_NurHinweis</a></td></tr>
 <tr><th>ivhb:hinweisText</th><td>Die BZO hat hier eine eigene Messvorschrift. Die Prüfung wendet sie nicht an; Urteile können abweichen.</td></tr>
-<tr><th>rdfs:comment</th><td>An der Fundstelle sagt ivhb:hinweisInhalt, was die BZO regelt und was die Prüfung tut; der allgemeine Text gilt nur ohne ihn.</td></tr>
 </tbody></table></div>
 </section>
 <section id="H21_Bewilligung">
@@ -1434,25 +1383,23 @@ svg{max-width:100%;height:auto}
 <h3>6.24 ivhb:H22_Baubereich</h3>
 <p><code>https://w3id.org/ivhb#H22_Baubereich</code></p>
 <p class="typ">a <a href="../ivhb.html#Hinweisart">ivhb:Hinweisart</a></p>
-<p><em>Baubereich, Mantellinien</em></p>
+<p><em>Baubereich, Mantellinien</em> – Gilt, wo die Zone H11 regelt.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#BauUndZonenordnung">ivhb:BauUndZonenordnung</a></td></tr>
 <tr><th>ivhb:merkmalArt</th><td><a href="../ivhb.html#MA_NurHinweis">ivhb:MA_NurHinweis</a></td></tr>
 <tr><th>ivhb:hinweisText</th><td>Für das Grundstück kann ein Baubereich oder eine Mantellinie aus einem Gestaltungsplan gelten (IVHB Anhang 1, Ziff. 7.4). Die Daten fehlen; bitte prüfen.</td></tr>
-<tr><th>rdfs:comment</th><td>Gilt, wo die Zone H11 regelt.</td></tr>
 </tbody></table></div>
 </section>
 <section id="H23_HwsZweifel">
 <h3>6.25 ivhb:H23_HwsZweifel</h3>
 <p><code>https://w3id.org/ivhb#H23_HwsZweifel</code></p>
 <p class="typ">a <a href="../ivhb.html#Hinweisart">ivhb:Hinweisart</a></p>
-<p><em>Zweifelsregel der Hauptwohnseite</em></p>
+<p><em>Zweifelsregel der Hauptwohnseite</em> – Gilt, wo die BZO der Zone die Zweifelsfälle der Behörde überlässt.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#BauUndZonenordnung">ivhb:BauUndZonenordnung</a></td></tr>
 <tr><th>ivhb:merkmalArt</th><td><a href="../ivhb.html#MA_NurHinweis">ivhb:MA_NurHinweis</a></td></tr>
 <tr><th>ivhb:hinweisText</th><td><details><summary>Die Hauptwohnseite ist nicht eindeutig. Für diesen Fall regelt die BZO: «In Zwei …</summary><pre>Die Hauptwohnseite ist nicht eindeutig. Für diesen Fall regelt die BZO: «In Zweifelsfällen bestimmt die zuständige Gemeindebehörde die für den grossen Grundabstand massgeblichen Gebäudeseiten» (BZO Bassersdorf Art. 27 Abs. 1) oder «Im Zweifelsfall bestimmt die Baubehörde die massgebende Gebäudeseite» (BZO Embrach Art. 47 Abs. 1). Die Prüfung nimmt die günstigere Seite; bestimmt die Behörde eine andere, gilt deren Wahl.</pre></details></td></tr>
 <tr><th>ivhb:nurBeiUnklarerHauptwohnseite</th><td>true</td></tr>
-<tr><th>rdfs:comment</th><td>Gilt, wo die BZO der Zone die Zweifelsfälle der Behörde überlässt.</td></tr>
 <tr><th>ivhba:hinweisZu</th><td><a href="../ivhb.html#grenzAbstand">ivhb:grenzAbstand</a></td></tr>
 </tbody></table></div>
 </section>
@@ -1460,10 +1407,9 @@ svg{max-width:100%;height:auto}
 <h3>6.26 ivhb:MA_Fensterflaeche</h3>
 <p><code>https://w3id.org/ivhb#MA_Fensterflaeche</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
-<p><em>grösste Fensterfläche der Hauptwohnräume</em></p>
+<p><em>grösste Fensterfläche der Hauptwohnräume</em> – Es zählen Fenster und die Gläser von Vorhangfassaden (Platten, deren Material Glas ist) an Hauptwohnräumen.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Es zählen Fenster und die Gläser von Vorhangfassaden (Platten, deren Material Glas ist) an Hauptwohnräumen.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Merkmal, mit dem die Prüfung die Hauptwohnseite bestimmt (grösste Fensterfläche der Hauptwohnräume); die BZO nennt kein Verfahren.</td></tr>
 </tbody></table></div>
 </section>
@@ -1471,10 +1417,9 @@ svg{max-width:100%;height:auto}
 <h3>6.27 ivhb:MoeglicherWert</h3>
 <p><code>https://w3id.org/ivhb#MoeglicherWert</code></p>
 <p class="typ">a <a href="../ivhb.html#WertStatus">ivhb:WertStatus</a></p>
-<p><em>möglicher Wert (Rückfall)</em></p>
+<p><em>möglicher Wert (Rückfall)</em> – Wert aus einer Baurechtsauskunft oder einer Regelvermutung, gilt nur als Rückfall: eine Linie im Plan oder ein Wert der BZO geht vor. Das Urteil zählt wie jedes andere; der Status steht im Bericht.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Wert aus einer Baurechtsauskunft oder einer Regelvermutung, gilt nur als Rückfall: eine Linie im Plan oder ein Wert der BZO geht vor. Das Urteil zählt wie jedes andere; der Status steht im Bericht.</td></tr>
 <tr><th>skos:editorialNote</th><td>Einordnung der Rechtswerte nach ihrer Sicherheit, kein Rechtsbegriff.</td></tr>
 </tbody></table></div>
 </section>
@@ -1492,11 +1437,10 @@ svg{max-width:100%;height:auto}
 <h3>6.29 ivhb:Sondernutzungsplan</h3>
 <p><code>https://w3id.org/ivhb#Sondernutzungsplan</code></p>
 <p class="typ">a <a href="../ivhb.html#Erlassart">ivhb:Erlassart</a></p>
-<p><em>Sondernutzungsplan</em></p>
+<p><em>Sondernutzungsplan</em> – Sonderbauvorschriften und Gestaltungspläne gehen der Bau- und Zonenordnung vor.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>§ 80 Abs. 1, § 83 Abs. 1 PBG</td></tr>
 <tr><th>ivhb:rang</th><td>1</td></tr>
-<tr><th>rdfs:comment</th><td>Sonderbauvorschriften und Gestaltungspläne gehen der Bau- und Zonenordnung vor.</td></tr>
 <tr><th>skos:editorialNote</th><td>Offen: Fundstelle für die Reihenfolge der Erlassarten.</td></tr>
 </tbody></table></div>
 </section>
@@ -1543,25 +1487,24 @@ svg{max-width:100%;height:auto}
 <h3>6.33 ivhb:ZH_Baulinienabstand_Verkehr</h3>
 <p><code>https://w3id.org/ivhb#ZH_Baulinienabstand_Verkehr</code></p>
 <p class="typ">a <a href="../ivhb.html#Grenzwert">ivhb:Grenzwert</a></p>
+<p>Die projizierte Fassadenlinie darf die Verkehrsbaulinie nicht überschreiten: Überschreitung je Gebäude höchstens 0. Je Gebäude, nur Überschreitungen.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#baulinienUeberschreitung">ivhb:baulinienUeberschreitung</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
 <tr><th>ivhb:wert</th><td>0.0</td></tr>
 <tr><th>ivhb:fundstelle</th><td>§ 264 Abs. 1, § 100 Abs. 1 PBG</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_264_Abs1">erl:PBG_264_Abs1</a>, <a href="../erlasse.html#PBG_100_Abs1">erl:PBG_100_Abs1</a></td></tr>
-<tr><th>rdfs:comment</th><td>Die projizierte Fassadenlinie darf die Verkehrsbaulinie nicht überschreiten: Überschreitung je Gebäude höchstens 0. Je Gebäude, nur Überschreitungen.</td></tr>
 </tbody></table></div>
 </section>
 <section id="ZH_BruestungZuschlag">
 <h3>6.34 ivhb:ZH_BruestungZuschlag</h3>
 <p><code>https://w3id.org/ivhb#ZH_BruestungZuschlag</code></p>
 <p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
-<p><em>Brüstungszuschlag zur Fassadenhöhe</em></p>
+<p><em>Brüstungszuschlag zur Fassadenhöhe</em> – Ohne Wert: die Zone setzt ihn. Nur an Seiten von Gebäuden mit Flachdach (ivhb:bruestungInFassadenflucht); weitere Bedingungen (z. B. mit Attikageschoss, nur traufseitig) nennt die Zone nach ihrer BZO. «Offen oder verglast» und «an dieser Stelle» werden nicht unterschieden.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>§ 278 Abs. 2 PBG; BZO der Gemeinden</td></tr>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#fassadenHoehe">ivhb:fassadenHoehe</a></td></tr>
 <tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftWahr">ivhb:EigenschaftWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#bruestungInFassadenflucht">ivhb:bruestungInFassadenflucht</a> ]</td></tr>
-<tr><th>rdfs:comment</th><td>Ohne Wert: die Zone setzt ihn. Nur an Seiten von Gebäuden mit Flachdach (ivhb:bruestungInFassadenflucht); weitere Bedingungen (z. B. mit Attikageschoss, nur traufseitig) nennt die Zone nach ihrer BZO. «Offen oder verglast» und «an dieser Stelle» werden nicht unterschieden.</td></tr>
 <tr><th>skos:editorialNote</th><td>Auslegung, nicht amtlich bestätigt: Attika-Bedingung nach dem Wortlaut der jeweiligen BZO in der Zone, nicht in der Vorlage.</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_278_Abs2">erl:PBG_278_Abs2</a></td></tr>
 <tr><th>ivhb:begruendung</th><td>BZO der Gemeinde: die Stelle steht am Grenzwert der Zone</td></tr>
@@ -1583,13 +1526,13 @@ svg{max-width:100%;height:auto}
 <h3>6.36 ivhb:ZH_Dachaufbauten_Kanton</h3>
 <p><code>https://w3id.org/ivhb#ZH_Dachaufbauten_Kanton</code></p>
 <p class="typ">a <a href="../ivhb.html#Grenzwert">ivhb:Grenzwert</a></p>
+<p>Dachaufbauten (ohne Kamine, Solaranlagen, kleinere technisch bedingte Aufbauten) insgesamt höchstens die Hälfte der betreffenden Fassadenlänge, wo die BZO nichts anderes bestimmt (jeder Grenzwert der Zone hat den besseren Rang).</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#dachaufbautenAnteil">ivhb:dachaufbautenAnteil</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
 <tr><th>ivhb:wert</th><td>0.5</td></tr>
 <tr><th>ivhb:fundstelle</th><td>§ 292 PBG</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_292">erl:PBG_292</a></td></tr>
-<tr><th>rdfs:comment</th><td>Dachaufbauten (ohne Kamine, Solaranlagen, kleinere technisch bedingte Aufbauten) insgesamt höchstens die Hälfte der betreffenden Fassadenlänge, wo die BZO nichts anderes bestimmt (jeder Grenzwert der Zone hat den besseren Rang).</td></tr>
 <tr><th>skos:editorialNote</th><td>Auslegung, nicht amtlich bestätigt: § 292 PBG als prüfbarer Grenzwert je traufseitiger Fassade (Leitfaden S. 46).</td></tr>
 </tbody></table></div>
 </section>
@@ -1623,14 +1566,13 @@ svg{max-width:100%;height:auto}
 <h3>6.39 ivhb:ZH_Einstufung_Attikageschoss</h3>
 <p><code>https://w3id.org/ivhb#ZH_Einstufung_Attikageschoss</code></p>
 <p class="typ">a <a href="../ivhb.html#Einstufungsregel">ivhb:Einstufungsregel</a></p>
-<p><em>Attikageschoss (auf einem Flachdach, Traufseiten mindestens um den Anteil der Höhe zurückversetzt)</em></p>
+<p><em>Attikageschoss (auf einem Flachdach, Traufseiten mindestens um den Anteil der Höhe zurückversetzt)</em> – Bezugsmass der Rückversetzung ist die Höhe vom Boden bis Oberkante Dach (ivhb:geschossHoeheBisDach); es ist austauschbar.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:setztKlasse</th><td><a href="../ivhb.html#Attikageschoss">ivhb:Attikageschoss</a></td></tr>
 <tr><th>ivhb:anKlasse</th><td><a href="https://w3id.org/bot#Storey">bot:Storey</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
 <tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftWahr">ivhb:EigenschaftWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#flachdachDarunter">ivhb:flachdachDarunter</a> ]<br>[ ivhb:art <a href="../ivhb.html#MassMindestensAnteilVon">ivhb:MassMindestensAnteilVon</a> ; ivhb:mass <a href="../ivhb.html#ruecksprungTraufseiten">ivhb:ruecksprungTraufseiten</a> ; ivhb:wertAus <a href="../ivhb.html#ZH_Attikageschoss_Rueckversetzung">ivhb:ZH_Attikageschoss_Rueckversetzung</a> ; ivhb:bezugMass <a href="../ivhb.html#geschossHoeheBisDach">ivhb:geschossHoeheBisDach</a> ]</td></tr>
 <tr><th>ivhb:namenshinweis</th><td>attika</td></tr>
-<tr><th>rdfs:comment</th><td>Bezugsmass der Rückversetzung ist die Höhe vom Boden bis Oberkante Dach (ivhb:geschossHoeheBisDach); es ist austauschbar.</td></tr>
 <tr><th>skos:editorialNote</th><td>Auslegung, nicht amtlich bestätigt: welche Höhe des Attikageschosses als Bezug der Rückversetzung zählt.</td></tr>
 <tr><th>ivhb:fundstelle</th><td>IVHB 6.4; § 275 Abs. 4 PBG; Leitfaden S. 34</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#IVHB_A1_Z6.4">erl:IVHB_A1_Z6.4</a>, <a href="../erlasse.html#PBG_275_Abs4">erl:PBG_275_Abs4</a></td></tr>
@@ -1640,14 +1582,13 @@ svg{max-width:100%;height:auto}
 <h3>6.40 ivhb:ZH_Einstufung_Dachgeschoss</h3>
 <p><code>https://w3id.org/ivhb#ZH_Einstufung_Dachgeschoss</code></p>
 <p class="typ">a <a href="../ivhb.html#Einstufungsregel">ivhb:Einstufungsregel</a></p>
-<p><em>Dachgeschoss (Dach bildet den oberen Abschluss, Kniestockhöhe höchstens zulässig)</em></p>
+<p><em>Dachgeschoss (Dach bildet den oberen Abschluss, Kniestockhöhe höchstens zulässig)</em> – Dach über dem Geschoss ohne Geschoss dazwischen: ivhb:geschossHoeheBisDach ist gemessen. Die Kniestockhöhe steht am Geschoss, das die Geschossplatte enthält.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:setztKlasse</th><td><a href="../ivhb.html#Dachgeschoss">ivhb:Dachgeschoss</a></td></tr>
 <tr><th>ivhb:anKlasse</th><td><a href="https://w3id.org/bot#Storey">bot:Storey</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
 <tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#MassUeberSchwelle">ivhb:MassUeberSchwelle</a> ; ivhb:mass <a href="../ivhb.html#geschossHoeheBisDach">ivhb:geschossHoeheBisDach</a> ; ivhb:schwelle 0 ]<br>[ ivhb:art <a href="../ivhb.html#MassHoechstensGrenzwert">ivhb:MassHoechstensGrenzwert</a> ; ivhb:mass <a href="../ivhb.html#kniestockHoehe">ivhb:kniestockHoehe</a> ; ivhb:wertAus <a href="../ivhb.html#ZH_Kniestockhoehe_Dachgeschoss">ivhb:ZH_Kniestockhoehe_Dachgeschoss</a> ]</td></tr>
 <tr><th>ivhb:namenshinweis</th><td>^dg|dach|estrich</td></tr>
-<tr><th>rdfs:comment</th><td>Dach über dem Geschoss ohne Geschoss dazwischen: ivhb:geschossHoeheBisDach ist gemessen. Die Kniestockhöhe steht am Geschoss, das die Geschossplatte enthält.</td></tr>
 <tr><th>skos:editorialNote</th><td>Auslegung, nicht amtlich bestätigt: Kniestockhöhe am Geschoss, das die Geschossplatte enthält.</td></tr>
 <tr><th>ivhb:fundstelle</th><td>IVHB 6.3; § 275 Abs. 2 und 5 PBG; Leitfaden S. 32</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#IVHB_A1_Z6.3">erl:IVHB_A1_Z6.3</a>, <a href="../erlasse.html#PBG_275_Abs2">erl:PBG_275_Abs2</a>, <a href="../erlasse.html#PBG_275_Abs5">erl:PBG_275_Abs5</a></td></tr>
@@ -1700,14 +1641,13 @@ svg{max-width:100%;height:auto}
 <h3>6.44 ivhb:ZH_Einstufung_Untergeschoss</h3>
 <p><code>https://w3id.org/ivhb#ZH_Einstufung_Untergeschoss</code></p>
 <p class="typ">a <a href="../ivhb.html#Einstufungsregel">ivhb:Einstufungsregel</a></p>
-<p><em>Untergeschoss (Ausragung im Mittel und höchstens nach § 275 Abs. 3 PBG)</em></p>
+<p><em>Untergeschoss (Ausragung im Mittel und höchstens nach § 275 Abs. 3 PBG)</em> – Ohne Geschoss darüber gibt es keine Ausragung und damit kein Untergeschoss (z. B. die Garage im EG).</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:setztKlasse</th><td><a href="../ivhb.html#Untergeschoss">ivhb:Untergeschoss</a></td></tr>
 <tr><th>ivhb:anKlasse</th><td><a href="https://w3id.org/bot#Storey">bot:Storey</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
 <tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#MassHoechstensSchwelle">ivhb:MassHoechstensSchwelle</a> ; ivhb:mass <a href="../ivhb.html#ugAusragungMittel">ivhb:ugAusragungMittel</a> ; ivhb:wertAus <a href="../ivhb.html#ZH_Untergeschoss_Mittel">ivhb:ZH_Untergeschoss_Mittel</a> ]<br>[ ivhb:art <a href="../ivhb.html#MassHoechstensSchwelle">ivhb:MassHoechstensSchwelle</a> ; ivhb:mass <a href="../ivhb.html#ugAusragungMaximum">ivhb:ugAusragungMaximum</a> ; ivhb:wertAus <a href="../ivhb.html#ZH_Untergeschoss_Maximum">ivhb:ZH_Untergeschoss_Maximum</a> ]</td></tr>
 <tr><th>ivhb:namenshinweis</th><td>^ug|unter|keller</td></tr>
-<tr><th>rdfs:comment</th><td>Ohne Geschoss darüber gibt es keine Ausragung und damit kein Untergeschoss (z. B. die Garage im EG).</td></tr>
 <tr><th>ivhb:fundstelle</th><td>§ 275 Abs. 3 PBG, § 29 ABV; Leitfaden S. 30</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_275_Abs3">erl:PBG_275_Abs3</a>, <a href="../erlasse.html#ABV_29">erl:ABV_29</a></td></tr>
 </tbody></table></div>
@@ -1716,13 +1656,12 @@ svg{max-width:100%;height:auto}
 <h3>6.45 ivhb:ZH_Einstufung_UnterirdischeBaute</h3>
 <p><code>https://w3id.org/ivhb#ZH_Einstufung_UnterirdischeBaute</code></p>
 <p class="typ">a <a href="../ivhb.html#Einstufungsregel">ivhb:Einstufungsregel</a></p>
-<p><em>Unterirdische Baute (überragt das Terrain in der Fassadenflucht nirgends)</em></p>
+<p><em>Unterirdische Baute (überragt das Terrain in der Fassadenflucht nirgends)</em> – Gemessen wird die Dachkonstruktion über dem Terrain; Geländer und Brüstungen (Absturzsicherungen) gehören nicht dazu und sind so ausgenommen. Der Hinweis nennt sie.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:setztKlasse</th><td><a href="../ivhb.html#UnterirdischeBaute">ivhb:UnterirdischeBaute</a></td></tr>
 <tr><th>ivhb:anKlasse</th><td><a href="https://w3id.org/bot#Building">bot:Building</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
 <tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#MassHoechstensSchwelle">ivhb:MassHoechstensSchwelle</a> ; ivhb:mass <a href="../ivhb.html#terrainUeberragen">ivhb:terrainUeberragen</a> ; ivhb:schwelle 0 ]</td></tr>
-<tr><th>rdfs:comment</th><td>Gemessen wird die Dachkonstruktion über dem Terrain; Geländer und Brüstungen (Absturzsicherungen) gehören nicht dazu und sind so ausgenommen. Der Hinweis nennt sie.</td></tr>
 <tr><th>skos:editorialNote</th><td>Grenze: Die Erschliessung (Zugang, Rampe, Treppenhaus) ist nicht ausgenommen; ragt sie über das Terrain, gilt die Baute nicht als unterirdisch.</td></tr>
 <tr><th>ivhb:fundstelle</th><td>IVHB 2.4; § 2b ABV</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#IVHB_A1_Z2.4">erl:IVHB_A1_Z2.4</a>, <a href="../erlasse.html#ABV_2b">erl:ABV_2b</a></td></tr>
@@ -1732,13 +1671,12 @@ svg{max-width:100%;height:auto}
 <h3>6.46 ivhb:ZH_Einstufung_Unterniveaubaute</h3>
 <p><code>https://w3id.org/ivhb#ZH_Einstufung_Unterniveaubaute</code></p>
 <p class="typ">a <a href="../ivhb.html#Einstufungsregel">ivhb:Einstufungsregel</a></p>
-<p><em>Unterniveaubaute (überragt das Terrain in der Fassadenflucht an keiner Stelle um mehr als das zulässige Mass)</em></p>
+<p><em>Unterniveaubaute (überragt das Terrain in der Fassadenflucht an keiner Stelle um mehr als das zulässige Mass)</em> – Im Bereich der Erschliessung ab massgebendem Terrain: nicht getrennt gemessen.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:setztKlasse</th><td><a href="../ivhb.html#Unterniveaubaute">ivhb:Unterniveaubaute</a></td></tr>
 <tr><th>ivhb:anKlasse</th><td><a href="https://w3id.org/bot#Building">bot:Building</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
 <tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#MassUeberSchwelle">ivhb:MassUeberSchwelle</a> ; ivhb:mass <a href="../ivhb.html#terrainUeberragen">ivhb:terrainUeberragen</a> ; ivhb:schwelle 0 ]<br>[ ivhb:art <a href="../ivhb.html#MassHoechstensSchwelle">ivhb:MassHoechstensSchwelle</a> ; ivhb:mass <a href="../ivhb.html#terrainUeberragen">ivhb:terrainUeberragen</a> ; ivhb:wertAus <a href="../ivhb.html#ZH_Unterniveaubaute_Ueberragen">ivhb:ZH_Unterniveaubaute_Ueberragen</a> ]</td></tr>
-<tr><th>rdfs:comment</th><td>Im Bereich der Erschliessung ab massgebendem Terrain: nicht getrennt gemessen.</td></tr>
 <tr><th>skos:editorialNote</th><td>Auslegung, nicht amtlich bestätigt: Bereich der Erschliessung nicht getrennt gemessen.</td></tr>
 <tr><th>ivhb:fundstelle</th><td>IVHB 2.5; § 2c ABV</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#IVHB_A1_Z2.5">erl:IVHB_A1_Z2.5</a>, <a href="../erlasse.html#ABV_2c">erl:ABV_2c</a></td></tr>
@@ -1797,19 +1735,20 @@ svg{max-width:100%;height:auto}
 <h3>6.51 ivhb:ZH_FlachdachAufbauten_Kanton</h3>
 <p><code>https://w3id.org/ivhb#ZH_FlachdachAufbauten_Kanton</code></p>
 <p class="typ">a <a href="../ivhb.html#Grenzwert">ivhb:Grenzwert</a></p>
+<p>Bei Flachdächern zählen nur Aufbauten, die das vorgeschriebene Mass der Rückversetzung (§ 275 Abs. 4 PBG) unterschreiten; ihre Breite höchstens die Hälfte der betreffenden Fassadenlänge, wo die BZO nichts anderes bestimmt.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#flachdachAufbautenAnteil">ivhb:flachdachAufbautenAnteil</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
 <tr><th>ivhb:wert</th><td>0.5</td></tr>
 <tr><th>ivhb:fundstelle</th><td>§ 292 lit. b PBG</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_292">erl:PBG_292</a></td></tr>
-<tr><th>rdfs:comment</th><td>Bei Flachdächern zählen nur Aufbauten, die das vorgeschriebene Mass der Rückversetzung (§ 275 Abs. 4 PBG) unterschreiten; ihre Breite höchstens die Hälfte der betreffenden Fassadenlänge, wo die BZO nichts anderes bestimmt.</td></tr>
 </tbody></table></div>
 </section>
 <section id="ZH_Gebaeudeabstand_EigenerGrenzabstand">
 <h3>6.52 ivhb:ZH_Gebaeudeabstand_EigenerGrenzabstand</h3>
 <p><code>https://w3id.org/ivhb#ZH_Gebaeudeabstand_EigenerGrenzabstand</code></p>
 <p class="typ">a <a href="../ivhb.html#Zuschlag">ivhb:Zuschlag</a></p>
+<p>Der eigene nötige Grenzabstand an derselben Seite (Grenze der Prüfung ivhb:grenzAbstand); nicht an Kleinbauten und Anbauten (§ 273 PBG).</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#gebaeudeAbstandGebaeude">ivhb:gebaeudeAbstandGebaeude</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
@@ -1818,20 +1757,19 @@ svg{max-width:100%;height:auto}
 <tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#istKleinbaute">ivhb:istKleinbaute</a> ]</td></tr>
 <tr><th>ivhb:fundstelle</th><td>§ 271 PBG</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_271">erl:PBG_271</a></td></tr>
-<tr><th>rdfs:comment</th><td>Der eigene nötige Grenzabstand an derselben Seite (Grenze der Prüfung ivhb:grenzAbstand); nicht an Kleinbauten und Anbauten (§ 273 PBG).</td></tr>
 </tbody></table></div>
 </section>
 <section id="ZH_Gebaeudeabstand_Gebaeude">
 <h3>6.53 ivhb:ZH_Gebaeudeabstand_Gebaeude</h3>
 <p><code>https://w3id.org/ivhb#ZH_Gebaeudeabstand_Gebaeude</code></p>
 <p class="typ">a <a href="../ivhb.html#Grenzwert">ivhb:Grenzwert</a></p>
+<p>Zum Nachbargebäude: 3.5 m als Anteil des Nachbarn (§ 270 Abs. 1, § 274 Abs. 1 PBG) plus der eigene Grenzabstand (§ 271 PBG); an einer Kleinbaute oder Anbaute nur 3.5 m (§ 273 PBG). Den Grenzabstand des Nachbarn kennen die Daten nicht: «verletzt» ist sicher, «eingehalten» kann zu mild sein.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#gebaeudeAbstandGebaeude">ivhb:gebaeudeAbstandGebaeude</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
 <tr><th>ivhb:wert</th><td>3.5</td></tr>
 <tr><th>ivhb:fundstelle</th><td>§ 271, § 273, § 274 Abs. 1 PBG</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_271">erl:PBG_271</a>, <a href="../erlasse.html#PBG_273">erl:PBG_273</a>, <a href="../erlasse.html#PBG_274_Abs1">erl:PBG_274_Abs1</a></td></tr>
-<tr><th>rdfs:comment</th><td>Zum Nachbargebäude: 3.5 m als Anteil des Nachbarn (§ 270 Abs. 1, § 274 Abs. 1 PBG) plus der eigene Grenzabstand (§ 271 PBG); an einer Kleinbaute oder Anbaute nur 3.5 m (§ 273 PBG). Den Grenzabstand des Nachbarn kennen die Daten nicht: «verletzt» ist sicher, «eingehalten» kann zu mild sein.</td></tr>
 <tr><th>skos:editorialNote</th><td>Auslegung, nicht amtlich bestätigt: 3.5 m als Anteil des Nachbarn ist eine Untergrenze.</td></tr>
 </tbody></table></div>
 </section>
@@ -1839,27 +1777,26 @@ svg{max-width:100%;height:auto}
 <h3>6.54 ivhb:ZH_Gebaeudeabstand_Kleinbauten</h3>
 <p><code>https://w3id.org/ivhb#ZH_Gebaeudeabstand_Kleinbauten</code></p>
 <p class="typ">a <a href="../ivhb.html#Grenzwert">ivhb:Grenzwert</a></p>
+<p>Gegenüber einer Kleinbaute oder Anbaute (ivhb:istKleinbaute nach den Einstufungsregeln) 3.5 m, wo die BZO nichts anderes bestimmt, für jedes Gebäude auf der andern Seite, auch eine Kleinbaute.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#gebaeudeAbstandKleinbaute">ivhb:gebaeudeAbstandKleinbaute</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
 <tr><th>ivhb:wert</th><td>3.5</td></tr>
 <tr><th>ivhb:fundstelle</th><td>§ 273 PBG</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_273">erl:PBG_273</a></td></tr>
-<tr><th>rdfs:comment</th><td>Gegenüber einer Kleinbaute oder Anbaute (ivhb:istKleinbaute nach den Einstufungsregeln) 3.5 m, wo die BZO nichts anderes bestimmt, für jedes Gebäude auf der andern Seite, auch eine Kleinbaute.</td></tr>
 </tbody></table></div>
 </section>
 <section id="ZH_Gewaesserabstandslinie_Kanton">
 <h3>6.55 ivhb:ZH_Gewaesserabstandslinie_Kanton</h3>
 <p><code>https://w3id.org/ivhb#ZH_Gewaesserabstandslinie_Kanton</code></p>
 <p class="typ">a <a href="../ivhb.html#Grenzwert">ivhb:Grenzwert</a></p>
-<p><em>Gewässerabstandslinie</em></p>
+<p><em>Gewässerabstandslinie</em> – Gebäude dürfen die Gewässerabstandslinie nicht überschreiten: Überschreitung je Gebäude höchstens 0, wie die Baulinie (§ 67 Abs. 1 PBG). Die Linie geht über den Gewässerraum hinaus.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#gewaesserabstandslinienUeberschreitung">ivhb:gewaesserabstandslinienUeberschreitung</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
 <tr><th>ivhb:wert</th><td>0.0</td></tr>
 <tr><th>ivhb:fundstelle</th><td>§ 67 PBG</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_67">erl:PBG_67</a></td></tr>
-<tr><th>rdfs:comment</th><td>Gebäude dürfen die Gewässerabstandslinie nicht überschreiten: Überschreitung je Gebäude höchstens 0, wie die Baulinie (§ 67 Abs. 1 PBG). Die Linie geht über den Gewässerraum hinaus.</td></tr>
 <tr><th>skos:editorialNote</th><td>Auslegung, nicht amtlich bestätigt: «nicht überschreiten» wie § 262 Abs. 1 für die Waldabstandslinie gelesen.</td></tr>
 </tbody></table></div>
 </section>
@@ -1867,14 +1804,13 @@ svg{max-width:100%;height:auto}
 <h3>6.56 ivhb:ZH_GiebelZuschlag</h3>
 <p><code>https://w3id.org/ivhb#ZH_GiebelZuschlag</code></p>
 <p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
-<p><em>Giebelzuschlag zur Fassadenhöhe</em></p>
+<p><em>Giebelzuschlag zur Fassadenhöhe</em> – Höhe aus 45° Dachneigung = halbe Giebelbreite (Anteil 0.5 der Giebelbreite der Seite, ohne ihre Traufteile). Den Höchstwert nennt der Kanton (7 m) oder die BZO.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>§ 280 Abs. 1 PBG; Leitfaden S. 23</td></tr>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#fassadenHoehe">ivhb:fassadenHoehe</a></td></tr>
 <tr><th>ivhb:betragsart</th><td><a href="../ivhb.html#AnteilUeberSchwelle">ivhb:AnteilUeberSchwelle</a></td></tr>
 <tr><th>ivhb:mass</th><td><a href="../ivhb.html#giebelBreite">ivhb:giebelBreite</a></td></tr>
 <tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftWahr">ivhb:EigenschaftWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#giebelseite">ivhb:giebelseite</a> ]</td></tr>
-<tr><th>rdfs:comment</th><td>Höhe aus 45° Dachneigung = halbe Giebelbreite (Anteil 0.5 der Giebelbreite der Seite, ohne ihre Traufteile). Den Höchstwert nennt der Kanton (7 m) oder die BZO.</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_280_Abs1">erl:PBG_280_Abs1</a></td></tr>
 <tr><th>ivhb:anteil</th><td>0.5</td></tr>
 <tr><th>ivhb:schwelle</th><td>0.0</td></tr>
@@ -1884,13 +1820,13 @@ svg{max-width:100%;height:auto}
 <h3>6.57 ivhb:ZH_GiebelZuschlag_Kanton</h3>
 <p><code>https://w3id.org/ivhb#ZH_GiebelZuschlag_Kanton</code></p>
 <p class="typ">a <a href="../ivhb.html#Zuschlag">ivhb:Zuschlag</a></p>
+<p>Höchstens 7 m, sofern die BZO nichts anderes bestimmt.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:vorlage</th><td><a href="../ivhb.html#ZH_GiebelZuschlag">ivhb:ZH_GiebelZuschlag</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
 <tr><th>ivhb:hoechstwert</th><td>7.0</td></tr>
 <tr><th>ivhb:fundstelle</th><td>§ 280 Abs. 1 PBG</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_280_Abs1">erl:PBG_280_Abs1</a></td></tr>
-<tr><th>rdfs:comment</th><td>Höchstens 7 m, sofern die BZO nichts anderes bestimmt.</td></tr>
 </tbody></table></div>
 </section>
 <section id="ZH_GrosserGrundabstand">
@@ -1912,13 +1848,13 @@ svg{max-width:100%;height:auto}
 <h3>6.59 ivhb:ZH_Grundabstand_Kanton</h3>
 <p><code>https://w3id.org/ivhb#ZH_Grundabstand_Kanton</code></p>
 <p class="typ">a <a href="../ivhb.html#Grenzwert">ivhb:Grenzwert</a></p>
+<p>Gilt nur, wenn die BZO keinen Grenzabstand nennt (jeder Grenzwert der Zone hat den besseren Rang). Mehrhöhe nach Abs. 2: ivhb:ZH_Mehrhoehe_Kanton.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#grenzAbstand">ivhb:grenzAbstand</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
 <tr><th>ivhb:wert</th><td>3.5</td></tr>
 <tr><th>ivhb:fundstelle</th><td>§ 270 Abs. 1 PBG</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_270_Abs1">erl:PBG_270_Abs1</a></td></tr>
-<tr><th>rdfs:comment</th><td>Gilt nur, wenn die BZO keinen Grenzabstand nennt (jeder Grenzwert der Zone hat den besseren Rang). Mehrhöhe nach Abs. 2: ivhb:ZH_Mehrhoehe_Kanton.</td></tr>
 <tr><th>skos:editorialNote</th><td>Wortlaut § 270 Abs. 1 PBG am PDF geprüft: «Alle andern Gebäude dürfen, sofern nicht der Grenzbau vorgeschrieben oder erlaubt ist, die im Abstand von 3,5 m parallel zur Grenze verlaufende Linie nicht überschreiten.»</td></tr>
 </tbody></table></div>
 </section>
@@ -1937,12 +1873,11 @@ svg{max-width:100%;height:auto}
 <h3>6.61 ivhb:ZH_HWS_FensterHauptwohnraeume</h3>
 <p><code>https://w3id.org/ivhb#ZH_HWS_FensterHauptwohnraeume</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
-<p><em>Fenster der Hauptwohnräume</em></p>
+<p><em>Fenster der Hauptwohnräume</em> – Die Seite mit der grössten Fensterfläche der Hauptwohnräume ; ohne Fenster an Hauptwohnräumen nicht bestimmbar.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>BZO Elgg Art. 63 Abs. 4</td></tr>
 <tr><th>ivhb:kennung</th><td>fenster_hauptwohnraeume</td></tr>
 <tr><th>ivhb:merkmalArt</th><td><a href="../ivhb.html#MA_Fensterflaeche">ivhb:MA_Fensterflaeche</a></td></tr>
-<tr><th>rdfs:comment</th><td>Die Seite mit der grössten Fensterfläche der Hauptwohnräume ; ohne Fenster an Hauptwohnräumen nicht bestimmbar.</td></tr>
 </tbody></table></div>
 </section>
 <section id="ZH_HWS_FreiWaehlbar">
@@ -1960,12 +1895,11 @@ svg{max-width:100%;height:auto}
 <h3>6.63 ivhb:ZH_HWS_Hauptwohnseite</h3>
 <p><code>https://w3id.org/ivhb#ZH_HWS_Hauptwohnseite</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
-<p><em>Hauptwohnseite ohne Merkmal</em></p>
+<p><em>Hauptwohnseite ohne Merkmal</em> – Die BZO nennt die Hauptwohnseite ohne Merkmal: die Seite mit der grössten Fensterfläche der Hauptwohnräume, mit Hinweis; ohne Fenster an Hauptwohnräumen nicht bestimmbar.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhb:kennung</th><td>hauptwohnseite</td></tr>
 <tr><th>ivhb:merkmalArt</th><td><a href="../ivhb.html#MA_Fensterflaeche">ivhb:MA_Fensterflaeche</a></td></tr>
-<tr><th>rdfs:comment</th><td>Die BZO nennt die Hauptwohnseite ohne Merkmal: die Seite mit der grössten Fensterfläche der Hauptwohnräume, mit Hinweis; ohne Fenster an Hauptwohnräumen nicht bestimmbar.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Nennt die BZO kein Merkmal, bestimmt die Prüfung die Hauptwohnseite wie bei den Fenstern der Hauptwohnräume und sagt es im Hinweis.</td></tr>
 </tbody></table></div>
 </section>
@@ -1984,10 +1918,9 @@ svg{max-width:100%;height:auto}
 <h3>6.65 ivhb:ZH_Hauptwohnseite_Messweise</h3>
 <p><code>https://w3id.org/ivhb#ZH_Hauptwohnseite_Messweise</code></p>
 <p class="typ">a <a href="../ivhb.html#Messweise">ivhb:Messweise</a></p>
-<p><em>Hauptwohnseite: Wahl der Seite nach dem Merkmal der BZO</em></p>
+<p><em>Hauptwohnseite: Wahl der Seite nach dem Merkmal der BZO</em> – Die Zone nennt das Merkmal (z. B. sued, laengere_seite, fenster_hauptwohnraeume) und, falls geregelt, wer im Zweifel entscheidet. Bei einer Himmelsrichtung gilt die Seite mit dem kleinsten Winkel zu ihr, bis 1° mehr gleich gut; mehrere gleich gute Seiten verletzen «genau eine Hauptwohnseite».</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>BZO der Gemeinden</td></tr>
-<tr><th>rdfs:comment</th><td>Die Zone nennt das Merkmal (z. B. sued, laengere_seite, fenster_hauptwohnraeume) und, falls geregelt, wer im Zweifel entscheidet. Bei einer Himmelsrichtung gilt die Seite mit dem kleinsten Winkel zu ihr, bis 1° mehr gleich gut; mehrere gleich gute Seiten verletzen «genau eine Hauptwohnseite».</td></tr>
 <tr><th>skos:editorialNote</th><td>Abgrenzung und Messweise sind eine eigene Festlegung.</td></tr>
 </tbody></table></div>
 </section>
@@ -1995,14 +1928,13 @@ svg{max-width:100%;height:auto}
 <h3>6.66 ivhb:ZH_KleinbautenGrenzabstand</h3>
 <p><code>https://w3id.org/ivhb#ZH_KleinbautenGrenzabstand</code></p>
 <p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
-<p><em>Grenzabstand für Kleinbauten und Anbauten</em></p>
+<p><em>Grenzabstand für Kleinbauten und Anbauten</em> – Nur mit einem Wert der BZO. Ohne diesen Wert gibt es keinen eigenen Kleinbautenabstand: es gilt der ordentliche Grundabstand der Zone, nicht der Kanton.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>BZO der Gemeinden</td></tr>
 <tr><th>ivhb:operator</th><td><a href="../ivhb.html#Mindestens">ivhb:Mindestens</a></td></tr>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#grenzAbstand">ivhb:grenzAbstand</a></td></tr>
 <tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftWahr">ivhb:EigenschaftWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#istKleinbaute">ivhb:istKleinbaute</a> ]</td></tr>
 <tr><th>ivhb:vorrangVor</th><td><a href="../ivhb.html#ZH_KleinerGrundabstand">ivhb:ZH_KleinerGrundabstand</a><br><a href="../ivhb.html#ZH_GrosserGrundabstand">ivhb:ZH_GrosserGrundabstand</a></td></tr>
-<tr><th>rdfs:comment</th><td>Nur mit einem Wert der BZO. Ohne diesen Wert gibt es keinen eigenen Kleinbautenabstand: es gilt der ordentliche Grundabstand der Zone, nicht der Kanton.</td></tr>
 <tr><th>ivhb:begruendung</th><td>BZO der Gemeinde: die Stelle steht am Grenzwert der Zone</td></tr>
 </tbody></table></div>
 </section>
@@ -2038,6 +1970,7 @@ svg{max-width:100%;height:auto}
 <h3>6.69 ivhb:ZH_LichteHoehe_Dachraum</h3>
 <p><code>https://w3id.org/ivhb#ZH_LichteHoehe_Dachraum</code></p>
 <p class="typ">a <a href="../ivhb.html#Grenzwert">ivhb:Grenzwert</a></p>
+<p>§ 304 Abs. 3 PBG: im Dachgeschoss genügt die Mindesthöhe über wenigstens der halben Bodenfläche. Nur HNF (Bedingung am Mass); nicht in Kernzonen (Abs. 3 verweist auf Abs. 2: dort 2,3 m, ivhb:ZH_LichteHoehe_Dachraum_Kernzone).</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#lichteHoeheHalbeFlaeche">ivhb:lichteHoeheHalbeFlaeche</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
@@ -2045,13 +1978,13 @@ svg{max-width:100%;height:auto}
 <tr><th>ivhb:fundstelle</th><td>§ 304 Abs. 3 PBG</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_304_Abs3">erl:PBG_304_Abs3</a></td></tr>
 <tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#inKernzone">ivhb:inKernzone</a> ]</td></tr>
-<tr><th>rdfs:comment</th><td>§ 304 Abs. 3 PBG: im Dachgeschoss genügt die Mindesthöhe über wenigstens der halben Bodenfläche. Nur HNF (Bedingung am Mass); nicht in Kernzonen (Abs. 3 verweist auf Abs. 2: dort 2,3 m, ivhb:ZH_LichteHoehe_Dachraum_Kernzone).</td></tr>
 </tbody></table></div>
 </section>
 <section id="ZH_LichteHoehe_Dachraum_Kernzone">
 <h3>6.70 ivhb:ZH_LichteHoehe_Dachraum_Kernzone</h3>
 <p><code>https://w3id.org/ivhb#ZH_LichteHoehe_Dachraum_Kernzone</code></p>
 <p class="typ">a <a href="../ivhb.html#Grenzwert">ivhb:Grenzwert</a></p>
+<p>Dachraum in Kernzonen, 2,3 m über wenigstens der halben Bodenfläche (Abs. 3 «gemäss Abs. 2»). Nur HNF.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#lichteHoeheHalbeFlaeche">ivhb:lichteHoeheHalbeFlaeche</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
@@ -2059,13 +1992,13 @@ svg{max-width:100%;height:auto}
 <tr><th>ivhb:fundstelle</th><td>§ 304 Abs. 2 und 3 PBG</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_304_Abs2">erl:PBG_304_Abs2</a>, <a href="../erlasse.html#PBG_304_Abs3">erl:PBG_304_Abs3</a></td></tr>
 <tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftWahr">ivhb:EigenschaftWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#inKernzone">ivhb:inKernzone</a> ]</td></tr>
-<tr><th>rdfs:comment</th><td>Dachraum in Kernzonen, 2,3 m über wenigstens der halben Bodenfläche (Abs. 3 «gemäss Abs. 2»). Nur HNF.</td></tr>
 </tbody></table></div>
 </section>
 <section id="ZH_LichteHoehe_Kanton">
 <h3>6.71 ivhb:ZH_LichteHoehe_Kanton</h3>
 <p><code>https://w3id.org/ivhb#ZH_LichteHoehe_Kanton</code></p>
 <p class="typ">a <a href="../ivhb.html#Grenzwert">ivhb:Grenzwert</a></p>
+<p>Nur in Räumen mit Hauptnutzfläche nach SIA 416 (§ 299 Abs. 1 PBG: Wohn-, Schlaf-, Arbeitsräume und Küchen); nicht im Dachgeschoss (ivhb:ZH_LichteHoehe_Dachraum, § 304 Abs. 3 PBG) und nicht in Kernzonen (ivhb:ZH_LichteHoehe_Kernzone).</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#lichteHoehe">ivhb:lichteHoehe</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
@@ -2073,13 +2006,13 @@ svg{max-width:100%;height:auto}
 <tr><th>ivhb:fundstelle</th><td>§ 304 Abs. 2 PBG</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_304_Abs2">erl:PBG_304_Abs2</a></td></tr>
 <tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#inKernzone">ivhb:inKernzone</a> ]</td></tr>
-<tr><th>rdfs:comment</th><td>Nur in Räumen mit Hauptnutzfläche nach SIA 416 (§ 299 Abs. 1 PBG: Wohn-, Schlaf-, Arbeitsräume und Küchen); nicht im Dachgeschoss (ivhb:ZH_LichteHoehe_Dachraum, § 304 Abs. 3 PBG) und nicht in Kernzonen (ivhb:ZH_LichteHoehe_Kernzone).</td></tr>
 </tbody></table></div>
 </section>
 <section id="ZH_LichteHoehe_Kernzone">
 <h3>6.72 ivhb:ZH_LichteHoehe_Kernzone</h3>
 <p><code>https://w3id.org/ivhb#ZH_LichteHoehe_Kernzone</code></p>
 <p class="typ">a <a href="../ivhb.html#Grenzwert">ivhb:Grenzwert</a></p>
+<p>In Kernzonen, nicht im Dachgeschoss (dort ivhb:ZH_LichteHoehe_Dachraum_Kernzone) und nur HNF (Bedingungen am Mass).</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#lichteHoehe">ivhb:lichteHoehe</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
@@ -2087,7 +2020,6 @@ svg{max-width:100%;height:auto}
 <tr><th>ivhb:fundstelle</th><td>§ 304 Abs. 2 PBG</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_304_Abs2">erl:PBG_304_Abs2</a></td></tr>
 <tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftWahr">ivhb:EigenschaftWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#inKernzone">ivhb:inKernzone</a> ]</td></tr>
-<tr><th>rdfs:comment</th><td>In Kernzonen, nicht im Dachgeschoss (dort ivhb:ZH_LichteHoehe_Dachraum_Kernzone) und nur HNF (Bedingungen am Mass).</td></tr>
 </tbody></table></div>
 </section>
 <section id="ZH_MP_Bruestung_Rueckversatz">
@@ -2133,12 +2065,12 @@ svg{max-width:100%;height:auto}
 <h3>6.76 ivhb:ZH_MP_Gebaeudelaenge_OhneKleinbauten</h3>
 <p><code>https://w3id.org/ivhb#ZH_MP_Gebaeudelaenge_OhneKleinbauten</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
+<p>Anbauten fallen ausser Ansatz, sofern die BZO nicht etwas anderes bestimmt (§ 28 Abs. 3 ABV).</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:fuerMessweise</th><td><a href="../ivhb.html#Gebaeudelaenge_Messweise">ivhb:Gebaeudelaenge_Messweise</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
 <tr><th>ivhb:parameter</th><td>Kleinbauten und Anbauten zählen nicht zur Gebäudelänge</td></tr>
 <tr><th>ivhb:fundstelle</th><td>§ 28 Abs. 3 ABV</td></tr>
-<tr><th>rdfs:comment</th><td>Anbauten fallen ausser Ansatz, sofern die BZO nicht etwas anderes bestimmt (§ 28 Abs. 3 ABV).</td></tr>
 <tr><th>ivhb:begruendung</th><td>Kleinbauten sind freistehende Gebäude (IVHB Anhang 1, Ziffer 2.2) und gehören darum nicht zur Fassadenlinie eines anderen Gebäudes.</td></tr>
 </tbody></table></div>
 </section>
@@ -2209,13 +2141,12 @@ svg{max-width:100%;height:auto}
 <h3>6.82 ivhb:ZH_MP_Mehrlaenge_Winkel</h3>
 <p><code>https://w3id.org/ivhb#ZH_MP_Mehrlaenge_Winkel</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
-<p><em>Mehrlänge: Seiten gelten als gleich gerichtet bis zu diesem Unterschied der Azimute (Grad)</em></p>
+<p><em>Mehrlänge: Seiten gelten als gleich gerichtet bis zu diesem Unterschied der Azimute (Grad)</em> – Ohne ivhb:inZone: gilt in allen Zonen.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhb:fuerMessweise</th><td><a href="../ivhb.html#Mehrlaenge_Messweise">ivhb:Mehrlaenge_Messweise</a></td></tr>
 <tr><th>ivhb:wert</th><td>45.0</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Schwelle, mit der die Prüfung ein Bauteil oder eine Seite einem Begriff zuordnet, den das Recht nur in Worten fasst; das Recht nennt keinen Wert.<br>Auslegung, nicht amtlich bestätigt: Winkel ohne Rechtsbeleg.</td></tr>
-<tr><th>rdfs:comment</th><td>Ohne ivhb:inZone: gilt in allen Zonen.</td></tr>
 </tbody></table></div>
 </section>
 <section id="ZH_MP_UnbedeutendRueckspringend_Anteil">
@@ -2248,12 +2179,11 @@ svg{max-width:100%;height:auto}
 <h3>6.85 ivhb:ZH_Mehrhoehe</h3>
 <p><code>https://w3id.org/ivhb#ZH_Mehrhoehe</code></p>
 <p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
-<p><em>Mehrhöhenzuschlag zum Grundabstand</em></p>
+<p><em>Mehrhöhenzuschlag zum Grundabstand</em> – Ohne Werte: die Zone setzt Betragsart und Zahlen, falls ihre BZO einen Mehrhöhenzuschlag kennt. Sonst gilt der Kanton: ivhb:ZH_Mehrhoehe_Kanton (§ 270 Abs. 2 PBG, Fassadenhöhe der Seite über 12 m, höchstens auf 16,5 m).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>§ 270 Abs. 2 PBG; § 21 Abs. 2 ABV; BZO der Gemeinden</td></tr>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#grenzAbstand">ivhb:grenzAbstand</a></td></tr>
 <tr><th>ivhb:reihenfolge</th><td>2</td></tr>
-<tr><th>rdfs:comment</th><td>Ohne Werte: die Zone setzt Betragsart und Zahlen, falls ihre BZO einen Mehrhöhenzuschlag kennt. Sonst gilt der Kanton: ivhb:ZH_Mehrhoehe_Kanton (§ 270 Abs. 2 PBG, Fassadenhöhe der Seite über 12 m, höchstens auf 16,5 m).</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_270_Abs2">erl:PBG_270_Abs2</a>, <a href="../erlasse.html#ABV_21_Abs2">erl:ABV_21_Abs2</a></td></tr>
 <tr><th>ivhb:begruendung</th><td>BZO der Gemeinde: die Stelle steht am Grenzwert der Zone</td></tr>
 </tbody></table></div>
@@ -2262,6 +2192,7 @@ svg{max-width:100%;height:auto}
 <h3>6.86 ivhb:ZH_Mehrhoehe_Kanton</h3>
 <p><code>https://w3id.org/ivhb#ZH_Mehrhoehe_Kanton</code></p>
 <p class="typ">a <a href="../ivhb.html#Zuschlag">ivhb:Zuschlag</a></p>
+<p>Mehrhöhe: um die Fassadenhöhe der Seite über 12 m wächst der Grenzabstand, höchstens auf 16,5 m. Gilt, sofern die BZO keinen eigenen Mehrhöhenzuschlag nennt.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:vorlage</th><td><a href="../ivhb.html#ZH_Mehrhoehe">ivhb:ZH_Mehrhoehe</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
@@ -2272,7 +2203,6 @@ svg{max-width:100%;height:auto}
 <tr><th>ivhb:grenzeNichtUeber</th><td>16.5</td></tr>
 <tr><th>ivhb:fundstelle</th><td>§ 270 Abs. 2 PBG</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_270_Abs2">erl:PBG_270_Abs2</a></td></tr>
-<tr><th>rdfs:comment</th><td>Mehrhöhe: um die Fassadenhöhe der Seite über 12 m wächst der Grenzabstand, höchstens auf 16,5 m. Gilt, sofern die BZO keinen eigenen Mehrhöhenzuschlag nennt.</td></tr>
 </tbody></table></div>
 </section>
 <section id="ZH_MehrlaengeGross">
@@ -2353,6 +2283,7 @@ svg{max-width:100%;height:auto}
 <h3>6.92 ivhb:ZH_Strassenabstand_Kanton</h3>
 <p><code>https://w3id.org/ivhb#ZH_Strassenabstand_Kanton</code></p>
 <p class="typ">a <a href="../ivhb.html#Grenzwert">ivhb:Grenzwert</a></p>
+<p>Ohne Verkehrsbaulinie 6 m gegenüber Strassen und Plätzen, gemessen ab der Grenze des Strassengebiets. Werte der BZO über die Zonendateien.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#strassenAbstand">ivhb:strassenAbstand</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
@@ -2360,7 +2291,6 @@ svg{max-width:100%;height:auto}
 <tr><th>ivhb:fundstelle</th><td>§ 265 Abs. 1, § 267 PBG</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_265_Abs1">erl:PBG_265_Abs1</a>, <a href="../erlasse.html#PBG_267">erl:PBG_267</a></td></tr>
 <tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#KontextNichtInKlasse">ivhb:KontextNichtInKlasse</a> ; ivhb:klasse <a href="../ivhb.html#UnterirdischeBaute">ivhb:UnterirdischeBaute</a> ; dct:source § 265 Abs. 1 PBG («oberirdische Gebäude») <small>@de</small> ]</td></tr>
-<tr><th>rdfs:comment</th><td>Ohne Verkehrsbaulinie 6 m gegenüber Strassen und Plätzen, gemessen ab der Grenze des Strassengebiets. Werte der BZO über die Zonendateien.</td></tr>
 <tr><th>skos:editorialNote</th><td>Offen: 3.5 m gegenüber Wegen, sobald die Art der Strassenparzelle in den Daten ist.</td></tr>
 </tbody></table></div>
 </section>
@@ -2410,7 +2340,7 @@ svg{max-width:100%;height:auto}
 <h3>6.96 ivhb:ZH_WaldAbstand_Kanton</h3>
 <p><code>https://w3id.org/ivhb#ZH_WaldAbstand_Kanton</code></p>
 <p class="typ">a <a href="../ivhb.html#Grenzwert">ivhb:Grenzwert</a></p>
-<p><em>Waldabstand</em></p>
+<p><em>Waldabstand</em> – Rückfallwert (ivhb:MoeglicherWert): 30 m nach § 262 Abs. 1 PBG, Wortlaut von § 262 und § 66 PBG geprüft. Gemessen von der forstrechtlichen Waldgrenze; die Waldabstandslinie im Zonenplan geht vor.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#waldAbstand">ivhb:waldAbstand</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
@@ -2418,27 +2348,26 @@ svg{max-width:100%;height:auto}
 <tr><th>ivhb:wertStatus</th><td><a href="../ivhb.html#MoeglicherWert">ivhb:MoeglicherWert</a></td></tr>
 <tr><th>ivhb:fundstelle</th><td>§ 262 Abs. 1 PBG; § 66 Abs. 2 PBG</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_262_Abs1">erl:PBG_262_Abs1</a>, <a href="../erlasse.html#PBG_66_Abs2">erl:PBG_66_Abs2</a></td></tr>
-<tr><th>rdfs:comment</th><td>Rückfallwert (ivhb:MoeglicherWert): 30 m nach § 262 Abs. 1 PBG, Wortlaut von § 262 und § 66 PBG geprüft. Gemessen von der forstrechtlichen Waldgrenze; die Waldabstandslinie im Zonenplan geht vor.</td></tr>
 </tbody></table></div>
 </section>
 <section id="ZH_Waldabstandslinie_Kanton">
 <h3>6.97 ivhb:ZH_Waldabstandslinie_Kanton</h3>
 <p><code>https://w3id.org/ivhb#ZH_Waldabstandslinie_Kanton</code></p>
 <p class="typ">a <a href="../ivhb.html#Grenzwert">ivhb:Grenzwert</a></p>
-<p><em>Waldabstandslinie</em></p>
+<p><em>Waldabstandslinie</em> – Gebäude dürfen die Waldabstandslinie des Zonenplans nicht überschreiten: Überschreitung je Gebäude höchstens 0, wie die Baulinie.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhb:fuerMass</th><td><a href="../ivhb.html#waldabstandslinienUeberschreitung">ivhb:waldabstandslinienUeberschreitung</a></td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
 <tr><th>ivhb:wert</th><td>0.0</td></tr>
 <tr><th>ivhb:fundstelle</th><td>§ 262 Abs. 1 PBG</td></tr>
 <tr><th>ivhb:rechtsgrundlage</th><td><a href="../erlasse.html#PBG_262_Abs1">erl:PBG_262_Abs1</a></td></tr>
-<tr><th>rdfs:comment</th><td>Gebäude dürfen die Waldabstandslinie des Zonenplans nicht überschreiten: Überschreitung je Gebäude höchstens 0, wie die Baulinie.</td></tr>
 </tbody></table></div>
 </section>
 <section id="ZH_Wintergarten_Ausnuetzung">
 <h3>6.98 ivhb:ZH_Wintergarten_Ausnuetzung</h3>
 <p><code>https://w3id.org/ivhb#ZH_Wintergarten_Ausnuetzung</code></p>
 <p class="typ">a <a href="../ivhb.html#ZuercherMass">ivhb:ZuercherMass</a></p>
+<p>Rechtsgrundlage vorhanden, wirkt auf die Ist-Fläche (Abzug), nicht auf die Ziffer; nicht angewandt, erkannte Teile werden als Hinweis gemeldet.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>§ 10 lit. c ABV; Leitfaden S. 47</td></tr>
 <tr><th>ivhb:massBegriff</th><td><a href="../ivhb.html#ausnuetzungsziffer">ivhb:ausnuetzungsziffer</a></td></tr>
@@ -2447,13 +2376,13 @@ svg{max-width:100%;height:auto}
 <tr><th>ivhb:massEinheit</th><td>Anteil</td></tr>
 <tr><th>ivhb:massBezug</th><td>nicht anrechenbar bis zu 20 % der Summe aller anrechenbaren Geschossflächen (verglaste Balkone, Veranden, Loggien, Wintergärten, Windfänge ohne heiztechnische Installationen, soweit energiesparend; bisher 10 %)</td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
-<tr><th>rdfs:comment</th><td>Rechtsgrundlage vorhanden, wirkt auf die Ist-Fläche (Abzug), nicht auf die Ziffer; nicht angewandt, erkannte Teile werden als Hinweis gemeldet.</td></tr>
 </tbody></table></div>
 </section>
 <section id="ZH_Wintergarten_Baumasse">
 <h3>6.99 ivhb:ZH_Wintergarten_Baumasse</h3>
 <p><code>https://w3id.org/ivhb#ZH_Wintergarten_Baumasse</code></p>
 <p class="typ">a <a href="../ivhb.html#ZuercherMass">ivhb:ZuercherMass</a></p>
+<p>Rechtsgrundlage vorhanden (zusätzliche Ziffer nur für diese Teile); nicht angewandt, erkannte Teile werden als Hinweis gemeldet.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>§ 13 Abs. 2 ABV; Leitfaden S. 40 und 49</td></tr>
 <tr><th>ivhb:massBegriff</th><td><a href="../ivhb.html#baumassenziffer">ivhb:baumassenziffer</a></td></tr>
@@ -2462,13 +2391,13 @@ svg{max-width:100%;height:auto}
 <tr><th>ivhb:massEinheit</th><td>Anteil</td></tr>
 <tr><th>ivhb:massBezug</th><td>zusätzliche Baumassenziffer von 20 % der zonengemässen Grundziffer für energiesparende Gebäudeteile</td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
-<tr><th>rdfs:comment</th><td>Rechtsgrundlage vorhanden (zusätzliche Ziffer nur für diese Teile); nicht angewandt, erkannte Teile werden als Hinweis gemeldet.</td></tr>
 </tbody></table></div>
 </section>
 <section id="ZH_Wintergarten_Ueberbauung">
 <h3>6.100 ivhb:ZH_Wintergarten_Ueberbauung</h3>
 <p><code>https://w3id.org/ivhb#ZH_Wintergarten_Ueberbauung</code></p>
 <p class="typ">a <a href="../ivhb.html#ZuercherMass">ivhb:ZuercherMass</a></p>
+<p>Rechtsgrundlage vorhanden (Kann-Vorschrift, «bis zu»); nicht angewandt, erkannte Teile werden als Hinweis gemeldet.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>§ 11 ABV; Leitfaden S. 42 und 48</td></tr>
 <tr><th>ivhb:massBegriff</th><td><a href="../ivhb.html#ueberbauungsziffer">ivhb:ueberbauungsziffer</a></td></tr>
@@ -2477,18 +2406,16 @@ svg{max-width:100%;height:auto}
 <tr><th>ivhb:massEinheit</th><td>Anteil</td></tr>
 <tr><th>ivhb:massBezug</th><td>Erhöhung der zonengemässen Überbauungsziffer um bis zu 20 % der Grundziffer für energiesparende Gebäudeteile</td></tr>
 <tr><th>ivhb:festgelegtIn</th><td><a href="../ivhb.html#KantonalesRecht">ivhb:KantonalesRecht</a></td></tr>
-<tr><th>rdfs:comment</th><td>Rechtsgrundlage vorhanden (Kann-Vorschrift, «bis zu»); nicht angewandt, erkannte Teile werden als Hinweis gemeldet.</td></tr>
 </tbody></table></div>
 </section>
 <section id="ZH_Zusammenrechnen_Gebaeudelaenge">
 <h3>6.101 ivhb:ZH_Zusammenrechnen_Gebaeudelaenge</h3>
 <p><code>https://w3id.org/ivhb#ZH_Zusammenrechnen_Gebaeudelaenge</code></p>
 <p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
-<p><em>Gebäudelänge: Hauptgebäude unter dem Abstand der Zone zusammenrechnen</em></p>
+<p><em>Gebäudelänge: Hauptgebäude unter dem Abstand der Zone zusammenrechnen</em> – Die Zone setzt die Schwelle (ivhb:wert, m). Die Länge des Partners mindert die Grenze der Gebäudelänge (Summe der Längen ≤ Höchstmass); ist der Partner ein Gebäude der amtlichen Vermessung, ist seine Länge unbekannt, ein Hinweis meldet es, und geprüft wird die eigene Länge allein.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>BZO der Gemeinden (z. B. Herrliberg Art. 37, Oberengstringen Art. 51, Neftenbach Art. 13)</td></tr>
 <tr><th>ivhb:fuerMessweise</th><td><a href="../ivhb.html#Gebaeudelaenge_Messweise">ivhb:Gebaeudelaenge_Messweise</a></td></tr>
-<tr><th>rdfs:comment</th><td>Die Zone setzt die Schwelle (ivhb:wert, m). Die Länge des Partners mindert die Grenze der Gebäudelänge (Summe der Längen ≤ Höchstmass); ist der Partner ein Gebäude der amtlichen Vermessung, ist seine Länge unbekannt, ein Hinweis meldet es, und geprüft wird die eigene Länge allein.</td></tr>
 <tr><th>skos:editorialNote</th><td>Ersetzt ivhb:ZH_MP_Gebaeudelaenge_Zusammenrechnen (Punkte 18 und 19).</td></tr>
 <tr><th>ivhb:begruendung</th><td>BZO der Gemeinden (z. B. Herrliberg Art. 37, Oberengstringen Art. 51, Neftenbach Art. 13)</td></tr>
 </tbody></table></div>
@@ -2497,11 +2424,10 @@ svg{max-width:100%;height:auto}
 <h3>6.102 ivhb:ZH_Zusammenrechnen_Mehrlaenge</h3>
 <p><code>https://w3id.org/ivhb#ZH_Zusammenrechnen_Mehrlaenge</code></p>
 <p class="typ">a <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></p>
-<p><em>Mehrlänge: Fassadenlängen von Hauptgebäuden unter dem Abstand der Zone zusammenrechnen</em></p>
+<p><em>Mehrlänge: Fassadenlängen von Hauptgebäuden unter dem Abstand der Zone zusammenrechnen</em> – Die Zone setzt die Schwelle (ivhb:wert, m). An einer Seite mit Mehrlängenzuschlag zählt die Fassadenlänge gleich gerichteter Seiten des Partners dazu (Winkel höchstens ivhb:ZH_MP_Mehrlaenge_Winkel); bei einem Partner der amtlichen Vermessung meldet es ein Hinweis.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>BZO der Gemeinden (z. B. Oberweningen 9.2.4, Richterswil Art. 5 Abs. 2, Embrach Art. 47 Abs. 4)</td></tr>
 <tr><th>ivhb:fuerMessweise</th><td><a href="../ivhb.html#Mehrlaenge_Messweise">ivhb:Mehrlaenge_Messweise</a></td></tr>
-<tr><th>rdfs:comment</th><td>Die Zone setzt die Schwelle (ivhb:wert, m). An einer Seite mit Mehrlängenzuschlag zählt die Fassadenlänge gleich gerichteter Seiten des Partners dazu (Winkel höchstens ivhb:ZH_MP_Mehrlaenge_Winkel); bei einem Partner der amtlichen Vermessung meldet es ein Hinweis.</td></tr>
 <tr><th>ivhb:begruendung</th><td>BZO der Gemeinden (z. B. Oberweningen 9.2.4, Richterswil Art. 5 Abs. 2, Embrach Art. 47 Abs. 4)</td></tr>
 </tbody></table></div>
 </section>
@@ -2689,11 +2615,10 @@ svg{max-width:100%;height:auto}
 <h3>6.116 ivhba:MP_Dachhaut_Ueberdeckung</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Dachhaut_Ueberdeckung</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
-<p><em>Dachplatte ausserhalb der Dachkonstruktion ist Dachhaut: mehr als dieser Anteil ihrer Grundrissfläche liegt über der Dachkonstruktion desselben Baukörpers</em></p>
+<p><em>Dachplatte ausserhalb der Dachkonstruktion ist Dachhaut: mehr als dieser Anteil ihrer Grundrissfläche liegt über der Dachkonstruktion desselben Baukörpers</em> – Eine nicht tragende Dachplatte, die grösstenteils über der tragenden Dachkonstruktion liegt, ist Dachhaut. Ihr Überstand ist ein Dachvorsprung: Er zählt nicht zur Breite der vorspringenden Gebäudeteile, und der Abstand wird ab der Fassade gemessen. Sonst ist sie ein Vordach.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Leitfaden ZH 2017 S. 17: «Vordächer (beispielsweise über einem Eingangsbereich)»<br>Eigene Festlegung</td></tr>
 <tr><th>ivhb:wert</th><td>0.5</td></tr>
-<tr><th>rdfs:comment</th><td>Eine nicht tragende Dachplatte, die grösstenteils über der tragenden Dachkonstruktion liegt, ist Dachhaut. Ihr Überstand ist ein Dachvorsprung: Er zählt nicht zur Breite der vorspringenden Gebäudeteile, und der Abstand wird ab der Fassade gemessen. Sonst ist sie ein Vordach.</td></tr>
 <tr><th>skos:editorialNote</th><td>«Grösstenteils» heisst mehr als die Hälfte der Grundrissfläche.</td></tr>
 </tbody></table></div>
 </section>
@@ -2701,24 +2626,22 @@ svg{max-width:100%;height:auto}
 <h3>6.117 ivhba:MP_Ecke_Abstand</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Ecke_Abstand</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
-<p><em>Höchster Abstand (m) des Anfangs der Messlinie zu einem Ende der Seite, damit sie an der Ecke beginnt</em></p>
+<p><em>Höchster Abstand (m) des Anfangs der Messlinie zu einem Ende der Seite, damit sie an der Ecke beginnt</em> – Auslegung, nicht amtlich bestätigt: Näherung; Vorsprünge, gekrümmte Seiten und Linien knapp neben der Ecke sind nicht erfasst.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>§ 22 Abs. 1 ABV: «… rechtwinklig zur projizierten Fassadenlinie und radial über die Gebäudeecken gemessen.»</td></tr>
 <tr><th>ivhb:wert</th><td>0.01</td></tr>
 <tr><th>qudt:hasUnit</th><td><a href="http://qudt.org/vocab/unit/M">unit:M</a></td></tr>
-<tr><th>rdfs:comment</th><td>Auslegung, nicht amtlich bestätigt: Näherung; Vorsprünge, gekrümmte Seiten und Linien knapp neben der Ecke sind nicht erfasst.</td></tr>
 </tbody></table></div>
 </section>
 <section id="MP_Ecke_Winkel">
 <h3>6.118 ivhba:MP_Ecke_Winkel</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Ecke_Winkel</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
-<p><em>Abweichung vom rechten Winkel zur Seite (Grad), ab der die Messlinie radial über die Ecke misst</em></p>
+<p><em>Abweichung vom rechten Winkel zur Seite (Grad), ab der die Messlinie radial über die Ecke misst</em> – Auslegung, nicht amtlich bestätigt: eine Linie, die mehr als diesen Winkel vom rechten Winkel abweicht, misst nicht rechtwinklig zur Fassadenlinie.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>§ 22 Abs. 1 ABV</td></tr>
 <tr><th>ivhb:wert</th><td>1.0</td></tr>
 <tr><th>qudt:hasUnit</th><td><a href="http://qudt.org/vocab/unit/DEG">unit:DEG</a></td></tr>
-<tr><th>rdfs:comment</th><td>Auslegung, nicht amtlich bestätigt: eine Linie, die mehr als diesen Winkel vom rechten Winkel abweicht, misst nicht rechtwinklig zur Fassadenlinie.</td></tr>
 </tbody></table></div>
 </section>
 <section id="MP_Nebennutzung_Name">
@@ -2779,11 +2702,10 @@ svg{max-width:100%;height:auto}
 <h3>6.124 ivhba:MP_Vorsprung_Zuschlag</h3>
 <p><code>https://w3id.org/ivhb/ableitung#MP_Vorsprung_Zuschlag</code></p>
 <p class="typ">a <a href="../ivhb.html#Messparameter">ivhb:Messparameter</a></p>
-<p><em>Ragt ein Teil mehr als ivhba:MP_Vorsprung_Tiefe vor: Abstand ab seiner Aussenkante plus dieser Wert (m)</em></p>
+<p><em>Ragt ein Teil mehr als ivhba:MP_Vorsprung_Tiefe vor: Abstand ab seiner Aussenkante plus dieser Wert (m)</em> – 0.0: der Teil ist kein vorspringender Gebäudeteil und gehört zur Fassadenflucht (§ 6 Abs. 1 ABV «äussersten Punkte des Baukörpers»), gemessen ab seiner Aussenkante. 2.0: nur der Teil über 2 m zählt.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>§ 6, § 6c ABV</td></tr>
 <tr><th>ivhb:wert</th><td>0.0</td></tr>
-<tr><th>rdfs:comment</th><td>0.0: der Teil ist kein vorspringender Gebäudeteil und gehört zur Fassadenflucht (§ 6 Abs. 1 ABV «äussersten Punkte des Baukörpers»), gemessen ab seiner Aussenkante. 2.0: nur der Teil über 2 m zählt.</td></tr>
 <tr><th>skos:editorialNote</th><td>Auslegung, nicht amtlich bestätigt: gewählt ist 0.0., Abgrenzung und Messweise sind eine eigene Festlegung.</td></tr>
 </tbody></table></div>
 </section>
@@ -2968,11 +2890,10 @@ CONSTRUCT { ?s ivhba:dachaufbauAusgenommen ?e } WHERE {
 <h3>6.131 ivhba:erk_EnergiesparenderGebaeudeteil</h3>
 <p><code>https://w3id.org/ivhb/ableitung#erk_EnergiesparenderGebaeudeteil</code></p>
 <p class="typ">a <a href="../ableitung.html#Erkennung">ivhba:Erkennung</a></p>
-<p><em>Energiesparender Gebäudeteil</em></p>
+<p><em>Energiesparender Gebäudeteil</em> – Raum, dessen Name einen energiesparenden Gebäudeteil nennt (ivhb:namenshinweis).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>§ 10 lit. c, § 11, § 13 Abs. 2 ABV</td></tr>
 <tr><th>ivhba:gruppe</th><td>A</td></tr>
-<tr><th>rdfs:comment</th><td>Raum, dessen Name einen energiesparenden Gebäudeteil nennt (ivhb:namenshinweis).</td></tr>
 <tr><th>ivhba:erkennt</th><td><a href="../ivhb.html#EnergiesparenderGebaeudeteil">ivhb:EnergiesparenderGebaeudeteil</a></td></tr>
 <tr><th>ivhba:klasse</th><td><a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSpace">ifc43:IfcSpace</a></td></tr>
 <tr><th>ivhba:abbildung</th><td><a href="../ableitung.html#abb_Raum_Name">ivhba:abb_Raum_Name</a><br><a href="../ableitung.html#abb_Raum_LongName">ivhba:abb_Raum_LongName</a></td></tr>
@@ -3253,9 +3174,9 @@ CONSTRUCT { ?s ivhb:strassenAbstand ?a ; ivhba:strassenAbstandMesslinie ?linie .
 <h3>6.140 ivhba:strassenLinieRezept</h3>
 <p><code>https://w3id.org/ivhb/ableitung#strassenLinieRezept</code></p>
 <p class="typ">a <a href="../ableitung.html#Rezept">ivhba:Rezept</a></p>
+<p>Je Seite und Strassenabschnitt, dem die Seite gegenübersteht, die kürzeste Linie lotrecht vor der Seite zum Strassengebiet vor dem Abschnitt.</p>
 <div class="t"><table><tbody>
 <tr><th>ivhba:verfahren</th><td><a href="../ableitung.html#Geo3dAbfrage">ivhba:Geo3dAbfrage</a></td></tr>
-<tr><th>rdfs:comment</th><td>Je Seite und Strassenabschnitt, dem die Seite gegenübersteht, die kürzeste Linie lotrecht vor der Seite zum Strassengebiet vor dem Abschnitt.</td></tr>
 <tr><th>ivhba:regel</th><td>[ sh:construct <details><summary>CONSTRUCT { ?s ivhba:strassenLinie ?linie . } WHERE {
   { SELECT (CONCAT(&quot;GEOMET …</summary><pre>
 CONSTRUCT { ?s ivhba:strassenLinie ?linie . } WHERE {
@@ -3373,11 +3294,10 @@ CONSTRUCT { ?s ivhb:waldabstandslinienAbstand ?a ; ivhba:waldabstandslinienAbsta
 <h3>6.145 erl:ABV</h3>
 <p><code>https://w3id.org/ivhb/erlasse#ABV</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
-<p><em>Allgemeine Bauverordnung (ABV), LS 700.2</em></p>
+<p><em>Allgemeine Bauverordnung (ABV), LS 700.2</em> – Wortlaut aus dem ZH-Lex-Druck Stand 1.1.2025 (Nachtrag 127).</p>
 <div class="t"><table><tbody>
 <tr><th>rdfs:seeAlso</th><td><a href="http://www.zhlex.zh.ch/Erlass.html?Open&amp;Ordnr=700.2">http://www.zhlex.zh.ch/Erlass.html?Open&amp;Ordnr=700.2</a></td></tr>
 <tr><th>dct:date</th><td>2025-01-01</td></tr>
-<tr><th>rdfs:comment</th><td>Wortlaut aus dem ZH-Lex-Druck Stand 1.1.2025 (Nachtrag 127).</td></tr>
 <tr><th>skos:editorialNote</th><td>gesehen 09.12.2026; Druck in 01_Literatur/01_Baureglemente</td></tr>
 </tbody></table></div>
 </section>
@@ -3515,11 +3435,10 @@ CONSTRUCT { ?s ivhb:waldabstandslinienAbstand ?a ; ivhba:waldabstandslinienAbsta
 <h3>6.156 erl:GSchV</h3>
 <p><code>https://w3id.org/ivhb/erlasse#GSchV</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
-<p><em>Gewässerschutzverordnung (GSchV), SR 814.201</em></p>
+<p><em>Gewässerschutzverordnung (GSchV), SR 814.201</em> – Wortlaut aus Fedlex, Fassung Stand am 1. Dezember 2025.</p>
 <div class="t"><table><tbody>
 <tr><th>rdfs:seeAlso</th><td><a href="https://www.fedlex.admin.ch/eli/cc/1998/2863_2863_2863/de">https://www.fedlex.admin.ch/eli/cc/1998/2863_2863_2863/de</a></td></tr>
 <tr><th>dct:date</th><td>2025-12-01</td></tr>
-<tr><th>rdfs:comment</th><td>Wortlaut aus Fedlex, Fassung Stand am 1. Dezember 2025.</td></tr>
 <tr><th>skos:editorialNote</th><td>gesehen 15.12.2026 auf Fedlex</td></tr>
 </tbody></table></div>
 </section>
@@ -3540,11 +3459,10 @@ CONSTRUCT { ?s ivhb:waldabstandslinienAbstand ?a ; ivhba:waldabstandslinienAbsta
 <h3>6.158 erl:PBG</h3>
 <p><code>https://w3id.org/ivhb/erlasse#PBG</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
-<p><em>Planungs- und Baugesetz (PBG), LS 700.1</em></p>
+<p><em>Planungs- und Baugesetz (PBG), LS 700.1</em> – Wortlaut aus dem ZH-Lex-Druck Stand 1.10.2026 (Nachtrag 134).</p>
 <div class="t"><table><tbody>
 <tr><th>rdfs:seeAlso</th><td><a href="http://www.zhlex.zh.ch/Erlass.html?Open&amp;Ordnr=700.1">http://www.zhlex.zh.ch/Erlass.html?Open&amp;Ordnr=700.1</a></td></tr>
 <tr><th>dct:date</th><td>2026-10-01</td></tr>
-<tr><th>rdfs:comment</th><td>Wortlaut aus dem ZH-Lex-Druck Stand 1.10.2026 (Nachtrag 134).</td></tr>
 <tr><th>skos:editorialNote</th><td>gesehen 09.12.2026; Druck in 01_Literatur/01_Baureglemente</td></tr>
 </tbody></table></div>
 </section>
@@ -3955,11 +3873,10 @@ CONSTRUCT { ?s ivhb:waldabstandslinienAbstand ?a ; ivhba:waldabstandslinienAbsta
 <h3>6.190 erl:WsG</h3>
 <p><code>https://w3id.org/ivhb/erlasse#WsG</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#NamedIndividual">owl:NamedIndividual</a></p>
-<p><em>Wassergesetz (WsG), LS 724.1</em></p>
+<p><em>Wassergesetz (WsG), LS 724.1</em> – In Kraft seit 01.06.2026 (Nachtrag 133). Ersetzt das WWG; § 21 WWG ist aufgehoben.</p>
 <div class="t"><table><tbody>
 <tr><th>rdfs:seeAlso</th><td><a href="http://www.zhlex.zh.ch/Erlass.html?Open&amp;Ordnr=724.1">http://www.zhlex.zh.ch/Erlass.html?Open&amp;Ordnr=724.1</a></td></tr>
 <tr><th>dct:date</th><td>2026-06-01</td></tr>
-<tr><th>rdfs:comment</th><td>In Kraft seit 01.06.2026 (Nachtrag 133). Ersetzt das WWG; § 21 WWG ist aufgehoben.</td></tr>
 <tr><th>skos:editorialNote</th><td>gesehen 03.12.2026</td></tr>
 </tbody></table></div>
 </section>
@@ -3980,10 +3897,9 @@ CONSTRUCT { ?s ivhb:waldabstandslinienAbstand ?a ; ivhba:waldabstandslinienAbsta
 <h3>7.1 ivhb:kantonaleAbweichungVon</h3>
 <p><code>https://w3id.org/ivhb#kantonaleAbweichungVon</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>kantonale Abweichung von</em> – <em>Definition fehlt</em></p>
+<p><em>kantonale Abweichung von</em> – Verknüpft einen kantonalen Begriff (ivhb:KantonaleAbweichung) mit dem IVHB-Regelungsgegenstand, den er im betreffenden Kanton ersetzt.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Verknüpft einen kantonalen Begriff (ivhb:KantonaleAbweichung) mit dem IVHB-Regelungsgegenstand, den er im betreffenden Kanton ersetzt.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Beschreibt, wie ein Zürcher Mass zur IVHB steht (Referenz und Dokumentation, kein Grenzwert der Prüfung).</td></tr>
 </tbody></table></div>
 </section>
@@ -3991,7 +3907,7 @@ CONSTRUCT { ?s ivhb:waldabstandslinienAbstand ?a ; ivhba:waldabstandslinienAbsta
 <h3>7.2 ivhba:fassadenHoeheSeite</h3>
 <p><code>https://w3id.org/ivhb/ableitung#fassadenHoeheSeite</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#AnnotationProperty">owl:AnnotationProperty</a></p>
-<p><em>Fassadenhöhe je Fassadenabschnitt (Regelknoten)</em> – <em>Definition fehlt</em></p>
+<p><em>Fassadenhöhe je Fassadenabschnitt (Regelknoten)</em> – Steht für die Messung der Fassadenhöhe an einem einzelnen Fassadenabschnitt. Der Wert des Gebäudes folgt daraus.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
 <tr><th>ivhba:benoetigt</th><td><a href="../ivhb.html#giebelseite">ivhb:giebelseite</a><br><a href="../ivhb.html#MassgebendesTerrain">ivhb:MassgebendesTerrain</a><br><a href="../ivhb.html#absturzsicherungAn">ivhb:absturzsicherungAn</a><br><a href="../ivhb.html#dachNeigung">ivhb:dachNeigung</a></td></tr>
@@ -5803,17 +5719,16 @@ CONSTRUCT { ?f ivhb:nichtPruefbar ?grund } WHERE {
 <section id="Anrechnung">
 <h3>9.4 ivhb:Anrechnung</h3>
 <p><code>https://w3id.org/ivhb#Anrechnung</code></p>
-<div class="t"><table><tbody>
-<tr><th>rdfs:comment</th><td>Im Kanton Zürich etwa nach § 276 Abs. 2 PBG.</td></tr>
-</tbody></table></div>
+<p>Im Kanton Zürich etwa nach § 276 Abs. 2 PBG.</p>
+
 </section>
 <section id="Aussenwand">
 <h3>9.5 ivhb:Aussenwand</h3>
 <p><code>https://w3id.org/ivhb#Aussenwand</code></p>
+<p>Ihre Grundfläche zählt nicht zur anrechenbaren Geschossfläche (§ 255 Abs. 2 PBG).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>PBG ZH § 255 Abs. 2</td></tr>
 <tr><th>IFC 4.3 / bSDD (Vorschlag)</th><td>rdfs:subClassOf: <a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall">IfcWall</a></td></tr>
-<tr><th>rdfs:comment</th><td>Ihre Grundfläche zählt nicht zur anrechenbaren Geschossfläche (§ 255 Abs. 2 PBG).</td></tr>
 </tbody></table></div>
 </section>
 <section id="BF_BebaubarerBereich">
@@ -5871,17 +5786,17 @@ CONSTRUCT { ?f ivhb:nichtPruefbar ?grund } WHERE {
 <section id="Feinerschliessungsflaeche">
 <h3>9.13 ivhb:Feinerschliessungsflaeche</h3>
 <p><code>https://w3id.org/ivhb#Feinerschliessungsflaeche</code></p>
+<p>Ob eine Verkehrsfläche der Feinerschliessung zuzurechnen ist oder eine Hauszufahrt ist: Leitfaden ZH 2017.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>§ 259 Abs. 2 PBG; Kanton Zürich, Leitfaden Harmonisierung der Baubegriffe (2017), «Was ändert sich?» zu 8.1</td></tr>
-<tr><th>rdfs:comment</th><td>Ob eine Verkehrsfläche der Feinerschliessung zuzurechnen ist oder eine Hauszufahrt ist: Leitfaden ZH 2017.</td></tr>
 </tbody></table></div>
 </section>
 <section id="FlaecheAusserhalbBauzone">
 <h3>9.14 ivhb:FlaecheAusserhalbBauzone</h3>
 <p><code>https://w3id.org/ivhb#FlaecheAusserhalbBauzone</code></p>
+<p>Wald ist nicht der Bauzone zugewiesen (Leitfaden ZH 2017).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>§ 259 Abs. 1 PBG; Kanton Zürich, Leitfaden Harmonisierung der Baubegriffe (2017), Erläuterungen zu 8.1</td></tr>
-<tr><th>rdfs:comment</th><td>Wald ist nicht der Bauzone zugewiesen (Leitfaden ZH 2017).</td></tr>
 </tbody></table></div>
 </section>
 <section id="Grenze_Anwendbar">
@@ -5950,18 +5865,17 @@ CONSTRUCT { ?f ivhb:nichtPruefbar ?grund } WHERE {
 <section id="Innenwand">
 <h3>9.24 ivhb:Innenwand</h3>
 <p><code>https://w3id.org/ivhb#Innenwand</code></p>
+<p>Ihre Grundfläche zählt zur anrechenbaren Geschossfläche (§ 255 Abs. 2 PBG).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>PBG ZH § 255 Abs. 2</td></tr>
 <tr><th>IFC 4.3 / bSDD (Vorschlag)</th><td>rdfs:subClassOf: <a href="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall">IfcWall</a></td></tr>
-<tr><th>rdfs:comment</th><td>Ihre Grundfläche zählt zur anrechenbaren Geschossfläche (§ 255 Abs. 2 PBG).</td></tr>
 </tbody></table></div>
 </section>
 <section id="KantonalesRecht">
 <h3>9.25 ivhb:KantonalesRecht</h3>
 <p><code>https://w3id.org/ivhb#KantonalesRecht</code></p>
-<div class="t"><table><tbody>
-<tr><th>rdfs:comment</th><td>Im Kanton Zürich: PBG und ABV (Wortlaut aus ZH-Lex).</td></tr>
-</tbody></table></div>
+<p>Im Kanton Zürich: PBG und ABV (Wortlaut aus ZH-Lex).</p>
+
 </section>
 <section id="Rechnen_BMZ_BauvolumenOhneAbzug">
 <h3>9.26 ivhb:Rechnen_BMZ_BauvolumenOhneAbzug</h3>
@@ -6083,27 +5997,26 @@ CONSTRUCT { ?f ivhb:nichtPruefbar ?grund } WHERE {
 <section id="gebaeudeAbstandGebaeude">
 <h3>9.41 ivhb:gebaeudeAbstandGebaeude</h3>
 <p><code>https://w3id.org/ivhb#gebaeudeAbstandGebaeude</code></p>
+<p>§ 271 PBG prüft diesen Wert.</p>
 <div class="t"><table><tbody>
 <tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
 <tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#abstandsfrei">ivhb:abstandsfrei</a> ]<br>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#geschlossenUeberbaut">ivhb:geschlossenUeberbaut</a> ]<br>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#baulinieVorSeite">ivhb:baulinieVorSeite</a> ]</td></tr>
-<tr><th>rdfs:comment</th><td>§ 271 PBG prüft diesen Wert.</td></tr>
 </tbody></table></div>
 </section>
 <section id="gebaeudeAbstandKleinbaute">
 <h3>9.42 ivhb:gebaeudeAbstandKleinbaute</h3>
 <p><code>https://w3id.org/ivhb#gebaeudeAbstandKleinbaute</code></p>
+<p>§ 273 PBG prüft diesen Wert.</p>
 <div class="t"><table><tbody>
 <tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
 <tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#baulinieVorSeite">ivhb:baulinieVorSeite</a> ]<br>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#abstandsfrei">ivhb:abstandsfrei</a> ]<br>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#geschlossenUeberbaut">ivhb:geschlossenUeberbaut</a> ]</td></tr>
-<tr><th>rdfs:comment</th><td>§ 273 PBG prüft diesen Wert.</td></tr>
 </tbody></table></div>
 </section>
 <section id="gebaeudeAbstandZu">
 <h3>9.43 ivhb:gebaeudeAbstandZu</h3>
 <p><code>https://w3id.org/ivhb#gebaeudeAbstandZu</code></p>
-<div class="t"><table><tbody>
-<tr><th>rdfs:comment</th><td>Eigener Baukörper und AV-Gebäude zählen nach § 271 PBG.</td></tr>
-</tbody></table></div>
+<p>Eigener Baukörper und AV-Gebäude zählen nach § 271 PBG.</p>
+
 </section>
 <section id="gebaeudeLaenge">
 <h3>9.44 ivhb:gebaeudeLaenge</h3>
@@ -6124,10 +6037,10 @@ CONSTRUCT { ?f ivhb:nichtPruefbar ?grund } WHERE {
 <section id="gesamtLaenge">
 <h3>9.46 ivhb:gesamtLaenge</h3>
 <p><code>https://w3id.org/ivhb#gesamtLaenge</code></p>
+<p>Anliegend im Sinn von § 31 Abs. 2 ABV («einseitig oder mehrseitig»); Anbauten ohne HNF-Raum zählen nicht (§ 28 Abs. 3 ABV sinngemäss).</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>§ 286 Abs. 2 PBG («samt der dabei zulässigen Bautiefe und Gesamtlänge»); § 31 Abs. 2 ABV («einseitig oder mehrseitig zusammengebaut»)</td></tr>
 <tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
-<tr><th>rdfs:comment</th><td>Anliegend im Sinn von § 31 Abs. 2 ABV («einseitig oder mehrseitig»); Anbauten ohne HNF-Raum zählen nicht (§ 28 Abs. 3 ABV sinngemäss).</td></tr>
 </tbody></table></div>
 </section>
 <section id="gewerbeanteil">
@@ -6151,9 +6064,9 @@ CONSTRUCT { ?f ivhb:nichtPruefbar ?grund } WHERE {
 <section id="grenzeUeberEcke">
 <h3>9.49 ivhb:grenzeUeberEcke</h3>
 <p><code>https://w3id.org/ivhb#grenzeUeberEcke</code></p>
+<p>Mehrhöhenzuschlag radial nach § 26 ABV, ohne Mehrlängenzuschlag nach § 23 Abs. 2 ABV.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td><details><summary>§ 22 Abs. 2 ABV: «Bestehen gemäss Bau- und Zonenordnung zwei verschieden grosse  …</summary><pre>§ 22 Abs. 2 ABV: «Bestehen gemäss Bau- und Zonenordnung zwei verschieden grosse Grundabstände, so ist der kleinere über die Gebäudeecken radial herumzuschlagen.» § 23 Abs. 2 ABV: «… über die Gebäudeecken fällt er ausser Ansatz.» § 26 ABV: «… rechtwinklig zu den Fassaden und radial über die Gebäudeecken gemessen.»</pre></details></td></tr>
-<tr><th>rdfs:comment</th><td>Mehrhöhenzuschlag radial nach § 26 ABV, ohne Mehrlängenzuschlag nach § 23 Abs. 2 ABV.</td></tr>
 </tbody></table></div>
 </section>
 <section id="gruenflaechenziffer">
@@ -6182,10 +6095,10 @@ CONSTRUCT { ?f ivhb:nichtPruefbar ?grund } WHERE {
 <section id="kniestockHoehe">
 <h3>9.53 ivhb:kniestockHoehe</h3>
 <p><code>https://w3id.org/ivhb#kniestockHoehe</code></p>
+<p>Leitfaden Baudirektion ZH 2017, S. 32: überschreitet die Kniestockhöhe das zulässige Mass, ist das Geschoss ein Vollgeschoss.</p>
 <div class="t"><table><tbody>
 <tr><th>Rolle im Data Dictionary</th><td>Messgrösse</td></tr>
 <tr><th>ivhb:ausnahme</th><td>[ ivhb:art <a href="../ivhb.html#EigenschaftNichtWahr">ivhb:EigenschaftNichtWahr</a> ; ivhb:eigenschaft <a href="../ivhb.html#flachdach">ivhb:flachdach</a> ; dct:source Eigene Festlegung <small>@de</small> ]</td></tr>
-<tr><th>rdfs:comment</th><td>Leitfaden Baudirektion ZH 2017, S. 32: überschreitet die Kniestockhöhe das zulässige Mass, ist das Geschoss ein Vollgeschoss.</td></tr>
 </tbody></table></div>
 </section>
 <section id="lichteHoehe">
@@ -6199,12 +6112,12 @@ CONSTRUCT { ?f ivhb:nichtPruefbar ?grund } WHERE {
 <section id="lichteHoeheHalbeFlaeche">
 <h3>9.55 ivhb:lichteHoeheHalbeFlaeche</h3>
 <p><code>https://w3id.org/ivhb#lichteHoeheHalbeFlaeche</code></p>
+<p>§ 304 Abs. 3 PBG: Räume im Dachgeschoss erfüllen die Mindesthöhe, wenn sie sie wenigstens über der halben Bodenfläche erreichen.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>§ 304 Abs. 3 PBG</td></tr>
 <tr><th>Rolle im Data Dictionary</th><td>Prüfgrösse</td></tr>
 <tr><th>ivhb:auswahl</th><td>[ ivhb:art <a href="../ivhb.html#KontextInKlasse">ivhb:KontextInKlasse</a> ; ivhb:klasse <a href="../ivhb.html#Dachgeschoss">ivhb:Dachgeschoss</a> ]</td></tr>
 <tr><th>ivhb:ersetzt</th><td><a href="../ivhb.html#lichteHoehe">ivhb:lichteHoehe</a></td></tr>
-<tr><th>rdfs:comment</th><td>§ 304 Abs. 3 PBG: Räume im Dachgeschoss erfüllen die Mindesthöhe, wenn sie sie wenigstens über der halben Bodenfläche erreichen.</td></tr>
 </tbody></table></div>
 </section>
 <section id="oberkanteUeberFassadenlinie">
@@ -6217,9 +6130,8 @@ CONSTRUCT { ?f ivhb:nichtPruefbar ?grund } WHERE {
 <section id="reihenfolge">
 <h3>9.57 ivhb:reihenfolge</h3>
 <p><code>https://w3id.org/ivhb#reihenfolge</code></p>
-<div class="t"><table><tbody>
-<tr><th>rdfs:comment</th><td>Im Kanton Zürich nach § 21 Abs. 2 ABV: erst Mehrlänge, dann Mehrhöhe.</td></tr>
-</tbody></table></div>
+<p>Im Kanton Zürich nach § 21 Abs. 2 ABV: erst Mehrlänge, dann Mehrhöhe.</p>
+
 </section>
 <section id="ruecksprungTraufseiten">
 <h3>9.58 ivhb:ruecksprungTraufseiten</h3>

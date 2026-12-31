@@ -454,7 +454,8 @@ ivhba:AVGebaeude a owl:Class ; rdfs:label "Gebäude der amtlichen Vermessung"@de
      dct:source "Eigene Festlegung"@de .
 
 ivhba:flaeche a owl:DatatypeProperty ; rdfs:domain ivhba:AVParzelle ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M2 ;
-  rdfs:label "Fläche der Parzelle (amtliche Vermessung)"@de ; dct:source "Eigene Festlegung"@de .
+  rdfs:label "Fläche der Parzelle (amtliche Vermessung)"@de ; dct:source "Eigene Festlegung"@de ;
+  rdfs:comment "Fläche der Parzelle in m², wie sie die amtliche Vermessung nennt."@de .
 
 ivhba:Strassengebiet a owl:Class ;
   rdfs:label "Strassengebiet"@de ;
@@ -710,30 +711,36 @@ ivhb:gemessenVon a owl:AnnotationProperty ; rdfs:label "gemessen von"@de ;
   rdfs:comment "Bei lotrechten Massen der obere Punkt, gemessenBis der untere, unabhängig von der Reihenfolge im IVHB-Text."@de ; dct:source "Eigene Festlegung"@de .
 
 ivhb:gemessenBis a owl:AnnotationProperty ; rdfs:label "gemessen bis"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de ;
+  rdfs:comment "Nennt den Endpunkt einer Messung, zum Beispiel das massgebende Terrain bei der Gesamthöhe."@de .
 
 ivhb:zwischen a owl:AnnotationProperty ; rdfs:label "zwischen"@de ;
   skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de ;
   rdfs:comment "Für waagrechte Abstände (ohne Richtung): die beiden Dinge, zwischen denen gemessen wird. Höhen nehmen gemessenVon (oben) und gemessenBis (unten)."@de ; dct:source "Eigene Festlegung"@de .
 
 ivhb:umrissVon a owl:AnnotationProperty ; rdfs:label "Umriss von"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de ;
+  rdfs:comment "Sagt, wessen Umriss eine Linie ist, zum Beispiel die projizierte Fassadenlinie der Umriss des Gebäudes."@de .
 
 ivhb:abschnittVon a owl:AnnotationProperty ; rdfs:label "Abschnitt von"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de ;
+  rdfs:comment "Sagt, von welcher Linie oder Fläche etwas ein Teilstück ist, zum Beispiel der Fassadenabschnitt von der projizierten Fassadenlinie."@de .
 
 ivhb:liegtGegenueber a owl:AnnotationProperty ; rdfs:label "liegt gegenüber"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de ;
+  rdfs:comment "Nennt das Gegenüber, zu dem ein Abstand gemessen wird, zum Beispiel die Parzellengrenze gegenüber einem Fassadenabschnitt."@de .
 
 ivhb:grenzeVon a owl:AnnotationProperty ; rdfs:label "Grenze von"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de ;
+  rdfs:comment "Sagt, wovon eine Linie der Rand ist, zum Beispiel die Parzellengrenze vom Grundstück."@de .
 
 ivhb:ausDem a owl:AnnotationProperty ; rdfs:label "bestimmt aus"@de ;
   skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de ;
   rdfs:comment "Für Ausdehnungen und Flächen: der Umriss oder die Fläche, aus der das Mass bestimmt wird."@de ; dct:source "Eigene Festlegung"@de .
 
 ivhb:zaehlt a owl:AnnotationProperty ; rdfs:label "zählt"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de ;
+  rdfs:comment "Nennt, was bei einer Anzahl gezählt wird, zum Beispiel Vollgeschosse."@de .
 
 ivhb:summeVon a owl:AnnotationProperty ; rdfs:label "Summe von"@de ;
   skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de ;
@@ -741,16 +748,20 @@ ivhb:summeVon a owl:AnnotationProperty ; rdfs:label "Summe von"@de ;
      dct:source "Eigene Festlegung"@de .
 
 ivhb:zaehler a owl:AnnotationProperty ; rdfs:label "Zähler"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de ;
+  rdfs:comment "Nennt das Mass über dem Bruchstrich einer Ziffer, zum Beispiel das Bauvolumen bei der Baumassenziffer."@de .
 
 ivhb:nenner a owl:AnnotationProperty ; rdfs:label "Nenner"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de ;
+  rdfs:comment "Nennt das Mass unter dem Bruchstrich einer Ziffer, zum Beispiel die anrechenbare Grundstücksfläche."@de .
 
 ivhb:begrenztDurch a owl:AnnotationProperty ; rdfs:label "begrenzt durch"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de ;
+  rdfs:comment "Nennt, wo ein Mass endet, zum Beispiel das Bauvolumen am massgebenden Terrain."@de .
 
 ivhb:angerechnet a owl:AnnotationProperty ; rdfs:label "wird angerechnet"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de ;
+  rdfs:comment "Nennt Flächen oder Bauteile, die nach dem Recht zu einem Mass zählen, zum Beispiel die Hauszufahrt zur anrechenbaren Grundstücksfläche."@de .
 
 ivhb:nichtAngerechnet a owl:AnnotationProperty ; rdfs:label "wird nicht angerechnet"@de ;
   skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de ;
@@ -986,7 +997,8 @@ ivhb:hauptwohnseitePflicht a owl:DatatypeProperty ; rdfs:label "braucht genau ei
   rdfs:comment "Gilt für jedes Gebäude mit Seiten, ausser die Hauptwohnseite ist aus dem Modell nicht bestimmbar. Ziel von ivhb:GenauEineHauptwohnseite."@de ; dct:source "Eigene Festlegung"@de .
 
 ivhb:winkel a owl:DatatypeProperty ; rdfs:domain ivhb:Himmelsrichtung ; rdfs:range xsd:decimal ; qudt:hasUnit unit:DEG ; rdfs:label "Winkel"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de .
+  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de ;
+  rdfs:comment "Winkel der Himmelsrichtung in Grad, im Uhrzeigersinn ab Norden."@de .
 
 ivhb:HR_nord a ivhb:Himmelsrichtung ; ivhb:merkmalArt ivhb:MA_Richtung ; ivhb:kennung "nord" ; ivhb:winkel 0.0 .
 
@@ -1005,10 +1017,12 @@ ivhb:HR_west a ivhb:Himmelsrichtung ; ivhb:merkmalArt ivhb:MA_Richtung ; ivhb:ke
 ivhb:HR_nordwest a ivhb:Himmelsrichtung ; ivhb:merkmalArt ivhb:MA_Richtung ; ivhb:kennung "nordwest" ; ivhb:winkel 315.0 .
 
 ivhb:seiteVon a owl:ObjectProperty ; rdfs:domain ivhb:Fassadenabschnitt ; rdfs:range bot:Building ; rdfs:label "Seite von"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de .
+  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de ;
+  rdfs:comment "Verbindet eine Gebäudeseite mit dem Gebäude, zu dem sie gehört."@de .
 
 ivhb:hatSeite a owl:ObjectProperty ; owl:inverseOf ivhb:seiteVon ; rdfs:label "hat Seite"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de .
+  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de ;
+  rdfs:comment "Verbindet ein Gebäude mit einer seiner Seiten. Umkehrung von ivhb:seiteVon."@de .
 
 ivhb:gebaeudeAbstandZu a owl:ObjectProperty ; rdfs:domain ivhb:Fassadenabschnitt ; rdfs:label "Gebäudeabstand gemessen zu"@de ;
   skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de ;
@@ -1023,13 +1037,16 @@ ivhb:zusammengerechnetMit a owl:ObjectProperty , owl:SymmetricProperty ; rdfs:do
   dct:source "Eigene Festlegung"@de .
 
 ivhb:stehtAuf a owl:ObjectProperty ; rdfs:domain bot:Building ; rdfs:range ivhb:Grundstueck ; rdfs:label "steht auf"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de .
+  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de ;
+  rdfs:comment "Verbindet ein Gebäude mit dem Grundstück, auf dem es steht."@de .
 
 ivhb:geschossVon a owl:ObjectProperty ; rdfs:domain bot:Storey ; rdfs:range bot:Building ; rdfs:label "Geschoss von"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de .
+  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de ;
+  rdfs:comment "Verbindet ein Geschoss mit dem Gebäude, zu dem es gehört."@de .
 
 ivhb:massgebendeZone a owl:ObjectProperty ; rdfs:domain ivhb:Grundstueck ; rdfs:range ivhb:Bauzone ; rdfs:label "massgebende Zone"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de .
+  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de ;
+  rdfs:comment "Verbindet ein Grundstück mit der Bauzone, deren Vorschriften für die Prüfung gelten."@de .
 
 ivhb:Bauzone a owl:Class ; rdfs:label "Bauzone"@de ; dct:source "Eigene Festlegung"@de ;
   skos:definition "Zone eines Nutzungsplans, deren Vorschriften für ein Grundstück gelten; ihre Werte stehen in der Bau- und Zonenordnung."@de ;
@@ -1058,7 +1075,8 @@ ivhb:traufteilVon a owl:ObjectProperty ; rdfs:domain ivhb:Fassadenabschnitt ; rd
 
 ivhb:azimut a owl:DatatypeProperty ; rdfs:domain ivhb:Fassadenabschnitt ; rdfs:range xsd:decimal ; qudt:hasUnit unit:DEG ;
   skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de ;
-  rdfs:label "Azimut der Aussennormalen"@de ; dct:source "Eigene Festlegung"@de .
+  rdfs:label "Azimut der Aussennormalen"@de ; dct:source "Eigene Festlegung"@de ;
+  rdfs:comment "Himmelsrichtung, in die die Seite blickt, als Winkel in Grad im Uhrzeigersinn ab Norden (Osten = 90)."@de .
 
 ivhb:dachgeschossZahl qudt:hasUnit unit:NUM .   # Prüfgrösse ohne Masseinheit
 
@@ -1078,16 +1096,20 @@ ivhb:untergeschossZahl a owl:DatatypeProperty ; rdfs:domain bot:Building ; rdfs:
 
 # Merkmale (true/false), gemessen in TypeScript
 ivhb:istHauptwohnseite a owl:DatatypeProperty ; rdfs:domain ivhb:Fassadenabschnitt ; rdfs:range xsd:boolean ; rdfs:label "ist Hauptwohnseite"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de .
+  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de ;
+  rdfs:comment "Wahr, wenn die Seite als Hauptwohnseite gilt. An ihr verlangen viele Bau- und Zonenordnungen den grossen Grenzabstand."@de .
 
 ivhb:giebelseite a owl:DatatypeProperty ; rdfs:domain ivhb:Fassadenabschnitt ; rdfs:range xsd:boolean ; rdfs:label "ist Giebelseite"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de .
+  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de ;
+  rdfs:comment "Wahr, wenn die Seite unter dem Giebel eines Schrägdachs liegt, sonst falsch."@de .
 
 ivhb:attikaFassadenbuendig a owl:DatatypeProperty ; rdfs:domain ivhb:Fassadenabschnitt ; rdfs:range xsd:boolean ; rdfs:label "Attika fassadenbündig auf dieser Seite"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de .
+  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de ;
+  rdfs:comment "Wahr, wenn das oberste Geschoss über einem Flachdach auf dieser Seite nicht hinter die Fassade zurückversetzt ist."@de .
 
 ivhb:bruestungInFassadenflucht a owl:DatatypeProperty ; rdfs:range xsd:boolean ; rdfs:label "Brüstung in der Fassadenflucht"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de .
+  skos:editorialNote "Begründung: Merkmal oder Beziehung dieser Ontologie, damit eine Vorschrift prüfbar wird; die Fundstelle steht bei der Vorschrift, die es nutzt."@de ;
+  rdfs:comment "Wahr, wenn eine Brüstung oder ein Geländer auf dem Flachdach in der Flucht der Fassade steht und nicht zurückversetzt ist."@de .
 
 ivhba:bruestungOberkante a owl:DatatypeProperty ; rdfs:domain ivhb:Fassadenabschnitt ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M ; rdfs:label "Oberkante der Brüstung über der Fassadenlinie"@de ;
   skos:editorialNote "Umsetzung: Ermitteln_FassadenhoeheBisBruestung."@de ;
@@ -1109,10 +1131,12 @@ ivhb:schraegdach a owl:DatatypeProperty ; ivhb:gemessenAn bot:Building ; rdfs:ra
   rdfs:comment "Gemessen je Baukörper: Anteil der geneigten Dachfläche (geo3d:geneigtAnteil) mindestens ivhba:MP_Schraegdach_Anteil, Regel ivhba:dachNeigungRezept."@de .
 
 ivhba:flachdachAufbautenBreite a owl:DatatypeProperty ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M ;
-  rdfs:label "Gesamtbreite der Dachaufbauten bei Flachdach an der Seite"@de ; dct:source "Eigene Festlegung"@de .
+  rdfs:label "Gesamtbreite der Dachaufbauten bei Flachdach an der Seite"@de ; dct:source "Eigene Festlegung"@de ;
+  rdfs:comment "Breite aller gezählten Aufbauten auf einem Flachdach zusammen, gemessen entlang der Seite, in m."@de .
 
 ivhba:dachaufbautenBreite a owl:DatatypeProperty ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M ;
-  rdfs:label "Gesamtbreite der Dachaufbauten an der Seite"@de ; dct:source "Eigene Festlegung"@de .
+  rdfs:label "Gesamtbreite der Dachaufbauten an der Seite"@de ; dct:source "Eigene Festlegung"@de ;
+  rdfs:comment "Breite aller gezählten Dachaufbauten zusammen, gemessen entlang der Seite, in m."@de .
 
 ivhb:dachNeigung a owl:DatatypeProperty ; rdfs:range xsd:decimal ; qudt:hasUnit unit:DEG ; ivhb:gemessenAn bot:Building ;
   skos:definition "Mittlere Neigung der geneigten Dachflächen eines Gebäudes mit Schrägdach, nach Fläche gewichtet, in Grad."@de ;
@@ -1193,10 +1217,12 @@ ivhb:Pruefgroesse a owl:Class ; rdfs:label "Prüfgrösse"@de ;
   rdfs:comment "Mass (Ist-Eigenschaft), das gegen einen Grenzwert geprüft wird. Die Regeln lesen am Mass ivhb:gemessenAn (an welchen Knoten) und am Grenzwert ivhb:fuerMass und ivhb:operator."@de ; dct:source "Eigene Festlegung"@de .
 
 ivhb:standardMessweise a owl:ObjectProperty ; rdfs:domain ivhb:Pruefgroesse ; rdfs:range ivhb:Messweise ; rdfs:label "Standard-Messweise"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de ;
+  rdfs:comment "Nennt die Messweise, nach der eine Prüfgrösse gemessen wird."@de .
 
 ivhb:Operator a owl:Class ; rdfs:label "Operator (Vergleich)"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Art des Vergleichs zwischen Istwert und Grenzwert: höchstens oder mindestens."@de .
 
 ivhb:operator a owl:ObjectProperty ; rdfs:range ivhb:Operator ; rdfs:label "Operator"@de ;
   skos:editorialNote "Umsetzung: Grenze_VorlageErben, Grenze_OperatorVomMass."@de ;
@@ -1210,7 +1236,8 @@ ivhb:Mindestens a ivhb:Operator ; rdfs:label "mindestens (≥)"@de ; ivhb:zeiche
   skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
 
 ivhb:zeichen a owl:DatatypeProperty ; rdfs:domain ivhb:Operator ; rdfs:range xsd:string ; rdfs:label "Zeichen"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Zeichen des Vergleichs für die Anzeige: ≤ oder ≥."@de .
 
 ivhb:vollgeschossZahl a ivhb:Pruefgroesse .
 
@@ -1293,7 +1320,8 @@ ivhb:Rechtswert a owl:Class ; rdfs:label "Rechtswert"@de ;
   rdfs:comment "Oberbegriff von Grenzwert und Zuschlag: gehört zu einem Mass (ivhb:fuerMass, direkt oder über die Vorlage), ist in einer Erlassart festgelegt (ivhb:festgelegtIn), gilt in einer Zone (ivhb:inZone; ohne Zone überall) und nur, wenn alle Bedingungen erfüllt sind (UND)."@de ; dct:source "Eigene Festlegung"@de .
 
 ivhb:Grenzwert a owl:Class ; rdfs:subClassOf ivhb:Rechtswert ; rdfs:label "Grenzwert"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Zahl aus einem Erlass, die ein Mass nicht überschreiten oder nicht unterschreiten darf, zum Beispiel der kleine Grenzabstand einer Zone."@de .
 
 ivhb:Zuschlag a owl:Class ; rdfs:subClassOf ivhb:Rechtswert ; rdfs:label "Zuschlag"@de ;
   skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
@@ -1313,7 +1341,8 @@ ivhb:zaehltNurMit a owl:ObjectProperty ; rdfs:label "zählt nur mit"@de ;
      skos:editorialNote "Abgrenzung und Messweise sind eine eigene Festlegung."@de .
 
 ivhb:vorlage a owl:ObjectProperty ; rdfs:domain ivhb:Rechtswert ; rdfs:range ivhb:Vorlage ; rdfs:label "Vorlage"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Verbindet einen Rechtswert mit seiner Vorlage. Sie liefert, was der Wert nicht selbst nennt, zum Beispiel Mass und Vergleich. Ihre Bedingungen gelten zusätzlich."@de .
 
 ivhb:istAus a owl:ObjectProperty ; rdfs:label "Istwert aus"@de ;
   skos:editorialNote "Umsetzung: Grenze_MitZuschlaegen."@de ;
@@ -1322,16 +1351,20 @@ ivhb:istAus a owl:ObjectProperty ; rdfs:label "Istwert aus"@de ;
      dct:source "Eigene Festlegung"@de .
 
 ivhb:festgelegtIn a owl:ObjectProperty ; rdfs:range ivhb:Erlassart ; rdfs:label "festgelegt in"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Nennt die Art des Erlasses, aus dem ein Rechtswert oder eine Einstufungsregel stammt. Daraus folgt der Vorrang bei mehreren Werten."@de .
 
 ivhb:inZone a owl:ObjectProperty ; rdfs:label "gilt in Zone"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Beschränkt einen Rechtswert, eine Regel oder einen Messparameter auf eine Bauzone. Ohne diese Angabe gilt er in jeder Zone."@de .
 
 ivhb:wert a owl:DatatypeProperty ; rdfs:range xsd:decimal ; rdfs:label "Wert"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Zahl eines Rechtswerts, in der Einheit des Masses, oder Zahl eines Messparameters."@de .
 
 ivhb:fundstelle a owl:DatatypeProperty ; rdfs:label "Fundstelle"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Stelle im Erlass, aus der eine Angabe stammt, zum Beispiel Art. 47 der Bau- und Zonenordnung."@de .
 
 # Rechtsgrundlage als Knoten. Die Stellen stehen bei ihrer Ebene (ivhb.ttl, zuerich.ttl, gemeinden/gemeinden.ttl); keine Regel liest ihren Wortlaut.
 ivhb:Gesetzesstelle a owl:Class ; rdfs:label "Gesetzesstelle"@de ;
@@ -1368,10 +1401,12 @@ ivhb:entfaellt a owl:DatatypeProperty ; rdfs:range xsd:boolean ; rdfs:label "ent
 
 # Betragsarten des Zuschlags
 ivhb:Betragsart a owl:Class ; rdfs:label "Betragsart"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Sagt, wie sich der Betrag eines Zuschlags ergibt, zum Beispiel als fester Betrag oder als Anteil des Masses über einer Schwelle."@de .
 
 ivhb:betragsart a owl:ObjectProperty ; rdfs:range ivhb:Betragsart ; rdfs:label "Betragsart"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Nennt die Betragsart eines Zuschlags. Fehlt sie, ist der Zuschlag ein fester Betrag."@de .
 
 ivhb:BetragFest a ivhb:Betragsart ; rdfs:label "fester Betrag (ivhb:wert)"@de ; dct:source "Eigene Festlegung"@de ;
   skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
@@ -1396,13 +1431,16 @@ ivhb:GrenzeVonMass a ivhb:Betragsart ; rdfs:label "Grenze eines anderen Masses"@
      dct:source "Eigene Festlegung"@de .
 
 ivhb:mass a owl:ObjectProperty ; rdfs:label "Mass (Ist-Eigenschaft am Fokus)"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Nennt das Mass, das eine Bedingung prüft oder aus dem sich ein Zuschlag berechnet, zum Beispiel die Fassadenlänge."@de .
 
 ivhb:schwelle a owl:DatatypeProperty ; rdfs:range xsd:decimal ; rdfs:label "Schwelle"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Zahl, ab der ein Zuschlag wirkt oder mit der eine Bedingung ein Mass vergleicht."@de .
 
 ivhb:anteil a owl:DatatypeProperty ; rdfs:range xsd:decimal ; rdfs:label "Anteil"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Faktor, mit dem ein Mass in einen Zuschlag oder eine Bedingung eingeht. 0.5 bedeutet die Hälfte des Masses."@de .
 
 ivhb:hoechstwert a owl:DatatypeProperty ; rdfs:range xsd:decimal ; rdfs:label "Höchstwert"@de ;
   skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
@@ -1410,13 +1448,16 @@ ivhb:hoechstwert a owl:DatatypeProperty ; rdfs:range xsd:decimal ; rdfs:label "H
      dct:source "Eigene Festlegung"@de .
 
 ivhb:bezugMass a owl:ObjectProperty ; rdfs:range ivhb:Pruefgroesse ; rdfs:label "Bezugsmass"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Zweites Mass, auf das sich ein Zuschlag oder eine Bedingung bezieht, zum Beispiel der Grenzabstand beim Gebäudeabstand."@de .
 
 ivhb:jeEinheit a owl:DatatypeProperty ; rdfs:range xsd:decimal ; rdfs:label "Betrag je Einheit"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Betrag, um den sich die Grenze je fehlende Einheit des Bezugsmasses ändert, zum Beispiel je weggelassenes Vollgeschoss."@de .
 
 ivhb:grenzeNichtUnter a owl:DatatypeProperty ; rdfs:range xsd:decimal ; rdfs:label "Grenze nicht unter"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Untergrenze, unter die ein herabgesetzter Grenzwert nicht sinken darf."@de .
 
 ivhb:grenzeNichtUeber a owl:DatatypeProperty ; rdfs:range xsd:decimal ; rdfs:label "Grenze nicht über"@de ;
   skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
@@ -1433,10 +1474,12 @@ ivhb:reihenfolge a owl:DatatypeProperty ; rdfs:range xsd:integer ; rdfs:label "R
 # Mehrere Bedingungen (ivhb:auswahl, ivhb:ausnahme) an einem Wert (oder an seiner Vorlage) = UND. ODER = mehrere Datensätze.
 # Träger der Eigenschaft: der Fokus selbst oder sein Gebäude bzw. Geschoss (Pfad seiteVon, geschossVon, ^hasSpace).
 ivhb:Bedingung a owl:Class ; rdfs:label "Bedingung"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Voraussetzung, die an einem Gebäude, einer Seite oder einem Raum erfüllt sein muss, damit ein Rechtswert oder eine Einstufung gilt."@de .
 
 ivhb:Bedingungsart a owl:Class ; rdfs:label "Bedingungsart"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Sagt, wie eine Bedingung geprüft wird, zum Beispiel ob eine Eigenschaft wahr ist oder ein Mass über einer Schwelle liegt."@de .
 
 ivhb:bedingung a owl:ObjectProperty ; rdfs:range ivhb:Bedingung ; rdfs:label "Bedingung"@de ; dct:source "Eigene Festlegung"@de ;
   skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
@@ -1451,10 +1494,12 @@ ivhb:ausnahme a owl:ObjectProperty ; rdfs:subPropertyOf ivhb:bedingung ; rdfs:ra
   rdfs:comment "Wann die Regel nicht oder anders gilt (RASE «Exception»): ein im Recht genannter Sonderfall wird ausgeschlossen, z. B. Kleinbauten, unterirdische Bauten, Bauten ohne Abstandsvorschriften, geschlossene Überbauung, Baulinie vor der Seite, Flachdach, Kernzone, Dachgeschoss."@de ; dct:source "Eigene Festlegung"@de .
 
 ivhb:art a owl:ObjectProperty ; rdfs:domain ivhb:Bedingung ; rdfs:range ivhb:Bedingungsart ; rdfs:label "Art"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Nennt die Bedingungsart, also wie die Bedingung geprüft wird."@de .
 
 ivhb:eigenschaft a owl:ObjectProperty ; rdfs:domain ivhb:Bedingung ; rdfs:label "Eigenschaft"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Nennt die Eigenschaft, die eine Bedingung prüft, zum Beispiel ob eine Seite die Hauptwohnseite ist."@de .
 
 ivhb:EigenschaftWahr a ivhb:Bedingungsart ; rdfs:label "Eigenschaft wahr"@de ; dct:source "Eigene Festlegung"@de ;
   skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
@@ -1574,10 +1619,12 @@ ivhb:Zustandsgrund a owl:Class ; rdfs:label "Grund des Zustands"@de ;
   dct:source "Eigene Festlegung"@de .
 
 ivhb:grundFokus a owl:ObjectProperty ; rdfs:domain ivhb:Zustandsgrund ; rdfs:label "Grund für Fokus"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Das Objekt, zu dem die Begründung eines Zustands gehört, zum Beispiel die Seite, die sich nicht prüfen lässt."@de .
 
 ivhb:grundMass a owl:ObjectProperty ; rdfs:domain ivhb:Zustandsgrund ; rdfs:range ivhb:Pruefgroesse ; rdfs:label "Grund für Mass"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Das Mass, zu dem die Begründung eines Zustands gehört."@de .
 
 ivhb:grundRang a owl:DatatypeProperty ; rdfs:domain ivhb:Zustandsgrund ; rdfs:range xsd:integer ; rdfs:label "Rang des Grundes"@de ;
   skos:editorialNote "Umsetzung: Urteil_ZustandGrund."@de ;
@@ -1585,7 +1632,8 @@ ivhb:grundRang a owl:DatatypeProperty ; rdfs:domain ivhb:Zustandsgrund ; rdfs:ra
   rdfs:comment "Kleiner ist konkreter: der Bericht zeigt nur die Gründe des kleinsten Rangs."@de ; dct:source "Eigene Festlegung"@de .
 
 ivhb:grundText a owl:DatatypeProperty ; rdfs:domain ivhb:Zustandsgrund ; rdfs:range xsd:string ; rdfs:label "Grund (Text)"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Begründung eines Zustands in einem Satz, zum Beispiel welche Angabe im Modell fehlt."@de .
 
 ivhb:KontextInKlasse a ivhb:Bedingungsart ; rdfs:label "Kontext in Klasse"@de ;
   skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
@@ -1597,10 +1645,12 @@ ivhb:KontextNichtInKlasse a ivhb:Bedingungsart ; rdfs:label "Kontext nicht in Kl
   rdfs:comment "Erfüllt, wenn weder der Fokus noch etwas, wozu er gehört, in der Klasse ivhb:klasse ist."@de ; dct:source "Eigene Festlegung"@de .
 
 ivhb:klasse a owl:ObjectProperty ; rdfs:domain ivhb:Bedingung ; rdfs:label "Klasse"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Nennt die Klasse, auf die sich die Bedingung bezieht. Je nach Bedingungsart muss das Objekt dazugehören oder darf es nicht."@de .
 
 ivhb:muster a owl:DatatypeProperty ; rdfs:domain ivhb:Bedingung ; rdfs:range xsd:string ; rdfs:label "Muster (regulärer Ausdruck)"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Textmuster, zu dem der Wert der Eigenschaft passen muss. Gross- und Kleinschreibung spielen keine Rolle."@de .
 
 # ---- Einstufung (Regelart Einstufen) -------------------------------------------------------
 ivhb:Einstufungsregel a owl:Class ; rdfs:label "Einstufungsregel"@de ;
@@ -1608,10 +1658,12 @@ ivhb:Einstufungsregel a owl:Class ; rdfs:label "Einstufungsregel"@de ;
   rdfs:comment "Setzt eine Eigenschaft auf true (ivhb:setzt), wenn alle Bedingungen erfüllt sind. Mehrere Einstufungsregeln mit derselben Eigenschaft = ODER. Jede trägt ivhb:festgelegtIn; eine Regel der Zone (ivhb:inZone) ersetzt die des Kantons für dieselbe Eigenschaft (Zone vor Kanton)."@de ; dct:source "Eigene Festlegung"@de .
 
 ivhb:setzt a owl:ObjectProperty ; rdfs:domain ivhb:Einstufungsregel ; rdfs:label "setzt Eigenschaft"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Nennt die Eigenschaft, die wahr wird, wenn alle Bedingungen der Einstufungsregel erfüllt sind."@de .
 
 ivhb:anKlasse a owl:ObjectProperty ; rdfs:domain ivhb:Einstufungsregel ; rdfs:label "an Klasse"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Klasse der Objekte, für die die Einstufungsregel gilt, zum Beispiel Gebäude oder Raum."@de .
 
 # Einstufung in eine Klasse (Geschossarten), Schwellen aus Referenzmassen, Restklasse, Namenshinweis.
 ivhb:setztKlasse a owl:ObjectProperty ; rdfs:domain ivhb:Einstufungsregel ; rdfs:label "setzt Klasse"@de ;
@@ -1642,10 +1694,12 @@ ivhb:Messparameter a owl:Class ; rdfs:label "Messparameter"@de ;
   rdfs:comment "Ein Wert, nach dem die Messung rechnet (kein Urteil), z. B. «Gebäude unter 6 m Abstand zusammenrechnen». Erlassart und Zone wie beim Grenzwert; der beste Rang gilt."@de ; dct:source "Eigene Festlegung"@de .
 
 ivhb:fuerMessweise a owl:ObjectProperty ; rdfs:domain [ a owl:Class ; owl:unionOf ( ivhb:Messparameter ivhb:Vorlage ) ] ; rdfs:range ivhb:Messweise ; rdfs:label "für Messweise"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, der beschreibt, woran und wie gemessen wird; das Recht sagt, was gemessen wird, aber nicht in dieser Form."@de ;
+  rdfs:comment "Nennt die Messweise, zu der ein Messparameter oder eine Vorlage gehört."@de .
 
 ivhb:parameter a owl:DatatypeProperty ; rdfs:domain ivhb:Messparameter ; rdfs:label "Parameter"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Wert eines Messparameters, der keine Zahl ist, zum Beispiel ein Wort, nach dem in Bezeichnungen gesucht wird."@de .
 
 ivhb:Gebaeudelaenge_Messweise a ivhb:Messweise ; rdfs:label "Gebäudelänge: längere Seite des flächenkleinsten Rechtecks um die projizierte Fassadenlinie"@de ; dct:source "IVHB Anhang 1, Ziffer 4.1"@de .
 
@@ -1663,10 +1717,12 @@ ivhb:Pruefung a owl:Class ; rdfs:label "Prüfung (Ergebnis der Grenze-Regeln)"@d
   rdfs:comment "Je Fokus, Mass und geltendem Grenzwert: Basis, Summe der Zuschläge, Grenze, Ist. Darauf urteilt die Prüfung (erfüllt, verletzt oder nicht prüfbar)."@de ; dct:source "Eigene Festlegung"@de .
 
 ivhb:anwendbar a owl:ObjectProperty ; rdfs:label "anwendbar (Grenze_Anwendbar)"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Verbindet ein Objekt mit einem Rechtswert, dessen Bedingungen dort erfüllt sind. Welcher anwendbare Wert gilt, entscheidet danach der Vorrang."@de .
 
 ivhb:gilt a owl:ObjectProperty ; rdfs:label "gilt (Grenze_BesterRang)"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Verbindet ein Objekt mit dem Rechtswert, der dort nach dem Vorrang der Erlasse massgebend ist."@de .
 
 # Grenze eines Masses nur als Bezug eines anderen (ivhb:GrenzeVonMass), ohne Urteil.
 ivhb:nurFuerUrteil a owl:DatatypeProperty ; rdfs:domain ivhb:Bedingung ; rdfs:range xsd:boolean ; rdfs:label "Bedingung nur für das Urteil"@de ;
@@ -1675,10 +1731,12 @@ ivhb:nurFuerUrteil a owl:DatatypeProperty ; rdfs:domain ivhb:Bedingung ; rdfs:ra
   dct:source "Eigene Festlegung"@de .
 
 ivhb:anwendbarAlsBezug a owl:ObjectProperty ; rdfs:label "anwendbar nur als Bezug (Grenze_Anwendbar)"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Verbindet ein Objekt mit einem Rechtswert, der dort kein eigenes Urteil gibt, aber für die Grenze eines anderen Masses gebraucht wird."@de .
 
 ivhb:giltAlsBezug a owl:ObjectProperty ; rdfs:label "gilt nur als Bezug (Grenze_BesterRang)"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Wie ivhb:gilt, aber nur als Bezug für die Grenze eines anderen Masses. Ein eigenes Urteil gibt es dafür nicht."@de .
 
 ivhb:bezugGrenze a owl:DatatypeProperty ; rdfs:domain ivhb:Pruefung ; rdfs:label "Grenze des Bezugsmasses ohne eigenes Urteil (Grenze_MitZuschlaegen)"@de ;
   rdfs:comment "An der Prüfung eines Masses, dessen Grenze die eines anderen enthält (ivhb:GrenzeVonMass): die Grenze dieses Bezugsmasses am selben Fokus, wo es nur als Bezug gilt und keine eigene Prüfung hat, z. B. Grenzabstand an einer Seite mit Verkehrsbaulinie. Kein eigener Prüfknoten."@de ;
@@ -1686,32 +1744,41 @@ ivhb:bezugGrenze a owl:DatatypeProperty ; rdfs:domain ivhb:Pruefung ; rdfs:label
 
 # ---- Prüfknoten: Felder, die die Grenze-Regeln schreiben und Urteil_Vergleichen/Urteil_NichtPruefbar lesen (Regeln in werkzeug/regelkern.ttl) ----
 ivhb:fokus a owl:ObjectProperty ; rdfs:domain ivhb:Pruefung ; rdfs:label "Fokus"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Das Objekt, für das die Prüfung gilt, zum Beispiel das Gebäude, eine Seite oder ein Raum."@de .
 
 # Der Prüfknoten nennt sein Mass mit ivhb:fuerMass und seinen Vergleich mit ivhb:operator (beide oben).
 ivhb:grundwert a owl:ObjectProperty ; rdfs:domain ivhb:Pruefung ; rdfs:range ivhb:Grenzwert ; rdfs:label "geltender Grenzwert"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Verbindet eine Prüfung mit dem Grenzwert, der am geprüften Objekt gilt, noch ohne Zuschläge."@de .
 
 ivhb:basis a owl:DatatypeProperty ; rdfs:domain ivhb:Pruefung ; rdfs:label "Basis (Wert des Grenzwerts)"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Zahl des geltenden Grenzwerts, bevor Zuschläge dazukommen."@de .
 
 ivhb:zuschlagSumme a owl:DatatypeProperty ; rdfs:domain ivhb:Pruefung ; rdfs:label "Summe der Zuschläge"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Summe aller Zuschläge, die am geprüften Objekt für dieses Mass gelten, ohne Anrechnungen am Istwert."@de .
 
 ivhb:grenze a owl:DatatypeProperty ; rdfs:domain ivhb:Pruefung ; rdfs:label "Grenze"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Zahl, mit der der Istwert verglichen wird: der geltende Grenzwert samt anrechenbaren Zuschlägen."@de .
 
 ivhb:ist a owl:DatatypeProperty ; rdfs:domain ivhb:Pruefung ; rdfs:label "Istwert"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Am Modell gemessener Wert, der mit der Grenze verglichen wird. Anrechnungen sind berücksichtigt."@de .
 
 ivhb:grenzeOben a owl:DatatypeProperty ; rdfs:domain ivhb:Pruefung ; rdfs:label "obere Grenze der Prüfung"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Die Grenze einer Prüfung mit Höchstmass. Der Istwert darf nicht darüber liegen."@de .
 
 ivhb:grenzeUnten a owl:DatatypeProperty ; rdfs:domain ivhb:Pruefung ; rdfs:label "untere Grenze der Prüfung"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Die Grenze einer Prüfung mit Mindestmass. Der Istwert darf nicht darunter liegen."@de .
 
 ivhb:kontext a owl:ObjectProperty ; rdfs:label "Kontext (Fokus selbst, sein Gebäude, sein Geschoss)"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Verbindet ein geprüftes Objekt mit sich selbst und mit allem, wozu es gehört: Geschoss, Gebäude und Grundstück. Dort werden Bedingungen gesucht."@de .
 
 ivhb:gruppe a owl:ObjectProperty ; rdfs:domain ivhb:Rechtswert ; rdfs:label "Vorranggruppe"@de ;
   skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
@@ -1719,7 +1786,8 @@ ivhb:gruppe a owl:ObjectProperty ; rdfs:domain ivhb:Rechtswert ; rdfs:label "Vor
      dct:source "Eigene Festlegung"@de .
 
 ivhb:nichtPruefbar a owl:DatatypeProperty ; rdfs:label "nicht prüfbar (Grund)"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Begründung, warum sich am Objekt eine Vorschrift nicht prüfen lässt, zum Beispiel weil im Modell eine Angabe fehlt."@de .
 
 # ---- Hangneigung -------------------
 # Bezugsfläche nach BZO (ganzes Grundstück oder bebaubarer Bereich); Arealüberbauung und Terrassenhaus sind nicht abgebildet.
@@ -1752,7 +1820,8 @@ ivhb:BF_BebaubarerBereich a ivhb:Bezugsflaeche ; ivhb:kennung "bebaubarer_bereic
 # die eine Bedingung liest (Hangneigung, Falllinie), misst die Prüfung über diese Fläche, nicht je Grundstück: sonst genügte eine angehängte
 # steile Parzelle (Rechtsbeleg fehlt). Kein Grundstück im Sinn der IVHB (Ziffer 8), kein Fokus einer Prüfgrösse.
 ivhb:umfasst a owl:ObjectProperty ; rdfs:domain bot:Site ; rdfs:range ivhb:Grundstueck ; rdfs:label "umfasst Grundstück"@de ; dct:source "Eigene Festlegung"@de ;
-  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de .
+  skos:editorialNote "Begründung: Begriff dieser Ontologie, mit dem Rechtswerte, Bedingungen und Urteile maschinenlesbar dargestellt werden; das Recht kennt ihn nicht als eigenen Begriff."@de ;
+  rdfs:comment "Verbindet ein Baugrundstück mit den Parzellen, aus denen es besteht."@de .
 
 ivhb:aufBaugrundstueck a owl:ObjectProperty ; rdfs:domain bot:Building ; rdfs:range bot:Site ; rdfs:label "steht auf Baugrundstück"@de ;
   skos:editorialNote "Umsetzung: Ermitteln_Kontext, Urteil_NichtPruefbarGruende."@de ;
@@ -1968,12 +2037,14 @@ ivhb:kantonNurWenn a owl:ObjectProperty ; rdfs:domain ivhb:Hinweisart ; rdfs:lab
 ivhb:regelt a owl:ObjectProperty ; rdfs:domain ivhb:Bauzone ; rdfs:range ivhb:Hinweisart ; rdfs:label "die BZO der Zone regelt"@de ;
   rdfs:comment "Bau- und Zonenordnung, in der Zonendatei. Quelle: Stichworte im gelesenen BZO-Text der Zone."@de .
 
-ivhb:hinweisart a owl:ObjectProperty ; rdfs:range ivhb:Hinweisart ; rdfs:label "Hinweisart"@de .
+ivhb:hinweisart a owl:ObjectProperty ; rdfs:range ivhb:Hinweisart ; rdfs:label "Hinweisart"@de ;
+  rdfs:comment "Nennt die Hinweisart, zu der eine Fundstelle in der Bau- und Zonenordnung gehört."@de .
 
 # Die Zweifelsregel der Hauptwohnseite wird nicht maschinell geprüft, nur Hinweis.
 # Nur als BZO-Hinweis (kein Kantonstext), nur an Gebäuden, deren Hauptwohnseite nicht eindeutig ist (Hinweis_ZoneOderKanton).
 ivhb:nurBeiUnklarerHauptwohnseite a owl:DatatypeProperty ; rdfs:domain ivhb:Hinweisart ; rdfs:range xsd:boolean ;
-  rdfs:label "Hinweis nur, wenn das Gebäude nicht genau eine Hauptwohnseite hat"@de .
+  rdfs:label "Hinweis nur, wenn das Gebäude nicht genau eine Hauptwohnseite hat"@de ;
+  rdfs:comment "Wahr, wenn der Hinweis nur erscheint, sofern das Gebäude keine oder mehrere Hauptwohnseiten hat."@de .
 
 # ====================================================================================================
 # Reihenfolge der Regeln
@@ -2084,7 +2155,8 @@ sia416:flaechenart a owl:AnnotationProperty ; rdfs:label "Flächenart"@de ;
   dct:source "Eigene Festlegung"@de ;
   skos:editorialNote "Die Norm kennt die Flächenarten, nicht die Masse der Ontologie; die Zuordnung ist darum eine eigene Festlegung."@de .
 
-sia416:Flaechenart a owl:Class ; rdfs:label "Flächenart nach SIA 416"@de ; dct:source "SIA 416"@de .
+sia416:Flaechenart a owl:Class ; rdfs:label "Flächenart nach SIA 416"@de ; dct:source "SIA 416"@de ;
+  rdfs:comment "Oberbegriff der Flächen, in die die Norm SIA 416 Gebäude und Grundstück einteilt."@de .
 
 # ---- Gebäude: Geschossfläche und ihre Teile ----
 sia416:Geschossflaeche a owl:Class ; rdfs:subClassOf sia416:Flaechenart ;
@@ -2103,11 +2175,13 @@ sia416:Konstruktionsflaeche a owl:Class ; rdfs:subClassOf sia416:Flaechenart ;
 
 sia416:KonstruktionsflaecheTragend a owl:Class ; rdfs:subClassOf sia416:Flaechenart ;
   rdfs:label "Konstruktionsfläche tragend"@de ; dct:source "SIA 416"@de ;
-  sia416:teilVon sia416:Konstruktionsflaeche .
+  sia416:teilVon sia416:Konstruktionsflaeche ;
+  rdfs:comment "Teil der Konstruktionsfläche mit tragenden Bauteilen, zum Beispiel tragenden Wänden und Stützen."@de .
 
 sia416:KonstruktionsflaecheNichtTragend a owl:Class ; rdfs:subClassOf sia416:Flaechenart ;
   rdfs:label "Konstruktionsfläche nicht tragend"@de ; dct:source "SIA 416"@de ;
-  sia416:teilVon sia416:Konstruktionsflaeche .
+  sia416:teilVon sia416:Konstruktionsflaeche ;
+  rdfs:comment "Teil der Konstruktionsfläche mit nicht tragenden Bauteilen, zum Beispiel leichten Trennwänden."@de .
 
 sia416:Nutzflaeche a owl:Class ; rdfs:subClassOf sia416:Flaechenart ;
   rdfs:label "Nutzfläche"@de ; skos:altLabel "NF"@de ; dct:source "SIA 416"@de ;
@@ -2136,23 +2210,28 @@ sia416:Nebennutzflaeche a owl:Class ; rdfs:subClassOf sia416:Flaechenart ;
 
 # ---- Grundstück ----
 sia416:Grundstuecksflaeche a owl:Class ; rdfs:subClassOf sia416:Flaechenart ;
-  rdfs:label "Grundstücksfläche"@de ; skos:altLabel "GSF"@de ; dct:source "SIA 416"@de .
+  rdfs:label "Grundstücksfläche"@de ; skos:altLabel "GSF"@de ; dct:source "SIA 416"@de ;
+  rdfs:comment "Fläche des Grundstücks. Sie besteht aus der Gebäudegrundfläche und der Umgebungsfläche."@de .
 
 sia416:Gebaeudegrundflaeche a owl:Class ; rdfs:subClassOf sia416:Flaechenart ;
   rdfs:label "Gebäudegrundfläche"@de ; skos:altLabel "GGF"@de ; dct:source "SIA 416"@de ;
-  sia416:teilVon sia416:Grundstuecksflaeche .
+  sia416:teilVon sia416:Grundstuecksflaeche ;
+  rdfs:comment "Teil des Grundstücks, der von Gebäuden oder Gebäudeteilen durchdrungen wird."@de .
 
 sia416:Umgebungsflaeche a owl:Class ; rdfs:subClassOf sia416:Flaechenart ;
   rdfs:label "Umgebungsfläche"@de ; skos:altLabel "UF"@de ; dct:source "SIA 416"@de ;
-  sia416:teilVon sia416:Grundstuecksflaeche .
+  sia416:teilVon sia416:Grundstuecksflaeche ;
+  rdfs:comment "Teil des Grundstücks, der nicht von Gebäuden durchdrungen wird."@de .
 
 sia416:BearbeiteteUmgebungsflaeche a owl:Class ; rdfs:subClassOf sia416:Flaechenart ;
   rdfs:label "Bearbeitete Umgebungsfläche"@de ; skos:altLabel "BUF"@de ; dct:source "SIA 416"@de ;
-  sia416:teilVon sia416:Umgebungsflaeche .
+  sia416:teilVon sia416:Umgebungsflaeche ;
+  rdfs:comment "Teil der Umgebungsfläche, dessen Oberfläche durch Bauarbeiten gestaltet ist."@de .
 
 sia416:UnbearbeiteteUmgebungsflaeche a owl:Class ; rdfs:subClassOf sia416:Flaechenart ;
   rdfs:label "Unbearbeitete Umgebungsfläche"@de ; skos:altLabel "UUF"@de ; dct:source "SIA 416"@de ;
-  sia416:teilVon sia416:Umgebungsflaeche .
+  sia416:teilVon sia416:Umgebungsflaeche ;
+  rdfs:comment "Teil der Umgebungsfläche, dessen Oberfläche nicht durch Bauarbeiten gestaltet ist."@de .
 
 # ---- Verbindung zu Stufe 1: welche Flächenart misst welches Mass ----
 ivhb:geschossflaeche      sia416:flaechenart sia416:Geschossflaeche .
@@ -2219,9 +2298,11 @@ sia416:flaechenart skos:editorialNote "Begründung: Verbindet ein Mass mit der F
 # >>> Messweise (IFC) 9.M1 -----------------------------------------------------------
 # 9.M1 Vokabular (alles Anmerkungen)
 # ---------------------------------------------------------------------------
-ivhba:Ableitung a owl:Class ; rdfs:label "Ableitung (eine Stufe der Messvorschrift)"@de .
+ivhba:Ableitung a owl:Class ; rdfs:label "Ableitung (eine Stufe der Messvorschrift)"@de ;
+  rdfs:comment "Ein Rechenschritt, der aus Angaben des Modells oder aus anderen Massen einen neuen Wert bestimmt."@de .
 
-ivhba:Verfahren a owl:Class ; rdfs:label "Verfahren einer Ableitung"@de .
+ivhba:Verfahren a owl:Class ; rdfs:label "Verfahren einer Ableitung"@de ;
+  rdfs:comment "Art, wie ein Rechenschritt seinen Wert bestimmt: aus dem Modell gelesen, aus anderen Massen berechnet oder an der Geometrie gemessen."@de .
 
 ivhba:Rezept a owl:Class ; rdfs:label "Messvorschrift"@de ;
   rdfs:comment "Wie ein Messwert oder ein Messpunkt entsteht: Abfrage (ivhba:verfahren, ivhba:regel) oder Basisoperation mit Parametern (ivhba:operation, ivhba:auf)."@de .
@@ -3875,29 +3956,38 @@ ivhba:Abschluesse a owl:NamedIndividual ; rdfs:label "Abschlüsse (Auswahl)"@de 
       ?e a ivhba:Abschlusselement }""" .
 
 ivhba:huellvolumen a owl:DatatypeProperty ; rdfs:domain bot:Building ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M3 ;
-  rdfs:label "Volumen über dem massgebenden Terrain, mit offenen Teilen (m³)"@de .
+  rdfs:label "Volumen über dem massgebenden Terrain, mit offenen Teilen (m³)"@de ;
+  rdfs:comment "Volumen des Gebäudes über dem massgebenden Terrain in m³. Offene, überdeckte Teile sind mitgezählt."@de .
 
 ivhba:UeberdeckterTeil a owl:Class ;
   rdfs:label "überdeckter Teil ohne Abschluss"@de ;
   rdfs:comment "Zusammenhängende Fläche über dem Terrain, die kein Abschluss berührt (Raum innen, Vordach, Balkon, Carport), im Höhenraster."@de .
 
-ivhba:teilVon a owl:ObjectProperty ; rdfs:domain ivhba:UeberdeckterTeil ; rdfs:range bot:Building .
+ivhba:teilVon a owl:ObjectProperty ; rdfs:domain ivhba:UeberdeckterTeil ; rdfs:range bot:Building ;
+  rdfs:comment "Verbindet einen überdeckten Teil mit dem Gebäude, zu dem er gehört."@de .
 
 ivhba:umgrenzungsanteil a owl:DatatypeProperty ; rdfs:domain ivhba:UeberdeckterTeil ; rdfs:range xsd:decimal ;
-  rdfs:label "Anteil des Umrisses an einem Abschluss"@de .
+  rdfs:label "Anteil des Umrisses an einem Abschluss"@de ;
+  rdfs:comment "Anteil des Rands eines überdeckten Teils, der durch Wände oder andere Abschlüsse geschlossen ist. 0 heisst ganz offen, 1 ganz geschlossen."@de .
 
-ivhba:teilVolumen a owl:DatatypeProperty ; rdfs:domain ivhba:UeberdeckterTeil ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M3 .
+ivhba:teilVolumen a owl:DatatypeProperty ; rdfs:domain ivhba:UeberdeckterTeil ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M3 ;
+  rdfs:comment "Volumen des überdeckten Teils in m³."@de .
 
-ivhba:teilFlaeche a owl:DatatypeProperty ; rdfs:domain ivhba:UeberdeckterTeil ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M2 .
+ivhba:teilFlaeche a owl:DatatypeProperty ; rdfs:domain ivhba:UeberdeckterTeil ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M2 ;
+  rdfs:comment "Grundrissfläche des überdeckten Teils in m²."@de .
 
 # Bauvolumen über dem Umriss, als eingefärbter Körper dargestellt
-ivhba:volumenUmriss a owl:DatatypeProperty ; rdfs:domain bot:Building ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M3 ; rdfs:label "Bauvolumen über dem Umriss"@de .
+ivhba:volumenUmriss a owl:DatatypeProperty ; rdfs:domain bot:Building ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M3 ; rdfs:label "Bauvolumen über dem Umriss"@de ;
+  rdfs:comment "Volumen des Gebäudes über dem massgebenden Terrain in m³, nur innerhalb des Gebäudeumrisses gezählt."@de .
 
-ivhba:gebaeudeUmriss a owl:DatatypeProperty ; rdfs:domain bot:Building ; rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral> ; rdfs:label "Umriss des Gebäudes (vereinigte Umrisse der Baukörper)"@de .
+ivhba:gebaeudeUmriss a owl:DatatypeProperty ; rdfs:domain bot:Building ; rdfs:range <http://www.opengis.net/ont/geosparql#wktLiteral> ; rdfs:label "Umriss des Gebäudes (vereinigte Umrisse der Baukörper)"@de ;
+  rdfs:comment "Umriss des ganzen Gebäudes von oben: die Umrisse aller Baukörper mit Dach zu einer Fläche vereinigt."@de .
 
-ivhba:imUmriss a owl:DatatypeProperty ; rdfs:domain ivhba:UeberdeckterTeil ; rdfs:range xsd:boolean ; rdfs:label "überdeckter Teil liegt im Umriss"@de .
+ivhba:imUmriss a owl:DatatypeProperty ; rdfs:domain ivhba:UeberdeckterTeil ; rdfs:range xsd:boolean ; rdfs:label "überdeckter Teil liegt im Umriss"@de ;
+  rdfs:comment "Wahr, wenn mindestens die Hälfte des überdeckten Teils innerhalb des Gebäudeumrisses liegt, zum Beispiel bei einer Loggia."@de .
 
-ivhba:abschlussAussen a owl:DatatypeProperty ; rdfs:domain ivhba:UeberdeckterTeil ; rdfs:range xsd:boolean ; rdfs:label "überdeckter Teil hat aussen einen Abschluss"@de .
+ivhba:abschlussAussen a owl:DatatypeProperty ; rdfs:domain ivhba:UeberdeckterTeil ; rdfs:range xsd:boolean ; rdfs:label "überdeckter Teil hat aussen einen Abschluss"@de ;
+  rdfs:comment "Wahr, wenn ein überdeckter Teil ausserhalb des Gebäudeumrisses auf seiner Aussenseite einen Abschluss hat, zum Beispiel eine Wand."@de .
 
 ivhba:teilLage a owl:NamedIndividual ; rdfs:label "Lage der überdeckten Teile (Einstieg für imUmriss und abschlussAussen)"@de .
 
@@ -3918,10 +4008,12 @@ ivhba:Bodenflaeche a owl:Class ; rdfs:label "Bodenfläche mit Art der Bedeckung 
   rdfs:comment "Eine Fläche im Grundriss mit ihrer Art (z. B. «Gartenanlage humusiert»), aus einer Quelle (ivhba:quelle): AV-Bodenbedeckung, Umgebung im IFC oder anderes."@de .
 
 ivhba:bodenArt a owl:DatatypeProperty ; rdfs:domain ivhba:Bodenflaeche ; rdfs:range xsd:string ;
-  rdfs:label "Art der Bodenbedeckung, wie die Quelle sie nennt"@de .
+  rdfs:label "Art der Bodenbedeckung, wie die Quelle sie nennt"@de ;
+  rdfs:comment "Bezeichnung der Bodenbedeckung, wie sie in den Geodaten steht, zum Beispiel Gartenanlage."@de .
 
 ivhba:unbebauteParzellenflaeche a owl:DatatypeProperty ; rdfs:domain ivhba:AVParzelle ; rdfs:range xsd:decimal ; qudt:hasUnit unit:M2 ;
-  rdfs:label "Parzelle ohne die Umrisse der Baukörper (m²)"@de .
+  rdfs:label "Parzelle ohne die Umrisse der Baukörper (m²)"@de ;
+  rdfs:comment "Fläche der Parzelle in m², die von keinem Baukörper des Modells bedeckt ist."@de .
 
 ivhba:MP_Gruen_Bodenarten a ivhb:Messparameter ;
   rdfs:label "Bodenbedeckung, die als Grünfläche zählt (Teilwort im Text der AV)"@de ;
@@ -6218,7 +6310,9 @@ ivhb:wertStatus a owl:ObjectProperty;
     rdfs:range ivhb:WertStatus;
     rdfs:label "Status des Werts"@de;
     dct:source "Eigene Festlegung"@de;
-    skos:editorialNote "Einordnung der Rechtswerte nach ihrer Sicherheit, kein Rechtsbegriff."@de, "Begründung: Angabe zu Fundstellen und Rechtswerten (Artikel, Randtitel, Status); macht die Herkunft eines Werts im Bericht lesbar."@de.
+    skos:editorialNote "Einordnung der Rechtswerte nach ihrer Sicherheit, kein Rechtsbegriff."@de;
+    rdfs:comment "Sagt im Bericht, wie sicher ein Grenzwert ist. Fehlt die Angabe, stammt er aus dem Gesetzestext."@de;
+    skos:editorialNote "Begründung: Angabe zu Fundstellen und Rechtswerten (Artikel, Randtitel, Status); macht die Herkunft eines Werts im Bericht lesbar."@de.
 ivhb:MoeglicherWert a ivhb:WertStatus;
     rdfs:label "möglicher Wert (Rückfall)"@de;
     rdfs:comment "Wert aus einer Baurechtsauskunft oder einer Regelvermutung, gilt nur als Rückfall: eine Linie im Plan oder ein Wert der BZO geht vor. Das Urteil zählt wie jedes andere; der Status steht im Bericht."@de;
@@ -7191,10 +7285,12 @@ ivhb:hinweisInhalt a owl:DatatypeProperty;
     skos:editorialNote "Begründung: ein Hinweis soll sagen, was gilt und was nicht geprüft ist, nicht nur, dass etwas anders ist."@de.
 ivhb:randtitel a owl:DatatypeProperty;
     rdfs:label "Randtitel des Artikels"@de;
+    rdfs:comment "Überschrift des Artikels, wie sie am Rand der Bau- und Zonenordnung steht."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Angabe zu Fundstellen und Rechtswerten (Artikel, Randtitel, Status); macht die Herkunft eines Werts im Bericht lesbar."@de.
 ivhb:artikel a owl:DatatypeProperty;
     rdfs:label "Artikel der BZO"@de;
+    rdfs:comment "Nummer des Artikels der Bau- und Zonenordnung, auf den sich ein Hinweis bezieht."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Angabe zu Fundstellen und Rechtswerten (Artikel, Randtitel, Status); macht die Herkunft eines Werts im Bericht lesbar."@de.
 ivhb:hinweisFundstelle a owl:ObjectProperty;

@@ -31,6 +31,12 @@
    {
     "@id": "https://w3id.org/ivhb/sia416#Umgebungsflaeche"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Teil der Umgebungsfläche, dessen Oberfläche nicht durch Bauarbeiten gestaltet ist.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -64,6 +70,12 @@
   "https://w3id.org/ivhb/sia416#teilVon": [
    {
     "@id": "https://w3id.org/ivhb/sia416#Umgebungsflaeche"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Teil der Umgebungsfläche, dessen Oberfläche durch Bauarbeiten gestaltet ist.",
+    "@language": "de"
    }
   ]
  },
@@ -99,6 +111,12 @@
    {
     "@id": "https://w3id.org/ivhb/sia416#Grundstuecksflaeche"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Teil des Grundstücks, der nicht von Gebäuden durchdrungen wird.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -133,6 +151,12 @@
    {
     "@id": "https://w3id.org/ivhb/sia416#Grundstuecksflaeche"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Teil des Grundstücks, der von Gebäuden oder Gebäudeteilen durchdrungen wird.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -160,6 +184,12 @@
   "http://purl.org/dc/terms/source": [
    {
     "@value": "SIA 416",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Fläche des Grundstücks. Sie besteht aus der Gebäudegrundfläche und der Umgebungsfläche.",
     "@language": "de"
    }
   ]
@@ -390,6 +420,12 @@
    {
     "@id": "https://w3id.org/ivhb/sia416#Konstruktionsflaeche"
    }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Teil der Konstruktionsfläche mit nicht tragenden Bauteilen, zum Beispiel leichten Trennwänden.",
+    "@language": "de"
+   }
   ]
  },
  {
@@ -417,6 +453,12 @@
   "https://w3id.org/ivhb/sia416#teilVon": [
    {
     "@id": "https://w3id.org/ivhb/sia416#Konstruktionsflaeche"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Teil der Konstruktionsfläche mit tragenden Bauteilen, zum Beispiel tragenden Wänden und Stützen.",
+    "@language": "de"
    }
   ]
  },
@@ -549,6 +591,12 @@
   "http://purl.org/dc/terms/source": [
    {
     "@value": "SIA 416",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Oberbegriff der Flächen, in die die Norm SIA 416 Gebäude und Grundstück einteilt.",
     "@language": "de"
    }
   ]

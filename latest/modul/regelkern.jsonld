@@ -1980,6 +1980,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt das Verfahren, mit dem ein Rechenschritt seinen Wert bestimmt.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -2154,6 +2160,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Geometrieschritt, den eine Messvorschrift verwendet.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -2175,6 +2187,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "angewendet auf",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt die Bauteile, auf die ein Geometrieschritt angewendet wird, zum Beispiel die Aussenwände.",
     "@language": "de"
    }
   ],
@@ -2202,6 +2220,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt die Daten, aus denen ein Schritt liest, zum Beispiel das Terrain.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -2223,6 +2247,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Abstand (m)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Messparameter mit dem Abstand in m, der bei einem Geometrieschritt gilt.",
     "@language": "de"
    }
   ],
@@ -2340,6 +2370,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt die lichte Höhe, ab der eine Fläche mitgezählt wird.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -2361,6 +2397,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Elemente darüber",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt Bauteile, die über dem betrachteten Bauteil liegen.",
     "@language": "de"
    }
   ],
@@ -2621,6 +2663,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet eine Gruppe von Bauteilen mit dem Gebäude, zu dem sie gehört.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -2702,6 +2750,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Basisoperation des Geometrie-Baukastens",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Einfacher Geometrieschritt, aus dem die Messungen zusammengesetzt sind, zum Beispiel die Projektion eines Bauteils in den Grundriss.",
     "@language": "de"
    }
   ],
@@ -2862,6 +2916,12 @@
     "@value": "FILTER EXISTS { ?this a ivhba:Nutzungsraum }"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wahr, wenn die Fläche des Raums zur Ausnützungsziffer zählt.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -2922,6 +2982,12 @@
   "https://w3id.org/ivhb/ableitung#ableitung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#raumflaeche_B1"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Grundrissfläche eines Raums in m².",
+    "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#geo3d": [
@@ -3306,6 +3372,12 @@
     "@id": "https://w3id.org/ivhb/ableitung#wandBegrenztRaum_B1"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet eine Wand mit einem Raum, den sie begrenzt.",
+    "@language": "de"
+   }
+  ],
   "https://w3id.org/ivhb/ableitung#geo3d": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#wandBegrenztRaumRezept"
@@ -3398,6 +3470,12 @@
   "https://w3id.org/ivhb/ableitung#ableitung": [
    {
     "@id": "_:n3-205"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Fläche eines Geschosses innerhalb der Aussenwände, in m².",
+    "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#geo3d": [
@@ -3559,6 +3637,12 @@
   "https://w3id.org/ivhb/ableitung#geo3d": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#fensterBegrenztRaumRezept"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet ein Fenster mit dem Raum, den es belichtet.",
+    "@language": "de"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -3937,6 +4021,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nummer des Artikels der Bau- und Zonenordnung, auf den sich ein Hinweis bezieht.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -3958,6 +4048,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Randtitel des Artikels",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Überschrift des Artikels, wie sie am Rand der Bau- und Zonenordnung steht.",
     "@language": "de"
    }
   ],

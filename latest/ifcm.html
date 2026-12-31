@@ -47,7 +47,7 @@ svg{max-width:100%;height:auto}
 </nav>
 <main>
 <h1>ivhb Namensraum ifcm</h1>
-<p class="unter">Version 1.0.1, Stand 2026-12-19 · Nicht amtlich</p>
+<p class="unter">Version 1.0.1, Stand 2026-12-31 · Nicht amtlich</p>
 <dl class="kopf">
 <dt>Autoren</dt><dd>Liane Keller (<a href="https://github.com/DPPIP3">@DPPIP3</a>) und David Müller (<a href="https://github.com/BIMAEC">@BIMAEC</a>), MSc VDC FHNW, HS 2026.</dd>
 <dt>Diese Version</dt><dd><a href="../1.0.1/ifcm.html">https://w3id.org/ivhb/1.0.1/ifcm</a></dd>
@@ -61,7 +61,7 @@ svg{max-width:100%;height:auto}
 <h2 id="abschnitt-zusammenfassung">Zusammenfassung</h2>
 <p>Alle Begriffe des Namensraums <code>https://w3id.org/ivhb/ifcm#</code>.</p>
 <h2 id="abschnitt-1">1. Status</h2>
-<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 1.0.1, Stand 2026-12-19.</p>
+<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 1.0.1, Stand 2026-12-31.</p>
 <p>Die Version 1.0.1 ist ein eingefrorener Stand. Spätere Änderungen erscheinen unter einer neuen Version.</p>
 <h2 id="abschnitt-2">2. Übersicht</h2>
 <p>Diese Seite führt 5 Begriffe.</p>
@@ -75,10 +75,9 @@ svg{max-width:100%;height:auto}
 <h3>3.1 ifcm:schicht</h3>
 <p><code>https://w3id.org/ivhb/ifcm#schicht</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#ObjectProperty">owl:ObjectProperty</a></p>
-<p><em>hat Schicht</em> – <em>Definition fehlt</em></p>
+<p><em>hat Schicht</em> – Verbindet ein Element mit einer seiner Materialschichten.</p>
 <div class="t"><table><tbody>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Verbindet ein Element mit einer seiner Materialschichten.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -88,7 +87,7 @@ svg{max-width:100%;height:auto}
 <h3>4.1 ifcm:dicke</h3>
 <p><code>https://w3id.org/ivhb/ifcm#dicke</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Dicke (m)</em> – <em>Definition fehlt</em></p>
+<p><em>Dicke (m)</em> – Dicke einer Bauteilschicht in m.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#decimal">xsd:decimal</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
@@ -99,11 +98,10 @@ svg{max-width:100%;height:auto}
 <h3>4.2 ifcm:name</h3>
 <p><code>https://w3id.org/ivhb/ifcm#name</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Name von Schicht und Material</em> – <em>Definition fehlt</em></p>
+<p><em>Name von Schicht und Material</em> – Name von Schicht und Material.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Name von Schicht und Material.</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -111,11 +109,10 @@ svg{max-width:100%;height:auto}
 <h3>4.3 ifcm:vonOben</h3>
 <p><code>https://w3id.org/ivhb/ifcm#vonOben</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Rang von oben</em> – <em>Definition fehlt</em></p>
+<p><em>Rang von oben</em> – Rang der Schicht von oben, nach der Richtung des Schichtaufbaus (DirectionSense von IfcMaterialLayerSetUsage).</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#integer">xsd:integer</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>
-<tr><th>rdfs:comment</th><td>Rang der Schicht von oben, nach der Richtung des Schichtaufbaus (DirectionSense von IfcMaterialLayerSetUsage).</td></tr>
 <tr><th>skos:editorialNote</th><td>Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn.</td></tr>
 </tbody></table></div>
 </section>
@@ -123,7 +120,7 @@ svg{max-width:100%;height:auto}
 <h3>4.4 ifcm:vonUnten</h3>
 <p><code>https://w3id.org/ivhb/ifcm#vonUnten</code></p>
 <p class="typ">a <a href="http://www.w3.org/2002/07/owl#DatatypeProperty">owl:DatatypeProperty</a></p>
-<p><em>Rang von unten</em> – <em>Definition fehlt</em></p>
+<p><em>Rang von unten</em> – Platz einer Bauteilschicht in der Reihenfolge von unten nach oben.</p>
 <div class="t"><table><tbody>
 <tr><th>Range</th><td><a href="http://www.w3.org/2001/XMLSchema#integer">xsd:integer</a></td></tr>
 <tr><th>Fundstelle</th><td>Eigene Festlegung</td></tr>

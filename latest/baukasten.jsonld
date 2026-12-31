@@ -34,6 +34,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Einfacher Geometrieschritt, aus dem die Messungen zusammengesetzt sind, zum Beispiel die Projektion eines Bauteils in den Grundriss.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",

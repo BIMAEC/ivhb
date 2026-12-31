@@ -1043,7 +1043,8 @@ ivhba:vorbedingung a owl:AnnotationProperty ; rdfs:label "Vorbedingung"@de ;
 ivhba:regel a owl:AnnotationProperty ; rdfs:label "Regel"@de ;
   rdfs:comment "Regel eines Knotens: an einer Messvorschrift oder einem Messverfahren die SHACL-AF-Regel (sh:SPARQLRule, Fokus = der geprüfte Knoten), an einer IDS-Spezifikation ihre Erkennungsregel."@de .
 
-ivhba:verfahren a owl:AnnotationProperty ; rdfs:label "Verfahren"@de .
+ivhba:verfahren a owl:AnnotationProperty ; rdfs:label "Verfahren"@de ;
+  rdfs:comment "Nennt das Verfahren, mit dem ein Rechenschritt seinen Wert bestimmt."@de .
 
 ivhba:benoetigt a owl:AnnotationProperty ; rdfs:label "benötigt"@de ;
   rdfs:comment "Andere Masse, die vorher abgeleitet sein müssen."@de .
@@ -1060,13 +1061,17 @@ ivhba:elemente a owl:AnnotationProperty ; rdfs:label "Elemente"@de ;
 ivhba:bestimmtDurch a owl:AnnotationProperty ; rdfs:label "bestimmt durch"@de ;
   rdfs:comment "Messvorschrift eines Messpunkts: Basisoperation, worauf, mit welchen Parametern."@de .
 
-ivhba:operation a owl:AnnotationProperty ; rdfs:label "Basisoperation"@de .
+ivhba:operation a owl:AnnotationProperty ; rdfs:label "Basisoperation"@de ;
+  rdfs:comment "Nennt den Geometrieschritt, den eine Messvorschrift verwendet."@de .
 
-ivhba:auf a owl:AnnotationProperty ; rdfs:label "angewendet auf"@de .
+ivhba:auf a owl:AnnotationProperty ; rdfs:label "angewendet auf"@de ;
+  rdfs:comment "Nennt die Bauteile, auf die ein Geometrieschritt angewendet wird, zum Beispiel die Aussenwände."@de .
 
-ivhba:quelle a owl:AnnotationProperty ; rdfs:label "Datenquelle"@de .
+ivhba:quelle a owl:AnnotationProperty ; rdfs:label "Datenquelle"@de ;
+  rdfs:comment "Nennt die Daten, aus denen ein Schritt liest, zum Beispiel das Terrain."@de .
 
-ivhba:abstand a owl:AnnotationProperty ; rdfs:label "Abstand (m)"@de .
+ivhba:abstand a owl:AnnotationProperty ; rdfs:label "Abstand (m)"@de ;
+  rdfs:comment "Nennt den Messparameter mit dem Abstand in m, der bei einem Geometrieschritt gilt."@de .
 
 ivhba:hausAbstand a owl:AnnotationProperty ; rdfs:label "Abstand zur Fassadenflucht des Hauses"@de ;
   rdfs:comment "An der Messvorschrift der Dachprojektion: der Messparameter (ivhba:MP_Nebenbau_Haus_Abstand)."@de .
@@ -1077,9 +1082,11 @@ ivhba:toleranz a owl:AnnotationProperty ; rdfs:label "Toleranz"@de ;
 ivhba:wandzone a owl:AnnotationProperty ; rdfs:label "Wandzone"@de ;
   rdfs:comment "An der Messvorschrift der Dachprojektion: der Messparameter (ivhba:MP_Nebenbau_Wandzone)."@de .
 
-ivhba:mindesthoehe a owl:AnnotationProperty ; rdfs:label "Mindesthöhe"@de .
+ivhba:mindesthoehe a owl:AnnotationProperty ; rdfs:label "Mindesthöhe"@de ;
+  rdfs:comment "Nennt die lichte Höhe, ab der eine Fläche mitgezählt wird."@de .
 
-ivhba:darueber a owl:AnnotationProperty ; rdfs:label "Elemente darüber"@de .
+ivhba:darueber a owl:AnnotationProperty ; rdfs:label "Elemente darüber"@de ;
+  rdfs:comment "Nennt Bauteile, die über dem betrachteten Bauteil liegen."@de .
 
 ivhba:raster a owl:AnnotationProperty ; rdfs:label "Raster (m)"@de ; rdfs:comment "Rasterweite des Raycastings."@de .
 
@@ -1119,7 +1126,8 @@ ivhba:Grundrissflaeche a ivhba:Verfahren ;
 ivhba:auswahl a owl:AnnotationProperty ; rdfs:label "Auswahl"@de ;
   rdfs:comment "Auswahl: an einer Kontextebene als Text, welche Objekte der Ebene genommen werden; an einem Gruppenknoten der Messung der Begriff mit ivhba:elemente."@de .
 
-ivhba:von a owl:AnnotationProperty ; rdfs:label "Gruppe gehört zum Gebäude"@de .
+ivhba:von a owl:AnnotationProperty ; rdfs:label "Gruppe gehört zum Gebäude"@de ;
+  rdfs:comment "Verbindet eine Gruppe von Bauteilen mit dem Gebäude, zu dem sie gehört."@de .
 
 ivhba:inGruppe a owl:AnnotationProperty ; rdfs:label "Element gehört zur Gruppe"@de ;
   rdfs:comment "Von der Prüfung geschrieben: vom Element zum Gruppenknoten mit ivhba:gruppe."@de .
@@ -1127,7 +1135,8 @@ ivhba:inGruppe a owl:AnnotationProperty ; rdfs:label "Element gehört zur Gruppe
 ivhba:geometrie a owl:AnnotationProperty ; rdfs:label "Gruppe braucht Geometrie (TIN Z)"@de ;
   rdfs:comment "true: die Prüfung schreibt für jedes Element der Gruppe geo:hasGeometry/geo:asWKT."@de .
 
-bk:Operation a owl:Class ; rdfs:label "Basisoperation des Geometrie-Baukastens"@de .
+bk:Operation a owl:Class ; rdfs:label "Basisoperation des Geometrie-Baukastens"@de ;
+  rdfs:comment "Einfacher Geometrieschritt, aus dem die Messungen zusammengesetzt sind, zum Beispiel die Projektion eines Bauteils in den Grundriss."@de .
 
 bk:Grundrissprojektion a bk:Operation .
 
@@ -1257,7 +1266,8 @@ ivhba:raumflaeche a owl:AnnotationProperty ; rdfs:label "Raumfläche"@de ;
   ivhb:herleitungsart "Fläche"@de ; ivhb:messrichtung "horizontal" ; ivhb:gemessenAn bot:Space ;
   ivhba:fokusFilter """FILTER EXISTS { ?this a ivhba:Nutzungsraum }""" ;
   ivhba:aufloesung 0.001 ;
-  ivhba:ableitung ivhba:raumflaeche_B1 .
+  ivhba:ableitung ivhba:raumflaeche_B1 ;
+  rdfs:comment "Grundrissfläche eines Raums in m²."@de .
 
 ivhba:DQ_IsExternalImModell a sh:NodeShape ;
   sh:property [ sh:path bsddp:IsExternal ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:boolean ;
@@ -1265,7 +1275,8 @@ ivhba:DQ_IsExternalImModell a sh:NodeShape ;
 
 # 5.3 Welche Räume eine Wand begrenzt: zuerst die Raumbegrenzung aus dem IFC (bot:adjacentElement, Rohfakt), sonst aus der Geometrie.
 ivhba:wandBegrenztRaum a owl:AnnotationProperty ; rdfs:label "begrenzt den Raum"@de ; ivhb:gemessenAn ifc43:IfcWall ;
-  ivhba:ableitung ivhba:wandBegrenztRaum_A1 , ivhba:wandBegrenztRaum_B1 .
+  ivhba:ableitung ivhba:wandBegrenztRaum_A1 , ivhba:wandBegrenztRaum_B1 ;
+  rdfs:comment "Verbindet eine Wand mit einem Raum, den sie begrenzt."@de .
 
 # 5.4 Fläche innerhalb der Aussenwände je Geschoss (Deckel gegen Doppelzählung bei brutto gezeichneten Räumen).
 ivhba:flaecheInnerhalbAussenwaendeGeometrisch a owl:AnnotationProperty ; rdfs:label "Fläche innerhalb der Aussenwände, geometrisch (Gegencheck)"@de ;
@@ -1274,7 +1285,8 @@ ivhba:flaecheInnerhalbAussenwaendeGeometrisch a owl:AnnotationProperty ; rdfs:la
   dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründung: Gegencheck zur Geschosszuordnung: Wände über mehrere Geschosse sind in Autorenwerkzeugen üblich; ohne sie schliesst der Umriss eines Geschosses nicht und seine Fläche wird 0."@de .
 ivhba:flaecheInnerhalbAussenwaende a owl:AnnotationProperty ; rdfs:label "Fläche innerhalb der Aussenwände"@de ;
   ivhb:gemessenAn bot:Storey ; ivhba:benoetigt ivhb:istAussenwand ; ivhba:aufloesung 0.001 ;
-  ivhba:ableitung [ a ivhba:Ableitung ; ivhba:stufe 2 ; ivhba:verfahren ivhba:InnenflaecheHuelle ] .
+  ivhba:ableitung [ a ivhba:Ableitung ; ivhba:stufe 2 ; ivhba:verfahren ivhba:InnenflaecheHuelle ] ;
+  rdfs:comment "Fläche eines Geschosses innerhalb der Aussenwände, in m²."@de .
 
 ivhba:brauchtNutzungsangabe a owl:AnnotationProperty ; rdfs:label "braucht die Nutzungsangabe je HNF-Raum"@de ;
   skos:editorialNote "Umsetzung: Ermitteln_GewerbeanteilRaum, Urteil_NichtPruefbarGruende."@de ;
@@ -1287,7 +1299,8 @@ ivhba:brauchtNutzungsangabe a owl:AnnotationProperty ; rdfs:label "braucht die N
   skos:editorialNote "Begründung: Hilfsbegriff für eine Bedingung oder Teilgrösse eines Werts; folgt aus der Messung und macht die Bedingung im Graphen prüfbar."@de .
 
 ivhba:azAnrechenbar a owl:AnnotationProperty ; rdfs:label "für die AZ anrechenbar"@de ; ivhb:gemessenAn bot:Space ;
-  ivhba:fokusFilter """FILTER EXISTS { ?this a ivhba:Nutzungsraum }""" .
+  ivhba:fokusFilter """FILTER EXISTS { ?this a ivhba:Nutzungsraum }""" ;
+  rdfs:comment "Wahr, wenn die Fläche des Raums zur Ausnützungsziffer zählt."@de .
 
 ivhba:raumflaeche ivhba:geo3d ivhba:raumflaecheRezept .
 
@@ -1300,7 +1313,8 @@ ivhba:DQ_GrundstuecksflaecheAusAV a sh:NodeShape ;
                 sh:message "anrechenbare Grundstücksfläche fehlt (AV / ÖREB)" ] .
 
 ivhba:fensterBegrenztRaum a owl:AnnotationProperty ; rdfs:label "Fenster begrenzt den Raum"@de ; ivhb:gemessenAn ifc43:IfcWindow ;
-  ivhba:geo3d ivhba:fensterBegrenztRaumRezept .
+  ivhba:geo3d ivhba:fensterBegrenztRaumRezept ;
+  rdfs:comment "Verbindet ein Fenster mit dem Raum, den es belichtet."@de .
 
 ivhba:tuerBegrenztRaum a owl:AnnotationProperty ; rdfs:label "Tür begrenzt den Raum"@de ; ivhb:gemessenAn ifc43:IfcDoor ;
   skos:editorialNote "Umsetzung: Ermitteln_Zugang."@de ;
@@ -1458,9 +1472,11 @@ ivhb:massBezug dct:source "Eigene Festlegung"@de ; skos:editorialNote "Begründu
 ivhb:hinweisFundstelle a owl:ObjectProperty ; rdfs:domain ivhb:Bauzone ; rdfs:label "Fundstelle eines Hinweises"@de ;
   rdfs:comment "Knoten mit ivhb:hinweisart, ivhb:artikel, ivhb:randtitel."@de .
 
-ivhb:artikel a owl:DatatypeProperty ; rdfs:label "Artikel der BZO"@de .
+ivhb:artikel a owl:DatatypeProperty ; rdfs:label "Artikel der BZO"@de ;
+  rdfs:comment "Nummer des Artikels der Bau- und Zonenordnung, auf den sich ein Hinweis bezieht."@de .
 
-ivhb:randtitel a owl:DatatypeProperty ; rdfs:label "Randtitel des Artikels"@de .
+ivhb:randtitel a owl:DatatypeProperty ; rdfs:label "Randtitel des Artikels"@de ;
+  rdfs:comment "Überschrift des Artikels, wie sie am Rand der Bau- und Zonenordnung steht."@de .
 
 ivhba:hinweisZu a owl:ObjectProperty ; rdfs:range ivhb:Pruefgroesse ; rdfs:label "Hinweis gehört zu"@de ;
   rdfs:comment "An einer Hinweisregel, einer Hinweisart oder einer Fundstelle eines Hinweises: bei welcher Prüfgrösse die Anzeige den Hinweis zeigt. Am Knoten eines Hinweises (ivhba:hinweisFokus, ivhba:hinweisText): die Zuordnung dieses Hinweises. Ohne sie steht der Hinweis in der allgemeinen Liste."@de ;

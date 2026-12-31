@@ -27,6 +27,7 @@ bk:HoechsteLinieOberseite a bk:Operation.
 bk:Grundrissprojektion a bk:Operation.
 bk:Operation a owl:Class;
     rdfs:label "Basisoperation des Geometrie-Baukastens"@de;
+    rdfs:comment "Einfacher Geometrieschritt, aus dem die Messungen zusammengesetzt sind, zum Beispiel die Projektion eines Bauteils in den Grundriss."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn."@de.
 bk:Dachprojektion a bk:Operation;
