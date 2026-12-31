@@ -25,7 +25,10 @@ Der Namensraum der Begriffe ist `https://w3id.org/ivhb#` (Präfix `ivhb:`). Die 
 Bezeichner (w3id.org). Sie leiten auf die Seiten dieses Repositories weiter, je nach gewünschtem Format als Turtle, JSON-LD oder HTML.
 
 ## Aufbau
-![Aufbau der Ontologie: drei Rechtsebenen und die Werkzeugmodule](bilder/aufbau.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="bilder/aufbau-dunkel.svg">
+  <img src="bilder/aufbau.svg" alt="Aufbau der Ontologie: drei Rechtsebenen und die Werkzeugmodule">
+</picture>
 
 Die Ontologie hat drei Rechtsebenen und dazu Werkzeugmodule. Jede Ebene baut auf der darüber auf.
 
@@ -54,7 +57,7 @@ Für Gebäude und Geschosse verwendet die Ontologie die Building Topology Ontolo
 | `latest/` | Neueste Fassung: je Modul `<modul>.ttl`, `<modul>.jsonld` und `<modul>.html` |
 | `latest/modul/` | Jedes Modul genau so, wie es ist (`https://w3id.org/ivhb/modul/<name>`) |
 | `latest/zonen/` | Zonendateien je Gemeinde und Zone (`https://w3id.org/ivhb/zonen/<Zone>`) |
-| `1.0/` | Eingefrorene Version 1.0 (`https://w3id.org/ivhb/1.0/…`) |
+| `1.0/` | Version 1.0 (`https://w3id.org/ivhb/1.0/…`) |
 | `index.html` | Übersicht aller Module |
 
 Je Namensraum gibt es unter `latest/` eine Seite mit allen seinen Begriffen: `ivhb`, `ableitung`, `baukasten`, `sia416`, `geo3d`,
@@ -64,7 +67,10 @@ Je Namensraum gibt es unter `latest/` eine Seite mit allen seinen Begriffen: `iv
 ## Beispiel: Grenzabstand in Elgg
 In der Zone W2A in Elgg gelten drei Grenzabstände. So stehen sie in der Ontologie:
 
-![Graph der drei Grenzabstände der Zone W2A in Elgg mit Vorlage, Bedingung und Messabfrage](bilder/beispiel-grenzabstand-elgg.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="bilder/beispiel-grenzabstand-elgg-dunkel.svg">
+  <img src="bilder/beispiel-grenzabstand-elgg.svg" alt="Graph der drei Grenzabstände der Zone W2A in Elgg mit Vorlage, Bedingung und Messabfrage">
+</picture>
 
 Von rechts nach links gelesen:
 
@@ -88,7 +94,10 @@ rd:Zone_Elgg_W2A__grenzabstand_klein a ivhb:Grenzwert ;
 ## Beispiel: Nachvollziehbarkeit eines Urteils
 Eine Seite eines Wohnhauses in Elgg steht 3.974 m von der Grenze entfernt, verlangt sind 4 m. Das Urteil lautet «verletzt».
 
-![Graph eines Urteils zum Grenzabstand mit dem Weg zurück zu Gebäude, Artikel und Messabfrage](bilder/weg-eines-urteils.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="bilder/weg-eines-urteils-dunkel.svg">
+  <img src="bilder/weg-eines-urteils.svg" alt="Graph eines Urteils zum Grenzabstand mit dem Weg zurück zu Gebäude, Artikel und Messabfrage">
+</picture>
 
 Die dicken Linien zeigen den Weg vom Urteil zurück: links zur Gebäudeseite und zum Gebäude, in der Mitte zum Begriff der IVHB und
 zur Messabfrage, rechts zum Grenzwert und zum Artikel der Gemeinde. So lässt sich jedes Urteil nachprüfen.
@@ -128,9 +137,6 @@ Die Angaben zum Zitieren stehen auch in `CITATION.cff`. GitHub zeigt sie über �
 - **Nicht von einer Fachperson bestätigt.** Die Werte der Zonen wurden mit Hilfe eines Sprachmodells aus den Bau- und Zonenordnungen
   gelesen und gegen den Text geprüft. Eine unabhängige Fachperson hat sie nicht bestätigt. Auslegungen von
   Gesetzestexten sind als solche vermerkt.
-- **Lücken im Data Dictionary.** Von 126 Begriffen haben 13 keine deutsche Definition (`skos:definition`) und 3 keine Fundstelle
-  (`dct:source`). 37 Begriffe haben einen französischen Namen.
-- **Stand.** Die Version 1.0 ist ein eingefrorener Stand. Spätere Änderungen erscheinen unter einer neuen Version.
 
 Die Grenzen der Prüfung selbst beschreibt die Seite [Grenzen von IVHB-Check](https://github.com/BIMAEC/ivhb-check/blob/main/docs/grenzen.md).
 
