@@ -43,7 +43,7 @@
   ],
   "http://www.w3.org/2002/07/owl#versionInfo": [
    {
-    "@value": "1.0.1"
+    "@value": "1.0"
    }
   ],
   "http://purl.org/dc/terms/issued": [
@@ -64,7 +64,7 @@
   ],
   "http://www.w3.org/2002/07/owl#versionIRI": [
    {
-    "@id": "https://w3id.org/ivhb/1.0.1/modul/ivhb"
+    "@id": "https://w3id.org/ivhb/1.0/modul/ivhb"
    }
   ],
   "http://www.w3.org/2002/07/owl#imports": [

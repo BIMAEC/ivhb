@@ -31,7 +31,7 @@
   ],
   "http://www.w3.org/2002/07/owl#versionIRI": [
    {
-    "@id": "https://w3id.org/ivhb/1.0.1/zonen/Elgg-W2A"
+    "@id": "https://w3id.org/ivhb/1.0/zonen/Elgg-W2A"
    }
   ],
   "http://www.w3.org/2002/07/owl#imports": [

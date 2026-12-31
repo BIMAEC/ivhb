@@ -24,6 +24,7 @@
 ifcm:dicke a owl:DatatypeProperty;
     rdfs:range xsd:decimal;
     rdfs:label "Dicke (m)"@de;
+    rdfs:comment "Dicke einer Bauteilschicht in m."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn."@de.
 ifcm:name a owl:DatatypeProperty;
@@ -35,6 +36,7 @@ ifcm:name a owl:DatatypeProperty;
 ifcm:vonUnten a owl:DatatypeProperty;
     rdfs:range xsd:integer;
     rdfs:label "Rang von unten"@de;
+    rdfs:comment "Platz einer Bauteilschicht in der Reihenfolge von unten nach oben."@de;
     dct:source "Eigene Festlegung"@de;
     skos:editorialNote "Begründung: Hilfsbegriff der 3D-Messung (Funktion, Eingang, Zwischenergebnis); so steht jeder Rechenschritt im Graphen und ist nachprüfbar. Kein Erlass regelt ihn."@de.
 ifcm:vonOben a owl:DatatypeProperty;

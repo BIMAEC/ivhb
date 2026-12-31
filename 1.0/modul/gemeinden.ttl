@@ -454,6 +454,18 @@ erl:BZO_Neftenbach_Art18 a ivhb:Gesetzesstelle ; rdfs:label "BZO Neftenbach Art.
   ivhb:wortlaut "Bei Fassaden von mehr als 16 m Länge ist der Grundabstand um einen Viertel der Mehrlänge, jedoch höchstens um 5 m zu erhöhen."@de ;
   ivhb:wortlautStand "2020-06-28"^^xsd:date .
 
+erl:BZO_Neftenbach_Art31_Abs1 a ivhb:Gesetzesstelle ; rdfs:label "BZO Neftenbach Art. 31 Abs. 1"@de ; dct:isPartOf erl:BZO_Neftenbach ;
+  rdfs:seeAlso <https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249> ;
+  dct:date "2020-06-28"^^xsd:date ;
+  ivhb:wortlaut "Die geschlossene Bauweise ist bis zur zonengemässen Gebäudelänge gestattet."@de ;
+  ivhb:wortlautStand "2020-06-28"^^xsd:date .
+
+erl:BZO_Neftenbach_Art31_Abs2 a ivhb:Gesetzesstelle ; rdfs:label "BZO Neftenbach Art. 31 Abs. 2"@de ; dct:isPartOf erl:BZO_Neftenbach ;
+  rdfs:seeAlso <https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249> ;
+  dct:date "2020-06-28"^^xsd:date ;
+  ivhb:wortlaut "Der Grenzbau ist zulässig, wenn an ein bereits auf der Grenze stehendes Hauptgebäude angebaut wird oder der Nachbar schriftlich zustimmt."@de ;
+  ivhb:wortlautStand "2020-06-28"^^xsd:date .
+
 erl:BZO_Neftenbach_Art37_Abs1 a ivhb:Gesetzesstelle ; rdfs:label "BZO Neftenbach Art. 37 Abs. 1"@de ; dct:isPartOf erl:BZO_Neftenbach ;
   rdfs:seeAlso <https://oerebdocs.zh.ch/documents?docid=7376,2283,2284,2285,2286,2287,2288,2293,8249> ;
   dct:date "2020-06-28"^^xsd:date ;

@@ -4,7 +4,7 @@ Maschinenlesbare Fassung der harmonisierten Baubegriffe der Schweiz (IVHB, Anhan
 Mass aus einem IFC-Modell entsteht, die Regeln des Kantons Zürich (PBG, ABV) und die IFC-Merkmale, die eine automatische Prüfung
 eines Baugesuchs aus einem BIM-Modell braucht.
 
-Eingefroren: Version 1.0 (11.12.2026). Neueste Fassung unter `latest/`: 1.0.1 (31.12.2026). Autoren: Liane Keller ([@DPPIP3](https://github.com/DPPIP3)) und David Müller ([@BIMAEC](https://github.com/BIMAEC)), MSc VDC FHNW, HS 2026.
+Version 1.0, Stand 31.12.2026. Autoren: Liane Keller ([@DPPIP3](https://github.com/DPPIP3)) und David Müller ([@BIMAEC](https://github.com/BIMAEC)), MSc VDC FHNW, HS 2026.
 
 Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den
 SIA wieder. Massgebend ist immer der Rechtstext.
@@ -59,6 +59,7 @@ Für Gebäude und Geschosse verwendet die Ontologie die Building Topology Ontolo
 
 Je Namensraum gibt es unter `latest/` eine Seite mit allen seinen Begriffen: `ivhb`, `ableitung`, `baukasten`, `sia416`, `geo3d`,
 `ifcm`, `ifcp`, `merkmale`, `erlasse`, `regeln`, `regeldatei` und `quelle`.
+
 
 ## Beispiel: Grenzabstand in Elgg
 In der Zone W2A in Elgg gelten drei Grenzabstände. So stehen sie in der Ontologie:
@@ -119,7 +120,7 @@ Die Angaben zum Zitieren stehen auch in `CITATION.cff`. GitHub zeigt sie über �
 - **Nicht von einer Fachperson bestätigt.** Die Werte der Zonen wurden mit Hilfe eines Sprachmodells aus den Bau- und Zonenordnungen
   gelesen und gegen den Text geprüft. Eine unabhängige Fachperson hat sie nicht bestätigt. Auslegungen von
   Gesetzestexten sind als solche vermerkt.
-- **Lücken im Data Dictionary.** Von 123 Begriffen haben 12 keine deutsche Definition (`skos:definition`) und 3 keine Fundstelle
+- **Lücken im Data Dictionary.** Von 126 Begriffen haben 13 keine deutsche Definition (`skos:definition`) und 3 keine Fundstelle
   (`dct:source`). 37 Begriffe haben einen französischen Namen.
 - **Stand.** Die Version 1.0 ist ein eingefrorener Stand. Spätere Änderungen erscheinen unter einer neuen Version.
 

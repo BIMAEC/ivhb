@@ -24,7 +24,7 @@
   rdfs:seeAlso <https://github.com/BIMAEC/IVHB-IFC-Checker> , <https://docs.ogc.org/is/22-047r1/22-047r1.html> ;
   dct:source "Eigene Festlegung"@de ;
   skos:editorialNote "Eigene Festlegung: GeoSPARQL 1.1 rechnet Topologie und Masse in 2D; Höhen über Terrain, Fassadenlinien und Volumen brauchen eigene Funktionen. Offene Umsetzung im Repo IVHB-IFC-Checker."@de ;
-  owl:versionIRI <https://w3id.org/ivhb/1.0.1/modul/geo3d-funktionen> ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0/modul/geo3d-funktionen> ;
   owl:imports <https://w3id.org/ivhb/modul/geo3d> ;
   rdfs:label "Werkzeug: Beschreibung der geo3d-Funktionen"@de .
 

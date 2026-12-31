@@ -31,11 +31,11 @@
   dct:bibliographicCitation "Masterarbeit MSc VDC, FHNW, HS 2026"@de ;
   dct:title "IVHB-Grundontologie für die IFC-Prüfung (nicht amtlich), mit den Begriffen aus Anhang 1 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe"@de ;
   dct:source "BPUK, 2015. Vom 22. September 2005 (Stand am 1. Mai 2015)."@de ;
-  owl:versionInfo "1.0.1" ;
+  owl:versionInfo "1.0" ;
   dct:issued "2026-12-09"^^xsd:date ;
   skos:editorialNote "Grenze: Die französischen Bezeichnungen und Definitionen (@fr, AIHC Annexe 1) sind nicht gegen den amtlichen Text geprüft; massgebend ist der deutsche."@de ;
   skos:editorialNote "Grenze: Kern der IVHB (ivhb.ttl) und kantonale Begriffe (Datei des Kantons) teilen den Namensraum ivhb:; die Zugehörigkeit zeigt nur die Datei, nicht die IRI."@de ;
-  owl:versionIRI <https://w3id.org/ivhb/1.0.1/modul/ivhb> ;
+  owl:versionIRI <https://w3id.org/ivhb/1.0/modul/ivhb> ;
   owl:imports <https://w3id.org/ivhb/modul/regelkern> , <https://w3id.org/ivhb/modul/geo3d> , <https://w3id.org/ivhb/modul/geo3d-funktionen> , <https://w3id.org/ivhb/modul/merkmale> ;
   rdfs:label "IVHB: Begriffe, Messvorschriften und Prüfregeln (Grundlage)"@de .
 

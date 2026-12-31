@@ -17,10 +17,14 @@
 
 # Regeldatei der Zone Neftenbach WG2/45.
 # Jeder Wert und jeder Zustand trägt einen Prüfstand (rd:pruefstand): entwurf = gegen den BZO-Text gelesen, nicht fachlich bestätigt; durchgesehen = fachlich bestätigt (rd:geprueftAm).
+# Art. 31 eingetragen (__gesamtlaenge, Überbauungsart): geschlossene Bauweise bis zur zonengemässen Gebäudelänge.
 
 rd:Zone_Neftenbach_WG2_45 a ivhb:Bauzone ;
   ivhb:zonenCode "WG2/45" ;
   rd:gemeinde "Neftenbach" ;
+  ivhb:ueberbauungsart ivhb:GeschlosseneUeberbauung ;
+  rd:fundstelle_ueberbauungsart "BZO Neftenbach, Art. 31 Abs. 1" ;
+  rd:anmerkung_ueberbauungsart "Nur wenn an ein bereits auf der Grenze stehendes Hauptgebäude angebaut wird oder der Nachbar schriftlich zustimmt (Art. 31 Abs. 2): Bedingung nicht abgebildet. Gesamtlänge bis zur zonengemässen Gebäudelänge: als Grenzwert gesamtlaenge." ;
   ivhb:regelt ivhb:H10_Bautypen ;
   ivhb:hinweisFundstelle [ ivhb:hinweisart ivhb:H10_Bautypen ; ivhb:artikel "BZO Neftenbach Art. 15" ; ivhb:randtitel "Terrassenhäuser" ; rd:quelle "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 2 von 3 Läufen" ] ;
   rd:nichtGeregelt [ rd:punkt "grundabstand_herabsetzung" ; rd:quelle "BZO Neftenbach, Art. 12 Abs. 1 Grundmasse" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
@@ -106,6 +110,19 @@ rd:Zone_Neftenbach_WG2_45__hws_seite a ivhb:Messparameter ;
   rd:pruefstand "durchgesehen" ;
   rd:geprueftVon "Verfasser der Arbeit" ;
   rd:geprueftAm "2026-12-08"^^xsd:date .
+
+# Gesamtlänge der geschlossenen Bauweise, geprüft an zusammengebauten Hauptgebäuden (ivhb:gesamtLaenge).
+#    Bedingung des Grenzbaus (Anbau an ein Grenzgebäude, schriftliche Zustimmung des Nachbarn) ist nicht am Modell geprüft.
+rd:Zone_Neftenbach_WG2_45__gesamtlaenge a ivhb:Grenzwert ;
+  ivhb:festgelegtIn ivhb:BauUndZonenordnung ;
+  ivhb:inZone rd:Zone_Neftenbach_WG2_45 ;
+  ivhb:fuerMass ivhb:gesamtLaenge ;
+  ivhb:wert "40.0"^^xsd:decimal ;
+  ivhb:fundstelle "BZO Neftenbach, Art. 31 Abs. 1 (geschlossene Bauweise bis zur zonengemässen Gebäudelänge, Art. 12 Abs. 1)" ; ivhb:rechtsgrundlage <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art31_Abs1> , <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art31_Abs2> , <https://w3id.org/ivhb/erlasse#BZO_Neftenbach_Art12_Abs1> ;
+  rd:punkt "gesamtlaenge" ;
+  rd:pruefstand "durchgesehen" ;
+  rd:geprueftVon "Verfasser der Arbeit" ;
+  rd:geprueftAm "2026-12-15"^^xsd:date .
 
 rd:Zone_Neftenbach_WG2_45__laenge_max a ivhb:Grenzwert ;
   ivhb:festgelegtIn ivhb:BauUndZonenordnung ;

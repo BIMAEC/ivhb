@@ -21,13 +21,10 @@
 rd:Zone_Elgg_W2A a ivhb:Bauzone ;
   ivhb:zonenCode "W2A" ;
   rd:gemeinde "Elgg" ;
-  ivhb:regelt ivhb:H04_Wohnanteil ;
-  ivhb:hinweisFundstelle [ ivhb:hinweisart ivhb:H04_Wohnanteil ; ivhb:artikel "BZO Elgg Art. 48" ; rd:quelle "BZO Elgg Art. 48" ] ;
+  # Nutzweise und Wohnanteil (BZO Elgg Art. 48): geprüft als Grenzwert des Gewerbeanteils (unten); kein Hinweis am Ergebnis.
   ivhb:ueberbauungsart ivhb:GeschlosseneUeberbauung ;
   rd:fundstelle_ueberbauungsart "BZO Elgg, Art. 64" ;
   rd:anmerkung_ueberbauungsart "Nur wenn angebaut an ein bestehendes Gebäude oder gleichzeitig erstellt, und die Gebäudelänge nicht überschritten: Bedingungen nicht abgebildet." ;
-  ivhb:regelt ivhb:H03_Nutzweise ;
-  ivhb:hinweisFundstelle [ ivhb:hinweisart ivhb:H03_Nutzweise ; ivhb:artikel "BZO Elgg Art. 48" ; ivhb:randtitel "Nutzweise, Wohnzonen W1, W2A, W2B" ; rd:quelle "zonen-v034-n3 (P2-v034), Feld «gelesen»; Mehrheit 2 von 3: 3 von 3 Läufen" ] ;
   rd:nichtGeregelt [ rd:punkt "grundabstand_herabsetzung" ; rd:quelle "BZO Elgg, Art. 47 Grundmasse" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
   rd:nichtGeregelt [ rd:punkt "grundabstand_herabsetzung_grenze" ; rd:quelle "BZO Elgg, Art. 47 Grundmasse" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;
   rd:nichtGeregelt [ rd:punkt "gebaeudeabstand" ; rd:quelle "BZO ohne eigenen Gebäudeabstand für die Zone; § 271 PBG" ; rd:folge "es gilt der Kanton (§ 271 PBG)" ; rd:pruefstand "durchgesehen" ; rd:geprueftAm "2026-12-08"^^xsd:date ] ;

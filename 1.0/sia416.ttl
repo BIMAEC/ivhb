@@ -26,30 +26,35 @@ sia416:UnbearbeiteteUmgebungsflaeche a owl:Class;
     rdfs:label "Unbearbeitete Umgebungsfläche"@de;
     skos:altLabel "UUF"@de;
     dct:source "SIA 416"@de;
-    sia416:teilVon sia416:Umgebungsflaeche.
+    sia416:teilVon sia416:Umgebungsflaeche;
+    rdfs:comment "Teil der Umgebungsfläche, dessen Oberfläche nicht durch Bauarbeiten gestaltet ist."@de.
 sia416:BearbeiteteUmgebungsflaeche a owl:Class;
     rdfs:subClassOf sia416:Flaechenart;
     rdfs:label "Bearbeitete Umgebungsfläche"@de;
     skos:altLabel "BUF"@de;
     dct:source "SIA 416"@de;
-    sia416:teilVon sia416:Umgebungsflaeche.
+    sia416:teilVon sia416:Umgebungsflaeche;
+    rdfs:comment "Teil der Umgebungsfläche, dessen Oberfläche durch Bauarbeiten gestaltet ist."@de.
 sia416:Umgebungsflaeche a owl:Class;
     rdfs:subClassOf sia416:Flaechenart;
     rdfs:label "Umgebungsfläche"@de;
     skos:altLabel "UF"@de;
     dct:source "SIA 416"@de;
-    sia416:teilVon sia416:Grundstuecksflaeche.
+    sia416:teilVon sia416:Grundstuecksflaeche;
+    rdfs:comment "Teil des Grundstücks, der nicht von Gebäuden durchdrungen wird."@de.
 sia416:Gebaeudegrundflaeche a owl:Class;
     rdfs:subClassOf sia416:Flaechenart;
     rdfs:label "Gebäudegrundfläche"@de;
     skos:altLabel "GGF"@de;
     dct:source "SIA 416"@de;
-    sia416:teilVon sia416:Grundstuecksflaeche.
+    sia416:teilVon sia416:Grundstuecksflaeche;
+    rdfs:comment "Teil des Grundstücks, der von Gebäuden oder Gebäudeteilen durchdrungen wird."@de.
 sia416:Grundstuecksflaeche a owl:Class;
     rdfs:subClassOf sia416:Flaechenart;
     rdfs:label "Grundstücksfläche"@de;
     skos:altLabel "GSF"@de;
-    dct:source "SIA 416"@de.
+    dct:source "SIA 416"@de;
+    rdfs:comment "Fläche des Grundstücks. Sie besteht aus der Gebäudegrundfläche und der Umgebungsfläche."@de.
 sia416:Nebennutzflaeche a owl:Class;
     rdfs:subClassOf sia416:Flaechenart;
     rdfs:label "Nebennutzfläche"@de;
@@ -89,12 +94,14 @@ sia416:KonstruktionsflaecheNichtTragend a owl:Class;
     rdfs:subClassOf sia416:Flaechenart;
     rdfs:label "Konstruktionsfläche nicht tragend"@de;
     dct:source "SIA 416"@de;
-    sia416:teilVon sia416:Konstruktionsflaeche.
+    sia416:teilVon sia416:Konstruktionsflaeche;
+    rdfs:comment "Teil der Konstruktionsfläche mit nicht tragenden Bauteilen, zum Beispiel leichten Trennwänden."@de.
 sia416:KonstruktionsflaecheTragend a owl:Class;
     rdfs:subClassOf sia416:Flaechenart;
     rdfs:label "Konstruktionsfläche tragend"@de;
     dct:source "SIA 416"@de;
-    sia416:teilVon sia416:Konstruktionsflaeche.
+    sia416:teilVon sia416:Konstruktionsflaeche;
+    rdfs:comment "Teil der Konstruktionsfläche mit tragenden Bauteilen, zum Beispiel tragenden Wänden und Stützen."@de.
 sia416:Konstruktionsflaeche a owl:Class;
     rdfs:subClassOf sia416:Flaechenart;
     rdfs:label "Konstruktionsfläche"@de;
@@ -117,7 +124,8 @@ sia416:Geschossflaeche a owl:Class;
     rdfs:comment "Umschlossene und überdeckte Grundrissfläche der zugänglichen Geschosse, mit den Konstruktionsflächen."@de.
 sia416:Flaechenart a owl:Class;
     rdfs:label "Flächenart nach SIA 416"@de;
-    dct:source "SIA 416"@de.
+    dct:source "SIA 416"@de;
+    rdfs:comment "Oberbegriff der Flächen, in die die Norm SIA 416 Gebäude und Grundstück einteilt."@de.
 sia416:flaechenart a owl:AnnotationProperty;
     rdfs:label "Flächenart"@de;
     rdfs:comment "Verbindet ein Mass der Ontologie (etwa ivhb:hauptnutzflaeche) mit der Flächenart nach SIA 416, die es misst."@de;

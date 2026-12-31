@@ -2164,6 +2164,9 @@
   ],
   "https://w3id.org/ivhb/ableitung#wert": [
    {
+    "@value": "FF"
+   },
+   {
     "@value": "HNF"
    },
    {
@@ -2171,9 +2174,6 @@
    },
    {
     "@value": "VF"
-   },
-   {
-    "@value": "FF"
    }
   ],
   "https://w3id.org/ivhb/ableitung#praedikat": [
@@ -2214,7 +2214,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-186"
+    "@id": "_:n3-207"
    }
   ],
   "https://w3id.org/ivhb/ableitung#enthaltenIn": [
@@ -2224,7 +2224,7 @@
   ]
  },
  {
-  "@id": "_:n3-186",
+  "@id": "_:n3-207",
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_SIA416"
@@ -2326,6 +2326,9 @@
    },
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Platte_LoadBearing"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Platte_Material"
    }
   ]
  },
@@ -2884,16 +2887,49 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/ableitung#abb_Platte_Material",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Abbildung"
+  ],
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "13",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#nurFuer": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPlate"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#facette": [
+   {
+    "@value": "material"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#praedikat": [
+   {
+    "@id": "https://w3id.org/ivhb/ifcp/Material"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#berechnetDurch": [
+   {
+    "@value": "Name und Kategorie jedes Materials der Platte (IfcRelAssociatesMaterial, sonst das ihres Typs), je ein Wert.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/ableitung#abb_Platte_LoadBearing",
   "@type": [
    "https://w3id.org/ivhb/ableitung#Abbildung"
   ],
   "https://w3id.org/ivhb/ableitung#nurFuer": [
    {
-    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab"
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBeam"
    },
    {
-    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBeam"
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab"
    }
   ],
   "https://w3id.org/ivhb/ableitung#facette": [
@@ -2908,10 +2944,10 @@
   ],
   "https://w3id.org/ivhb/ableitung#propertySet": [
    {
-    "@value": "Pset_SlabCommon"
+    "@value": "Pset_BeamCommon"
    },
    {
-    "@value": "Pset_BeamCommon"
+    "@value": "Pset_SlabCommon"
    }
   ],
   "https://w3id.org/ivhb/ableitung#datentyp": [
@@ -3450,7 +3486,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-187"
+    "@id": "_:n3-208"
    }
   ],
   "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
@@ -3463,7 +3499,7 @@
   ]
  },
  {
-  "@id": "_:n3-187",
+  "@id": "_:n3-208",
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Wand_IsExternal"
@@ -3521,12 +3557,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-188"
+    "@id": "_:n3-209"
    }
   ]
  },
  {
-  "@id": "_:n3-188",
+  "@id": "_:n3-209",
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Wand_IsExternal"
@@ -3725,7 +3761,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Dachelemente samt ihren Bauteilen der Dachkonstruktion (Platten, Stäbe, Träger, ohne Beläge; ivhba:teilKlasse). Es zählen die tragenden (LoadBearing = wahr); trägt keines die Angabe, zählen alle. Wände, Fenster und Türen im Dach zählen nicht (Lukarne = Dachaufbau, § 292 PBG).",
+    "@value": "Dachelemente samt Teilen (ohne Beläge), freie tragende oder geneigte Stäbe und die höchste freie tragende Platte über dem Gebäude. Es zählen die tragenden (LoadBearing = wahr); trägt keines die Angabe, alle. Wände, Fenster und Türen im Dach nicht (Lukarne = Dachaufbau, § 292 PBG).",
     "@language": "de"
    }
   ],
@@ -3979,7 +4015,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-189"
+    "@id": "_:n3-210"
    }
   ],
   "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
@@ -3989,7 +4025,7 @@
   ]
  },
  {
-  "@id": "_:n3-189",
+  "@id": "_:n3-210",
   "https://w3id.org/ivhb/ableitung#klasse": [
    {
     "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlabROOF"
@@ -4002,6 +4038,119 @@
    {
     "@value": "false",
     "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Stab",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Stab (Balken, Sparren)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Balken und Stäbe. Ein freier tragender (Pfette) oder geneigter Stab über dem Gebäude zählt zur Dachkonstruktion, etwa Sparren ohne Dach.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb#Dachkonstruktion"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#schreibtTyp": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Stab"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMember"
+   },
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBeam"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb#Dachkonstruktion"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#erk_Vorhangfassade",
+  "@type": [
+   "https://w3id.org/ivhb/ableitung#Erkennung"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Vorhangfassade (Glasfassade)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#gruppe": [
+   {
+    "@value": "A"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Vorhangfassade, etwa die Glaswand eines Wintergartens. Ein Raum nur hinter Vorhangfassaden wird nicht als angebauter Teil vom Gebäude getrennt.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Gruppierung von IFC-Klassen für die Messungen, kein Rechtsbegriff.",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#erkennt": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Wand"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#schreibtTyp": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Vorhangfassade"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#klasse": [
+   {
+    "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCurtainWall"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#anbauWandRezept"
    }
   ]
  },
@@ -4281,7 +4430,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#bedingung": [
    {
-    "@id": "_:n3-190"
+    "@id": "_:n3-211"
    }
   ],
   "https://w3id.org/ivhb/ableitung#ausgewertetDurch": [
@@ -4294,7 +4443,7 @@
   ]
  },
  {
-  "@id": "_:n3-190",
+  "@id": "_:n3-211",
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_PredefinedType"
@@ -4412,7 +4561,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
-    "@value": "Georeferenz (Kartenumrechnung)",
+    "@value": "Georeferenz",
     "@language": "de"
    }
   ],
@@ -4442,18 +4591,18 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-191"
+    "@id": "_:n3-212"
    },
    {
-    "@id": "_:n3-192"
+    "@id": "_:n3-213"
    },
    {
-    "@id": "_:n3-193"
+    "@id": "_:n3-214"
    }
   ]
  },
  {
-  "@id": "_:n3-191",
+  "@id": "_:n3-212",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4473,7 +4622,7 @@
   ]
  },
  {
-  "@id": "_:n3-192",
+  "@id": "_:n3-213",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "2",
@@ -4482,7 +4631,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
-    "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_OrthogonalHeight"
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_Eastings"
    }
   ],
   "https://w3id.org/ivhb/ableitung#pflicht": [
@@ -4493,7 +4642,7 @@
   ]
  },
  {
-  "@id": "_:n3-193",
+  "@id": "_:n3-214",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "3",
@@ -4502,7 +4651,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
-    "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_Eastings"
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Karte_OrthogonalHeight"
    }
   ],
   "https://w3id.org/ivhb/ableitung#pflicht": [
@@ -4547,7 +4696,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Zielsystem ist LV95 (EPSG:2056); alle Geometrie wird darin mit Parzelle und Nachbarumrissen der amtlichen Vermessung verglichen.",
+    "@value": "Zielsystem ist LV95 (EPSG:2056); die gesamte Geometrie wird darin mit Parzelle und Nachbarumrissen der amtlichen Vermessung verglichen.",
     "@language": "de"
    }
   ],
@@ -4559,12 +4708,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-194"
+    "@id": "_:n3-215"
    }
   ]
  },
  {
-  "@id": "_:n3-194",
+  "@id": "_:n3-215",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4630,12 +4779,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-195"
+    "@id": "_:n3-216"
    }
   ]
  },
  {
-  "@id": "_:n3-195",
+  "@id": "_:n3-216",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4695,21 +4844,18 @@
   ],
   "https://w3id.org/ivhb/ableitung#anleitung": [
    {
-    "@value": "IfcBuildingStorey mit Elevation (Oberkante fertiger Boden, § 275 Abs. 3 PBG) im Gebäude.",
+    "@value": "IfcBuildingStorey mit Abhängigkeit zum Gebäude.",
     "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-196"
-   },
-   {
-    "@id": "_:n3-197"
+    "@id": "_:n3-217"
    }
   ]
  },
  {
-  "@id": "_:n3-196",
+  "@id": "_:n3-217",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4719,26 +4865,6 @@
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_imGebaeude"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#pflicht": [
-   {
-    "@value": "true",
-    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-   }
-  ]
- },
- {
-  "@id": "_:n3-197",
-  "https://w3id.org/ivhb/ableitung#reihe": [
-   {
-    "@value": "2",
-    "@type": "http://www.w3.org/2001/XMLSchema#integer"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#abbildung": [
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#abb_Geschoss_Elevation"
    }
   ],
   "https://w3id.org/ivhb/ableitung#pflicht": [
@@ -4765,7 +4891,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
-    "@value": "Räume im Geschoss",
+    "@value": "Räume",
     "@language": "de"
    }
   ],
@@ -4783,30 +4909,30 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Jeder Raum gehört zu seinem Geschoss (Ausnützungsziffer je Geschoss, anrechenbare Räume im Untergeschoss). Allein die Flächenart nach SIA 416 bestimmt anrechenbare Räume, Wohn- und Gewerbeanteil und Hauptwohnräume. Dazu die Höhe bis Unterkante fertige Decke.",
+    "@value": "Jeder Raum gehört zu einem Geschoss. Die Flächenart nach SIA 416 ist die einzige Quelle der Flächenart: sie bestimmt die anrechenbaren Räume. Dazu braucht jeder Raum die lichte Höhe aus der modellierten Raumhöhe.",
     "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#anleitung": [
    {
-    "@value": "Jeder Raum (IfcSpace) dem Geschoss untergeordnet, mit einer IfcClassificationReference HNF, NNF, VF oder FF im System «SIA 416» und mit Qto_SpaceBaseQuantities.FinishCeilingHeight.",
+    "@value": "Jeder Raum (IfcSpace) ist dem Geschoss untergeordnet, mit einer IfcClassificationReference HNF, NNF, VF oder FF im System «SIA 416» und mit dem Parameter FinishCeilingHeight.",
     "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-198"
+    "@id": "_:n3-218"
    },
    {
-    "@id": "_:n3-199"
+    "@id": "_:n3-219"
    },
    {
-    "@id": "_:n3-200"
+    "@id": "_:n3-220"
    }
   ]
  },
  {
-  "@id": "_:n3-198",
+  "@id": "_:n3-218",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4826,7 +4952,7 @@
   ]
  },
  {
-  "@id": "_:n3-199",
+  "@id": "_:n3-219",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "2",
@@ -4837,10 +4963,16 @@
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_SIA416"
    }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
   ]
  },
  {
-  "@id": "_:n3-200",
+  "@id": "_:n3-220",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "3",
@@ -4850,6 +4982,12 @@
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Raum_FinishCeilingHeight"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
    }
   ]
  },
@@ -4888,24 +5026,24 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Nutzung (Wohnen oder Gewerbe) der Räume mit Hauptnutzfläche, für Wohn- und Gewerbeanteil. Andere Werte zählen wie ein fehlender Wert; fehlt die Angabe und verlangt die Zone einen Anteil, ist er nicht prüfbar.",
+    "@value": "Nutzung (Wohnen oder Gewerbe) der Räume mit Hauptnutzfläche, für Berechnung von Wohn- und Gewerbeanteil. Andere Werte zählen wie ein fehlender Wert; fehlt die Angabe und verlangt die Zone einen Anteil, ist er nicht prüfbar.",
     "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#anleitung": [
    {
-    "@value": "Je Raum mit Flächenart HNF Pset_SpaceOccupancyRequirements.OccupancyType mit der Nutzung Wohnen oder Gewerbe (erlaubte Werte: siehe Anforderung; Gross- und Kleinschreibung egal).",
+    "@value": "Je Raum mit Flächenart HNF muss ein OccupancyType mit der Nutzung Wohnen oder Gewerbe zugeordnet sein (erlaubte Werte: GEWERBE, WOHNEN).",
     "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-201"
+    "@id": "_:n3-221"
    }
   ]
  },
  {
-  "@id": "_:n3-201",
+  "@id": "_:n3-221",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4941,7 +5079,7 @@
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
-    "@value": "Aussenwände gekennzeichnet",
+    "@value": "Aussenwände",
     "@language": "de"
    }
   ],
@@ -4965,18 +5103,21 @@
   ],
   "https://w3id.org/ivhb/ableitung#anleitung": [
    {
-    "@value": "Pset_WallCommon.IsExternal an jeder Wand: wahr für Aussenwände, falsch für Innenwände.",
+    "@value": "IsExternal an jeder Wand: wahr für Aussenwände, falsch für Innenwände.",
     "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-202"
+    "@id": "_:n3-222"
+   },
+   {
+    "@id": "_:n3-223"
    }
   ]
  },
  {
-  "@id": "_:n3-202",
+  "@id": "_:n3-222",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -4986,6 +5127,26 @@
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#abb_Wand_IsExternal"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "_:n3-223",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "2",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Vorhangfassade_IsExternal"
    }
   ],
   "https://w3id.org/ivhb/ableitung#pflicht": [
@@ -5007,12 +5168,12 @@
   ],
   "https://w3id.org/ivhb/ableitung#regel": [
    {
-    "@id": "https://w3id.org/ivhb/ableitung#erk_Aussenwand"
+    "@id": "https://w3id.org/ivhb/ableitung#erk_TragendesBauteil"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
-    "@value": "Vorhangfassade als Aussenwand gekennzeichnet",
+    "@value": "Dachkonstruktion",
     "@language": "de"
    }
   ],
@@ -5024,30 +5185,30 @@
   ],
   "https://w3id.org/ivhb/ableitung#pflicht": [
    {
-    "@value": "false",
+    "@value": "true",
     "@type": "http://www.w3.org/2001/XMLSchema#boolean"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#comment": [
    {
-    "@value": "Eine Vorhangfassade mit IsExternal = wahr gehört wie eine Aussenwand zur Fassadenflucht und zählt für die Ausnützungsziffer; sie schliesst auch offene Gebäudeteile ab (Baumassenziffer). Nur bei Modellen mit Vorhangfassaden.",
+    "@value": "Zur Dachkonstruktion zählen die höchsten tragenden Elemente (LoadBearing = wahr), für die Gesamthöhe und je Fassade. Die Dachelemente sind als tragend oder nicht tragend modelliert.",
     "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#anleitung": [
    {
-    "@value": "Pset_CurtainWallCommon.IsExternal an jeder Vorhangfassade.",
+    "@value": "LoadBearing (wahr/falsch) an jeder Platte (Pset_SlabCommon) und jedem Träger (Pset_BeamCommon).",
     "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-203"
+    "@id": "_:n3-224"
    }
   ]
  },
  {
-  "@id": "_:n3-203",
+  "@id": "_:n3-224",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
@@ -5056,7 +5217,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
-    "@id": "https://w3id.org/ivhb/ableitung#abb_Vorhangfassade_IsExternal"
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Platte_LoadBearing"
    }
   ],
   "https://w3id.org/ivhb/ableitung#pflicht": [
@@ -5078,89 +5239,18 @@
   ],
   "https://w3id.org/ivhb/ableitung#regel": [
    {
-    "@id": "https://w3id.org/ivhb/ableitung#erk_TragendesBauteil"
+    "@id": "https://w3id.org/ivhb/ableitung#erk_Fenster"
    }
   ],
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
-    "@value": "Dachkonstruktion tragend gekennzeichnet",
+    "@value": "Fenster",
     "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "9",
-    "@type": "http://www.w3.org/2001/XMLSchema#integer"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#pflicht": [
-   {
-    "@value": "false",
-    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-   }
-  ],
-  "http://www.w3.org/2000/01/rdf-schema#comment": [
-   {
-    "@value": "Zur Dachkonstruktion zählen die höchsten tragenden Elemente (LoadBearing = wahr), für die Gesamthöhe und je Fassade. Das Dach ist als tragendes und nicht tragendes Element oder als einzelne Sparren modelliert. Trägt kein Dachelement die Angabe, zählen alle, mit Hinweis. Optional.",
-    "@language": "de"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#anleitung": [
-   {
-    "@value": "Wenn möglich LoadBearing (wahr/falsch) an jeder Platte (Pset_SlabCommon) und jedem Träger (Pset_BeamCommon).",
-    "@language": "de"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#anforderung": [
-   {
-    "@id": "_:n3-204"
-   }
-  ]
- },
- {
-  "@id": "_:n3-204",
-  "https://w3id.org/ivhb/ableitung#reihe": [
-   {
-    "@value": "1",
-    "@type": "http://www.w3.org/2001/XMLSchema#integer"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#abbildung": [
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#abb_Platte_LoadBearing"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#pflicht": [
-   {
-    "@value": "true",
-    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-   }
-  ]
- },
- {
-  "@id": "https://w3id.org/ivhb/ableitung#ids_10",
-  "@type": [
-   "https://w3id.org/ivhb/ableitung#IdsSpezifikation"
-  ],
-  "http://purl.org/dc/terms/identifier": [
-   {
-    "@value": "10"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#regel": [
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#erk_Fenster"
-   }
-  ],
-  "http://www.w3.org/2000/01/rdf-schema#label": [
-   {
-    "@value": "Fenster: Wand, Breite, Höhe",
-    "@language": "de"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#reihe": [
-   {
-    "@value": "10",
     "@type": "http://www.w3.org/2001/XMLSchema#integer"
    }
   ],
@@ -5184,44 +5274,24 @@
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-205"
+    "@id": "_:n3-225"
    },
    {
-    "@id": "_:n3-206"
+    "@id": "_:n3-226"
    },
    {
-    "@id": "_:n3-207"
+    "@id": "_:n3-227"
    },
    {
-    "@id": "_:n3-208"
+    "@id": "_:n3-228"
    }
   ]
  },
  {
-  "@id": "_:n3-205",
+  "@id": "_:n3-225",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",
-    "@type": "http://www.w3.org/2001/XMLSchema#integer"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#abbildung": [
-   {
-    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Oeffnung"
-   }
-  ],
-  "https://w3id.org/ivhb/ableitung#pflicht": [
-   {
-    "@value": "true",
-    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-   }
-  ]
- },
- {
-  "@id": "_:n3-206",
-  "https://w3id.org/ivhb/ableitung#reihe": [
-   {
-    "@value": "2",
     "@type": "http://www.w3.org/2001/XMLSchema#integer"
    }
   ],
@@ -5238,16 +5308,16 @@
   ]
  },
  {
-  "@id": "_:n3-207",
+  "@id": "_:n3-226",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
-    "@value": "3",
+    "@value": "2",
     "@type": "http://www.w3.org/2001/XMLSchema#integer"
    }
   ],
   "https://w3id.org/ivhb/ableitung#abbildung": [
    {
-    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_OverallWidth"
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_Oeffnung"
    }
   ],
   "https://w3id.org/ivhb/ableitung#pflicht": [
@@ -5258,10 +5328,10 @@
   ]
  },
  {
-  "@id": "_:n3-208",
+  "@id": "_:n3-227",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
-    "@value": "4",
+    "@value": "3",
     "@type": "http://www.w3.org/2001/XMLSchema#integer"
    }
   ],
@@ -5278,13 +5348,33 @@
   ]
  },
  {
-  "@id": "https://w3id.org/ivhb/ableitung#ids_11",
+  "@id": "_:n3-228",
+  "https://w3id.org/ivhb/ableitung#reihe": [
+   {
+    "@value": "4",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#abbildung": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#abb_Bauteil_OverallWidth"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#pflicht": [
+   {
+    "@value": "true",
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#ids_10",
   "@type": [
    "https://w3id.org/ivhb/ableitung#IdsSpezifikation"
   ],
   "http://purl.org/dc/terms/identifier": [
    {
-    "@value": "11"
+    "@value": "10"
    }
   ],
   "https://w3id.org/ivhb/ableitung#regel": [
@@ -5300,7 +5390,7 @@
   ],
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
-    "@value": "11",
+    "@value": "10",
     "@type": "http://www.w3.org/2001/XMLSchema#integer"
    }
   ],
@@ -5318,18 +5408,18 @@
   ],
   "https://w3id.org/ivhb/ableitung#anleitung": [
    {
-    "@value": "Jedes Bauteil liegt in einem IfcBuildingStorey (IfcRelContainedInSpatialStructure), direkt.",
+    "@value": "Jedes Bauteil liegt in einem IfcBuildingStorey (IfcRelContainedInSpatialStructure).",
     "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#anforderung": [
    {
-    "@id": "_:n3-209"
+    "@id": "_:n3-229"
    }
   ]
  },
  {
-  "@id": "_:n3-209",
+  "@id": "_:n3-229",
   "https://w3id.org/ivhb/ableitung#reihe": [
    {
     "@value": "1",

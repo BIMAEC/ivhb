@@ -58,7 +58,7 @@ q:dienst-giszh-wfs a dcat:DataService ;
   dcat:endpointURL <https://maps.zh.ch/wfs/OGDZHWFS> ;
   dct:conformsTo "OGC WFS 2.0.0, GeoJSON, EPSG:2056" ;
   dcat:servesDataset q:giszh-ogd-0404, q:giszh-ogd-0401, q:giszh-ogd-0476, q:giszh-ogd-0158, q:giszh-ogd-0152, q:giszh-ogd-0153,
-    q:giszh-ogd-0150, q:giszh-ogd-0156 .
+    q:giszh-ogd-0150, q:giszh-ogd-0156, q:giszh-ogd-0185 .
 q:dienst-swisstopo-stac a dcat:DataService ;
   dct:title "STAC API data.geo.admin.ch"@de ;
   dct:publisher "Bundesamt für Landestopografie swisstopo" ;
@@ -118,6 +118,12 @@ q:giszh-ogd-0152 a dcat:Dataset ;
   dct:publisher "Kanton Zürich" ; dct:spatial "Kanton Zürich" ;
   rdfs:comment "Waldabstandslinien, rechtsstatus inKraft."@de ;
   dcat:distribution [ a dcat:Distribution ; dcat:accessService q:dienst-giszh-wfs ; dcat:mediaType "application/json" ] .
+q:giszh-ogd-0185 a dcat:Dataset ;
+  dct:title "Gewässerraum Kanton Zürich"@de ;
+  dct:identifier "ms:ogd-0185_arv_basis_gewaesserraum_f" ;
+  dct:publisher "Kanton Zürich" ; dct:spatial "Kanton Zürich" ;
+  rdfs:comment "Gewässerraum (Flächen), rechtsstatus inKraft; die projektierten Flächen in ms:ogd-0185_arv_basis_gewaesserraum_proj_f."@de ;
+  dcat:distribution [ a dcat:Distribution ; dcat:accessService q:dienst-giszh-wfs ; dcat:mediaType "application/json" ] .
 q:giszh-ogd-0153 a dcat:Dataset ;
   dct:title "Abstandslinien Kanton Zürich: Gewässerabstandslinien"@de ;
   dct:identifier "ms:ogd-0153_arv_basis_abstandslinie_gewaesser_l" ;
@@ -153,5 +159,5 @@ q:oereb-kataster a dcat:Dataset ;
 q:katalog a dcat:Catalog ;
   dct:title "Quellen der Baurechtsprüfung (pruefung)"@de ;
   dcat:dataset q:bsdd-ifc43, q:geoadmin-cadastralwebmap, q:geoadmin-gebaeudeadressen, q:geoadmin-strassenverzeichnis, q:giszh-ogd-0404, q:giszh-ogd-0401, q:giszh-ogd-0476, q:giszh-ogd-0158,
-    q:giszh-ogd-0152, q:giszh-ogd-0153, q:giszh-ogd-0150, q:giszh-ogd-0156, q:swissalti3d, q:oereb-kataster ;
+    q:giszh-ogd-0152, q:giszh-ogd-0153, q:giszh-ogd-0150, q:giszh-ogd-0156, q:giszh-ogd-0185, q:swissalti3d, q:oereb-kataster ;
   dcat:service q:dienst-geoadmin-identify, q:dienst-giszh-wfs, q:dienst-swisstopo-stac .

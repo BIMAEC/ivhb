@@ -47,7 +47,7 @@ svg{max-width:100%;height:auto}
 </nav>
 <main>
 <h1>Werkzeug: Kontrolle der Gesetzesstellen</h1>
-<p class="unter">Version 1.0, Stand 2026-12-11 · Nicht amtlich</p>
+<p class="unter">Version 1.0, Stand 2026-12-31 · Nicht amtlich</p>
 <dl class="kopf">
 <dt>Autoren</dt><dd>Liane Keller (<a href="https://github.com/DPPIP3">@DPPIP3</a>) und David Müller (<a href="https://github.com/BIMAEC">@BIMAEC</a>), MSc VDC FHNW, HS 2026.</dd>
 <dt>Diese Version</dt><dd><a href="../../1.0/modul/erlasse-kontrolle.html">https://w3id.org/ivhb/1.0/modul/erlasse-kontrolle</a></dd>
@@ -59,9 +59,9 @@ svg{max-width:100%;height:auto}
 <dt>Lizenz</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a></dd>
 </dl>
 <h2 id="abschnitt-zusammenfassung">Zusammenfassung</h2>
-<p>Werkzeug: Kontrolle der Gesetzesstellen Teil der Ontologie in Schicht 2 Werkzeug.</p>
+<p>Werkzeug: Kontrolle der Gesetzesstellen</p>
 <h2 id="abschnitt-1">1. Status</h2>
-<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 1.0, Stand 2026-12-11.</p>
+<p><strong>Nicht amtlich.</strong> Die Ontologie ist keine amtliche Veröffentlichung. Sie gibt weder die Organe der IVHB noch den Kanton Zürich, die Gemeinden oder den SIA wieder. Massgebend ist immer der Rechtstext. Erzeugt aus der Ontologie. Version 1.0, Stand 2026-12-31.</p>
 <p>Die Version 1.0 ist ein eingefrorener Stand. Spätere Änderungen erscheinen unter einer neuen Version.</p>
 <p>Status in der Ontologie: Vorschlag</p>
 <h2 id="abschnitt-2">2. Übersicht</h2>
@@ -84,8 +84,8 @@ svg{max-width:100%;height:auto}
 <h3>3.2 erl:GesetzesstelleForm</h3>
 <p><code>https://w3id.org/ivhb/erlasse#GesetzesstelleForm</code></p>
 <p class="typ">a <a href="http://www.w3.org/ns/shacl#NodeShape">sh:NodeShape</a></p>
+<p>Jede Gesetzesstelle hat eine Bezeichnung und gehört zu genau einem Erlass mit Bezeichnung; ein Wortlaut steht nur mit seinem Stand.</p>
 <div class="t"><table><tbody>
-<tr><th>rdfs:comment</th><td>Jede Gesetzesstelle hat eine Bezeichnung und gehört zu genau einem Erlass mit Bezeichnung; ein Wortlaut steht nur mit seinem Stand.</td></tr>
 <tr><th>sh:targetClass</th><td><a href="../ivhb.html#Gesetzesstelle">ivhb:Gesetzesstelle</a></td></tr>
 <tr><th>sh:property</th><td>[ sh:path <a href="http://www.w3.org/2000/01/rdf-schema#label">rdfs:label</a> ; sh:minCount 1 ; sh:maxCount 1 ]<br>[ sh:path <a href="http://purl.org/dc/terms/isPartOf">dct:isPartOf</a> ; sh:minCount 1 ; sh:maxCount 1 ; sh:node <a href="../erlasse.html#ErlassForm">erl:ErlassForm</a> ]<br>[ sh:path <a href="http://purl.org/dc/terms/date">dct:date</a> ; sh:maxCount 1 ; sh:datatype <a href="http://www.w3.org/2001/XMLSchema#date">xsd:date</a> ]<br>[ sh:path <a href="../ivhb.html#wortlaut">ivhb:wortlaut</a> ; sh:maxCount 1 ; sh:datatype <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a> ]<br>[ sh:path <a href="../ivhb.html#wortlautStand">ivhb:wortlautStand</a> ; sh:maxCount 1 ; sh:datatype <a href="http://www.w3.org/2001/XMLSchema#date">xsd:date</a> ]</td></tr>
 <tr><th>sh:or</th><td>[ rdf:first [ sh:path <a href="../ivhb.html#wortlaut">ivhb:wortlaut</a> ; sh:maxCount 0 ] ; rdf:rest [ rdf:first [ sh:path <a href="../ivhb.html#wortlautStand">ivhb:wortlautStand</a> ; sh:minCount 1 ] ; rdf:rest <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil">rdf:nil</a> ] ]</td></tr>
@@ -95,8 +95,8 @@ svg{max-width:100%;height:auto}
 <h3>3.3 erl:RechtsgrundlageForm</h3>
 <p><code>https://w3id.org/ivhb/erlasse#RechtsgrundlageForm</code></p>
 <p class="typ">a <a href="http://www.w3.org/ns/shacl#NodeShape">sh:NodeShape</a></p>
+<p>Jeder Grenzwert, Zuschlag und jede Vorlage zeigt auf mindestens eine Gesetzesstelle oder trägt eine Begründung (höchstens eine).</p>
 <div class="t"><table><tbody>
-<tr><th>rdfs:comment</th><td>Jeder Grenzwert, Zuschlag und jede Vorlage zeigt auf mindestens eine Gesetzesstelle oder trägt eine Begründung (höchstens eine).</td></tr>
 <tr><th>sh:targetClass</th><td><a href="../ivhb.html#Grenzwert">ivhb:Grenzwert</a>, <a href="../ivhb.html#Zuschlag">ivhb:Zuschlag</a>, <a href="../ivhb.html#Vorlage">ivhb:Vorlage</a></td></tr>
 <tr><th>sh:or</th><td>[ rdf:first [ sh:path <a href="../ivhb.html#rechtsgrundlage">ivhb:rechtsgrundlage</a> ; sh:minCount 1 ] ; rdf:rest [ rdf:first [ sh:path <a href="../ivhb.html#begruendung">ivhb:begruendung</a> ; sh:minCount 1 ] ; rdf:rest <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil">rdf:nil</a> ] ]</td></tr>
 <tr><th>sh:property</th><td>[ sh:path <a href="../ivhb.html#begruendung">ivhb:begruendung</a> ; sh:maxCount 1 ; sh:datatype <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a> ]<br>[ sh:path <a href="../ivhb.html#rechtsgrundlage">ivhb:rechtsgrundlage</a> ; sh:class <a href="../ivhb.html#Gesetzesstelle">ivhb:Gesetzesstelle</a> ]</td></tr>

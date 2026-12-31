@@ -59,13 +59,13 @@
   ],
   "http://www.w3.org/ns/shacl#declare": [
    {
-    "@id": "_:n3-176"
+    "@id": "_:n3-197"
    },
    {
-    "@id": "_:n3-177"
+    "@id": "_:n3-198"
    },
    {
-    "@id": "_:n3-178"
+    "@id": "_:n3-199"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -103,6 +103,9 @@
     "@id": "https://w3id.org/ivhb#Hinweis_GeschossOhneRaeume"
    },
    {
+    "@id": "https://w3id.org/ivhb#Hinweis_RaumUnterDecke"
+   },
+   {
     "@id": "https://w3id.org/ivhb#Einstufen_NameWidersprichtKlasse"
    },
    {
@@ -124,6 +127,9 @@
     "@id": "https://w3id.org/ivhb#Grenze_AusAnderemMass"
    },
    {
+    "@id": "https://w3id.org/ivhb#Grenze_GrenzabstandEcke"
+   },
+   {
     "@id": "https://w3id.org/ivhb#Hinweis_BedingungsmassFehlt"
    },
    {
@@ -134,6 +140,9 @@
    },
    {
     "@id": "https://w3id.org/ivhb#Hinweis_ZoneOderKanton"
+   },
+   {
+    "@id": "https://w3id.org/ivhb#Hinweis_NichtGeprueft"
    },
    {
     "@id": "https://w3id.org/ivhb#Hinweis_KeineLinie"
@@ -156,7 +165,7 @@
   ]
  },
  {
-  "@id": "_:n3-176",
+  "@id": "_:n3-197",
   "http://www.w3.org/ns/shacl#prefix": [
    {
     "@value": "ivhb"
@@ -170,7 +179,7 @@
   ]
  },
  {
-  "@id": "_:n3-177",
+  "@id": "_:n3-198",
   "http://www.w3.org/ns/shacl#prefix": [
    {
     "@value": "bot"
@@ -184,7 +193,7 @@
   ]
  },
  {
-  "@id": "_:n3-178",
+  "@id": "_:n3-199",
   "http://www.w3.org/ns/shacl#prefix": [
    {
     "@value": "rdfs"
@@ -396,7 +405,7 @@
   ],
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\nCONSTRUCT { ?f ivhb:kontext ?t } WHERE {\n  # Auch Knoten, die erst Einstufen_NachEinstufungsregel in die Klasse von ivhb:gemessenAn einstuft (Dachgeschoss),\n  #   d. h. alle Knoten der ivhb:anKlasse einer Einstufungsregel, die diese Klasse setzt. Vorher fehlte dort ivhb:kontext und\n  #   Urteil_NichtGeregelt meldete «nicht geregelt» trotz Grenzwert der Zone (Kniestock).\n  #   Reichweite: Kontext entsteht an jedem Knoten der Ausgangsklasse (ivhb:anKlasse), sobald eine Prüfgrösse über ivhb:gemessenAn\n  #   auf die gesetzte Klasse (ivhb:setztKlasse) zeigt. Das gilt für alle Einstufungsregeln, nicht nur für das Dachgeschoss.\n  { SELECT DISTINCT ?f WHERE { ?pp a ivhb:Pruefgroesse ; ivhb:gemessenAn ?k .\n      { ?f a ?k } UNION { ?r a ivhb:Einstufungsregel ; ivhb:setztKlasse ?k ; ivhb:anKlasse ?ak . ?f a ?ak } } }\n  ?f (ivhb:seiteVon|ivhb:geschossVon|^bot:hasSpace|ivhb:messGrundstueck)* ?t .\n}"
+    "@value": "\nCONSTRUCT { ?f ivhb:kontext ?t } WHERE {\n  # Auch Knoten, die erst Einstufen_NachEinstufungsregel in die Klasse von ivhb:gemessenAn einstuft (Dachgeschoss),\n  #   d. h. alle Knoten der ivhb:anKlasse einer Einstufungsregel, die diese Klasse setzt. Vorher fehlte dort ivhb:kontext und\n  #   Urteil_NichtGeregelt meldete «nicht geregelt» trotz Grenzwert der Zone (Kniestock).\n  #   Reichweite: Kontext entsteht an jedem Knoten der Ausgangsklasse (ivhb:anKlasse), sobald eine Prüfgrösse über ivhb:gemessenAn\n  #   auf die gesetzte Klasse (ivhb:setztKlasse) zeigt. Das gilt für alle Einstufungsregeln, nicht nur für das Dachgeschoss.\n  { SELECT DISTINCT ?f WHERE { ?pp a ivhb:Pruefgroesse ; ivhb:gemessenAn ?k .\n      { ?f a ?k } UNION { ?r a ivhb:Einstufungsregel ; ivhb:setztKlasse ?k ; ivhb:anKlasse ?ak . ?f a ?ak } } }\n  { ?f (ivhb:seiteVon|ivhb:geschossVon|^bot:hasSpace|ivhb:messGrundstueck)* ?t }\n  # der Traufteil einer Seite: dazu das Gebäude seiner Seite, ohne die Seite (deren Giebelseite gilt nicht für ihn)\n  UNION { ?f ivhb:traufteilVon/ivhb:seiteVon ?tg . ?tg (ivhb:seiteVon|ivhb:geschossVon|^bot:hasSpace|ivhb:messGrundstueck)* ?t }\n}"
    }
   ]
  },
@@ -522,7 +531,40 @@
   ],
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\nCONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {\n  ?m ivhb:zaehltNurMit ?q ; ivhb:zaehlt ?kz ; rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n  ?g ?m ?n .\n  ?st ivhb:geschossVon ?g ; a ?kz . FILTER NOT EXISTS { ?st bot:hasSpace ?r }\n  OPTIONAL { ?st rdfs:label ?sn }\n  BIND(CONCAT(STR(?l), \": Geschoss \", COALESCE(CONCAT(\"«\", STR(?sn), \"» (\", STR(?st), \")\"), STR(?st)), \" ohne Räume, nicht gezählt\") AS ?h)\n}"
+    "@value": "\nCONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?h . ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?g ; <https://w3id.org/ivhb/ableitung#hinweisText> ?h ; <https://w3id.org/ivhb/ableitung#hinweisElement> ?st } WHERE {\n  ?m ivhb:zaehltNurMit ?q ; ivhb:zaehlt ?kz ; rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n  ?g ?m ?n .\n  ?st ivhb:geschossVon ?g ; a ?kz . FILTER NOT EXISTS { ?st bot:hasSpace ?r }\n  OPTIONAL { ?st rdfs:label ?sn }\n  BIND(CONCAT(STR(?l), \": Geschoss \", COALESCE(CONCAT(\"«\", STR(?sn), \"»\"), \"ohne Namen\"), \" ohne Räume, nicht gezählt\") AS ?h)\n  BIND(IRI(CONCAT(\"urn:hinweiszu:\", MD5(CONCAT(STR(?g), \"|\", ?h)))) AS ?hz)\n}"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#Hinweis_RaumUnterDecke",
+  "@type": [
+   "http://www.w3.org/ns/shacl#SPARQLRule"
+  ],
+  "http://www.w3.org/ns/shacl#order": [
+   {
+    "@value": "412",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Hinweis · Raum nicht bis zur Decke modelliert",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#regelart": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Hinweis"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#prefixes": [
+   {
+    "@id": "https://w3id.org/ivhb#Regeln"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#construct": [
+   {
+    "@value": "\nCONSTRUCT { ?r <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {\n  ?r <https://w3id.org/ivhb/ableitung#raumUnterDecke> ?d .\n  OPTIONAL { ?r ivhb:raumName ?n }\n  BIND(xsd:integer(ROUND(xsd:decimal(?d) * 100)) AS ?dc) BIND(xsd:integer(FLOOR(?dc / 100)) AS ?de) BIND(?dc - ?de * 100 AS ?dr)\n  BIND(CONCAT(\"Raum\", IF(BOUND(?n), CONCAT(\" «\", STR(?n), \"»\"), \"\"), \" endet \", STR(?de), \",\", IF(?dr < 10, \"0\", \"\"), STR(?dr),\n              \" m unter der Decke. Die lichte Höhe ist bis zur Decke gemessen; Raumhöhe und Raumvolumen im Modell sind zu klein. Raum bis Unterkante Decke modellieren.\") AS ?h)\n}"
    }
   ]
  },
@@ -563,7 +605,7 @@
   ],
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\nCONSTRUCT { ?t <https://w3id.org/ivhb/ableitung#hinweis> ?txt } WHERE {\n  ?r a ivhb:Einstufungsregel ; ivhb:setztKlasse ?kl ; ivhb:anKlasse ?k ; ivhb:namenshinweis ?mu .\n  ?t a ?k ; rdfs:label ?nm . FILTER(REGEX(STR(?nm), ?mu, \"i\"))\n  FILTER NOT EXISTS { ?t a ?kl }\n  ?kl rdfs:label ?kn . FILTER(LANG(?kn) = \"de\")\n  BIND(CONCAT(\"Name «\", STR(?nm), \"» deutet auf \", STR(?kn), \", die Geometrie erfüllt die Einstufung nicht\") AS ?txt)\n}"
+    "@value": "\nCONSTRUCT { ?t <https://w3id.org/ivhb/ableitung#hinweis> ?txt . ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?t ; <https://w3id.org/ivhb/ableitung#hinweisText> ?txt ; <https://w3id.org/ivhb/ableitung#hinweisZu> ?zm } WHERE {\n  ?r a ivhb:Einstufungsregel ; ivhb:setztKlasse ?kl ; ivhb:anKlasse ?k ; ivhb:namenshinweis ?mu .\n  ?t a ?k ; rdfs:label ?nm . FILTER(REGEX(STR(?nm), ?mu, \"i\"))\n  FILTER NOT EXISTS { ?t a ?kl }\n  # steht am Geschoss schon der Grund der Einstufung (ivhba:geschossAnzeige, sh:order 403), entfällt der Namenshinweis\n  FILTER NOT EXISTS { ?t <https://w3id.org/ivhb/ableitung#geschossAnzeige> ?ga }\n  ?kl rdfs:label ?kn . FILTER(LANG(?kn) = \"de\")\n  # der Grund, wo eine frühere Regel ihn am Träger nennt (ivhba:einstufungGrund, Anzeige); er betrifft eine Bedingung «Mass ≥ Anteil\n  #   × Bezugsmass», darum nur am Hinweis einer Einstufungsregel mit einer solchen Bedingung\n  OPTIONAL { ?t <https://w3id.org/ivhb/ableitung#einstufungGrund> ?gr . FILTER EXISTS { ?r (ivhb:auswahl|ivhb:ausnahme)/ivhb:art ivhb:MassMindestensAnteilVon } }\n  BIND(CONCAT(\"Name «\", STR(?nm), \"» deutet auf \", STR(?kn), \", die Geometrie erfüllt die Einstufung nicht\", IF(BOUND(?gr), CONCAT(\". \", STR(?gr)), \"\")) AS ?txt)\n  # Zuordnung (Anzeige): die Masse, die die genannte Klasse oder eine Klasse des Trägers zählen (z. B. Untergeschoss- und Vollgeschosszahl)\n  OPTIONAL { { ?zm ivhb:zaehlt ?kl } UNION { ?t a ?kt . ?zm ivhb:zaehlt ?kt } ?zm a ivhb:Pruefgroesse }\n  BIND(IF(BOUND(?zm), IRI(CONCAT(\"urn:hinweiszu:\", MD5(CONCAT(STR(?t), \"|\", ?txt)))), ?ohne) AS ?hz)\n}"
    }
   ]
  },
@@ -772,7 +814,7 @@
   ],
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\nCONSTRUCT { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp ; ivhb:grundwert ?gw ; ivhb:basis ?basis ;\n              ivhb:zuschlagSumme ?zsg ; ivhb:grenze ?grenze ; ivhb:operator ?op ; ivhb:ist ?ist ;\n              ivhb:grenzeOben ?hoechst ; ivhb:grenzeUnten ?mindest .\n            ?mga ivhb:bezugGrenze ?grenze } WHERE {\n  # Kein eigener Prüfknoten für den Bezug: ?gr ivhb:gilt gibt die Prüfung (Urteil). ivhb:giltAlsBezug (Grenze_Anwendbar, Grenze_BesterRang) gibt keinen\n  #   Knoten, nur die Grenze als ivhb:bezugGrenze an der Prüfung des Masses, das sie über ivhb:GrenzeVonMass nennt (IRI wie Grenze_AusAnderemMass)\n  { SELECT ?f ?pp ?gw ?basis ?gr (SUM(?betrag) AS ?zs) (SUM(?ml) AS ?zml) (SUM(?ers) AS ?zers) (MAX(COALESCE(?u, -1.0e9)) AS ?unter0) WHERE {\n      VALUES ?gr { ivhb:gilt ivhb:giltAlsBezug }\n      ?f ?gr ?gw . ?gw a ivhb:Grenzwert ; ivhb:fuerMass ?pp ; ivhb:wert ?basis .\n      FILTER NOT EXISTS { ?gw ivhb:entfaellt true }\n      { BIND(0.0 AS ?betrag) BIND(0.0 AS ?ml) BIND(0.0 AS ?ers) }\n      UNION\n      { ?f ?gr ?z . FILTER(?gr = ivhb:gilt || ?gr = ivhb:giltAlsBezug) ?z a ivhb:Zuschlag ; ivhb:fuerMass ?pp .\n        FILTER NOT EXISTS { ?z ivhb:entfaellt true }\n        # ?gw hier selbst binden (ein FILTER im UNION-Zweig sieht die Variablen ausserhalb des Zweigs nicht)\n        ?f ?gr ?gw . ?gw a ivhb:Grenzwert ; ivhb:fuerMass ?pp ; ivhb:operator ?gop ; ivhb:wert ?basis .\n        FILTER(NOT EXISTS { ?pp ivhb:operator ?mo } || EXISTS { ?pp ivhb:operator ?gop })\n        OPTIONAL { ?z ivhb:betragsart ?ba0 } BIND(COALESCE(?ba0, ivhb:BetragFest) AS ?ba)\n        OPTIONAL { ?z ivhb:wert ?wf } OPTIONAL { ?z ivhb:schwelle ?s0 } OPTIONAL { ?z ivhb:anteil ?a } OPTIONAL { ?z ivhb:hoechstwert ?h } OPTIONAL { ?z ivhb:grenzeNichtUeber ?o }\n        OPTIONAL { ?z ivhb:mass ?mm . OPTIONAL { ?f ?mm ?mv } }  # R.2: ?mm im selben OPTIONAL binden (Jena-Optimierer)\n        # Je Einheit: Istwert und Grenze des Bezugsmasses je Fokus genau einmal (sonst zählt SUM den Zuschlag je geltendem Grenzwert\n        #   des Bezugsmasses). Es zählt nur der Grenzwert mit dem Operator, den das Bezugsmass voreinstellt (ohne Voreinstellung jeder);\n        #   bei Gleichstand des Bezugsmasses (dort selbst kein Urteil) der kleinere Wert.\n        OPTIONAL { ?z ivhb:jeEinheit ?je ; ivhb:bezugMass ?bp .\n                   { SELECT ?f ?bp (MIN(?bist0) AS ?bist) (MIN(?bmax0) AS ?bmax) WHERE {\n                       ?bgw a ivhb:Grenzwert ; ivhb:fuerMass ?bp ; ivhb:wert ?bmax0 ; ivhb:operator ?bop . FILTER NOT EXISTS { ?bgw ivhb:entfaellt true }\n                       FILTER(NOT EXISTS { ?bp ivhb:operator ?bmo } || EXISTS { ?bp ivhb:operator ?bop })\n                       ?t ivhb:gilt ?bgw ; ?bp ?bist0 . ?f ivhb:kontext ?t } GROUP BY ?f ?bp }\n                   OPTIONAL { ?z ivhb:grenzeNichtUnter ?u } }\n        # Anrechnung (oben): die angerechnete Zahl des Masses am Fokus\n        OPTIONAL { ?z ivhb:betragsart ivhb:Anrechnung ; ivhb:mass ?am . ?f <https://w3id.org/ivhb/ableitung#angerechnet> ?an . ?an ivhb:mass ?am ; ivhb:wert ?ank }\n        BIND(COALESCE(?s0, 0.0) AS ?s)\n        BIND(IF(?ba = ivhb:Anrechnung, IF(BOUND(?ank), ?a * ?ank, 0.0),\n             IF(?ba = ivhb:BetragFest, ?wf,\n             IF(?ba = ivhb:AnteilUeberSchwelle, IF(BOUND(?mv) && ?mv > ?s, IF(BOUND(?h) && ?a * (?mv - ?s) > ?h, ?h, ?a * (?mv - ?s)), 0.0),\n             IF(?ba = ivhb:JeFehlendeEinheit && BOUND(?je), ?je * IF(?bmax > ?bist, ?bmax - ?bist, 0), 0.0)))) AS ?betrag0)\n        BIND(IF(BOUND(?o) && ?betrag0 > 0 && ?basis + ?betrag0 > ?o, IF(?basis > ?o, 0.0, ?o - ?basis), ?betrag0) AS ?betrag)\n        FILTER(BOUND(?betrag))\n        # Anteil der Zuschläge, die über die Gebäudeecke entfallen (ivhb:entfaelltUeberEcke am Zuschlag oder an seiner Vorlage; unten)\n        BIND(IF(EXISTS { ?z ivhb:vorlage?/ivhb:entfaelltUeberEcke true }, ?betrag, 0.0) AS ?ml)\n        # Anteil der Anrechnung (oben): geht an den Istwert\n        BIND(IF(?ba = ivhb:Anrechnung, ?betrag, 0.0) AS ?ers) }\n    } GROUP BY ?f ?pp ?gw ?basis ?gr }\n  ?gw ivhb:operator ?op .\n  FILTER NOT EXISTS { ?f ivhb:gilt ?zv . ?zv a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:betragsart ivhb:GrenzeVonMass .   # rechnet Grenze_AusAnderemMass\n                      FILTER NOT EXISTS { ?zv ivhb:entfaellt true } }   # ein Zuschlag, der entfällt, zählt nicht: dann rechnet diese Regel\n  # Prüfung des Masses, das dieses als Bezug nennt (Grenzwert wie in Grenze_AusAnderemMass)\n  OPTIONAL {   # (für ?gr = ivhb:giltAlsBezug, siehe ?mga unten)\n    ?f ivhb:gilt ?zvb . ?zvb a ivhb:Zuschlag ; ivhb:betragsart ivhb:GrenzeVonMass ; ivhb:bezugMass ?pp ; ivhb:fuerMass ?pab .\n    FILTER NOT EXISTS { ?zvb ivhb:entfaellt true }\n    ?f ivhb:gilt ?gwab . ?gwab a ivhb:Grenzwert ; ivhb:fuerMass ?pab ; ivhb:operator ?gopb . FILTER NOT EXISTS { ?gwab ivhb:entfaellt true }\n    FILTER(NOT EXISTS { ?pab ivhb:operator ?mob } || EXISTS { ?pab ivhb:operator ?gopb }) }\n  # Nennt der Grenzwert ivhb:istAus (z. B. grosser Grenzabstand lotrecht), gilt dieser Wert am Fokus; fehlt er, der des Masses\n  OPTIONAL { ?f ?pp ?ist0 }\n  OPTIONAL { ?gw ivhb:istAus ?iq . ?f ?iq ?ist1 }\n  # Gleichstand: gilt am Fokus ein zweiter Grenzwert derselben Gruppe (gleiches Mass, gleicher Operator, gleicher Rang, kein Vorrang),\n  #   ist keiner der beiden massgebend. Die Prüfung bekommt keinen Istwert, also kein Urteil; Urteil_NichtPruefbarGruende nennt den Grund.\n  BIND(?gr = ivhb:gilt && EXISTS { ?f ivhb:gilt ?gw2 . ?gw2 a ivhb:Grenzwert ; ivhb:fuerMass ?pp ; ivhb:operator ?op . FILTER(?gw2 != ?gw)\n                                   FILTER NOT EXISTS { ?gw2 ivhb:entfaellt true } } AS ?gleichstand)\n  # Bezugsmass eines Zuschlags fehlt am Fokus (oben): keine Grenze, kein Istwert\n  BIND(EXISTS { ?f ?gr ?zf . ?zf a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:betragsart ?bfa ; ivhb:mass ?mf . FILTER(?bfa IN (ivhb:AnteilUeberSchwelle, ivhb:Anrechnung))\n                FILTER NOT EXISTS { ?zf ivhb:entfaellt true } FILTER NOT EXISTS { ?f ?mf ?mfv } } AS ?bezugFehlt)\n  # A7: Seite einer Unterniveaubaute ohne Fenster, Tür oder Tor: ob sie abstandsfrei ist, ist nicht prüfbar; kein Istwert, kein Urteil\n  BIND(EXISTS { ?pp ivhb:ausnahme ?ax . ?ax ivhb:eigenschaft ivhb:abstandsfrei . ?f ivhb:seiteVon ?bu . ?bu a ivhb:Unterniveaubaute . FILTER NOT EXISTS { ?bu a ivhb:UnterirdischeBaute } FILTER NOT EXISTS { ?uqo ivhb:anSeite ?uqs . ?uqs ivhb:seiteVon ?bu } } AS ?oeffnungenFehlen)\n  BIND(IF(?gleichstand || ?bezugFehlt || ?oeffnungenFehlen, ?ohne, COALESCE(?ist1, ?ist0)) AS ?istRoh)\n  # Anrechnung (oben) am Istwert; eine gezählte Zahl bleibt ganz\n  BIND(IF(?zers = 0, ?istRoh, IF(DATATYPE(?istRoh) = <http://www.w3.org/2001/XMLSchema#integer>,\n          <http://www.w3.org/2001/XMLSchema#integer>(?istRoh - ?zers), ?istRoh - ?zers)) AS ?ist)\n  # R.2: MAX über Zeilen ohne Wert rechnet Jena als «ungebunden», Comunica überspringt sie; darum Platzhalter und zurück\n  BIND(IF(?unter0 > -1.0e8, ?unter0, ?ohne) AS ?unter)\n  BIND(?zs - ?zers AS ?zsg)\n  BIND(?basis + ?zsg AS ?roh)\n  # An der Ecke ohne die Zuschläge mit ivhb:entfaelltUeberEcke (oben), wo der lotrechte Abstand die Grenze ohne sie einhält\n  OPTIONAL { ?f <https://w3id.org/ivhb/ableitung#grenzAbstandLotrecht> ?lot }\n  BIND(COALESCE(?gr = ivhb:gilt && ?pp = ivhb:grenzAbstand && NOT EXISTS { ?gw ivhb:istAus ?iqx } && ?zml > 0 && ?ist < ?lot && ?lot >= ?roh, false) AS ?ecke)\n  BIND(IF(?ecke, ?roh - ?zml, ?roh) AS ?roh2)\n  BIND(IF(?bezugFehlt, ?ohne, IF(BOUND(?unter) && ?zsg < 0 && ?roh < ?unter, IF(?basis < ?unter, ?basis, ?unter), ?roh2)) AS ?grenze)\n  BIND(IF(?op = ivhb:Hoechstens, ?grenze, ?ohne) AS ?hoechst)\n  BIND(IF(?op = ivhb:Mindestens, ?grenze, ?ohne) AS ?mindest)\n  BIND(IF(?gr = ivhb:gilt, IRI(CONCAT(STR(?f), \"__\", STRAFTER(STR(?pp), \"#\"), \"__\", MD5(STR(?gw)))), ?ohne) AS ?m)\n  BIND(IF(?gr = ivhb:giltAlsBezug && BOUND(?gwab), IRI(CONCAT(STR(?f), \"__\", STRAFTER(STR(?pab), \"#\"), \"__\", MD5(STR(?gwab)))), ?ohne) AS ?mga)\n}"
+    "@value": "\nCONSTRUCT { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp ; ivhb:grundwert ?gw ; ivhb:basis ?basis ;\n              ivhb:zuschlagSumme ?zsg ; ivhb:grenze ?grenze ; ivhb:operator ?op ; ivhb:ist ?ist ;\n              ivhb:grenzeOben ?hoechst ; ivhb:grenzeUnten ?mindest ; <https://w3id.org/ivhb/ableitung#grenzeEcke> ?eckg .\n            ?mga ivhb:bezugGrenze ?grenze } WHERE {\n  # Kein eigener Prüfknoten für den Bezug: ?gr ivhb:gilt gibt die Prüfung (Urteil). ivhb:giltAlsBezug (Grenze_Anwendbar, Grenze_BesterRang) gibt keinen\n  #   Knoten, nur die Grenze als ivhb:bezugGrenze an der Prüfung des Masses, das sie über ivhb:GrenzeVonMass nennt (IRI wie Grenze_AusAnderemMass)\n  { SELECT ?f ?pp ?gw ?basis ?gr (SUM(?betrag) AS ?zs) (SUM(?ml) AS ?zml) (SUM(?ers) AS ?zers) (MAX(COALESCE(?u, -1.0e9)) AS ?unter0) WHERE {\n      VALUES ?gr { ivhb:gilt ivhb:giltAlsBezug }\n      ?f ?gr ?gw . ?gw a ivhb:Grenzwert ; ivhb:fuerMass ?pp ; ivhb:wert ?basis .\n      FILTER NOT EXISTS { ?gw ivhb:entfaellt true }\n      { BIND(0.0 AS ?betrag) BIND(0.0 AS ?ml) BIND(0.0 AS ?ers) }\n      UNION\n      { ?f ?gr ?z . FILTER(?gr = ivhb:gilt || ?gr = ivhb:giltAlsBezug) ?z a ivhb:Zuschlag ; ivhb:fuerMass ?pp .\n        FILTER NOT EXISTS { ?z ivhb:entfaellt true }\n        # ?gw hier selbst binden (ein FILTER im UNION-Zweig sieht die Variablen ausserhalb des Zweigs nicht)\n        ?f ?gr ?gw . ?gw a ivhb:Grenzwert ; ivhb:fuerMass ?pp ; ivhb:operator ?gop ; ivhb:wert ?basis .\n        FILTER(NOT EXISTS { ?pp ivhb:operator ?mo } || EXISTS { ?pp ivhb:operator ?gop })\n        OPTIONAL { ?z ivhb:betragsart ?ba0 } BIND(COALESCE(?ba0, ivhb:BetragFest) AS ?ba)\n        OPTIONAL { ?z ivhb:wert ?wf } OPTIONAL { ?z ivhb:schwelle ?s0 } OPTIONAL { ?z ivhb:anteil ?a } OPTIONAL { ?z ivhb:hoechstwert ?h } OPTIONAL { ?z ivhb:grenzeNichtUeber ?o }\n        OPTIONAL { ?z ivhb:mass ?mm . OPTIONAL { ?f ?mm ?mv } }  # R.2: ?mm im selben OPTIONAL binden (Jena-Optimierer)\n        # Je Einheit: Istwert und Grenze des Bezugsmasses je Fokus genau einmal (sonst zählt SUM den Zuschlag je geltendem Grenzwert\n        #   des Bezugsmasses). Es zählt nur der Grenzwert mit dem Operator, den das Bezugsmass voreinstellt (ohne Voreinstellung jeder);\n        #   bei Gleichstand des Bezugsmasses (dort selbst kein Urteil) der kleinere Wert.\n        OPTIONAL { ?z ivhb:jeEinheit ?je ; ivhb:bezugMass ?bp .\n                   { SELECT ?f ?bp (MIN(?bist0) AS ?bist) (MIN(?bmax0) AS ?bmax) WHERE {\n                       ?bgw a ivhb:Grenzwert ; ivhb:fuerMass ?bp ; ivhb:wert ?bmax0 ; ivhb:operator ?bop . FILTER NOT EXISTS { ?bgw ivhb:entfaellt true }\n                       FILTER(NOT EXISTS { ?bp ivhb:operator ?bmo } || EXISTS { ?bp ivhb:operator ?bop })\n                       ?t ivhb:gilt ?bgw ; ?bp ?bist0 . ?f ivhb:kontext ?t } GROUP BY ?f ?bp }\n                   OPTIONAL { ?z ivhb:grenzeNichtUnter ?u } }\n        # Anrechnung (oben): die angerechnete Zahl des Masses am Fokus\n        OPTIONAL { ?z ivhb:betragsart ivhb:Anrechnung ; ivhb:mass ?am . ?f <https://w3id.org/ivhb/ableitung#angerechnet> ?an . ?an ivhb:mass ?am ; ivhb:wert ?ank }\n        BIND(COALESCE(?s0, 0.0) AS ?s)\n        BIND(IF(?ba = ivhb:Anrechnung, IF(BOUND(?ank), ?a * ?ank, 0.0),\n             IF(?ba = ivhb:BetragFest, ?wf,\n             IF(?ba = ivhb:AnteilUeberSchwelle, IF(BOUND(?mv) && ?mv > ?s, IF(BOUND(?h) && ?a * (?mv - ?s) > ?h, ?h, ?a * (?mv - ?s)), 0.0),\n             IF(?ba = ivhb:JeFehlendeEinheit && BOUND(?je), ?je * IF(?bmax > ?bist, ?bmax - ?bist, 0), 0.0)))) AS ?betrag0)\n        BIND(IF(BOUND(?o) && ?betrag0 > 0 && ?basis + ?betrag0 > ?o, IF(?basis > ?o, 0.0, ?o - ?basis), ?betrag0) AS ?betrag)\n        FILTER(BOUND(?betrag))\n        # Anteil der Zuschläge, die über die Gebäudeecke entfallen (ivhb:entfaelltUeberEcke am Zuschlag oder an seiner Vorlage; unten)\n        BIND(IF(EXISTS { ?z ivhb:vorlage?/ivhb:entfaelltUeberEcke true }, ?betrag, 0.0) AS ?ml)\n        # Anteil der Anrechnung (oben): geht an den Istwert\n        BIND(IF(?ba = ivhb:Anrechnung, ?betrag, 0.0) AS ?ers) }\n    } GROUP BY ?f ?pp ?gw ?basis ?gr }\n  ?gw ivhb:operator ?op .\n  FILTER NOT EXISTS { ?f ivhb:gilt ?zv . ?zv a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:betragsart ivhb:GrenzeVonMass .   # rechnet Grenze_AusAnderemMass\n                      FILTER NOT EXISTS { ?zv ivhb:entfaellt true } }   # ein Zuschlag, der entfällt, zählt nicht: dann rechnet diese Regel\n  # Prüfung des Masses, das dieses als Bezug nennt (Grenzwert wie in Grenze_AusAnderemMass)\n  OPTIONAL {   # (für ?gr = ivhb:giltAlsBezug, siehe ?mga unten)\n    ?f ivhb:gilt ?zvb . ?zvb a ivhb:Zuschlag ; ivhb:betragsart ivhb:GrenzeVonMass ; ivhb:bezugMass ?pp ; ivhb:fuerMass ?pab .\n    FILTER NOT EXISTS { ?zvb ivhb:entfaellt true }\n    ?f ivhb:gilt ?gwab . ?gwab a ivhb:Grenzwert ; ivhb:fuerMass ?pab ; ivhb:operator ?gopb . FILTER NOT EXISTS { ?gwab ivhb:entfaellt true }\n    FILTER(NOT EXISTS { ?pab ivhb:operator ?mob } || EXISTS { ?pab ivhb:operator ?gopb }) }\n  # Nennt der Grenzwert ivhb:istAus (z. B. grosser Grenzabstand lotrecht), gilt dieser Wert am Fokus; fehlt er, der des Masses\n  OPTIONAL { ?f ?pp ?ist0 }\n  OPTIONAL { ?gw ivhb:istAus ?iq . ?f ?iq ?ist1 }\n  # Gleichstand: gilt am Fokus ein zweiter Grenzwert derselben Gruppe (gleiches Mass, gleicher Operator, gleicher Rang, kein Vorrang),\n  #   ist keiner der beiden massgebend. Die Prüfung bekommt keinen Istwert, also kein Urteil; Urteil_NichtPruefbarGruende nennt den Grund.\n  BIND(?gr = ivhb:gilt && EXISTS { ?f ivhb:gilt ?gw2 . ?gw2 a ivhb:Grenzwert ; ivhb:fuerMass ?pp ; ivhb:operator ?op . FILTER(?gw2 != ?gw)\n                                   FILTER NOT EXISTS { ?gw2 ivhb:entfaellt true } } AS ?gleichstand)\n  # Bezugsmass eines Zuschlags fehlt am Fokus (oben): keine Grenze, kein Istwert\n  BIND(EXISTS { ?f ?gr ?zf . ?zf a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:betragsart ?bfa ; ivhb:mass ?mf . FILTER(?bfa IN (ivhb:AnteilUeberSchwelle, ivhb:Anrechnung))\n                FILTER NOT EXISTS { ?zf ivhb:entfaellt true } FILTER NOT EXISTS { ?f ?mf ?mfv } } AS ?bezugFehlt)\n  # A7: Seite einer Unterniveaubaute ohne Fenster, Tür oder Tor: ob sie abstandsfrei ist, ist nicht prüfbar; kein Istwert, kein Urteil\n  BIND(EXISTS { ?pp ivhb:ausnahme ?ax . ?ax ivhb:eigenschaft ivhb:abstandsfrei . ?f ivhb:seiteVon ?bu . ?bu a ivhb:Unterniveaubaute . FILTER NOT EXISTS { ?bu a ivhb:UnterirdischeBaute } FILTER NOT EXISTS { ?uqo ivhb:anSeite ?uqs . ?uqs ivhb:seiteVon ?bu } } AS ?oeffnungenFehlen)\n  BIND(IF(?gleichstand || ?bezugFehlt || ?oeffnungenFehlen, ?ohne, COALESCE(?ist1, ?ist0)) AS ?istRoh)\n  # Anrechnung (oben) am Istwert; eine gezählte Zahl bleibt ganz\n  BIND(IF(?zers = 0, ?istRoh, IF(DATATYPE(?istRoh) = <http://www.w3.org/2001/XMLSchema#integer>,\n          <http://www.w3.org/2001/XMLSchema#integer>(?istRoh - ?zers), ?istRoh - ?zers)) AS ?ist)\n  # R.2: MAX über Zeilen ohne Wert rechnet Jena als «ungebunden», Comunica überspringt sie; darum Platzhalter und zurück\n  BIND(IF(?unter0 > -1.0e8, ?unter0, ?ohne) AS ?unter)\n  BIND(?zs - ?zers AS ?zsg)\n  BIND(?basis + ?zsg AS ?roh)\n  # An der Ecke ohne die Zuschläge mit ivhb:entfaelltUeberEcke (oben), wo der lotrechte Abstand die Grenze ohne sie einhält\n  OPTIONAL { ?f <https://w3id.org/ivhb/ableitung#grenzAbstandLotrecht> ?lot }\n  BIND(COALESCE(?gr = ivhb:gilt && ?pp = ivhb:grenzAbstand && NOT EXISTS { ?gw ivhb:istAus ?iqx } && ?zml > 0 && ?ist < ?lot && ?lot >= ?roh, false) AS ?ecke)\n  BIND(IF(?ecke, ?roh - ?zml, ?roh) AS ?roh2)\n  # Grenze über die Gebäudeecke (ohne Zuschläge mit ivhb:entfaelltUeberEcke) für Grenze_GrenzabstandEcke\n  BIND(IF(?pp = ivhb:grenzAbstand && !?bezugFehlt, ?roh - ?zml, ?ohne) AS ?eckg)\n  BIND(IF(?bezugFehlt, ?ohne, IF(BOUND(?unter) && ?zsg < 0 && ?roh < ?unter, IF(?basis < ?unter, ?basis, ?unter), ?roh2)) AS ?grenze)\n  BIND(IF(?op = ivhb:Hoechstens, ?grenze, ?ohne) AS ?hoechst)\n  BIND(IF(?op = ivhb:Mindestens, ?grenze, ?ohne) AS ?mindest)\n  BIND(IF(?gr = ivhb:gilt, IRI(CONCAT(STR(?f), \"__\", STRAFTER(STR(?pp), \"#\"), \"__\", MD5(STR(?gw)))), ?ohne) AS ?m)\n  BIND(IF(?gr = ivhb:giltAlsBezug && BOUND(?gwab), IRI(CONCAT(STR(?f), \"__\", STRAFTER(STR(?pab), \"#\"), \"__\", MD5(STR(?gwab)))), ?ohne) AS ?mga)\n}"
    }
   ]
  },
@@ -817,6 +859,44 @@
   "http://www.w3.org/ns/shacl#construct": [
    {
     "@value": "\nCONSTRUCT { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp ; ivhb:grundwert ?gw ; ivhb:basis ?basis ;\n              ivhb:zuschlagSumme ?zs ; ivhb:grenze ?grenze ; ivhb:operator ?op ; ivhb:ist ?ist ;\n              ivhb:grenzeOben ?hoechst ; ivhb:grenzeUnten ?mindest } WHERE {\n  { SELECT ?f ?pp ?gw ?basis (SUM(?betrag) AS ?zs) WHERE {\n      ?f ivhb:gilt ?gw . ?gw a ivhb:Grenzwert ; ivhb:fuerMass ?pp ; ivhb:wert ?basis ; ivhb:operator ?gop .\n      FILTER NOT EXISTS { ?gw ivhb:entfaellt true }\n      FILTER EXISTS { ?f ivhb:gilt ?zv . ?zv a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:betragsart ivhb:GrenzeVonMass . FILTER NOT EXISTS { ?zv ivhb:entfaellt true } }\n      FILTER(NOT EXISTS { ?pp ivhb:operator ?mo } || EXISTS { ?pp ivhb:operator ?gop })\n      BIND(IRI(CONCAT(STR(?f), \"__\", STRAFTER(STR(?pp), \"#\"), \"__\", MD5(STR(?gw)))) AS ?m0)\n      # Statt der Prüfung des Bezugsmasses zählt auch ivhb:bezugGrenze an dieser Prüfung (Grenze_MitZuschlaegen)\n      FILTER NOT EXISTS { ?f ivhb:gilt ?zx . ?zx a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:betragsart ivhb:GrenzeVonMass ; ivhb:bezugMass ?bx .\n                          FILTER NOT EXISTS { ?zx ivhb:entfaellt true }\n                          FILTER NOT EXISTS { ?mx a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?bx }\n                          FILTER NOT EXISTS { ?m0 ivhb:bezugGrenze ?bgx } }\n      { BIND(0.0 AS ?betrag) }\n      UNION\n      { ?f ivhb:gilt ?z . ?z a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:betragsart ivhb:GrenzeVonMass ; ivhb:bezugMass ?bp .\n        FILTER NOT EXISTS { ?z ivhb:entfaellt true }\n        # Grenze des Bezugsmasses in dieser Reihenfolge: ivhb:grenzeUeberEcke (Grenze_UeberEcke, Messlinie über die Gebäudeecke),\n        #   die Prüfung des Bezugsmasses am Fokus, ivhb:bezugGrenze (Grenze_MitZuschlaegen, Bezugsmass ohne eigenes Urteil). Offen: gilt je Prüfung, nicht je\n        #   Bezugsmass (heute nennt nur ein Zuschlag GrenzeVonMass ein Mass).\n        ?f ivhb:gilt ?gw . ?gw a ivhb:Grenzwert ; ivhb:fuerMass ?pp ; ivhb:wert ?basis .\n        BIND(IRI(CONCAT(STR(?f), \"__\", STRAFTER(STR(?pp), \"#\"), \"__\", MD5(STR(?gw)))) AS ?mm)\n        # Eckregel: hat Grenze_MitZuschlaegen an der Ecke die Mehrlänge weggelassen (Grenze unter Basis + Zuschläge), zählt hier die\n        #   volle Grenze: der Gebäudeabstand misst nicht zum Parzellenrand über die Ecke (die Ecke zum Gebäude rechnet Grenze_UeberEcke)\n        OPTIONAL { ?mb a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?bp ; ivhb:grenze ?gp0 ; ivhb:operator ?bop . ?bp ivhb:operator ?bop\n                   OPTIONAL { ?mb ivhb:basis ?bb ; ivhb:zuschlagSumme ?bz } }\n        BIND(IF(COALESCE(?gp0 < ?bb + ?bz, false), ?bb + ?bz, ?gp0) AS ?gp)\n        OPTIONAL { ?mm ivhb:grenzeUeberEcke ?ge }\n        OPTIONAL { ?mm ivhb:bezugGrenze ?gb }\n        BIND(COALESCE(?ge, ?gp, ?gb) AS ?betrag)\n        FILTER(BOUND(?betrag)) }\n      UNION\n      { ?f ivhb:gilt ?z . ?z a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:wert ?betrag .\n        FILTER NOT EXISTS { ?z ivhb:entfaellt true }\n        OPTIONAL { ?z ivhb:betragsart ?ba0 } FILTER(!BOUND(?ba0) || ?ba0 = ivhb:BetragFest) }\n    } GROUP BY ?f ?pp ?gw ?basis }\n  ?gw ivhb:operator ?op .\n  OPTIONAL { ?f ?pp ?ist0 }\n  OPTIONAL { ?gw ivhb:istAus ?iq . ?f ?iq ?ist1 }\n  # Gleichstand wie in Grenze_MitZuschlaegen: kein Istwert, kein Urteil\n  BIND(EXISTS { ?f ivhb:gilt ?gw2 . ?gw2 a ivhb:Grenzwert ; ivhb:fuerMass ?pp ; ivhb:operator ?op . FILTER(?gw2 != ?gw)\n                FILTER NOT EXISTS { ?gw2 ivhb:entfaellt true } } AS ?gleichstand)\n  # Hat die Prüfung des Bezugsmasses keine Grenze (dort fehlt das Bezugsmass eines Zuschlags), ist auch diese Grenze nicht bestimmbar\n  BIND(EXISTS { ?f ivhb:gilt ?zq . ?zq a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:betragsart ivhb:GrenzeVonMass ; ivhb:bezugMass ?bq .\n                FILTER NOT EXISTS { ?zq ivhb:entfaellt true }\n                ?mq a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?bq . FILTER NOT EXISTS { ?mq ivhb:grenze ?gq } } AS ?bezugOhneGrenze)\n  # A7: Seite einer Unterniveaubaute ohne Fenster, Tür oder Tor: ob sie abstandsfrei ist, ist nicht prüfbar; kein Istwert, kein Urteil\n  BIND(EXISTS { ?pp ivhb:ausnahme ?ax . ?ax ivhb:eigenschaft ivhb:abstandsfrei . ?f ivhb:seiteVon ?bu . ?bu a ivhb:Unterniveaubaute . FILTER NOT EXISTS { ?bu a ivhb:UnterirdischeBaute } FILTER NOT EXISTS { ?uqo ivhb:anSeite ?uqs . ?uqs ivhb:seiteVon ?bu } } AS ?oeffnungenFehlen)\n  BIND(IF(?gleichstand || ?bezugOhneGrenze || ?oeffnungenFehlen, ?ohne, COALESCE(?ist1, ?ist0)) AS ?ist)\n  BIND(IF(?bezugOhneGrenze, ?ohne, ?basis + ?zs) AS ?grenze)\n  BIND(IF(?op = ivhb:Hoechstens, ?grenze, ?ohne) AS ?hoechst)\n  BIND(IF(?op = ivhb:Mindestens, ?grenze, ?ohne) AS ?mindest)\n  BIND(IRI(CONCAT(STR(?f), \"__\", STRAFTER(STR(?pp), \"#\"), \"__\", MD5(STR(?gw)))) AS ?m)\n}"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#Grenze_GrenzabstandEcke",
+  "@type": [
+   "http://www.w3.org/ns/shacl#SPARQLRule"
+  ],
+  "https://w3id.org/ivhb/ableitung#braucht": [
+   {
+    "@id": "https://w3id.org/ivhb#Grenze_MitZuschlaegen"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#order": [
+   {
+    "@value": "1104",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Grenze · Grenzabstand über die Gebäudeecke",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#regelart": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Grenze"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#prefixes": [
+   {
+    "@id": "https://w3id.org/ivhb#Regeln"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#construct": [
+   {
+    "@value": "\nCONSTRUCT { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ivhb:grenzAbstandEcke ; ivhb:grundwert ?gw ; ivhb:grenze ?g ;\n              ivhb:operator ivhb:Mindestens ; ivhb:ist ?ist ; ivhb:grenzeUnten ?g } WHERE {\n  { SELECT ?b (MIN(?ge0) AS ?g) WHERE {\n      ?m0 a ivhb:Pruefung ; ivhb:fuerMass ivhb:grenzAbstand ; ivhb:fokus ?f0 ; <https://w3id.org/ivhb/ableitung#grenzeEcke> ?ge0 . ?f0 ivhb:seiteVon ?b\n  } GROUP BY ?b }\n  ?f ivhb:seiteVon ?b ; ivhb:grenzAbstandEcke ?ist .\n  ?mf a ivhb:Pruefung ; ivhb:fuerMass ivhb:grenzAbstand ; ivhb:fokus ?f ; ivhb:ist ?if ; ivhb:grundwert ?gw .\n  BIND(IRI(CONCAT(STR(?f), \"__grenzAbstandEcke\")) AS ?m)\n}"
    }
   ]
  },
@@ -875,7 +955,7 @@
   ],
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\nCONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {\n  { SELECT DISTINCT ?f ?pp ?w ?bm WHERE {\n      ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp .\n      ?w a ivhb:Grenzwert ; ivhb:fuerMass ?pp ; ivhb:gruppe ?wg ; (ivhb:auswahl|ivhb:ausnahme) ?b . FILTER NOT EXISTS { ?w ivhb:entfaellt true }\n      ?b ivhb:art ?ba ; ivhb:mass ?bm . FILTER(?ba IN (ivhb:MassUeberSchwelle, ivhb:MassHoechstensSchwelle))\n      ?pp ivhb:gemessenAn ?k . ?f a ?k .\n      FILTER(NOT EXISTS { ?w ivhb:inZone ?zx } || EXISTS { ?w ivhb:inZone ?zone . ?f ivhb:kontext ?t0 .\n             { ?t0 ivhb:massgebendeZone ?zone } UNION { ?t0 ivhb:stehtAuf/ivhb:massgebendeZone ?zone } })\n      ?f ivhb:kontext ?t . FILTER NOT EXISTS { ?f ivhb:kontext ?t2 . ?t2 ?bm ?bv } } }\n  ?pp rdfs:label ?l . FILTER(LANG(?l) = \"de\") ?bm rdfs:label ?bl . FILTER(LANG(?bl) = \"de\")\n  OPTIONAL { ?w ivhb:fundstelle ?fs }\n  BIND(CONCAT(STR(?l), \": Wert \", COALESCE(CONCAT(\"nach \", STR(?fs)), STR(?w)), \" nicht angewandt, weil \", STR(?bl), \" fehlt (Bedingung des Werts); geprüft ist ein anderer Wert\") AS ?h)\n}"
+    "@value": "\nCONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h . ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?f ; <https://w3id.org/ivhb/ableitung#hinweisText> ?h ; <https://w3id.org/ivhb/ableitung#hinweisZu> ?pp } WHERE {\n  { SELECT DISTINCT ?f ?pp ?w ?bm WHERE {\n      ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp .\n      ?w a ivhb:Grenzwert ; ivhb:fuerMass ?pp ; ivhb:gruppe ?wg ; (ivhb:auswahl|ivhb:ausnahme) ?b . FILTER NOT EXISTS { ?w ivhb:entfaellt true }\n      ?b ivhb:art ?ba ; ivhb:mass ?bm . FILTER(?ba IN (ivhb:MassUeberSchwelle, ivhb:MassHoechstensSchwelle))\n      ?pp ivhb:gemessenAn ?k . ?f a ?k .\n      FILTER(NOT EXISTS { ?w ivhb:inZone ?zx } || EXISTS { ?w ivhb:inZone ?zone . ?f ivhb:kontext ?t0 .\n             { ?t0 ivhb:massgebendeZone ?zone } UNION { ?t0 ivhb:stehtAuf/ivhb:massgebendeZone ?zone } })\n      ?f ivhb:kontext ?t . FILTER NOT EXISTS { ?f ivhb:kontext ?t2 . ?t2 ?bm ?bv } } }\n  ?pp rdfs:label ?l . FILTER(LANG(?l) = \"de\") ?bm rdfs:label ?bl . FILTER(LANG(?bl) = \"de\")\n  OPTIONAL { ?w ivhb:fundstelle ?fs }\n  BIND(CONCAT(STR(?l), \": Wert \", COALESCE(CONCAT(\"nach \", STR(?fs)), STR(?w)), \" nicht angewandt, weil \", STR(?bl), \" fehlt (Bedingung des Werts); geprüft ist ein anderer Wert\") AS ?h)\n  BIND(IRI(CONCAT(\"urn:hinweiszu:\", MD5(CONCAT(STR(?f), \"|\", ?h)))) AS ?hz)   # Zuordnung zur Prüfgrösse (Anzeige)\n}"
    }
   ]
  },
@@ -919,7 +999,7 @@
   ],
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\nCONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h } WHERE {\n  ?p a ivhb:Pruefgroesse ; <https://w3id.org/ivhb/regeldatei#nichtValidiert> ?nv ; ivhb:gemessenAn ?k ; rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n  ?f a ?k . ?w a ivhb:Grenzwert ; ivhb:fuerMass ?p . FILTER NOT EXISTS { ?w ivhb:entfaellt true }   # die BZO nennt ausdrücklich keinen Wert\n  FILTER(NOT EXISTS { ?w ivhb:inZone ?zx } || EXISTS { ?w ivhb:inZone ?zone . ?f ivhb:kontext ?t .\n         { ?t ivhb:massgebendeZone ?zone } UNION { ?t ivhb:stehtAuf/ivhb:massgebendeZone ?zone } })\n  OPTIONAL { ?w ivhb:fundstelle ?fs }\n  BIND(CONCAT(STR(?l), IF(BOUND(?fs), CONCAT(\" nach \", STR(?fs)), \"\"), \" nicht geprüft (Ausblick)\") AS ?h)\n}"
+    "@value": "\nCONSTRUCT { ?f <https://w3id.org/ivhb/ableitung#hinweis> ?h . ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?f ; <https://w3id.org/ivhb/ableitung#hinweisText> ?h ; <https://w3id.org/ivhb/ableitung#hinweisZu> ?p } WHERE {\n  ?p a ivhb:Pruefgroesse ; <https://w3id.org/ivhb/regeldatei#nichtValidiert> ?nv ; ivhb:gemessenAn ?k ; rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n  ?f a ?k . ?w a ivhb:Grenzwert ; ivhb:fuerMass ?p . FILTER NOT EXISTS { ?w ivhb:entfaellt true }   # die BZO nennt ausdrücklich keinen Wert\n  FILTER(NOT EXISTS { ?w ivhb:inZone ?zx } || EXISTS { ?w ivhb:inZone ?zone . ?f ivhb:kontext ?t .\n         { ?t ivhb:massgebendeZone ?zone } UNION { ?t ivhb:stehtAuf/ivhb:massgebendeZone ?zone } })\n  OPTIONAL { ?w ivhb:fundstelle ?fs }\n  BIND(CONCAT(STR(?l), IF(BOUND(?fs), CONCAT(\" nach \", STR(?fs)), \"\"), \" nicht geprüft (Ausblick)\") AS ?h)\n  BIND(IRI(CONCAT(\"urn:hinweiszu:\", MD5(CONCAT(STR(?f), \"|\", ?h)))) AS ?hz)   # Zuordnung zur Prüfgrösse (Anzeige)\n}"
    }
   ]
  },
@@ -998,7 +1078,45 @@
   ],
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\nCONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?txt } WHERE {\n  { ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?z ivhb:regelt ?h . ?h ivhb:hinweisText ?t .\n    OPTIONAL { ?z ivhb:hinweisFundstelle ?f . ?f ivhb:hinweisart ?h ; ivhb:artikel ?a . OPTIONAL { ?f ivhb:randtitel ?rt } }\n    BIND(IF(BOUND(?a), CONCAT(STR(?t), \" (\", STR(?a), IF(BOUND(?rt), CONCAT(\" «\", STR(?rt), \"»\"), \"\"), \")\"), STR(?t)) AS ?txt)\n    # Auslegung, nicht amtlich bestätigt: Zweifelsregel nur, wenn das Gebäude eine Hauptwohnseite braucht (Einstufen_HauptwohnseitePflicht) und nicht genau eine hat\n    FILTER(NOT EXISTS { ?h ivhb:nurBeiUnklarerHauptwohnseite true } || (EXISTS { ?g ivhb:hauptwohnseitePflicht true } &&\n      (NOT EXISTS { ?s0 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true } ||\n       EXISTS { ?s1 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true . ?s2 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true . FILTER(?s1 != ?s2) })))\n    # Auslegung, nicht amtlich bestätigt: eine Fundstelle mit ivhb:mass gilt nur, wenn das Grundstück des Gebäudes dieses Mass nicht trägt (z. B. Hangneigung nicht gemessen)\n    FILTER(!BOUND(?f) || NOT EXISTS { ?f ivhb:mass ?fm } || NOT EXISTS { ?f ivhb:mass ?fm2 . ?g ivhb:stehtAuf ?gp . ?gp ?fm2 ?fv }) }\n  UNION\n  { ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?h a ivhb:Hinweisart ; ivhb:hinweisTextKanton ?tk .\n    FILTER NOT EXISTS { ?z ivhb:regelt ?h }\n    FILTER(NOT EXISTS { ?h ivhb:kantonNurWenn ?e } || EXISTS { ?h ivhb:kantonNurWenn ?e2 . ?g ?e2 true })\n    BIND(STR(?tk) AS ?txt) }\n  FILTER NOT EXISTS { ?g a ivhb:Anbaute }\n  FILTER NOT EXISTS { ?g ivhb:istKleinbaute true }\n}"
+    "@value": "\nCONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?txt . ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?g ; <https://w3id.org/ivhb/ableitung#hinweisText> ?txt ; <https://w3id.org/ivhb/ableitung#hinweisZu> ?zu } WHERE {\n  { ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?z ivhb:regelt ?h . ?h ivhb:hinweisText ?t .\n    OPTIONAL { ?z ivhb:hinweisFundstelle ?f . ?f ivhb:hinweisart ?h ; ivhb:artikel ?a . OPTIONAL { ?f ivhb:randtitel ?rt } OPTIONAL { ?f ivhb:hinweisInhalt ?inh }\n               OPTIONAL { ?f <https://w3id.org/ivhb/ableitung#hinweisZu> ?zf } }\n    # mit ivhb:hinweisInhalt sagt der Hinweis, was die BZO regelt und was die Prüfung tut, statt des allgemeinen Texts der Hinweisart\n    BIND(IF(BOUND(?inh), CONCAT(STR(?inh), \" (\", STR(?a), \")\"),\n         IF(BOUND(?a), CONCAT(STR(?t), \" (\", STR(?a), IF(BOUND(?rt), CONCAT(\" «\", STR(?rt), \"»\"), \"\"), \")\"), STR(?t))) AS ?txt)\n    # eine Fundstelle mit ivhb:nurMitKleinbauten gilt nur, wenn das Modell mindestens zwei Kleinbauten oder Anbauten hat\n    FILTER(!BOUND(?f) || NOT EXISTS { ?f ivhb:nurMitKleinbauten true } || EXISTS { ?gk a bot:Building . { ?gk a ivhb:Anbaute } UNION { ?gk ivhb:istKleinbaute true }\n                                                                                    ?gk2 a bot:Building . { ?gk2 a ivhb:Anbaute } UNION { ?gk2 ivhb:istKleinbaute true } FILTER(?gk2 != ?gk) })\n    # Auslegung, nicht amtlich bestätigt: Zweifelsregel nur, wenn das Gebäude eine Hauptwohnseite braucht (Einstufen_HauptwohnseitePflicht) und nicht genau eine hat\n    FILTER(NOT EXISTS { ?h ivhb:nurBeiUnklarerHauptwohnseite true } || (EXISTS { ?g ivhb:hauptwohnseitePflicht true } &&\n      (NOT EXISTS { ?s0 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true } ||\n       EXISTS { ?s1 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true . ?s2 ivhb:seiteVon ?g ; ivhb:istHauptwohnseite true . FILTER NOT EXISTS { ?s1 ivhb:hausseiteMit ?s2 } })))\n    # Auslegung, nicht amtlich bestätigt: eine Fundstelle mit ivhb:mass gilt nur, wenn das Grundstück des Gebäudes dieses Mass nicht trägt (z. B. Hangneigung nicht gemessen)\n    FILTER(!BOUND(?f) || NOT EXISTS { ?f ivhb:mass ?fm } || NOT EXISTS { ?f ivhb:mass ?fm2 . ?g ivhb:stehtAuf ?gp . ?gp ?fm2 ?fv }) }\n  UNION\n  { ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?h a ivhb:Hinweisart ; ivhb:hinweisTextKanton ?tk .\n    FILTER NOT EXISTS { ?z ivhb:regelt ?h }\n    FILTER NOT EXISTS { ?h <https://w3id.org/ivhb/ableitung#hinweisKurz> ?hk }   # gesammelt in einem Hinweis (Hinweis_NichtGeprueft)\n    # die Eigenschaft am Gebäude oder am Grundstück, auf dem es steht (z. B. keine Gewässerabstandslinie in den Daten)\n    FILTER(NOT EXISTS { ?h ivhb:kantonNurWenn ?e } || EXISTS { ?h ivhb:kantonNurWenn ?e2 . ?g ?e2 true } || EXISTS { ?h ivhb:kantonNurWenn ?e3 . ?g ivhb:stehtAuf ?gp . ?gp ?e3 true })\n    BIND(STR(?tk) AS ?txt) }\n  FILTER NOT EXISTS { ?g a ivhb:Anbaute }\n  FILTER NOT EXISTS { ?g ivhb:istKleinbaute true }\n  # Zuordnung zur Prüfgrösse (Anzeige): von der Fundstelle, sonst von der Hinweisart; ohne beide keine (allgemeine Liste)\n  OPTIONAL { ?h <https://w3id.org/ivhb/ableitung#hinweisZu> ?zh }\n  BIND(IF(BOUND(?zf), ?zf, ?zh) AS ?zu)\n  BIND(IF(BOUND(?zu), IRI(CONCAT(\"urn:hinweiszu:\", MD5(CONCAT(STR(?g), \"|\", ?txt)))), ?ohne) AS ?hz)\n}"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#Hinweis_NichtGeprueft",
+  "@type": [
+   "http://www.w3.org/ns/shacl#SPARQLRule"
+  ],
+  "https://w3id.org/ivhb/ableitung#braucht": [
+   {
+    "@id": "https://w3id.org/ivhb#Hinweis_ZoneOderKanton"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#order": [
+   {
+    "@value": "1207",
+    "@type": "http://www.w3.org/2001/XMLSchema#integer"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Hinweis · nicht geprüft (gesammelt)",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#regelart": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#Hinweis"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#prefixes": [
+   {
+    "@id": "https://w3id.org/ivhb#Regeln"
+   }
+  ],
+  "http://www.w3.org/ns/shacl#construct": [
+   {
+    "@value": "\nCONSTRUCT { ?g <https://w3id.org/ivhb/ableitung#hinweis> ?txt . ?hz <https://w3id.org/ivhb/ableitung#hinweisFokus> ?g ; <https://w3id.org/ivhb/ableitung#hinweisText> ?txt ; <https://w3id.org/ivhb/ableitung#hinweisDetail> ?tk2 } WHERE {\n  { SELECT ?g (GROUP_CONCAT(?kurz; separator=\", \") AS ?liste) WHERE {\n      { SELECT DISTINCT ?g ?h ?kurz WHERE {\n          ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?h a ivhb:Hinweisart ; ivhb:hinweisTextKanton ?tk ; <https://w3id.org/ivhb/ableitung#hinweisKurz> ?k .\n          FILTER NOT EXISTS { ?z ivhb:regelt ?h }\n          FILTER(NOT EXISTS { ?h ivhb:kantonNurWenn ?e } || EXISTS { ?h ivhb:kantonNurWenn ?e2 . ?g ?e2 true } || EXISTS { ?h ivhb:kantonNurWenn ?e3 . ?g ivhb:stehtAuf ?gp . ?gp ?e3 true })\n          FILTER NOT EXISTS { ?g a ivhb:Anbaute } FILTER NOT EXISTS { ?g ivhb:istKleinbaute true }\n          BIND(STR(?k) AS ?kurz) } ORDER BY ?g ?h } } GROUP BY ?g }\n  BIND(CONCAT(\"Nicht geprüft: \", ?liste, \".\") AS ?txt)\n  BIND(IRI(CONCAT(\"urn:hinweiszu:\", MD5(CONCAT(STR(?g), \"|\", ?txt)))) AS ?hz)\n  { SELECT ?g ?tk2 WHERE {\n      ?g a bot:Building ; ivhb:stehtAuf/ivhb:massgebendeZone ?z . ?h a ivhb:Hinweisart ; ivhb:hinweisTextKanton ?tk ; <https://w3id.org/ivhb/ableitung#hinweisKurz> ?k .\n          FILTER NOT EXISTS { ?z ivhb:regelt ?h }\n          FILTER(NOT EXISTS { ?h ivhb:kantonNurWenn ?e } || EXISTS { ?h ivhb:kantonNurWenn ?e2 . ?g ?e2 true } || EXISTS { ?h ivhb:kantonNurWenn ?e3 . ?g ivhb:stehtAuf ?gp . ?gp ?e3 true })\n          FILTER NOT EXISTS { ?g a ivhb:Anbaute } FILTER NOT EXISTS { ?g ivhb:istKleinbaute true }\n      BIND(STR(?tk) AS ?tk2) } }\n}"
    }
   ]
  },
@@ -1205,7 +1323,7 @@
   ],
   "http://www.w3.org/ns/shacl#construct": [
    {
-    "@value": "\nCONSTRUCT { ?f ivhb:nichtPruefbar ?grund } WHERE {\n  # «kein Grenzwert anwendbar» ist kein Urteil_NichtPruefbarGruende mehr (Urteil_NichtGeregelt: nicht geregelt oder nicht anwendbar)\n  { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp . ?pp rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    FILTER NOT EXISTS { ?m ivhb:ist ?i }\n    FILTER NOT EXISTS { ?mg a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp ; ivhb:operator ?og . ?m ivhb:operator ?og . FILTER(?mg != ?m) }   # Gleichstand: eigener Grund unten\n    FILTER NOT EXISTS { ?pp <https://w3id.org/ivhb/ableitung#brauchtNutzungsangabe> true . ?f <https://w3id.org/ivhb/ableitung#hnfRaumOhneNutzung> ?rx }  # eigener Grund unten\n    FILTER NOT EXISTS { ?pp <https://w3id.org/ivhb/ableitung#benoetigt> <https://w3id.org/ivhb/ableitung#tuerBegrenztRaum> . ?f <https://w3id.org/ivhb/ableitung#raumOhneZugang> ?rz }  # eigener Grund unten\n    FILTER NOT EXISTS { ?f ivhb:gilt ?zx . ?zx a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:betragsart ?bxa ; ivhb:mass ?mx . FILTER(?bxa IN (ivhb:AnteilUeberSchwelle, ivhb:Anrechnung))\n                        FILTER NOT EXISTS { ?zx ivhb:entfaellt true } FILTER NOT EXISTS { ?f ?mx ?mxv } }  # eigener Grund unten\n    FILTER NOT EXISTS { ?f ivhb:gilt ?zy . ?zy a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:betragsart ivhb:GrenzeVonMass ; ivhb:bezugMass ?by .\n                        FILTER NOT EXISTS { ?zy ivhb:entfaellt true }\n                        ?my a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?by . FILTER NOT EXISTS { ?my ivhb:grenze ?gy } }  # eigener Grund unten\n    FILTER NOT EXISTS { ?pp ivhb:ausnahme ?axn . ?axn ivhb:eigenschaft ivhb:abstandsfrei . ?f ivhb:seiteVon ?bun . ?bun a ivhb:Unterniveaubaute . FILTER NOT EXISTS { ?bun a ivhb:UnterirdischeBaute } FILTER NOT EXISTS { ?unqo ivhb:anSeite ?unqs . ?unqs ivhb:seiteVon ?bun } }  # eigener Grund unten (A7)\n    BIND(CONCAT(STR(?l), \": Istwert fehlt\") AS ?grund) }\n  UNION\n  # A7: Seite einer Unterniveaubaute ohne Öffnungsdaten (Grenze_MitZuschlaegen, Grenze_AusAnderemMass: kein Istwert)\n  { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp . ?pp rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    FILTER NOT EXISTS { ?m ivhb:ist ?i }\n    ?pp ivhb:ausnahme ?axo . ?axo ivhb:eigenschaft ivhb:abstandsfrei . ?f ivhb:seiteVon ?bo . ?bo a ivhb:Unterniveaubaute . FILTER NOT EXISTS { ?bo a ivhb:UnterirdischeBaute } FILTER NOT EXISTS { ?oqo ivhb:anSeite ?oqs . ?oqs ivhb:seiteVon ?bo }\n    OPTIONAL { ?bo rdfs:label ?bn }\n    BIND(CONCAT(STR(?l), \": keine Öffnungsdaten (Fenster, Türen, Tore) an der Unterniveaubaute \", COALESCE(CONCAT(\"«\", STR(?bn), \"» (\", STR(?bo), \")\"), STR(?bo)),\n                \"; ob sie Abstände einhalten muss (§ 269 PBG), ist nicht prüfbar\") AS ?grund) }\n  UNION\n  # Grenze aus einem anderen Mass, dessen Grenze nicht bestimmbar ist (Grenze_AusAnderemMass)\n  { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp . ?pp rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    FILTER NOT EXISTS { ?m ivhb:ist ?i }\n    ?f ivhb:gilt ?zy . ?zy a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:betragsart ivhb:GrenzeVonMass ; ivhb:bezugMass ?by .\n    FILTER NOT EXISTS { ?zy ivhb:entfaellt true }\n    FILTER EXISTS { ?my a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?by . FILTER NOT EXISTS { ?my ivhb:grenze ?gy } }\n    ?by rdfs:label ?bl . FILTER(LANG(?bl) = \"de\")\n    BIND(CONCAT(STR(?l), \": hängt von der Grenze für \", STR(?bl), \" ab, die nicht bestimmbar ist; Grenze nicht bestimmbar\") AS ?grund) }\n  UNION\n  # Bezugsmass eines Zuschlags AnteilUeberSchwelle fehlt am Fokus (Grenze_MitZuschlaegen: keine Grenze, kein Istwert)\n  { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp . ?pp rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    FILTER NOT EXISTS { ?m ivhb:ist ?i }\n    ?f ivhb:gilt ?zf . ?zf a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:betragsart ?bfa ; ivhb:mass ?mf . FILTER(?bfa IN (ivhb:AnteilUeberSchwelle, ivhb:Anrechnung))\n    FILTER NOT EXISTS { ?zf ivhb:entfaellt true } FILTER NOT EXISTS { ?f ?mf ?mfv }\n    ?mf rdfs:label ?ml . FILTER(LANG(?ml) = \"de\")\n    BIND(CONCAT(STR(?l), \": \", STR(?ml), \" fehlt, der Zuschlag hängt davon ab; Grenze nicht bestimmbar\") AS ?grund) }\n  UNION\n  # HNF-Räume ohne Nutzungsangabe, mit Anzahl und den ersten drei Namen (nach Name geordnet)\n  { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp . ?pp <https://w3id.org/ivhb/ableitung#brauchtNutzungsangabe> true ; rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    FILTER NOT EXISTS { ?m ivhb:ist ?i } FILTER NOT EXISTS { ?mg a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp ; ivhb:operator ?og . ?m ivhb:operator ?og . FILTER(?mg != ?m) }\n    { SELECT ?f (COUNT(DISTINCT ?r) AS ?n) WHERE { ?f <https://w3id.org/ivhb/ableitung#hnfRaumOhneNutzung> ?r } GROUP BY ?f }\n    OPTIONAL { SELECT ?f (SAMPLE(?a) AS ?n1) WHERE {\n      { SELECT ?f ?r ?a (COUNT(DISTINCT ?r2) AS ?k) WHERE {\n          ?f <https://w3id.org/ivhb/ableitung#hnfRaumOhneNutzung> ?r , ?r2 . OPTIONAL { ?r ivhb:raumName ?a0 } BIND(IF(BOUND(?a0), STR(?a0), IF(CONTAINS(STR(?r), \"#\"), STRAFTER(STR(?r), \"#\"), STR(?r))) AS ?a) OPTIONAL { ?r2 ivhb:raumName ?b0 } BIND(IF(BOUND(?b0), STR(?b0), IF(CONTAINS(STR(?r2), \"#\"), STRAFTER(STR(?r2), \"#\"), STR(?r2))) AS ?b_u)\n          FILTER(CONCAT(?b_u, STR(?r2)) <= CONCAT(?a, STR(?r))) } GROUP BY ?f ?r ?a }\n      FILTER(?k = 1) } GROUP BY ?f }\n    OPTIONAL { SELECT ?f (SAMPLE(?a) AS ?n2) WHERE {\n      { SELECT ?f ?r ?a (COUNT(DISTINCT ?r2) AS ?k) WHERE {\n          ?f <https://w3id.org/ivhb/ableitung#hnfRaumOhneNutzung> ?r , ?r2 . OPTIONAL { ?r ivhb:raumName ?a0 } BIND(IF(BOUND(?a0), STR(?a0), IF(CONTAINS(STR(?r), \"#\"), STRAFTER(STR(?r), \"#\"), STR(?r))) AS ?a) OPTIONAL { ?r2 ivhb:raumName ?b0 } BIND(IF(BOUND(?b0), STR(?b0), IF(CONTAINS(STR(?r2), \"#\"), STRAFTER(STR(?r2), \"#\"), STR(?r2))) AS ?b_u)\n          FILTER(CONCAT(?b_u, STR(?r2)) <= CONCAT(?a, STR(?r))) } GROUP BY ?f ?r ?a }\n      FILTER(?k = 2) } GROUP BY ?f }\n    OPTIONAL { SELECT ?f (SAMPLE(?a) AS ?n3) WHERE {\n      { SELECT ?f ?r ?a (COUNT(DISTINCT ?r2) AS ?k) WHERE {\n          ?f <https://w3id.org/ivhb/ableitung#hnfRaumOhneNutzung> ?r , ?r2 . OPTIONAL { ?r ivhb:raumName ?a0 } BIND(IF(BOUND(?a0), STR(?a0), IF(CONTAINS(STR(?r), \"#\"), STRAFTER(STR(?r), \"#\"), STR(?r))) AS ?a) OPTIONAL { ?r2 ivhb:raumName ?b0 } BIND(IF(BOUND(?b0), STR(?b0), IF(CONTAINS(STR(?r2), \"#\"), STRAFTER(STR(?r2), \"#\"), STR(?r2))) AS ?b_u)\n          FILTER(CONCAT(?b_u, STR(?r2)) <= CONCAT(?a, STR(?r))) } GROUP BY ?f ?r ?a }\n      FILTER(?k = 3) } GROUP BY ?f }\n    BIND(CONCAT(STR(?l), \": Nutzung je Raum fehlt an \", STR(?n), IF(?n = 1, \" HNF-Raum: \", \" HNF-Räumen: \"), ?n1,\n         IF(BOUND(?n2), CONCAT(\", \", ?n2), \"\"), IF(BOUND(?n3), CONCAT(\", \", ?n3), \"\"), IF(?n > 3, \", …\", \"\"),\n         \" (Pset_SpaceOccupancyRequirements.OccupancyType)\") AS ?grund) }\n  UNION\n  # Je VF ohne Anteil (Ermitteln_RaumOhneZugang): ohne Angabe und ohne Zugang, oder ihre erreichbaren HNF haben keine Fläche\n  { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp . ?pp <https://w3id.org/ivhb/ableitung#benoetigt> <https://w3id.org/ivhb/ableitung#tuerBegrenztRaum> ; rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    FILTER NOT EXISTS { ?m ivhb:ist ?i } FILTER NOT EXISTS { ?mg a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp ; ivhb:operator ?og . ?m ivhb:operator ?og . FILTER(?mg != ?m) }\n    ?f <https://w3id.org/ivhb/ableitung#raumOhneZugang> ?roz . OPTIONAL { ?roz ivhb:raumName ?rn }\n    BIND(COALESCE(STR(?rn), STR(?roz)) AS ?rzn)\n    BIND(CONCAT(STR(?l), IF(EXISTS { ?roz <https://w3id.org/ivhb/ableitung#zugangZu>+ ?hz . ?hz <https://w3id.org/ivhb/ableitung#raumtypSia416> ?tz . FILTER(UCASE(STR(?tz)) = \"HNF\") },\n         CONCAT(\": Fläche fehlt an allen HNF-Räumen, die \", ?rzn, \" erreicht\"), CONCAT(\": Zugang fehlt an \", ?rzn, \" (Raum ohne Nutzungsangabe und ohne Tür zu einem HNF-Raum)\"))) AS ?grund) }\n  UNION\n  # Wo ein Grenzwert für einen Anteil gilt, aber das Gebäude keine Räume mit Angabe hat\n  #   (keine ivhb:hatHauptnutzflaeche, Einstufen_Hauptnutzflaeche), statt Schweigen. Nicht an Kleinbauten und Anbauten (nur Nebennutzflächen).\n  { ?f a bot:Building . ?pp <https://w3id.org/ivhb/ableitung#brauchtNutzungsangabe> true ; ivhb:gemessenAn bot:Building ; rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    FILTER NOT EXISTS { ?f ivhb:hatHauptnutzflaeche ?hx }\n    FILTER NOT EXISTS { ?f ivhb:istKleinbaute true } FILTER NOT EXISTS { ?f a ivhb:Anbaute }\n    FILTER EXISTS { ?w a ivhb:Grenzwert ; ivhb:fuerMass ?pp . FILTER NOT EXISTS { ?w ivhb:entfaellt true }\n      FILTER(NOT EXISTS { ?w ivhb:inZone ?zx } || EXISTS { ?w ivhb:inZone ?zone . ?f ivhb:kontext ?t .\n             { ?t ivhb:massgebendeZone ?zone } UNION { ?t ivhb:stehtAuf/ivhb:massgebendeZone ?zone } }) }\n    BIND(CONCAT(STR(?l), \": Nutzung je Raum fehlt (keine Räume mit Angabe; Pset_SpaceOccupancyRequirements.OccupancyType)\") AS ?grund) }\n  UNION\n  { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp ; ivhb:grundwert ?gw .\n    ?m2 a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp ; ivhb:grundwert ?gw2 . FILTER(STR(?gw) < STR(?gw2))\n    ?m ivhb:operator ?op . ?m2 ivhb:operator ?op .  # nur bei gleichem Operator (Mindest- und Höchstwert sind kein Gleichstand)\n    ?pp rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    BIND(CONCAT(STR(?l), \": zwei Grenzwerte mit gleichem Rang (Datenfehler)\") AS ?grund) }\n  UNION\n  { ?f ivhb:gilt ?gw . ?gw a ivhb:Grenzwert ; ivhb:fuerMass ?pp . FILTER NOT EXISTS { ?gw ivhb:operator ?op }\n    ?pp rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    BIND(CONCAT(STR(?l), \": Grenzwert ohne Operator (≥ oder ≤ fehlt an Grenzwert, Vorlage und Mass; Datenfehler)\") AS ?grund) }\n  UNION\n  # Die Grenze hängt an der Prüfung eines anderen Masses am selben Fokus (ivhb:GrenzeVonMass), die fehlt\n  { ?f ivhb:gilt ?zx . ?zx a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:betragsart ivhb:GrenzeVonMass ; ivhb:bezugMass ?bx .\n    FILTER NOT EXISTS { ?zx ivhb:entfaellt true }\n    FILTER NOT EXISTS { ?f ivhb:nichtAnwendbar ?pp }   # je Fokus und Mass genau ein Zustand: «nicht anwendbar» (Urteil_NichtAnwendbar) geht vor\n    FILTER NOT EXISTS { ?mx a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?bx }\n    FILTER NOT EXISTS { ?mbg ivhb:bezugGrenze ?bgx . FILTER(STRSTARTS(STR(?mbg), CONCAT(STR(?f), \"__\", STRAFTER(STR(?pp), \"#\"), \"__\"))) }  # Grenze_MitZuschlaegen\n    ?pp rdfs:label ?l . FILTER(LANG(?l) = \"de\") ?bx rdfs:label ?lb . FILTER(LANG(?lb) = \"de\")\n    BIND(CONCAT(STR(?l), \": Grenze fehlt, weil \", STR(?lb), \" an diesem Fokus nicht geprüft ist\") AS ?grund) }\n  UNION\n  # Ein gezähltes Geschoss, dessen Räume die nötige Angabe nicht tragen (Ermitteln_GeschosseZaehlen zählt dann nicht)\n  { ?mp a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?m . FILTER NOT EXISTS { ?mp ivhb:ist ?ix } BIND(?f AS ?g)\n    FILTER NOT EXISTS { ?mg a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?m ; ivhb:operator ?og . ?mp ivhb:operator ?og . FILTER(?mg != ?mp) }   # Gleichstand\n    ?m ivhb:zaehltNurMit ?q .   # Angabe am Raum\n    ?su ivhb:geschossVon ?g ; a ?ku . ?m ivhb:zaehlt ?ku . ?su bot:hasSpace ?ru .\n    FILTER NOT EXISTS { ?su bot:hasSpace ?rv . ?rv ?q ?qv }\n    ?m rdfs:label ?l . FILTER(LANG(?l) = \"de\") OPTIONAL { ?su rdfs:label ?sn }\n    BIND(CONCAT(STR(?l), \": Geschoss \", COALESCE(STR(?sn), STR(?su)), \" nicht zählbar, «hat anrechenbare Räume\",\n         \"» unbekannt (keine Räume mit Flächenart: Klassifikation SIA 416)\") AS ?grund) }\n  UNION\n  # Ohne Gebäude der amtlichen Vermessung in den Daten (keine Nachbardatei) ist der Gebäudeabstand nicht messbar; nicht 0\n  { ?f a bot:Building ; ivhb:hatSeite ?sx . FILTER NOT EXISTS { ?nx a <https://w3id.org/ivhb/ableitung#AVGebaeude> }\n    FILTER EXISTS { ?wx a ivhb:Grenzwert ; ivhb:fuerMass ivhb:gebaeudeAbstandGebaeude }\n    BIND(\"Gebäudeabstand: Umrisse der Nachbargebäude fehlen (keine Nachbardatei), nicht prüfbar\" AS ?grund) }\n  UNION\n  # Gebäude auf mehreren Grundstücken ohne Baugrundstück, und ein Grundstück trägt ein Mass, das eine Bedingung liest\n  { ?f a bot:Building ; ivhb:stehtAuf ?p1 , ?p2 . FILTER(?p1 != ?p2) FILTER NOT EXISTS { ?f ivhb:aufBaugrundstueck ?bx }\n    ?w ivhb:gruppe ?wg ; (ivhb:auswahl|ivhb:ausnahme)/ivhb:mass ?bm . ?p1 ?bm ?bv . ?bm rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    FILTER(NOT EXISTS { ?w ivhb:inZone ?zx } || EXISTS { ?w ivhb:inZone ?zw . ?f ivhb:stehtAuf/ivhb:massgebendeZone ?zw })   # nur Werte, die hier gelten können\n    BIND(CONCAT(\"Gebäude auf mehreren Grundstücken ohne Baugrundstück: \", STR(?l), \" nicht bestimmbar, Bedingung nicht erfüllt\") AS ?grund) }\n  UNION\n  # Mehrere Baugrundstücke widersprechen der Definition (vereinigte Fläche aller Grundstücke des Gebäudes); Ermitteln_Messgrundstueck nimmt keines\n  { ?f a bot:Building ; ivhb:aufBaugrundstueck ?b1 , ?b2 . FILTER(?b1 != ?b2)\n    BIND(\"Gebäude auf mehreren Baugrundstücken (Datenfehler): Masse des Grundstücks nicht bestimmbar\" AS ?grund) }\n  UNION\n  # Die Zonen des Baugrundstücks nennen verschiedene Bezugsflächen: keine bestimmbar. Auslegung offen.\n  { ?f a bot:Building ; ivhb:aufBaugrundstueck ?b . ?b ivhb:umfasst/ivhb:massgebendeZone ?z1 , ?z2 .\n    ?mp1 a ivhb:Messparameter ; ivhb:fuerMessweise ivhb:Hangneigung_Messweise ; ivhb:inZone ?z1 ; ivhb:parameter ?a1 .\n    ?mp2 a ivhb:Messparameter ; ivhb:fuerMessweise ivhb:Hangneigung_Messweise ; ivhb:inZone ?z2 ; ivhb:parameter ?a2 . FILTER(STR(?a1) < STR(?a2))\n    BIND(\"Baugrundstück über Zonen mit verschiedener Bezugsfläche der Hangneigung: nicht messbar (Auslegung offen)\" AS ?grund) }\n}"
+    "@value": "\nCONSTRUCT { ?f ivhb:nichtPruefbar ?grund } WHERE {\n  # «kein Grenzwert anwendbar» ist kein Urteil_NichtPruefbarGruende mehr (Urteil_NichtGeregelt: nicht geregelt oder nicht anwendbar)\n  { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp . ?pp rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    FILTER NOT EXISTS { ?m ivhb:ist ?i }\n    FILTER NOT EXISTS { ?mg a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp ; ivhb:operator ?og . ?m ivhb:operator ?og . FILTER(?mg != ?m) }   # Gleichstand: eigener Grund unten\n    FILTER NOT EXISTS { ?pp <https://w3id.org/ivhb/ableitung#brauchtNutzungsangabe> true . ?f <https://w3id.org/ivhb/ableitung#hnfRaumOhneNutzung> ?rx }  # eigener Grund unten\n    FILTER NOT EXISTS { ?pp <https://w3id.org/ivhb/ableitung#benoetigt> <https://w3id.org/ivhb/ableitung#tuerBegrenztRaum> . ?f <https://w3id.org/ivhb/ableitung#raumOhneZugang> ?rz }  # eigener Grund unten\n    FILTER NOT EXISTS { ?f ivhb:gilt ?zx . ?zx a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:betragsart ?bxa ; ivhb:mass ?mx . FILTER(?bxa IN (ivhb:AnteilUeberSchwelle, ivhb:Anrechnung))\n                        FILTER NOT EXISTS { ?zx ivhb:entfaellt true } FILTER NOT EXISTS { ?f ?mx ?mxv } }  # eigener Grund unten\n    FILTER NOT EXISTS { ?f ivhb:gilt ?zy . ?zy a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:betragsart ivhb:GrenzeVonMass ; ivhb:bezugMass ?by .\n                        FILTER NOT EXISTS { ?zy ivhb:entfaellt true }\n                        ?my a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?by . FILTER NOT EXISTS { ?my ivhb:grenze ?gy } }  # eigener Grund unten\n    FILTER NOT EXISTS { ?pp ivhb:ausnahme ?axn . ?axn ivhb:eigenschaft ivhb:abstandsfrei . ?f ivhb:seiteVon ?bun . ?bun a ivhb:Unterniveaubaute . FILTER NOT EXISTS { ?bun a ivhb:UnterirdischeBaute } FILTER NOT EXISTS { ?unqo ivhb:anSeite ?unqs . ?unqs ivhb:seiteVon ?bun } }  # eigener Grund unten (A7)\n    BIND(CONCAT(STR(?l), \": Istwert fehlt\") AS ?grund) }\n  UNION\n  # A7: Seite einer Unterniveaubaute ohne Öffnungsdaten (Grenze_MitZuschlaegen, Grenze_AusAnderemMass: kein Istwert)\n  { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp . ?pp rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    FILTER NOT EXISTS { ?m ivhb:ist ?i }\n    ?pp ivhb:ausnahme ?axo . ?axo ivhb:eigenschaft ivhb:abstandsfrei . ?f ivhb:seiteVon ?bo . ?bo a ivhb:Unterniveaubaute . FILTER NOT EXISTS { ?bo a ivhb:UnterirdischeBaute } FILTER NOT EXISTS { ?oqo ivhb:anSeite ?oqs . ?oqs ivhb:seiteVon ?bo }\n    OPTIONAL { ?bo rdfs:label ?bn }\n    BIND(CONCAT(STR(?l), \": keine Öffnungsdaten (Fenster, Türen, Tore) an der Unterniveaubaute \", COALESCE(CONCAT(\"«\", STR(?bn), \"» (\", STR(?bo), \")\"), STR(?bo)),\n                \"; ob sie Abstände einhalten muss (§ 269 PBG), ist nicht prüfbar\") AS ?grund) }\n  UNION\n  # Grenze aus einem anderen Mass, dessen Grenze nicht bestimmbar ist (Grenze_AusAnderemMass)\n  { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp . ?pp rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    FILTER NOT EXISTS { ?m ivhb:ist ?i }\n    ?f ivhb:gilt ?zy . ?zy a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:betragsart ivhb:GrenzeVonMass ; ivhb:bezugMass ?by .\n    FILTER NOT EXISTS { ?zy ivhb:entfaellt true }\n    FILTER EXISTS { ?my a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?by . FILTER NOT EXISTS { ?my ivhb:grenze ?gy } }\n    ?by rdfs:label ?bl . FILTER(LANG(?bl) = \"de\")\n    BIND(CONCAT(STR(?l), \": hängt von der Grenze für \", STR(?bl), \" ab, die nicht bestimmbar ist; Grenze nicht bestimmbar\") AS ?grund) }\n  UNION\n  # Bezugsmass eines Zuschlags AnteilUeberSchwelle fehlt am Fokus (Grenze_MitZuschlaegen: keine Grenze, kein Istwert)\n  { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp . ?pp rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    FILTER NOT EXISTS { ?m ivhb:ist ?i }\n    ?f ivhb:gilt ?zf . ?zf a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:betragsart ?bfa ; ivhb:mass ?mf . FILTER(?bfa IN (ivhb:AnteilUeberSchwelle, ivhb:Anrechnung))\n    FILTER NOT EXISTS { ?zf ivhb:entfaellt true } FILTER NOT EXISTS { ?f ?mf ?mfv }\n    ?mf rdfs:label ?ml . FILTER(LANG(?ml) = \"de\")\n    BIND(CONCAT(STR(?l), \": \", STR(?ml), \" fehlt, der Zuschlag hängt davon ab; Grenze nicht bestimmbar\") AS ?grund) }\n  UNION\n  # HNF-Räume ohne Nutzungsangabe, mit Anzahl und den ersten drei Namen (nach Name geordnet)\n  { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp . ?pp <https://w3id.org/ivhb/ableitung#brauchtNutzungsangabe> true ; rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    FILTER NOT EXISTS { ?m ivhb:ist ?i } FILTER NOT EXISTS { ?mg a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp ; ivhb:operator ?og . ?m ivhb:operator ?og . FILTER(?mg != ?m) }\n    { SELECT ?f (COUNT(DISTINCT ?r) AS ?n) WHERE { ?f <https://w3id.org/ivhb/ableitung#hnfRaumOhneNutzung> ?r } GROUP BY ?f }\n    OPTIONAL { SELECT ?f (SAMPLE(?a) AS ?n1) WHERE {\n      { SELECT ?f ?r ?a (COUNT(DISTINCT ?r2) AS ?k) WHERE {\n          ?f <https://w3id.org/ivhb/ableitung#hnfRaumOhneNutzung> ?r , ?r2 . OPTIONAL { ?r ivhb:raumName ?a0 } BIND(IF(BOUND(?a0), STR(?a0), IF(CONTAINS(STR(?r), \"#\"), STRAFTER(STR(?r), \"#\"), STR(?r))) AS ?a) OPTIONAL { ?r2 ivhb:raumName ?b0 } BIND(IF(BOUND(?b0), STR(?b0), IF(CONTAINS(STR(?r2), \"#\"), STRAFTER(STR(?r2), \"#\"), STR(?r2))) AS ?b_u)\n          FILTER(CONCAT(?b_u, STR(?r2)) <= CONCAT(?a, STR(?r))) } GROUP BY ?f ?r ?a }\n      FILTER(?k = 1) } GROUP BY ?f }\n    OPTIONAL { SELECT ?f (SAMPLE(?a) AS ?n2) WHERE {\n      { SELECT ?f ?r ?a (COUNT(DISTINCT ?r2) AS ?k) WHERE {\n          ?f <https://w3id.org/ivhb/ableitung#hnfRaumOhneNutzung> ?r , ?r2 . OPTIONAL { ?r ivhb:raumName ?a0 } BIND(IF(BOUND(?a0), STR(?a0), IF(CONTAINS(STR(?r), \"#\"), STRAFTER(STR(?r), \"#\"), STR(?r))) AS ?a) OPTIONAL { ?r2 ivhb:raumName ?b0 } BIND(IF(BOUND(?b0), STR(?b0), IF(CONTAINS(STR(?r2), \"#\"), STRAFTER(STR(?r2), \"#\"), STR(?r2))) AS ?b_u)\n          FILTER(CONCAT(?b_u, STR(?r2)) <= CONCAT(?a, STR(?r))) } GROUP BY ?f ?r ?a }\n      FILTER(?k = 2) } GROUP BY ?f }\n    OPTIONAL { SELECT ?f (SAMPLE(?a) AS ?n3) WHERE {\n      { SELECT ?f ?r ?a (COUNT(DISTINCT ?r2) AS ?k) WHERE {\n          ?f <https://w3id.org/ivhb/ableitung#hnfRaumOhneNutzung> ?r , ?r2 . OPTIONAL { ?r ivhb:raumName ?a0 } BIND(IF(BOUND(?a0), STR(?a0), IF(CONTAINS(STR(?r), \"#\"), STRAFTER(STR(?r), \"#\"), STR(?r))) AS ?a) OPTIONAL { ?r2 ivhb:raumName ?b0 } BIND(IF(BOUND(?b0), STR(?b0), IF(CONTAINS(STR(?r2), \"#\"), STRAFTER(STR(?r2), \"#\"), STR(?r2))) AS ?b_u)\n          FILTER(CONCAT(?b_u, STR(?r2)) <= CONCAT(?a, STR(?r))) } GROUP BY ?f ?r ?a }\n      FILTER(?k = 3) } GROUP BY ?f }\n    BIND(CONCAT(STR(?l), \": Nutzung je Raum fehlt an \", STR(?n), IF(?n = 1, \" HNF-Raum: \", \" HNF-Räumen: \"), ?n1,\n         IF(BOUND(?n2), CONCAT(\", \", ?n2), \"\"), IF(BOUND(?n3), CONCAT(\", \", ?n3), \"\"), IF(?n > 3, \", …\", \"\"),\n         \" (Pset_SpaceOccupancyRequirements.OccupancyType)\") AS ?grund) }\n  UNION\n  # Je VF ohne Anteil (Ermitteln_RaumOhneZugang): ohne Angabe und ohne Zugang, oder ihre erreichbaren HNF haben keine Fläche\n  { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp . ?pp <https://w3id.org/ivhb/ableitung#benoetigt> <https://w3id.org/ivhb/ableitung#tuerBegrenztRaum> ; rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    FILTER NOT EXISTS { ?m ivhb:ist ?i } FILTER NOT EXISTS { ?mg a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp ; ivhb:operator ?og . ?m ivhb:operator ?og . FILTER(?mg != ?m) }\n    ?f <https://w3id.org/ivhb/ableitung#raumOhneZugang> ?roz . OPTIONAL { ?roz ivhb:raumName ?rn }\n    BIND(COALESCE(STR(?rn), STR(?roz)) AS ?rzn)\n    BIND(CONCAT(STR(?l), IF(EXISTS { ?roz <https://w3id.org/ivhb/ableitung#zugangZu>+ ?hz . ?hz <https://w3id.org/ivhb/ableitung#raumtypSia416> ?tz . FILTER(UCASE(STR(?tz)) = \"HNF\") },\n         CONCAT(\": Fläche fehlt an allen HNF-Räumen, die \", ?rzn, \" erreicht\"), CONCAT(\": Zugang fehlt an \", ?rzn, \" (Raum ohne Nutzungsangabe und ohne Tür zu einem HNF-Raum)\"))) AS ?grund) }\n  UNION\n  # Wo ein Grenzwert für einen Anteil gilt, aber das Gebäude keine Räume mit Angabe hat\n  #   (keine ivhb:hatHauptnutzflaeche, Einstufen_Hauptnutzflaeche), statt Schweigen. Nicht an Kleinbauten und Anbauten (nur Nebennutzflächen).\n  { ?f a bot:Building . ?pp <https://w3id.org/ivhb/ableitung#brauchtNutzungsangabe> true ; ivhb:gemessenAn bot:Building ; rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    FILTER NOT EXISTS { ?f ivhb:hatHauptnutzflaeche ?hx }\n    FILTER NOT EXISTS { ?f ivhb:istKleinbaute true } FILTER NOT EXISTS { ?f a ivhb:Anbaute }\n    FILTER EXISTS { ?w a ivhb:Grenzwert ; ivhb:fuerMass ?pp . FILTER NOT EXISTS { ?w ivhb:entfaellt true }\n      FILTER(NOT EXISTS { ?w ivhb:inZone ?zx } || EXISTS { ?w ivhb:inZone ?zone . ?f ivhb:kontext ?t .\n             { ?t ivhb:massgebendeZone ?zone } UNION { ?t ivhb:stehtAuf/ivhb:massgebendeZone ?zone } }) }\n    BIND(CONCAT(STR(?l), \": Nutzung je Raum fehlt (keine Räume mit Angabe; Pset_SpaceOccupancyRequirements.OccupancyType)\") AS ?grund) }\n  UNION\n  { ?m a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp ; ivhb:grundwert ?gw .\n    ?m2 a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?pp ; ivhb:grundwert ?gw2 . FILTER(STR(?gw) < STR(?gw2))\n    ?m ivhb:operator ?op . ?m2 ivhb:operator ?op .  # nur bei gleichem Operator (Mindest- und Höchstwert sind kein Gleichstand)\n    ?pp rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    BIND(CONCAT(STR(?l), \": zwei Grenzwerte mit gleichem Rang (Datenfehler)\") AS ?grund) }\n  UNION\n  { ?f ivhb:gilt ?gw . ?gw a ivhb:Grenzwert ; ivhb:fuerMass ?pp . FILTER NOT EXISTS { ?gw ivhb:operator ?op }\n    ?pp rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    BIND(CONCAT(STR(?l), \": Grenzwert ohne Operator (≥ oder ≤ fehlt an Grenzwert, Vorlage und Mass; Datenfehler)\") AS ?grund) }\n  UNION\n  # Die Grenze hängt an der Prüfung eines anderen Masses am selben Fokus (ivhb:GrenzeVonMass), die fehlt\n  { ?f ivhb:gilt ?zx . ?zx a ivhb:Zuschlag ; ivhb:fuerMass ?pp ; ivhb:betragsart ivhb:GrenzeVonMass ; ivhb:bezugMass ?bx .\n    FILTER NOT EXISTS { ?zx ivhb:entfaellt true }\n    FILTER NOT EXISTS { ?f ivhb:nichtAnwendbar ?pp }   # je Fokus und Mass genau ein Zustand: «nicht anwendbar» (Urteil_NichtAnwendbar) geht vor\n    FILTER NOT EXISTS { ?mx a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?bx }\n    FILTER NOT EXISTS { ?mbg ivhb:bezugGrenze ?bgx . FILTER(STRSTARTS(STR(?mbg), CONCAT(STR(?f), \"__\", STRAFTER(STR(?pp), \"#\"), \"__\"))) }  # Grenze_MitZuschlaegen\n    ?pp rdfs:label ?l . FILTER(LANG(?l) = \"de\") ?bx rdfs:label ?lb . FILTER(LANG(?lb) = \"de\")\n    BIND(IF(?bx = ivhb:grenzAbstand && EXISTS { ?f ivhb:baulinienAbstand ?blx . FILTER(?blx < 0) },   # Seite über der Verkehrsbaulinie (§ 264 Abs. 1 PBG)\n         CONCAT(STR(?l), \" nicht beurteilt: die Seite liegt über der Verkehrsbaulinie, dort gilt die Baulinie (kein Grenzabstand)\"),\n         CONCAT(STR(?l), \": Grenze fehlt, weil \", STR(?lb), \" an diesem Fokus nicht geprüft ist\")) AS ?grund) }\n  UNION\n  # Ein gezähltes Geschoss, dessen Räume die nötige Angabe nicht tragen (Ermitteln_GeschosseZaehlen zählt dann nicht)\n  { ?mp a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?m . FILTER NOT EXISTS { ?mp ivhb:ist ?ix } BIND(?f AS ?g)\n    FILTER NOT EXISTS { ?mg a ivhb:Pruefung ; ivhb:fokus ?f ; ivhb:fuerMass ?m ; ivhb:operator ?og . ?mp ivhb:operator ?og . FILTER(?mg != ?mp) }   # Gleichstand\n    ?m ivhb:zaehltNurMit ?q .   # Angabe am Raum\n    ?su ivhb:geschossVon ?g ; a ?ku . ?m ivhb:zaehlt ?ku . ?su bot:hasSpace ?ru .\n    FILTER NOT EXISTS { ?su bot:hasSpace ?rv . ?rv ?q ?qv }\n    ?m rdfs:label ?l . FILTER(LANG(?l) = \"de\") OPTIONAL { ?su rdfs:label ?sn }\n    BIND(CONCAT(STR(?l), \": Geschoss \", COALESCE(STR(?sn), STR(?su)), \" nicht zählbar, «hat anrechenbare Räume\",\n         \"» unbekannt (keine Räume mit Flächenart: Klassifikation SIA 416)\") AS ?grund) }\n  UNION\n  # Ohne Gebäude der amtlichen Vermessung in den Daten (keine Nachbardatei) ist der Gebäudeabstand nicht messbar; nicht 0\n  { ?f a bot:Building ; ivhb:hatSeite ?sx . FILTER NOT EXISTS { ?nx a <https://w3id.org/ivhb/ableitung#AVGebaeude> }\n    FILTER EXISTS { ?wx a ivhb:Grenzwert ; ivhb:fuerMass ivhb:gebaeudeAbstandGebaeude }\n    BIND(\"Gebäudeabstand: Umrisse der Nachbargebäude fehlen (keine Nachbardatei), nicht prüfbar\" AS ?grund) }\n  UNION\n  # Gebäude auf mehreren Grundstücken ohne Baugrundstück, und ein Grundstück trägt ein Mass, das eine Bedingung liest\n  { ?f a bot:Building ; ivhb:stehtAuf ?p1 , ?p2 . FILTER(?p1 != ?p2) FILTER NOT EXISTS { ?f ivhb:aufBaugrundstueck ?bx }\n    ?w ivhb:gruppe ?wg ; (ivhb:auswahl|ivhb:ausnahme)/ivhb:mass ?bm . ?p1 ?bm ?bv . ?bm rdfs:label ?l . FILTER(LANG(?l) = \"de\")\n    FILTER(NOT EXISTS { ?w ivhb:inZone ?zx } || EXISTS { ?w ivhb:inZone ?zw . ?f ivhb:stehtAuf/ivhb:massgebendeZone ?zw })   # nur Werte, die hier gelten können\n    BIND(CONCAT(\"Gebäude auf mehreren Grundstücken ohne Baugrundstück: \", STR(?l), \" nicht bestimmbar, Bedingung nicht erfüllt\") AS ?grund) }\n  UNION\n  # Mehrere Baugrundstücke widersprechen der Definition (vereinigte Fläche aller Grundstücke des Gebäudes); Ermitteln_Messgrundstueck nimmt keines\n  { ?f a bot:Building ; ivhb:aufBaugrundstueck ?b1 , ?b2 . FILTER(?b1 != ?b2)\n    BIND(\"Gebäude auf mehreren Baugrundstücken (Datenfehler): Masse des Grundstücks nicht bestimmbar\" AS ?grund) }\n  UNION\n  # Die Zonen des Baugrundstücks nennen verschiedene Bezugsflächen: keine bestimmbar. Auslegung offen.\n  { ?f a bot:Building ; ivhb:aufBaugrundstueck ?b . ?b ivhb:umfasst/ivhb:massgebendeZone ?z1 , ?z2 .\n    ?mp1 a ivhb:Messparameter ; ivhb:fuerMessweise ivhb:Hangneigung_Messweise ; ivhb:inZone ?z1 ; ivhb:parameter ?a1 .\n    ?mp2 a ivhb:Messparameter ; ivhb:fuerMessweise ivhb:Hangneigung_Messweise ; ivhb:inZone ?z2 ; ivhb:parameter ?a2 . FILTER(STR(?a1) < STR(?a2))\n    BIND(\"Baugrundstück über Zonen mit verschiedener Bezugsfläche der Hangneigung: nicht messbar (Auslegung offen)\" AS ?grund) }\n}"
    }
   ]
  },
@@ -1238,10 +1356,10 @@
   ],
   "http://www.w3.org/ns/shacl#property": [
    {
-    "@id": "_:n3-179"
+    "@id": "_:n3-200"
    },
    {
-    "@id": "_:n3-180"
+    "@id": "_:n3-201"
    }
   ],
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
@@ -1252,7 +1370,7 @@
   ]
  },
  {
-  "@id": "_:n3-179",
+  "@id": "_:n3-200",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#ist"
@@ -1271,7 +1389,7 @@
   ]
  },
  {
-  "@id": "_:n3-180",
+  "@id": "_:n3-201",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#grenzeUnten"
@@ -1318,7 +1436,7 @@
   ],
   "http://www.w3.org/ns/shacl#property": [
    {
-    "@id": "_:n3-181"
+    "@id": "_:n3-202"
    }
   ],
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
@@ -1329,7 +1447,7 @@
   ]
  },
  {
-  "@id": "_:n3-181",
+  "@id": "_:n3-202",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#nichtPruefbar"
@@ -1862,6 +1980,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt das Verfahren, mit dem ein Rechenschritt seinen Wert bestimmt.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -2036,6 +2160,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Geometrieschritt, den eine Messvorschrift verwendet.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -2057,6 +2187,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "angewendet auf",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt die Bauteile, auf die ein Geometrieschritt angewendet wird, zum Beispiel die Aussenwände.",
     "@language": "de"
    }
   ],
@@ -2084,6 +2220,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt die Daten, aus denen ein Schritt liest, zum Beispiel das Terrain.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -2105,6 +2247,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Abstand (m)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt den Messparameter mit dem Abstand in m, der bei einem Geometrieschritt gilt.",
     "@language": "de"
    }
   ],
@@ -2222,6 +2370,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt die lichte Höhe, ab der eine Fläche mitgezählt wird.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -2243,6 +2397,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Elemente darüber",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nennt Bauteile, die über dem betrachteten Bauteil liegen.",
     "@language": "de"
    }
   ],
@@ -2503,6 +2663,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet eine Gruppe von Bauteilen mit dem Gebäude, zu dem sie gehört.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -2584,6 +2750,12 @@
   "http://www.w3.org/2000/01/rdf-schema#label": [
    {
     "@value": "Basisoperation des Geometrie-Baukastens",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Einfacher Geometrieschritt, aus dem die Messungen zusammengesetzt sind, zum Beispiel die Projektion eines Bauteils in den Grundriss.",
     "@language": "de"
    }
   ],
@@ -2744,6 +2916,12 @@
     "@value": "FILTER EXISTS { ?this a ivhba:Nutzungsraum }"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wahr, wenn die Fläche des Raums zur Ausnützungsziffer zählt.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -2804,6 +2982,12 @@
   "https://w3id.org/ivhb/ableitung#ableitung": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#raumflaeche_B1"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Grundrissfläche eines Raums in m².",
+    "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#geo3d": [
@@ -2885,6 +3069,41 @@
   ]
  },
  {
+  "@id": "https://w3id.org/ivhb/ableitung#einstufungGrund",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#string"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Grund der Einstufung (Anzeige)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Am Träger einer Einstufung: warum die Geometrie die Einstufung nicht erfüllt, mit Zahlen und Fundstelle; der Namenshinweis hängt ihn an. Nur Anzeige.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: nennt im Hinweis den Grund der Einstufung. Kein Erlass regelt sie.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
   "@id": "https://w3id.org/ivhb/ableitung#elementVon",
   "@type": [
    "http://www.w3.org/2002/07/owl#AnnotationProperty"
@@ -2935,11 +3154,59 @@
   "https://w3id.org/ivhb/ableitung#benoetigt": [
    {
     "@id": "https://w3id.org/ivhb/geo3d#nebenbauWand"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#unterniveauTeil"
+   },
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#anbauWand"
    }
   ],
   "https://w3id.org/ivhb/ableitung#geo3d": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#fassadenfluchtRezept"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#umrissVorlaeufig",
+  "https://w3id.org/ivhb/ableitung#benoetigt": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#nebenbauWand"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#geo3d": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#umrissVorlaeufigRezept"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#unterniveauTeil",
+  "https://w3id.org/ivhb/ableitung#benoetigt": [
+   {
+    "@id": "https://w3id.org/ivhb/geo3d#umrissVorlaeufig"
+   },
+   {
+    "@id": "https://w3id.org/ivhb#MassgebendesTerrain"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#geo3d": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#unterniveauTeilRezept"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/geo3d#anbauWand",
+  "https://w3id.org/ivhb/ableitung#benoetigt": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#azAnrechenbar"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#geo3d": [
+   {
+    "@id": "https://w3id.org/ivhb/ableitung#anbauWandRezept"
    }
   ]
  },
@@ -3023,12 +3290,12 @@
   ],
   "http://www.w3.org/ns/shacl#sparql": [
    {
-    "@id": "_:n3-182"
+    "@id": "_:n3-203"
    }
   ]
  },
  {
-  "@id": "_:n3-182",
+  "@id": "_:n3-203",
   "http://www.w3.org/ns/shacl#message": [
    {
     "@value": "kein Dachelement (ifc43:IfcRoof oder ifc43:IfcSlabROOF) im Gebäude"
@@ -3047,12 +3314,12 @@
   ],
   "http://www.w3.org/ns/shacl#property": [
    {
-    "@id": "_:n3-183"
+    "@id": "_:n3-204"
    }
   ]
  },
  {
-  "@id": "_:n3-183",
+  "@id": "_:n3-204",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/IsExternal"
@@ -3105,6 +3372,12 @@
     "@id": "https://w3id.org/ivhb/ableitung#wandBegrenztRaum_B1"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet eine Wand mit einem Raum, den sie begrenzt.",
+    "@language": "de"
+   }
+  ],
   "https://w3id.org/ivhb/ableitung#geo3d": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#wandBegrenztRaumRezept"
@@ -3119,6 +3392,47 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Hilfsbegriff der Messung (Ableitung, Verfahren, Zwischengrösse oder Angabe dazu); hält fest, wie ein Mass aus dem Modell entsteht. Kein Erlass regelt ihn.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#flaecheInnerhalbAussenwaendeGeometrisch",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#AnnotationProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Fläche innerhalb der Aussenwände, geometrisch (Gegencheck)",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Wie ivhba:flaecheInnerhalbAussenwaende, aber mit allen Aussenwänden des Gebäudes, die auf halber Geschosshöhe stehen, gleich welchem Geschoss sie zugeordnet sind. Weichen beide ab, gilt für die Geschossfläche der grössere Wert (ivhba:azGeschossflaeche_Regel).",
+    "@language": "de"
+   }
+  ],
+  "https://w3id.org/ivhb#gemessenAn": [
+   {
+    "@id": "https://w3id.org/bot#Storey"
+   }
+  ],
+  "https://w3id.org/ivhb/ableitung#aufloesung": [
+   {
+    "@value": "0.001",
+    "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Gegencheck zur Geschosszuordnung: Wände über mehrere Geschosse sind in Autorenwerkzeugen üblich; ohne sie schliesst der Umriss eines Geschosses nicht und seine Fläche wird 0.",
     "@language": "de"
    }
   ]
@@ -3155,7 +3469,13 @@
   ],
   "https://w3id.org/ivhb/ableitung#ableitung": [
    {
-    "@id": "_:n3-184"
+    "@id": "_:n3-205"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Fläche eines Geschosses innerhalb der Aussenwände, in m².",
+    "@language": "de"
    }
   ],
   "https://w3id.org/ivhb/ableitung#geo3d": [
@@ -3177,7 +3497,7 @@
   ]
  },
  {
-  "@id": "_:n3-184",
+  "@id": "_:n3-205",
   "@type": [
    "https://w3id.org/ivhb/ableitung#Ableitung"
   ],
@@ -3269,12 +3589,12 @@
   ],
   "http://www.w3.org/ns/shacl#property": [
    {
-    "@id": "_:n3-185"
+    "@id": "_:n3-206"
    }
   ]
  },
  {
-  "@id": "_:n3-185",
+  "@id": "_:n3-206",
   "http://www.w3.org/ns/shacl#path": [
    {
     "@id": "https://w3id.org/ivhb#anrechenbareGrundstuecksflaeche"
@@ -3317,6 +3637,12 @@
   "https://w3id.org/ivhb/ableitung#geo3d": [
    {
     "@id": "https://w3id.org/ivhb/ableitung#fensterBegrenztRaumRezept"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Verbindet ein Fenster mit dem Raum, den es belichtet.",
+    "@language": "de"
    }
   ],
   "http://purl.org/dc/terms/source": [
@@ -3695,6 +4021,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Nummer des Artikels der Bau- und Zonenordnung, auf den sich ein Hinweis bezieht.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -3719,6 +4051,12 @@
     "@language": "de"
    }
   ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Überschrift des Artikels, wie sie am Rand der Bau- und Zonenordnung steht.",
+    "@language": "de"
+   }
+  ],
   "http://purl.org/dc/terms/source": [
    {
     "@value": "Eigene Festlegung",
@@ -3728,6 +4066,261 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote": [
    {
     "@value": "Begründung: Angabe zu Fundstellen und Rechtswerten (Artikel, Randtitel, Status); macht die Herkunft eines Werts im Bericht lesbar.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#hinweisZu",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#ObjectProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "https://w3id.org/ivhb#Pruefgroesse"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Hinweis gehört zu",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "An einer Hinweisregel, einer Hinweisart oder einer Fundstelle eines Hinweises: bei welcher Prüfgrösse die Anzeige den Hinweis zeigt. Am Knoten eines Hinweises (ivhba:hinweisFokus, ivhba:hinweisText): die Zuordnung dieses Hinweises. Ohne sie steht der Hinweis in der allgemeinen Liste.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: zeigt einen Hinweis beim Prüfpunkt, zu dem er gehört, ohne dass die Anzeige selbst zuordnet. Kein Erlass regelt sie.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#hinweisFokus",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#ObjectProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Fokus des Hinweises",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Am Knoten eines Hinweises: der Fokus, an dem der Hinweis (ivhba:hinweis) steht.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff, der einen Hinweis mit seiner Zuordnung verbindet. Kein Erlass regelt sie.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#hinweisText",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Text des Hinweises",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Am Knoten eines Hinweises: der Text, wie er an ivhba:hinweis steht.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Hilfsbegriff, der einen Hinweis mit seiner Zuordnung verbindet. Kein Erlass regelt sie.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#hinweisElement",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#ObjectProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Bauteil des Hinweises",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Am Knoten eines Hinweises: ein Bauteil oder Raum, den der Hinweis nennt. Der Text nennt nur den Namen; die Anzeige verlinkt das Bauteil.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: Texte ohne Kennungen; das Bauteil steht als eigene Angabe beim Hinweis. Kein Erlass regelt sie.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#hinweisDetail",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Einzelheit des Hinweises",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "Am Knoten eines Hinweises: ein längerer Text, den die Anzeige aufklappt (z. B. der ganze Text einer gesammelten Hinweisart).",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: hält den Hinweis kurz und die Einzelheiten erreichbar. Kein Erlass regelt sie.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb/ableitung#hinweisKurz",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#domain": [
+   {
+    "@id": "https://w3id.org/ivhb#Hinweisart"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "kurze Angabe der Hinweisart",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "An einer Hinweisart, die nicht geprüft wird: die kurze Angabe mit Fundstelle. Gilt der Kantonstext, sammelt ein Hinweis je Gebäude diese Angaben («Nicht geprüft: …»).",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: mehrere allgemeine Hinweise in einem kurzen Satz. Kein Erlass regelt sie.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#hinweisInhalt",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Inhalt eines Hinweises",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "An der Fundstelle eines Hinweises: was die BZO dort regelt und was die Prüfung davon tut, als ganzer Satz. Ersetzt im Hinweis den allgemeinen Text der Hinweisart.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: ein Hinweis soll sagen, was gilt und was nicht geprüft ist, nicht nur, dass etwas anders ist.",
+    "@language": "de"
+   }
+  ]
+ },
+ {
+  "@id": "https://w3id.org/ivhb#nurMitKleinbauten",
+  "@type": [
+   "http://www.w3.org/2002/07/owl#DatatypeProperty"
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#range": [
+   {
+    "@id": "http://www.w3.org/2001/XMLSchema#boolean"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#label": [
+   {
+    "@value": "Hinweis nur mit mehreren Kleinbauten oder Anbauten",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2000/01/rdf-schema#comment": [
+   {
+    "@value": "An der Fundstelle eines Hinweises: wahr, wenn der Hinweis nur erscheint, wo das Modell mindestens zwei Kleinbauten oder Anbauten hat.",
+    "@language": "de"
+   }
+  ],
+  "http://purl.org/dc/terms/source": [
+   {
+    "@value": "Eigene Festlegung",
+    "@language": "de"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote": [
+   {
+    "@value": "Begründung: ein Hinweis zu Kleinbauten ist ohne Kleinbaute nicht hilfreich.",
     "@language": "de"
    }
   ]
